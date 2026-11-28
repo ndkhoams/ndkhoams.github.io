@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 05:33:10",
+  "updated_at": "2026-11-29 05:48:25",
   "live_events": [
     {
       "key": "29/11_05:00_orlandomagic_washingtonwizards",
@@ -21,7 +21,7 @@
       "sources": [
         {
           "name": "⚽ [LIVE 29/11] Washington Wizards vs Orlando Magic (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1795908729-0-0-fb44c0eec5201e9316e50995c6c03c1b",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1795909629-0-0-8b127a74af57d51a79a3401df4d09a99",
           "logo": "https://sta.vnres.co/file/common/20261107/6a918eae054d1080f2ee99f4fa1a8da6.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -51,6 +51,106 @@
       "number": 1
     },
     {
+      "key": "29/11_06:00_brooklynnets_charlottehornets",
+      "match_key": "29/11_06:00_brooklynnets_charlottehornets",
+      "c_home": "charlottehornets",
+      "c_away": "brooklynnets",
+      "homeTeam": "Charlotte Hornets",
+      "awayTeam": "Brooklyn Nets",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "06:00",
+      "date": "29/11",
+      "timestamp": 1795906800000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [LIVE 29/11] Charlotte Hornets vs Brooklyn Nets (BLV HENRY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1795909629-0-0-755b59becf6a95c805cb4e1716f7912d",
+          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_06:00_brooklynnets_charlottehornets"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Charlotte Hornets vs Brooklyn Nets (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1795909629-0-0-3e0c27a8686cba215dc3d0e625b518c3",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_06:00_brooklynnets_charlottehornets"
+        }
+      ],
+      "displayTitle": "🏀 [06:00 29/11] Charlotte Hornets vs Brooklyn Nets",
+      "number": 2
+    },
+    {
+      "key": "29/11_06:00_independiente_velezsarsfield",
+      "match_key": "29/11_06:00_independiente_velezsarsfield",
+      "c_home": "velezsarsfield",
+      "c_away": "independiente",
+      "homeTeam": "Velez Sarsfield",
+      "awayTeam": "Independiente",
+      "homeLogo": "https://img.cltvap.cc/football/team/a7faffc34e6a44468bbd57b558641eb9.png",
+      "awayLogo": "https://img.cltvap.cc/football/team/47174721b260fae6e833329c13c9f2ee.png",
+      "time": "06:00",
+      "date": "29/11",
+      "timestamp": 1795906800000,
+      "league": "OTHER",
+      "leagueName": "Argentina Division 1",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [06:00 29/11] Velez Sarsfield Vs Ca Independiente (BLV Gà Siêu Tốc) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/307240.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/0276a00c0277c8f1cba7b63bd59e281d.png",
+          "home_logo": "https://img.cltvap.cc/football/team/a7faffc34e6a44468bbd57b558641eb9.png",
+          "away_logo": "https://img.cltvap.cc/football/team/47174721b260fae6e833329c13c9f2ee.png",
+          "competition": "Argentina Division 1",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "29/11_06:00_independiente_velezsarsfield"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Velez Sarsfield vs CA Independiente (BLV CHIVAS) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-485739_lhd.m3u8?txSecret=6f0d5933d49c14298bd2d1285023d3c9&txTime=6b0bae4d",
+          "logo": "https://sta.vnres.co/file/common/20241227/06e62c7bc4b2aa3e64a76a1b5af96d0b.jpg",
+          "competition": "ARG D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_06:00_independiente_velezsarsfield"
+        },
+        {
+          "name": "⚽ [06:00 29/11] CLB Velez Sarsfield vs Independiente (BLV 247) [hls] - Cola TV",
+          "url": "https://live05.wecile.app/live/90865415.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/2e02d3f27830c7f3642e6592e6b922dd.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "29/11_06:00_independiente_velezsarsfield"
+        },
+        {
+          "name": "⚽ [06:00 29/11] CLB Velez Sarsfield vs Independiente (BLV 247) [hls 2] - Cola TV",
+          "url": "https://live05.yefpwmc.app/live/90865415_tsc.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/2e02d3f27830c7f3642e6592e6b922dd.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "29/11_06:00_independiente_velezsarsfield"
+        }
+      ],
+      "displayTitle": "🔴 [06:00 29/11] Velez Sarsfield vs Independiente",
+      "number": 3
+    },
+    {
       "key": "29/11_LIVE_england_philadelphiaunion",
       "match_key": "29/11_LIVE_england_philadelphiaunion",
       "c_home": "philadelphiaunion",
@@ -69,17 +169,8 @@
       "isCompleted": false,
       "sources": [
         {
-          "name": "⚽ [LIVE 29/11] Philadelphia Union vs New England Revolution (BLV 5 LỬA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-991140_lhd.m3u8?auth_key=1795908729-0-0-3b334620ddf46478de81eb548352744a",
-          "logo": "https://sta.vnres.co/file/common/20240614/d900dd8841b1223c7b58554cde34df75.jpg",
-          "competition": "USA MLS",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "29/11_LIVE_england_philadelphiaunion"
-        },
-        {
           "name": "⚽ [LIVE 29/11] Philadelphia Union vs New England Revolution (BLV BÒ TƯƠI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-620797_lhd.m3u8?auth_key=1795908729-0-0-8ac9633dc3afebf4e4c9ed87a2c320c2",
+          "url": "https://pull.niues.live/live/stream-620797_lhd.m3u8?auth_key=1795909629-0-0-c669a7af129ff0e8f58c785c444fbd0d",
           "logo": "https://sta.vnres.co/file/common/20261110/737feadacc3c7ef8abd61fe34f1a355c.png",
           "competition": "USA MLS",
           "group": "🐿️ SocoLive",
@@ -87,18 +178,27 @@
           "match_key": "29/11_LIVE_england_philadelphiaunion"
         },
         {
-          "name": "⚽ [LIVE 29/11] Philadelphia Union vs New England Revolution (BLV KAN) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=7f0a4cf9ec0b05f50472b44a2efbb4db&txTime=6b0baac9",
-          "logo": "https://sta.vnres.co/file/common/20260930/a352002c4e633530ce9c667ce8bfef75.png",
+          "name": "⚽ [LIVE 29/11] Philadelphia Union vs New England Revolution (BLV CÁO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-597929_lhd.m3u8?auth_key=1795909629-0-0-235d1f72807d746dfa53bf484e1b2bd4",
+          "logo": "https://sta.vnres.co/file/common/20260312/cb002ebc914e9240a9242c43ec27aacb.jpg",
           "competition": "USA MLS",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
           "match_key": "29/11_LIVE_england_philadelphiaunion"
         },
         {
-          "name": "⚽ [LIVE 29/11] Philadelphia Union vs New England Revolution (BLV CÁO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-597929_lhd.m3u8?auth_key=1795908729-0-0-ca61a3d41200b6dba92d3b48dc18385c",
-          "logo": "https://sta.vnres.co/file/common/20260312/cb002ebc914e9240a9242c43ec27aacb.jpg",
+          "name": "⚽ [LIVE 29/11] Philadelphia Union vs New England Revolution (BLV 5 LỬA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-991140_lhd.m3u8?auth_key=1795909629-0-0-e52ebd84a5cf1921757b884431511083",
+          "logo": "https://sta.vnres.co/file/common/20240614/d900dd8841b1223c7b58554cde34df75.jpg",
+          "competition": "USA MLS",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_LIVE_england_philadelphiaunion"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Philadelphia Union vs New England Revolution (BLV KAN) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=fe0c7f432b9e218c21310ada78769545&txTime=6b0bae4d",
+          "logo": "https://sta.vnres.co/file/common/20260930/a352002c4e633530ce9c667ce8bfef75.png",
           "competition": "USA MLS",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
@@ -115,7 +215,7 @@
         }
       ],
       "displayTitle": "🔴 [LIVE 29/11] Philadelphia Union vs England",
-      "number": 2
+      "number": 4
     },
     {
       "key": "29/11_08:00_milwaukeebucks_oklahomacitythunder",
@@ -155,7 +255,7 @@
         }
       ],
       "displayTitle": "🏀 [08:00 29/11] Milwaukee Bucks vs Oklahoma City Thunder",
-      "number": 3
+      "number": 5
     },
     {
       "key": "29/11_08:30_houstonrockets_philadelphia76ers",
@@ -195,7 +295,7 @@
         }
       ],
       "displayTitle": "🏀 [08:30 29/11] Houston Rockets vs Philadelphia 76ers",
-      "number": 4
+      "number": 6
     },
     {
       "key": "29/11_17:00_orenburg_rodinamoscow",
@@ -228,7 +328,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 29/11] Orenburg vs Rodina Moscow",
-      "number": 5
+      "number": 7
     },
     {
       "key": "29/11_18:00_haiphong_viettel",
@@ -272,7 +372,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 29/11] Hai Phong vs The Cong Viettel",
-      "number": 6
+      "number": 8
     },
     {
       "key": "29/11_18:30_fiorentina_udinese",
@@ -316,7 +416,7 @@
         }
       ],
       "displayTitle": "⚽ [18:30 29/11] Udinese vs Fiorentina",
-      "number": 7
+      "number": 9
     },
     {
       "key": "29/11_19:00_everton_liverpool",
@@ -358,7 +458,7 @@
         }
       ],
       "displayTitle": "⚽ [19:00 29/11] Everton vs Liverpool",
-      "number": 8
+      "number": 10
     },
     {
       "key": "29/11_20:00_osasuna_valencia",
@@ -391,7 +491,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 29/11] Valencia vs Osasuna",
-      "number": 9
+      "number": 11
     },
     {
       "key": "29/11_21:00_napoli_sassuolo",
@@ -424,7 +524,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 29/11] Sassuolo vs Napoli",
-      "number": 10
+      "number": 12
     },
     {
       "key": "29/11_21:00_auxerre_marseille",
@@ -468,7 +568,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 29/11] Auxerre vs Marseille",
-      "number": 11
+      "number": 13
     },
     {
       "key": "29/11_21:05_brighton_newcastle",
@@ -512,7 +612,7 @@
         }
       ],
       "displayTitle": "⚽ [21:05 29/11] Brighton vs Newcastle United",
-      "number": 12
+      "number": 14
     },
     {
       "key": "29/11_21:05_crystalpalace_hullcity",
@@ -556,7 +656,7 @@
         }
       ],
       "displayTitle": "⚽ [21:05 29/11] Crystal Palace vs Hull",
-      "number": 13
+      "number": 15
     },
     {
       "key": "29/11_21:05_sunderland_tottenham",
@@ -600,7 +700,7 @@
         }
       ],
       "displayTitle": "⚽ [21:05 29/11] Sunderland vs Tottenham Hotspur",
-      "number": 14
+      "number": 16
     },
     {
       "key": "29/11_21:05_bournemouthafc_fulham",
@@ -644,7 +744,7 @@
         }
       ],
       "displayTitle": "⚽ [21:05 29/11] Fulham vs Bournemouth",
-      "number": 15
+      "number": 17
     },
     {
       "key": "29/11_21:30_freiburg_leipzig",
@@ -677,7 +777,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 29/11] Sc Freiburg vs RB Leipzig",
-      "number": 16
+      "number": 18
     },
     {
       "key": "29/11_22:15_barcelona_deportivo",
@@ -710,7 +810,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 29/11] Deportivo La Coruna vs Barcelona",
-      "number": 17
+      "number": 19
     },
     {
       "key": "29/11_22:15_barcelona_depacoruna",
@@ -743,7 +843,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 29/11] Dep. A Coruna vs Barcelona",
-      "number": 18
+      "number": 20
     },
     {
       "key": "29/11_23:15_rennais_toulouse",
@@ -776,7 +876,7 @@
         }
       ],
       "displayTitle": "⚽ [23:15 29/11] Toulouse vs Rennais",
-      "number": 19
+      "number": 21
     },
     {
       "key": "29/11_23:30_arsenal_mancity",
@@ -831,7 +931,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 29/11] Arsenal vs Manchester City",
-      "number": 20
+      "number": 22
     },
     {
       "key": "29/11_23:30_augsburg_tsghoffenheim",
@@ -864,7 +964,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 29/11] Tsg Hoffenheim vs Augsburg",
-      "number": 21
+      "number": 23
     },
     {
       "key": "30/11_00:00_monza_roma",
@@ -908,7 +1008,7 @@
         }
       ],
       "displayTitle": "⚽ [00:00 30/11] AS Roma vs Monza",
-      "number": 22
+      "number": 24
     },
     {
       "key": "30/11_00:30_celtavigo_villarreal",
@@ -952,7 +1052,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 30/11] Celta Vigo vs Villarreal",
-      "number": 23
+      "number": 25
     },
     {
       "key": "30/11_01:30_dortmund_leverkusen",
@@ -996,7 +1096,7 @@
         }
       ],
       "displayTitle": "⚽ [01:30 30/11] Borussia Dortmund vs Bayer Leverkusen",
-      "number": 24
+      "number": 26
     },
     {
       "key": "30/11_02:45_como_juventus",
@@ -1029,7 +1129,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 30/11] Como vs Juventus",
-      "number": 25
+      "number": 27
     },
     {
       "key": "30/11_02:45_lyon_monaco",
@@ -1073,7 +1173,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 30/11] Lyon vs Monaco",
-      "number": 26
+      "number": 28
     },
     {
       "key": "30/11_03:00_realsociedad_sevilla",
@@ -1106,7 +1206,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 30/11] Real Sociedad vs Sevilla",
-      "number": 27
+      "number": 29
     },
     {
       "key": "30/11_18:00_kudrivka_metalist1925kharkiv",
@@ -1139,7 +1239,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 30/11] Kudrivka vs Metalist 1925 Kharkiv",
-      "number": 28
+      "number": 30
     },
     {
       "key": "30/11_23:00_bukovynachernivtsi_shakhtardonetsk",
@@ -1183,7 +1283,7 @@
         }
       ],
       "displayTitle": "⚽ [23:00 30/11] Shakhtar Donetsk vs Bukovyna",
-      "number": 29
+      "number": 31
     },
     {
       "key": "30/11_23:30_fakelvoronezh_spartakmoscow",
@@ -1216,7 +1316,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 30/11] Fakel Voronezh vs Spartak Moscow",
-      "number": 30
+      "number": 32
     },
     {
       "key": "30/11_23:40_alfahaheel_kazma",
@@ -1249,7 +1349,7 @@
         }
       ],
       "displayTitle": "⚽ [23:40 30/11] Kazma vs Al Fahaheel Sc",
-      "number": 31
+      "number": 33
     },
     {
       "key": "30/11_23:40_alqadisiya_alsalibikhaet",
@@ -1282,7 +1382,7 @@
         }
       ],
       "displayTitle": "⚽ [23:40 30/11] Al Salibikhaet vs Al Qadisiya Sc",
-      "number": 32
+      "number": 34
     }
   ],
   "source_groups": [
@@ -2349,55 +2449,71 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "⚽ [LIVE 29/11] Philadelphia Union vs New England Revolution (BLV 5 LỬA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-991140_lhd.m3u8?auth_key=1795908729-0-0-3b334620ddf46478de81eb548352744a",
-          "logo": "https://sta.vnres.co/file/common/20240614/d900dd8841b1223c7b58554cde34df75.jpg",
-          "competition": "USA MLS",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_LIVE_england_philadelphiaunion"
-        },
-        {
           "name": "⚽ [LIVE 29/11] Philadelphia Union vs New England Revolution (BLV BÒ TƯƠI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-620797_lhd.m3u8?auth_key=1795908729-0-0-8ac9633dc3afebf4e4c9ed87a2c320c2",
+          "url": "https://pull.niues.live/live/stream-620797_lhd.m3u8?auth_key=1795909629-0-0-c669a7af129ff0e8f58c785c444fbd0d",
           "logo": "https://sta.vnres.co/file/common/20261110/737feadacc3c7ef8abd61fe34f1a355c.png",
           "competition": "USA MLS",
           "group": "🐿️ SocoLive",
           "match_key": "29/11_LIVE_england_philadelphiaunion"
         },
         {
-          "name": "⚽ [LIVE 29/11] Philadelphia Union vs New England Revolution (BLV KAN) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=7f0a4cf9ec0b05f50472b44a2efbb4db&txTime=6b0baac9",
-          "logo": "https://sta.vnres.co/file/common/20260930/a352002c4e633530ce9c667ce8bfef75.png",
-          "competition": "USA MLS",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_LIVE_england_philadelphiaunion"
-        },
-        {
           "name": "⚽ [LIVE 29/11] Philadelphia Union vs New England Revolution (BLV CÁO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-597929_lhd.m3u8?auth_key=1795908729-0-0-ca61a3d41200b6dba92d3b48dc18385c",
+          "url": "https://pull.niues.live/live/stream-597929_lhd.m3u8?auth_key=1795909629-0-0-235d1f72807d746dfa53bf484e1b2bd4",
           "logo": "https://sta.vnres.co/file/common/20260312/cb002ebc914e9240a9242c43ec27aacb.jpg",
           "competition": "USA MLS",
           "group": "🐿️ SocoLive",
           "match_key": "29/11_LIVE_england_philadelphiaunion"
         },
         {
+          "name": "⚽ [LIVE 29/11] Philadelphia Union vs New England Revolution (BLV 5 LỬA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-991140_lhd.m3u8?auth_key=1795909629-0-0-e52ebd84a5cf1921757b884431511083",
+          "logo": "https://sta.vnres.co/file/common/20240614/d900dd8841b1223c7b58554cde34df75.jpg",
+          "competition": "USA MLS",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_LIVE_england_philadelphiaunion"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Mexico Women vs Haiti Women (BLV YONE) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-372746_lhd.m3u8?auth_key=1795909629-0-0-09b5e2a78ebf8603b4f31ac1c993bc77",
+          "logo": "https://sta.vnres.co/file/common/20260924/a91b676f0c0421c21f0736714a9a8ecd.jpg",
+          "competition": "WWCQ CONC",
+          "group": "🐿️ SocoLive"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Charlotte Hornets vs Brooklyn Nets (BLV HENRY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1795909629-0-0-755b59becf6a95c805cb4e1716f7912d",
+          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_06:00_brooklynnets_charlottehornets"
+        },
+        {
           "name": "⚽ [LIVE 29/11] Washington Wizards vs Orlando Magic (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1795908729-0-0-fb44c0eec5201e9316e50995c6c03c1b",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1795909629-0-0-8b127a74af57d51a79a3401df4d09a99",
           "logo": "https://sta.vnres.co/file/common/20261107/6a918eae054d1080f2ee99f4fa1a8da6.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "29/11_05:00_orlandomagic_washingtonwizards"
         },
         {
-          "name": "⚽ [LIVE 29/11] Mexico Women vs Haiti Women (BLV YONE) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-372746_lhd.m3u8?auth_key=1795908729-0-0-918c9b72ec6ab999234a7802286bacbb",
-          "logo": "https://sta.vnres.co/file/common/20260924/a91b676f0c0421c21f0736714a9a8ecd.jpg",
-          "competition": "WWCQ CONC",
-          "group": "🐿️ SocoLive"
+          "name": "⚽ [LIVE 29/11] Philadelphia Union vs New England Revolution (BLV KAN) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=fe0c7f432b9e218c21310ada78769545&txTime=6b0bae4d",
+          "logo": "https://sta.vnres.co/file/common/20260930/a352002c4e633530ce9c667ce8bfef75.png",
+          "competition": "USA MLS",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_LIVE_england_philadelphiaunion"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Charlotte Hornets vs Brooklyn Nets (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1795909629-0-0-3e0c27a8686cba215dc3d0e625b518c3",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_06:00_brooklynnets_charlottehornets"
         },
         {
           "name": "⚽ [LIVE 29/11] Velez Sarsfield vs CA Independiente (BLV CHIVAS) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-485739_lhd.m3u8?txSecret=43f5dac6e69098e647aa4f3ce4172e72&txTime=6b0baac9",
+          "url": "https://pull.niur.live/live/stream-485739_lhd.m3u8?txSecret=6f0d5933d49c14298bd2d1285023d3c9&txTime=6b0bae4d",
           "logo": "https://sta.vnres.co/file/common/20241227/06e62c7bc4b2aa3e64a76a1b5af96d0b.jpg",
           "competition": "ARG D1",
           "group": "🐿️ SocoLive",
@@ -2405,7 +2521,7 @@
         },
         {
           "name": "⚽ [LIVE 29/11] Mexico Women vs Haiti Women (BLV KENCHU) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1795908729-0-0-5cea0fd0c564332feedd62acceeae6ef",
+          "url": "https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1795909629-0-0-598c3a3667746deda465cf65c8075b75",
           "logo": "https://sta.vnres.co/file/common/20260817/eeaf8e9a562009c633db883c389eb16b.jpg",
           "competition": "WWCQ CONC",
           "group": "🐿️ SocoLive"
@@ -3179,12 +3295,12 @@
     {
       "home_team": "Washington Wizards",
       "away_team": "Orlando Magic",
-      "home_score": "17",
-      "away_score": "20",
+      "home_score": "27",
+      "away_score": "44",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "2:06 - 1st",
+      "detail": "7:41 - 2nd",
       "date": "2026-11-28T22:00Z"
     },
     {
