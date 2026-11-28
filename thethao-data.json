@@ -1,679 +1,6 @@
 {
-  "updated_at": "2026-11-29 00:11:34",
+  "updated_at": "2026-11-29 00:27:18",
   "live_events": [
-    {
-      "key": "28/11_22:15_bilbao_malaga",
-      "match_key": "28/11_22:15_bilbao_malaga",
-      "c_home": "malaga",
-      "c_away": "bilbao",
-      "homeTeam": "Malaga",
-      "awayTeam": "Athletic Bilbao",
-      "homeLogo": "https://apiv3.apifootball.com/badges/7267_malaga.jpg",
-      "awayLogo": "https://apiv3.apifootball.com/badges/7258_athletic-club.jpg",
-      "time": "22:15",
-      "date": "28/11",
-      "timestamp": 1795878900000,
-      "league": "LALIGA",
-      "leagueName": "La Liga",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_laliga",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [22:15 28/11] Malaga Vs Athletic Club (BLV Gà Siêu Péo) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/303098.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/3f3a136c558e4aefa30f173ea58e8490.png",
-          "home_logo": "https://img.cltvap.cc/football/team/57c2f658f8e348b985018c6d65c8caa0.png",
-          "away_logo": "https://img.cltvap.cc/football/team/4d118a2f138945929c2fef855f5ef10d.png",
-          "competition": "Spanish La Liga",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "28/11_22:15_bilbao_malaga"
-        },
-        {
-          "name": "⚽ [22:15 28/11] Malaga vs Ath Bilbao (BLV Khô Cay) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/7267_malaga.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/7267_malaga.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/7258_athletic-club.jpg",
-          "competition": "La Liga",
-          "group": "🍵 Xôi Chè TV",
-          "ref": "https://xoiche.live/",
-          "match_key": "28/11_22:15_bilbao_malaga"
-        },
-        {
-          "name": "⚽ [22:15 29/11] Malaga vs Athletic Club (BLV LONG) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912136_lhd.m3u8?auth_key=1795889409-0-0-1230e5e2a72c3acf594d33f5d981b092",
-          "logo": "https://sta.vnres.co/file/common/20261012/30e5b59bd6dc3e385012f73336e07bd5.jpg",
-          "competition": "SPA D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "28/11_22:15_bilbao_malaga"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Malaga vs Athletic Club (BLV QUỐC KHÁNH) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912129_lhd.m3u8?auth_key=1795889409-0-0-1c2ccf7a5fe12f6c4b9501c1d8da1114",
-          "logo": "https://sta.vnres.co/file/common/20261022/110d1ff464d53729fa1afc1904891a38.jpg",
-          "competition": "SPA D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "28/11_22:15_bilbao_malaga"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Malaga vs Athletic Club (BLV WUKONG) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-511367_lhd.m3u8?auth_key=1795889409-0-0-8fa986fa7363e129084298b413050e19",
-          "logo": "https://sta.vnres.co/file/common/20251121/6d691b0b9dfd9eeb599401a2499400f0.png",
-          "competition": "SPA D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "28/11_22:15_bilbao_malaga"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Malaga vs Athletic Club (BLV ĐỖ TÚ TÀI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-607552_lhd.m3u8?auth_key=1795889409-0-0-73b78686046670bcc2a6807063375bc3",
-          "logo": "https://sta.vnres.co/file/common/20260522/f2b4ef051d1e02300d2d5bf24f3828f0.png",
-          "competition": "SPA D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "28/11_22:15_bilbao_malaga"
-        },
-        {
-          "name": "⚽ [22:15 28/11] Malaga vs Athletic Bilbao (BLV Mù) [hls] - Giờ Vàng TV",
-          "url": "https://pzhgifbkllliv.vcdn.cloud/1795574680_hd/1795574680_hd@720p.m3u8",
-          "logo": "https://images.keovip88.net/images/teams/malaga.png",
-          "competition": "",
-          "group": "⚡ Giờ Vàng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "28/11_22:15_bilbao_malaga"
-        },
-        {
-          "name": "⚽ [22:15 28/11] Malaga vs Athletic Club (BLV Gà Siêu Péo) [hls] - Gà Vàng 33 TV",
-          "url": "https://live2.zktsva.app/live/303098.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/57c2f658f8e348b985018c6d65c8caa0.png",
-          "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "28/11_22:15_bilbao_malaga"
-        },
-        {
-          "name": "⚽ [22:15 28/11] Malaga vs Athletic Club (BLV Trần Cảnh) - Vua Sân Cỏ TV",
-          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-18.m3u8",
-          "logo": "https://global-cdn.cdnx.tech/football/team/9c7c68ee0cad47be69a9d57e43261484.png",
-          "competition": "",
-          "group": "⚡ Vua Sân Cỏ TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "28/11_22:15_bilbao_malaga"
-        },
-        {
-          "name": "⚽ [22:15 28/11] Malaga vs Athletic Bilbao (BLV SAMURAI) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/07808742.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/9c7c68ee0cad47be69a9d57e43261484.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "28/11_22:15_bilbao_malaga"
-        },
-        {
-          "name": "⚽ [22:15 28/11] Malaga vs Athletic Bilbao (BLV SAMURAI) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/07808742_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/9c7c68ee0cad47be69a9d57e43261484.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "28/11_22:15_bilbao_malaga"
-        },
-        {
-          "name": "⚽ [22:15 28/11] Malaga vs Athletic Bilbao (BLV LÝ LẠNH LÙNG) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/34b53ec32ed549e3b5a49fcd7cdd7b54/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/9k82rekh4eerepz/image/small",
-          "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "28/11_22:15_bilbao_malaga"
-        },
-        {
-          "name": "⚽ [22:15 28/11] Malaga vs Athletic Bilbao (BLV Nhà đài) - Phá Làng TV",
-          "url": "https://lilive1.eu.cc/live/daf9a6decbdf479773eb6dffd29daafb/playlist.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/9k82rekh4eerepz/image/small",
-          "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "28/11_22:15_bilbao_malaga"
-        }
-      ],
-      "displayTitle": "🔴 [22:15 28/11] Malaga vs Athletic Bilbao",
-      "number": 1
-    },
-    {
-      "key": "29/11_00:00_lazio_torino",
-      "match_key": "29/11_00:00_lazio_torino",
-      "c_home": "torino",
-      "c_away": "lazio",
-      "homeTeam": "Torino",
-      "awayTeam": "Lazio",
-      "homeLogo": "https://apiv3.apifootball.com/badges/4973_torino.jpg",
-      "awayLogo": "https://apiv3.apifootball.com/badges/93_lazio.jpg",
-      "time": "00:00",
-      "date": "29/11",
-      "timestamp": 1795885200000,
-      "league": "SERIE_A",
-      "leagueName": "Serie A",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_seriea",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [00:00 29/11] Torino Vs Lazio (BLV Gà Ô Long) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/432017.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
-          "home_logo": "https://img.cltvap.cc/football/team/a2bb8abc4044455eaebc95b97e4f7192.png",
-          "away_logo": "https://img.cltvap.cc/football/team/a7d8df44da2f4c73a00009220fcd94a4.png",
-          "competition": "Italian Serie A",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "29/11_00:00_lazio_torino"
-        },
-        {
-          "name": "⚽ [00:00 29/11] Torino vs Lazio (BLV Khô Mật) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/4973_torino.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/4973_torino.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/93_lazio.jpg",
-          "competition": "Serie A",
-          "group": "🍵 Xôi Chè TV",
-          "ref": "https://xoiche.live/",
-          "match_key": "29/11_00:00_lazio_torino"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Torino vs Lazio (BLV CACAO) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-9912128_lhd.m3u8?txSecret=22585a50c4eab078e98ef57785c3c64d&txTime=6b0b5f51",
-          "logo": "https://sta.vnres.co/file/common/20261120/5f3d8de95e5a8f2e5b3032d4e46a1c7a.jpg",
-          "competition": "ITA D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "29/11_00:00_lazio_torino"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Torino vs Lazio (BLV LUCAS) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-304148_lhd.m3u8?txSecret=ac4e8c699019cbf5b015bf4874566fe1&txTime=6b0b5f51",
-          "logo": "https://sta.vnres.co/file/common/20240921/29f418af36dd0862deb5b7daef605d6e.jpg",
-          "competition": "ITA D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "29/11_00:00_lazio_torino"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Torino vs Lazio (BLV CÒ) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-582342_lhd.m3u8?txSecret=3ed631aacbe58d60d75e694dcc30bcfc&txTime=6b0b5f51",
-          "logo": "https://sta.vnres.co/file/common/20261125/197976249fc2b48763350dc023278b09.jpg",
-          "competition": "ITA D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "29/11_00:00_lazio_torino"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Torino vs Lazio (BLV LÃO LÂM) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-527384_lhd.m3u8?txSecret=e0edbc846b59bbd9d3b48ac411c96f6b&txTime=6b0b5f51",
-          "logo": "https://sta.vnres.co/file/common/20250723/92e3a983ca9ebf07e2630a12672018ca.jpg",
-          "competition": "ITA D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "29/11_00:00_lazio_torino"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Torino vs Lazio (BLV LOKA) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-9912133_lhd.m3u8?txSecret=f90135859735109994068d13893f8d88&txTime=6b0b5f51",
-          "logo": "https://sta.vnres.co/file/common/20260411/c1490960e7f4b63fdc78206c576d2da8.png",
-          "competition": "ITA D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "29/11_00:00_lazio_torino"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Torino vs Lazio (BLV XUÂN SON) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-501412_lhd.m3u8?txSecret=18217f9ac37ed1125ed56f46483a981b&txTime=6b0b5f51",
-          "logo": "https://sta.vnres.co/file/common/20251230/ed05555c76c867229b3ced63a841aae2.png",
-          "competition": "ITA D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "29/11_00:00_lazio_torino"
-        },
-        {
-          "name": "⚽ [00:00 29/11] Torino vs Lazio (BLV Chuối Già) [FHD] [hls] - Chuối Chiên TV",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125604_aafec1fd.png",
-          "competition": "",
-          "group": "⚡ Chuối Chiên TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "29/11_00:00_lazio_torino"
-        },
-        {
-          "name": "⚽ [00:00 29/11] Torino vs Lazio (BLV NGƯỜI CÁO) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/torino-lazio-seriea/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/3ba88a36-a6a7-436a-b230-0bd41d599a9e",
-          "competition": "",
-          "group": "⚡ S8 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "29/11_00:00_lazio_torino"
-        },
-        {
-          "name": "⚽ [00:00 29/11] Torino vs Lazio (BLV Bút Chì) [hls] - Sao Kê TV",
-          "url": "https://wtyi0525.edgemaxcdn.org/live/x22-hd-1111/playlist.m3u8",
-          "logo": "https://images.fotmob.com/image_resources/logo/teamlogo/9804.png",
-          "competition": "",
-          "group": "⚡ Sao Kê TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "29/11_00:00_lazio_torino"
-        },
-        {
-          "name": "⚽ [00:00 29/11] Torino vs Lazio (BLV LÃM LÀNG) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/a81466cc6a784fc7aedd141e21ae2343/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/z8yomo4hw6lq0j6/image/small",
-          "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "29/11_00:00_lazio_torino"
-        },
-        {
-          "name": "⚽ [00:00 29/11] Torino vs Lazio (BLV Nhà đài) - Phá Làng TV",
-          "url": "https://lilive1.eu.cc/live/05ed99193287fbec43911ae1177b45f6/playlist.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/z8yomo4hw6lq0j6/image/small",
-          "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "29/11_00:00_lazio_torino"
-        }
-      ],
-      "displayTitle": "🔴 [00:00 29/11] Torino vs Lazio",
-      "number": 2
-    },
-    {
-      "key": "28/11_23:15_angerssco_lens",
-      "match_key": "28/11_23:15_angerssco_lens",
-      "c_home": "angerssco",
-      "c_away": "lens",
-      "homeTeam": "Angers Sco",
-      "awayTeam": "Lens",
-      "homeLogo": "https://apiv3.apifootball.com/badges/3827_angers-sco.jpg",
-      "awayLogo": "https://apiv3.apifootball.com/badges/3821_lens.jpg",
-      "time": "23:15",
-      "date": "28/11",
-      "timestamp": 1795882500000,
-      "league": "LIGUE1",
-      "leagueName": "Ligue 1",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ligue1",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [23:15 28/11] Angers Sco Vs Rc Lens (BLV Gà Siêu Tồ) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/cf612a87b09f469ebb367da53e07a45f.png",
-          "home_logo": "https://img.cltvap.cc/football/team/78e28dea2dc74d2c94116589d17a0363.png",
-          "away_logo": "https://img.cltvap.cc/football/team/3a5b0e69dab94560a31b0d2ff025eab9.png",
-          "competition": "French Ligue 1",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "28/11_23:15_angerssco_lens"
-        },
-        {
-          "name": "⚽ [23:15 28/11] Angers vs Lens (BLV Xôi Xoài) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_09982ecf49/index.m3u8?token=5VclvTpM2E-bfUL2cfww643kT_KZYDbKiUUT4C8ng8o&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/3827_angers-sco.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/3827_angers-sco.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/3821_lens.jpg",
-          "competition": "Ligue 1",
-          "group": "🍵 Xôi Chè TV",
-          "ref": "https://xoiche.live/",
-          "match_key": "28/11_23:15_angerssco_lens"
-        },
-        {
-          "name": "⚽ [23:15 28/11] Angers SCO vs RC Lens (Angers SCO vs RC Lens) - F4K Sport",
-          "url": "https://abjp4cyaaaaaaaamaaaaaaaaaaaaa.live-sport-8.monomax.me/dash/index.mpd?aws.manifestfilter=video_codec:h264&manifest_filter=video_codec:H264",
-          "logo": "https://film4k.pl/icon.png",
-          "competition": "Ligue 1",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "28/11_23:15_angerssco_lens"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Angers SCO vs RC Lens (BLV A WIN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-536185_lhd.m3u8?auth_key=1795889409-0-0-209af73995a24f1a5cb6d00c883e12b8",
-          "logo": "https://sta.vnres.co/file/common/20250821/4599267bc7061b982db36b4dded95de2.jpg",
-          "competition": "FRA D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "28/11_23:15_angerssco_lens"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Angers SCO vs RC Lens (BLV BẢY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-621843_lhd.m3u8?auth_key=1795889409-0-0-9e012efe53e47fe6412e67678cd9f3dc",
-          "logo": "https://sta.vnres.co/file/common/20261106/f26e7fa26c0409958b3f3ebac3befe71.jpg",
-          "competition": "FRA D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "28/11_23:15_angerssco_lens"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Angers SCO vs RC Lens (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1795889409-0-0-0f2392ea03c02d7e533538064715fe7b",
-          "logo": "https://sta.vnres.co/file/common/20261108/b7e05d79fe04e3753ab130c6c4f57881.jpg",
-          "competition": "FRA D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "28/11_23:15_angerssco_lens"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Angers SCO vs RC Lens (BLV A TÚ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912130_lhd.m3u8?auth_key=1795889409-0-0-51d6cf15dcf5f347a45c4b2bfce95b27",
-          "logo": "https://sta.vnres.co/file/common/20260607/678f6480ad0d1ca70b81555c3f8eed28.png",
-          "competition": "FRA D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "28/11_23:15_angerssco_lens"
-        },
-        {
-          "name": "⚽ [23:15 28/11] 🟡 Angers SCO vs RC Lens (BLV NGƯỜI THỎ) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/angers-lens-ligue1/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/9ce94429-3922-4905-9896-dbf04e4456c2",
-          "competition": "",
-          "group": "⚡ S8 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "28/11_23:15_angerssco_lens"
-        },
-        {
-          "name": "⚽ [23:15 28/11] 🟡 Angers SCO vs RC Lens (BLV Huyền Diệp) - Vua Sân Cỏ TV",
-          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-4.m3u8",
-          "logo": "https://global-cdn.cdnx.tech/football/team/526150064f4f983d670deb33fa6385b6.png",
-          "competition": "",
-          "group": "⚡ Vua Sân Cỏ TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "28/11_23:15_angerssco_lens"
-        },
-        {
-          "name": "⚽ [23:15 28/11] 🟡 Angers SCO vs RC Lens (BLV MONSTER) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/75915087.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/526150064f4f983d670deb33fa6385b6.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "28/11_23:15_angerssco_lens"
-        },
-        {
-          "name": "⚽ [23:15 28/11] 🟡 Angers SCO vs RC Lens (BLV MONSTER) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/75915087_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/526150064f4f983d670deb33fa6385b6.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "28/11_23:15_angerssco_lens"
-        }
-      ],
-      "displayTitle": "🔴 [23:15 28/11] Angers Sco vs Lens",
-      "number": 3
-    },
-    {
-      "key": "28/11_22:00_stokecity_westham",
-      "match_key": "28/11_22:00_stokecity_westham",
-      "c_home": "westham",
-      "c_away": "stokecity",
-      "homeTeam": "West Ham United",
-      "awayTeam": "Stoke City 33 Tv",
-      "homeLogo": "https://img.cltvap.cc/football/team/d71ebda5c7fbca9093a1c2978c46f619.png",
-      "awayLogo": "https://img.cltvap.cc/football/team/0940f5d85ff24758b56578fcae90c750.png",
-      "time": "22:00",
-      "date": "28/11",
-      "timestamp": 1795878000000,
-      "league": "EFL",
-      "leagueName": "EFL Championship",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [22:00 28/11] West Ham United Vs Stoke City (BLV Gà Siêu Bệu) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/289650.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/349caefc8ea220e4e840776502a67d90.png",
-          "home_logo": "https://img.cltvap.cc/football/team/d71ebda5c7fbca9093a1c2978c46f619.png",
-          "away_logo": "https://img.cltvap.cc/football/team/0940f5d85ff24758b56578fcae90c750.png",
-          "competition": "English Football League Championship",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "28/11_22:00_stokecity_westham"
-        },
-        {
-          "name": "⚽ [22:00 28/11] West Ham United vs Stoke City (BLV Tèo) [hls] - Giờ Vàng TV",
-          "url": "https://pzhgifbkllliv.vcdn.cloud/1795839225_hd/1795839225_hd@720p.m3u8",
-          "logo": "https://images.keovip88.net/images/teams/west-ham-united.png",
-          "competition": "",
-          "group": "⚡ Giờ Vàng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "28/11_22:00_stokecity_westham"
-        },
-        {
-          "name": "⚽ [22:00 28/11] West Ham United vs Stoke City (BLV Gà Siêu Bệu) [hls] - Gà Vàng 33 TV",
-          "url": "https://live2.zktsva.app/live/289650.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/d71ebda5c7fbca9093a1c2978c46f619.png",
-          "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "28/11_22:00_stokecity_westham"
-        }
-      ],
-      "displayTitle": "🔴 [22:00 28/11] West Ham United vs Stoke City 33 Tv",
-      "number": 4
-    },
-    {
-      "key": "28/11_22:00_rangers_sheffieldunited33tv",
-      "match_key": "28/11_22:00_rangers_sheffieldunited33tv",
-      "c_home": "rangers",
-      "c_away": "sheffieldunited33tv",
-      "homeTeam": "Rangers",
-      "awayTeam": "Sheffield United",
-      "homeLogo": "",
-      "awayLogo": "",
-      "time": "22:00",
-      "date": "28/11",
-      "timestamp": 1795878000000,
-      "league": "OTHER",
-      "leagueName": "Bóng đá Quốc tế",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [22:00 28/11] Queens Park Rangers vs Sheffield United (BLV Gà Siêu Son) [hls] - Gà Vàng 33 TV",
-          "url": "https://live2.zktsva.app/live/306290.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/701e0713c180fa36266b425447d2f9c0.png",
-          "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "28/11_22:00_rangers_sheffieldunited33tv"
-        },
-        {
-          "name": "⚽ [22:00 28/11] Queens Park Rangers vs CLB Sheffield United (BLV POCARI) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/19919577.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/701e0713c180fa36266b425447d2f9c0.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "28/11_22:00_rangers_sheffieldunited33tv"
-        },
-        {
-          "name": "⚽ [22:00 28/11] Queens Park Rangers vs CLB Sheffield United (BLV POCARI) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/19919577_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/701e0713c180fa36266b425447d2f9c0.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "28/11_22:00_rangers_sheffieldunited33tv"
-        }
-      ],
-      "displayTitle": "🔴 [22:00 28/11] Rangers vs Sheffield United",
-      "number": 5
-    },
-    {
-      "key": "28/11_22:30_arouca_rioave",
-      "match_key": "28/11_22:30_arouca_rioave",
-      "c_home": "arouca",
-      "c_away": "rioave",
-      "homeTeam": "Arouca",
-      "awayTeam": "Rio Ave",
-      "homeLogo": "https://img.cltvap.cc/football/team/04de5924a46acce3fb629534c4e039be.png",
-      "awayLogo": "https://img.cltvap.cc/football/team/e83b163c8501f897012bcc29adfae2b9.png",
-      "time": "22:30",
-      "date": "28/11",
-      "timestamp": 1795879800000,
-      "league": "OTHER",
-      "leagueName": "Portuguese Primeria Liga",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [22:30 28/11] Fc Arouca Vs Rio Ave (BLV Gà Siêu Nhí) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/301263.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/944fcefc160f78322ddcc68ec995040e.png",
-          "home_logo": "https://img.cltvap.cc/football/team/04de5924a46acce3fb629534c4e039be.png",
-          "away_logo": "https://img.cltvap.cc/football/team/e83b163c8501f897012bcc29adfae2b9.png",
-          "competition": "Portuguese Primeria Liga",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "28/11_22:30_arouca_rioave"
-        },
-        {
-          "name": "⚽ [22:30 28/11] FC Arouca vs Rio Ave (BLV Gà Siêu Nhí) [hls] - Gà Vàng 33 TV",
-          "url": "https://live2.zktsva.app/live/301263.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/04de5924a46acce3fb629534c4e039be.png",
-          "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "28/11_22:30_arouca_rioave"
-        },
-        {
-          "name": "⚽ [22:30 28/11] Arouca vs Rio Ave (BLV STING) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/14707124.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/04de5924a46acce3fb629534c4e039be.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "28/11_22:30_arouca_rioave"
-        },
-        {
-          "name": "⚽ [22:30 28/11] Arouca vs Rio Ave (BLV STING) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/14707124_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/04de5924a46acce3fb629534c4e039be.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "28/11_22:30_arouca_rioave"
-        }
-      ],
-      "displayTitle": "🔴 [22:30 28/11] Arouca vs Rio Ave",
-      "number": 6
-    },
-    {
-      "key": "28/11_22:30_excelsior_telstar",
-      "match_key": "28/11_22:30_excelsior_telstar",
-      "c_home": "excelsior",
-      "c_away": "telstar",
-      "homeTeam": "Excelsior",
-      "awayTeam": "Telstar",
-      "homeLogo": "",
-      "awayLogo": "",
-      "time": "22:30",
-      "date": "28/11",
-      "timestamp": 1795879800000,
-      "league": "OTHER",
-      "leagueName": "Bóng đá Quốc tế",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [22:30 28/11] Excelsior vs CLB Telstar (BLV WARRIOR) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/97885009.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/57b4c68789a8bedcb43174f5f4eb164a.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "28/11_22:30_excelsior_telstar"
-        },
-        {
-          "name": "⚽ [22:30 28/11] Excelsior vs CLB Telstar (BLV WARRIOR) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/97885009_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/57b4c68789a8bedcb43174f5f4eb164a.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "28/11_22:30_excelsior_telstar"
-        }
-      ],
-      "displayTitle": "🔴 [22:30 28/11] Excelsior vs Telstar",
-      "number": 7
-    },
-    {
-      "key": "28/11_23:00_sportoto_ziraatbankasi",
-      "match_key": "28/11_23:00_sportoto_ziraatbankasi",
-      "c_home": "sportoto",
-      "c_away": "ziraatbankasi",
-      "homeTeam": "Spor Toto",
-      "awayTeam": "Ziraat Bankasi",
-      "homeLogo": "",
-      "awayLogo": "",
-      "time": "23:00",
-      "date": "28/11",
-      "timestamp": 1795881600000,
-      "league": "OTHER",
-      "leagueName": "Bóng đá Quốc tế",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "🏐 [23:00 28/11] Spor Toto vs Ziraat Bankasi (BLV LÝ LIỀU LĨNH) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/a9d69bc45b2c4a288ea7e5cacb5775d2/index.m3u8",
-          "logo": "https://static.flashscore.com/res/image/data/U7VD3hCr-hhkSSKkE.png",
-          "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "28/11_23:00_sportoto_ziraatbankasi"
-        }
-      ],
-      "displayTitle": "🔴 [23:00 28/11] Spor Toto vs Ziraat Bankasi",
-      "number": 8
-    },
-    {
-      "key": "29/11_00:00_energaindykpolazsolsztyn_stilongorzow",
-      "match_key": "29/11_00:00_energaindykpolazsolsztyn_stilongorzow",
-      "c_home": "stilongorzow",
-      "c_away": "energaindykpolazsolsztyn",
-      "homeTeam": "Stilon Gorzow",
-      "awayTeam": "Energa Indykpol Azs Olsztyn",
-      "homeLogo": "",
-      "awayLogo": "",
-      "time": "00:00",
-      "date": "29/11",
-      "timestamp": 1795885200000,
-      "league": "OTHER",
-      "leagueName": "TAURON Liga",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [00:00 29/11] Stilon Gorzów vs Energa Indykpol AZS Olsztyn (Stilon Gorzów vs Energa Indykpol AZS Olsztyn) - F4K Sport",
-          "url": "https://abjp4cyaaaaaaaamaaaaaaaaaaaaa.live-sport-11.monomax.me/dash/index.mpd?aws.manifestfilter=video_codec:h264&manifest_filter=video_codec:H264",
-          "logo": "https://film4k.pl/icon.png",
-          "competition": "TAURON Liga",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "29/11_00:00_energaindykpolazsolsztyn_stilongorzow"
-        }
-      ],
-      "displayTitle": "🔴 [00:00 29/11] Stilon Gorzow vs Energa Indykpol Azs Olsztyn",
-      "number": 9
-    },
     {
       "key": "29/11_00:30_astonvilla_ipswich",
       "match_key": "29/11_00:30_astonvilla_ipswich",
@@ -689,7 +16,7 @@
       "league": "EPL",
       "leagueName": "EPL",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_epl",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -716,7 +43,7 @@
         },
         {
           "name": "⚽ [LIVE 29/11] Ipswich Town vs Aston Villa (BLV THẠCH TÚ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912116_lhd.m3u8?auth_key=1795889409-0-0-f2091d60f7f7d7a97425bd7c86601944",
+          "url": "https://pull.niues.live/live/stream-9912116_lhd.m3u8?auth_key=1795890369-0-0-b067b2fc191dd6a9c20b5445edf5ffeb",
           "logo": "https://sta.vnres.co/file/common/20260914/f04c175cdb83fc9fca5281ccb9f1a78e.jpg",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
@@ -724,17 +51,8 @@
           "match_key": "29/11_00:30_astonvilla_ipswich"
         },
         {
-          "name": "⚽ [LIVE 29/11] Ipswich Town vs Aston Villa (BLV A BỆU) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1795889409-0-0-31d6d1dc6dc8d4f67fc28206f4c811d1",
-          "logo": "https://sta.vnres.co/file/common/20260830/683bbb96de277e28f88b1d08678ac124.png",
-          "competition": "ENG PR",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "29/11_00:30_astonvilla_ipswich"
-        },
-        {
           "name": "⚽ [LIVE 29/11] Ipswich Town vs Aston Villa (BLV TOMIA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1795889409-0-0-ef4df84b2cf7d627d8ea8c65dbabfd3e",
+          "url": "https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1795890369-0-0-dae1bb3e2a99bb3907d2329df4d5e934",
           "logo": "https://sta.vnres.co/file/common/20260930/5aa7f6299a4734f2756322a13c09e2fe.png",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
@@ -743,7 +61,7 @@
         },
         {
           "name": "⚽ [LIVE 29/11] Ipswich Town vs Aston Villa (BLV LOGAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-552832_lhd.m3u8?auth_key=1795889409-0-0-49d55d40383af039e56dfc5bc997f92e",
+          "url": "https://pull.niues.live/live/stream-552832_lhd.m3u8?auth_key=1795890369-0-0-1c79fcb63cb57cd410fa3238157fdd58",
           "logo": "https://sta.vnres.co/file/common/20251111/6a43978efb637082f6eb906c1e7f1621.jpg",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
@@ -751,8 +69,17 @@
           "match_key": "29/11_00:30_astonvilla_ipswich"
         },
         {
+          "name": "⚽ [LIVE 29/11] Ipswich Town vs Aston Villa (BLV PIRLO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912127_lhd.m3u8?auth_key=1795890369-0-0-1e5c790da41004050fdb06606263aa27",
+          "logo": "https://sta.vnres.co/file/common/20250320/efe293015c817dee46ccc81fa5e934d7.jpg",
+          "competition": "ENG PR",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_00:30_astonvilla_ipswich"
+        },
+        {
           "name": "⚽ [LIVE 29/11] Ipswich Town vs Aston Villa (BLV HEHE) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-622241_lhd.m3u8?auth_key=1795889409-0-0-57d8100483eb690501f45989f5910adb",
+          "url": "https://pull.niues.live/live/stream-622241_lhd.m3u8?auth_key=1795890369-0-0-00b9fb686d3fb23c01f8cd9763c367c8",
           "logo": "https://sta.vnres.co/file/common/20261123/bd7eb6e3f62360d6389fde8c0eb726f2.jpg",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
@@ -760,9 +87,9 @@
           "match_key": "29/11_00:30_astonvilla_ipswich"
         },
         {
-          "name": "⚽ [LIVE 29/11] Ipswich Town vs Aston Villa (BLV PIRLO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912127_lhd.m3u8?auth_key=1795889409-0-0-bc96d3394ca3e6fc2eb629b58415ebdd",
-          "logo": "https://sta.vnres.co/file/common/20250320/efe293015c817dee46ccc81fa5e934d7.jpg",
+          "name": "⚽ [LIVE 29/11] Ipswich Town vs Aston Villa (BLV A BỆU) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1795890369-0-0-de6f9f85733e2a80cb78e0fa30507862",
+          "logo": "https://sta.vnres.co/file/common/20260830/683bbb96de277e28f88b1d08678ac124.png",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
@@ -823,8 +150,8 @@
           "match_key": "29/11_00:30_astonvilla_ipswich"
         }
       ],
-      "displayTitle": "⚽ [00:30 29/11] Ipswich Town vs Aston Villa",
-      "number": 10
+      "displayTitle": "🔴 [00:30 29/11] Ipswich Town vs Aston Villa",
+      "number": 1
     },
     {
       "key": "29/11_00:30_atleticomadrid_elche",
@@ -841,7 +168,7 @@
       "league": "LALIGA",
       "leagueName": "La Liga",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_laliga",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -857,7 +184,7 @@
         },
         {
           "name": "⚽ [LIVE 29/11] Elche CF vs Atletico Madrid (BLV KINH VÂN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-623743_lhd.m3u8?auth_key=1795889409-0-0-96ad1d005d4c2f8ae591450d530481d5",
+          "url": "https://pull.niues.live/live/stream-623743_lhd.m3u8?auth_key=1795890369-0-0-fe22f41354965b2fd9ddb85c017a0efb",
           "logo": "https://sta.vnres.co/file/common/20261119/00bb892d622aebb72ec5b9d356b065a7.png",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
@@ -865,17 +192,8 @@
           "match_key": "29/11_00:30_atleticomadrid_elche"
         },
         {
-          "name": "⚽ [LIVE 29/11] Elche CF vs Atletico Madrid (BLV BOSS) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-620504_lhd.m3u8?auth_key=1795889409-0-0-02e5176b8c4857f6209847204dafa7d4",
-          "logo": "https://sta.vnres.co/file/common/20260802/d0b756ac34b8f00d22a6d687f86fe8b2.jpg",
-          "competition": "SPA D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "29/11_00:30_atleticomadrid_elche"
-        },
-        {
           "name": "⚽ [LIVE 29/11] Elche CF vs Atletico Madrid (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1795889409-0-0-0854da3a94b96ccf5f8a9aa7bb396e6b",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1795890369-0-0-b9fd9ea667d48823ec6b34eb6b13298d",
           "logo": "https://sta.vnres.co/file/common/20261031/6106c385532b3759581cc70e19003623.jpg",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
@@ -884,7 +202,7 @@
         },
         {
           "name": "⚽ [LIVE 29/11] Elche CF vs Atletico Madrid (BLV ASHAHI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-626841_lhd.m3u8?auth_key=1795889409-0-0-429128cf6803679723e231aafca6e608",
+          "url": "https://pull.niues.live/live/stream-626841_lhd.m3u8?auth_key=1795890369-0-0-2eaac9fab3b9dcc6dcdee9e6d8dd2fc4",
           "logo": "https://sta.vnres.co/file/common/20261004/9216daa6a451e0195c32ed32619ee7dc.jpg",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
@@ -893,7 +211,7 @@
         },
         {
           "name": "⚽ [LIVE 29/11] Elche CF vs Atletico Madrid (BLV XO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912132_lhd.m3u8?auth_key=1795889409-0-0-5ea3144194a8a5167020023616b15bc0",
+          "url": "https://pull.niues.live/live/stream-9912132_lhd.m3u8?auth_key=1795890369-0-0-0e811994293a3af5e1559a4ef3b6f94f",
           "logo": "https://sta.vnres.co/file/common/20260613/cc7eb6fb9d74dfa083a48c861b135ae8.jpg",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
@@ -901,8 +219,17 @@
           "match_key": "29/11_00:30_atleticomadrid_elche"
         },
         {
+          "name": "⚽ [LIVE 29/11] Elche CF vs Atletico Madrid (BLV BOSS) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-620504_lhd.m3u8?auth_key=1795890369-0-0-f9708469c44163c629006fdb09adb67a",
+          "logo": "https://sta.vnres.co/file/common/20260802/d0b756ac34b8f00d22a6d687f86fe8b2.jpg",
+          "competition": "SPA D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_00:30_atleticomadrid_elche"
+        },
+        {
           "name": "⚽ [LIVE 29/11] Elche CF vs Atletico Madrid (BLV RYO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-602019_lhd.m3u8?auth_key=1795889409-0-0-028c34c797b33be2eac1ea631bc742bc",
+          "url": "https://pull.niues.live/live/stream-602019_lhd.m3u8?auth_key=1795890369-0-0-b85a12357e69d6df0b03c2d5516906a4",
           "logo": "https://sta.vnres.co/file/common/20260928/5f69ae469bdad805c99d02052617d937.png",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
@@ -946,8 +273,8 @@
           "match_key": "29/11_00:30_atleticomadrid_elche"
         }
       ],
-      "displayTitle": "⚽ [00:30 29/11] Elche vs Atletico Madrid",
-      "number": 11
+      "displayTitle": "🔴 [00:30 29/11] Elche vs Atletico Madrid",
+      "number": 2
     },
     {
       "key": "29/11_00:30_atlmadrid_elche",
@@ -964,7 +291,7 @@
       "league": "LALIGA",
       "leagueName": "La Liga",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_laliga",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -997,8 +324,151 @@
           "match_key": "29/11_00:30_atlmadrid_elche"
         }
       ],
-      "displayTitle": "⚽ [00:30 29/11] Elche vs Atl. Madrid",
-      "number": 12
+      "displayTitle": "🔴 [00:30 29/11] Elche vs Atl. Madrid",
+      "number": 3
+    },
+    {
+      "key": "29/11_00:00_lazio_torino",
+      "match_key": "29/11_00:00_lazio_torino",
+      "c_home": "torino",
+      "c_away": "lazio",
+      "homeTeam": "Torino",
+      "awayTeam": "Lazio",
+      "homeLogo": "https://apiv3.apifootball.com/badges/4973_torino.jpg",
+      "awayLogo": "https://apiv3.apifootball.com/badges/93_lazio.jpg",
+      "time": "00:00",
+      "date": "29/11",
+      "timestamp": 1795885200000,
+      "league": "SERIE_A",
+      "leagueName": "Serie A",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_seriea",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [00:00 29/11] Torino Vs Lazio (BLV Gà Ô Long) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/432017.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
+          "home_logo": "https://img.cltvap.cc/football/team/a2bb8abc4044455eaebc95b97e4f7192.png",
+          "away_logo": "https://img.cltvap.cc/football/team/a7d8df44da2f4c73a00009220fcd94a4.png",
+          "competition": "Italian Serie A",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "29/11_00:00_lazio_torino"
+        },
+        {
+          "name": "⚽ [00:00 29/11] Torino vs Lazio (BLV Khô Mật) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/4973_torino.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/4973_torino.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/93_lazio.jpg",
+          "competition": "Serie A",
+          "group": "🍵 Xôi Chè TV",
+          "ref": "https://xoiche.live/",
+          "match_key": "29/11_00:00_lazio_torino"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Torino vs Lazio (BLV CACAO) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-9912128_lhd.m3u8?txSecret=6b0192df7637c9cf8fe7bbed31ce6d29&txTime=6b0b6311",
+          "logo": "https://sta.vnres.co/file/common/20261120/5f3d8de95e5a8f2e5b3032d4e46a1c7a.jpg",
+          "competition": "ITA D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_00:00_lazio_torino"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Torino vs Lazio (BLV CÒ) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-582342_lhd.m3u8?txSecret=b8c19288a1c4d44a0d41b3fbfa6c1748&txTime=6b0b6311",
+          "logo": "https://sta.vnres.co/file/common/20261125/197976249fc2b48763350dc023278b09.jpg",
+          "competition": "ITA D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_00:00_lazio_torino"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Torino vs Lazio (BLV XUÂN SON) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-501412_lhd.m3u8?txSecret=a196e7ad0ed16b93f51f5dd42a331772&txTime=6b0b6311",
+          "logo": "https://sta.vnres.co/file/common/20251230/ed05555c76c867229b3ced63a841aae2.png",
+          "competition": "ITA D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_00:00_lazio_torino"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Torino vs Lazio (BLV LUCAS) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-304148_lhd.m3u8?txSecret=fddea9227a73d1aa1cd6390c3e904472&txTime=6b0b6311",
+          "logo": "https://sta.vnres.co/file/common/20240921/29f418af36dd0862deb5b7daef605d6e.jpg",
+          "competition": "ITA D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_00:00_lazio_torino"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Torino vs Lazio (BLV LOKA) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-9912133_lhd.m3u8?txSecret=e650d4c70686908d35025314ab591907&txTime=6b0b6311",
+          "logo": "https://sta.vnres.co/file/common/20260411/c1490960e7f4b63fdc78206c576d2da8.png",
+          "competition": "ITA D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_00:00_lazio_torino"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Torino vs Lazio (BLV LÃO LÂM) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-527384_lhd.m3u8?txSecret=2b94642d7751c5f4dffdeb73717a1dae&txTime=6b0b6311",
+          "logo": "https://sta.vnres.co/file/common/20250723/92e3a983ca9ebf07e2630a12672018ca.jpg",
+          "competition": "ITA D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_00:00_lazio_torino"
+        },
+        {
+          "name": "⚽ [00:00 29/11] Torino vs Lazio (BLV Chuối Già) [FHD] [hls] - Chuối Chiên TV",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125604_aafec1fd.png",
+          "competition": "",
+          "group": "⚡ Chuối Chiên TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "29/11_00:00_lazio_torino"
+        },
+        {
+          "name": "⚽ [00:00 29/11] Torino vs Lazio (BLV NGƯỜI CÁO) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/torino-lazio-seriea/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/3ba88a36-a6a7-436a-b230-0bd41d599a9e",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "29/11_00:00_lazio_torino"
+        },
+        {
+          "name": "⚽ [00:00 29/11] Torino vs Lazio (BLV Bút Chì) [hls] - Sao Kê TV",
+          "url": "https://wtyi0525.edgemaxcdn.org/live/x22-hd-1111/playlist.m3u8",
+          "logo": "https://images.fotmob.com/image_resources/logo/teamlogo/9804.png",
+          "competition": "",
+          "group": "⚡ Sao Kê TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "29/11_00:00_lazio_torino"
+        },
+        {
+          "name": "⚽ [00:00 29/11] Torino vs Lazio (BLV LÃM LÀNG) [geo] - Phá Làng TV",
+          "url": "https://pull.digitalcdn.net/live/a81466cc6a784fc7aedd141e21ae2343/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/z8yomo4hw6lq0j6/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "29/11_00:00_lazio_torino"
+        },
+        {
+          "name": "⚽ [00:00 29/11] Torino vs Lazio (BLV Nhà đài) - Phá Làng TV",
+          "url": "https://lilive1.eu.cc/live/05ed99193287fbec43911ae1177b45f6/playlist.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/z8yomo4hw6lq0j6/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "29/11_00:00_lazio_torino"
+        }
+      ],
+      "displayTitle": "🔴 [00:00 29/11] Torino vs Lazio",
+      "number": 4
     },
     {
       "key": "29/11_00:30_frankfurt_stuttgart",
@@ -1015,7 +485,7 @@
       "league": "BUNDESLIGA",
       "leagueName": "Bundesliga",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_bundesliga",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -1056,7 +526,7 @@
         },
         {
           "name": "⚽ [LIVE 29/11] VfB Stuttgart vs Eintracht Frankfurt (BLV ANH TÀI) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-406865_lhd.m3u8?txSecret=59759a26ea77f96a12f878a326ca227b&txTime=6b0b5f51",
+          "url": "https://pull.niur.live/live/stream-406865_lhd.m3u8?txSecret=b7aba9c43efbafcd401afa0bf2af014c&txTime=6b0b6311",
           "logo": "https://sta.vnres.co/file/common/20241220/6200343fea7ece69d7d92ae718616478.jpg",
           "competition": "GER D1",
           "group": "🐿️ SocoLive",
@@ -1065,7 +535,7 @@
         },
         {
           "name": "⚽ [LIVE 29/11] VfB Stuttgart vs Eintracht Frankfurt (BLV VINFAST) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-617313_lhd.m3u8?auth_key=1795889409-0-0-4806b22228dc11ed82e9ebecead2b745",
+          "url": "https://pull.niues.live/live/stream-617313_lhd.m3u8?auth_key=1795890369-0-0-170647c0119875a0abdea39d376faf06",
           "logo": "https://sta.vnres.co/file/common/20261105/d7bbfd8440fc2b23e06f9de4ee686ac6.jpg",
           "competition": "GER D1",
           "group": "🐿️ SocoLive",
@@ -1074,8 +544,17 @@
         },
         {
           "name": "⚽ [LIVE 29/11] VfB Stuttgart vs Eintracht Frankfurt (BLV VOI) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-9912114_lhd.m3u8?txSecret=3bc42519204208fc23a8c201d1b471d3&txTime=6b0b5f51",
+          "url": "https://pull.niur.live/live/stream-9912114_lhd.m3u8?txSecret=8c35e03b98e05556d0c8062c8284e950&txTime=6b0b6311",
           "logo": "https://sta.vnres.co/file/common/20261123/ad660ffd78e39f5cc3d614ea5b88fd25.png",
+          "competition": "GER D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_00:30_frankfurt_stuttgart"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] VfB Stuttgart vs Eintracht Frankfurt (BLV GIÓ) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-321443_lhd.m3u8?txSecret=f27029a3ad705a434a3b86e1e9af53c7&txTime=6b0b6311",
+          "logo": "https://sta.vnres.co/file/common/20260603/54289b9ef989aba74cff5bfdee1d4656.png",
           "competition": "GER D1",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
@@ -1100,8 +579,295 @@
           "match_key": "29/11_00:30_frankfurt_stuttgart"
         }
       ],
-      "displayTitle": "⚽ [00:30 29/11] VfB Stuttgart vs Eintracht Frankfurt",
-      "number": 13
+      "displayTitle": "🔴 [00:30 29/11] VfB Stuttgart vs Eintracht Frankfurt",
+      "number": 5
+    },
+    {
+      "key": "28/11_23:15_angerssco_lens",
+      "match_key": "28/11_23:15_angerssco_lens",
+      "c_home": "angerssco",
+      "c_away": "lens",
+      "homeTeam": "Angers Sco",
+      "awayTeam": "Lens",
+      "homeLogo": "https://apiv3.apifootball.com/badges/3827_angers-sco.jpg",
+      "awayLogo": "https://apiv3.apifootball.com/badges/3821_lens.jpg",
+      "time": "23:15",
+      "date": "28/11",
+      "timestamp": 1795882500000,
+      "league": "LIGUE1",
+      "leagueName": "Ligue 1",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ligue1",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [23:15 28/11] Angers Sco Vs Rc Lens (BLV Gà Siêu Tồ) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/cf612a87b09f469ebb367da53e07a45f.png",
+          "home_logo": "https://img.cltvap.cc/football/team/78e28dea2dc74d2c94116589d17a0363.png",
+          "away_logo": "https://img.cltvap.cc/football/team/3a5b0e69dab94560a31b0d2ff025eab9.png",
+          "competition": "French Ligue 1",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "28/11_23:15_angerssco_lens"
+        },
+        {
+          "name": "⚽ [23:15 28/11] Angers vs Lens (BLV Xôi Xoài) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_09982ecf49/index.m3u8?token=5VclvTpM2E-bfUL2cfww643kT_KZYDbKiUUT4C8ng8o&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/3827_angers-sco.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/3827_angers-sco.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/3821_lens.jpg",
+          "competition": "Ligue 1",
+          "group": "🍵 Xôi Chè TV",
+          "ref": "https://xoiche.live/",
+          "match_key": "28/11_23:15_angerssco_lens"
+        },
+        {
+          "name": "⚽ [23:15 28/11] Angers SCO vs RC Lens (Angers SCO vs RC Lens) - F4K Sport",
+          "url": "https://abjp4cyaaaaaaaamaaaaaaaaaaaaa.live-sport-8.monomax.me/dash/index.mpd?aws.manifestfilter=video_codec:h264&manifest_filter=video_codec:H264",
+          "logo": "https://film4k.pl/icon.png",
+          "competition": "Ligue 1",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "28/11_23:15_angerssco_lens"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Angers SCO vs RC Lens (BLV A WIN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-536185_lhd.m3u8?auth_key=1795890369-0-0-95908ad5864aba5edadd8ebf40d10a9a",
+          "logo": "https://sta.vnres.co/file/common/20250821/4599267bc7061b982db36b4dded95de2.jpg",
+          "competition": "FRA D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "28/11_23:15_angerssco_lens"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Angers SCO vs RC Lens (BLV A TÚ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912130_lhd.m3u8?auth_key=1795890369-0-0-213cad56e1bf40d6960494ec9e3438e0",
+          "logo": "https://sta.vnres.co/file/common/20260607/678f6480ad0d1ca70b81555c3f8eed28.png",
+          "competition": "FRA D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "28/11_23:15_angerssco_lens"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Angers SCO vs RC Lens (BLV NHỊ CA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1795890369-0-0-bd8e1816bfe01acd33d910bb26c7638f",
+          "logo": "https://sta.vnres.co/file/common/20261108/b7e05d79fe04e3753ab130c6c4f57881.jpg",
+          "competition": "FRA D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "28/11_23:15_angerssco_lens"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Angers SCO vs RC Lens (BLV BẢY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-621843_lhd.m3u8?auth_key=1795890369-0-0-38f588655ccf9c50ca5434516e33323c",
+          "logo": "https://sta.vnres.co/file/common/20261106/f26e7fa26c0409958b3f3ebac3befe71.jpg",
+          "competition": "FRA D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "28/11_23:15_angerssco_lens"
+        },
+        {
+          "name": "⚽ [23:15 28/11] 🟡 Angers SCO vs RC Lens (BLV NGƯỜI THỎ) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/angers-lens-ligue1/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/9ce94429-3922-4905-9896-dbf04e4456c2",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "28/11_23:15_angerssco_lens"
+        },
+        {
+          "name": "⚽ [23:15 28/11] 🟡 Angers SCO vs RC Lens (BLV Huyền Diệp) - Vua Sân Cỏ TV",
+          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-4.m3u8",
+          "logo": "https://global-cdn.cdnx.tech/football/team/526150064f4f983d670deb33fa6385b6.png",
+          "competition": "",
+          "group": "⚡ Vua Sân Cỏ TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "28/11_23:15_angerssco_lens"
+        },
+        {
+          "name": "⚽ [23:15 28/11] 🟡 Angers SCO vs RC Lens (BLV MONSTER) [hls] - Cola TV",
+          "url": "https://live05.wecile.app/live/75915087.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/526150064f4f983d670deb33fa6385b6.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "28/11_23:15_angerssco_lens"
+        },
+        {
+          "name": "⚽ [23:15 28/11] 🟡 Angers SCO vs RC Lens (BLV MONSTER) [hls 2] - Cola TV",
+          "url": "https://live05.yefpwmc.app/live/75915087_tsc.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/526150064f4f983d670deb33fa6385b6.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "28/11_23:15_angerssco_lens"
+        }
+      ],
+      "displayTitle": "🔴 [23:15 28/11] Angers Sco vs Lens",
+      "number": 6
+    },
+    {
+      "key": "28/11_22:30_arouca_rioave",
+      "match_key": "28/11_22:30_arouca_rioave",
+      "c_home": "arouca",
+      "c_away": "rioave",
+      "homeTeam": "Arouca",
+      "awayTeam": "Rio Ave",
+      "homeLogo": "https://img.cltvap.cc/football/team/04de5924a46acce3fb629534c4e039be.png",
+      "awayLogo": "https://img.cltvap.cc/football/team/e83b163c8501f897012bcc29adfae2b9.png",
+      "time": "22:30",
+      "date": "28/11",
+      "timestamp": 1795879800000,
+      "league": "OTHER",
+      "leagueName": "Portuguese Primeria Liga",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [22:30 28/11] Fc Arouca Vs Rio Ave (BLV Gà Siêu Nhí) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/301263.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/944fcefc160f78322ddcc68ec995040e.png",
+          "home_logo": "https://img.cltvap.cc/football/team/04de5924a46acce3fb629534c4e039be.png",
+          "away_logo": "https://img.cltvap.cc/football/team/e83b163c8501f897012bcc29adfae2b9.png",
+          "competition": "Portuguese Primeria Liga",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "28/11_22:30_arouca_rioave"
+        },
+        {
+          "name": "⚽ [22:30 28/11] FC Arouca vs Rio Ave (BLV Gà Siêu Nhí) [hls] - Gà Vàng 33 TV",
+          "url": "https://live2.zktsva.app/live/301263.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/04de5924a46acce3fb629534c4e039be.png",
+          "competition": "",
+          "group": "⚡ Gà Vàng 33 TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "28/11_22:30_arouca_rioave"
+        },
+        {
+          "name": "⚽ [22:30 28/11] Arouca vs Rio Ave (BLV STING) [hls] - Cola TV",
+          "url": "https://live05.wecile.app/live/14707124.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/04de5924a46acce3fb629534c4e039be.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "28/11_22:30_arouca_rioave"
+        },
+        {
+          "name": "⚽ [22:30 28/11] Arouca vs Rio Ave (BLV STING) [hls 2] - Cola TV",
+          "url": "https://live05.yefpwmc.app/live/14707124_tsc.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/04de5924a46acce3fb629534c4e039be.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "28/11_22:30_arouca_rioave"
+        }
+      ],
+      "displayTitle": "🔴 [22:30 28/11] Arouca vs Rio Ave",
+      "number": 7
+    },
+    {
+      "key": "28/11_22:30_excelsior_telstar",
+      "match_key": "28/11_22:30_excelsior_telstar",
+      "c_home": "excelsior",
+      "c_away": "telstar",
+      "homeTeam": "Excelsior",
+      "awayTeam": "Telstar",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "22:30",
+      "date": "28/11",
+      "timestamp": 1795879800000,
+      "league": "OTHER",
+      "leagueName": "Bóng đá Quốc tế",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [22:30 28/11] Excelsior vs CLB Telstar (BLV WARRIOR) [hls] - Cola TV",
+          "url": "https://live05.wecile.app/live/97885009.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/57b4c68789a8bedcb43174f5f4eb164a.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "28/11_22:30_excelsior_telstar"
+        },
+        {
+          "name": "⚽ [22:30 28/11] Excelsior vs CLB Telstar (BLV WARRIOR) [hls 2] - Cola TV",
+          "url": "https://live05.yefpwmc.app/live/97885009_tsc.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/57b4c68789a8bedcb43174f5f4eb164a.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "28/11_22:30_excelsior_telstar"
+        }
+      ],
+      "displayTitle": "🔴 [22:30 28/11] Excelsior vs Telstar",
+      "number": 8
+    },
+    {
+      "key": "28/11_23:00_sportoto_ziraatbankasi",
+      "match_key": "28/11_23:00_sportoto_ziraatbankasi",
+      "c_home": "sportoto",
+      "c_away": "ziraatbankasi",
+      "homeTeam": "Spor Toto",
+      "awayTeam": "Ziraat Bankasi",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "23:00",
+      "date": "28/11",
+      "timestamp": 1795881600000,
+      "league": "OTHER",
+      "leagueName": "Bóng đá Quốc tế",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "🏐 [23:00 28/11] Spor Toto vs Ziraat Bankasi (BLV LÝ LIỀU LĨNH) [geo] - Phá Làng TV",
+          "url": "https://pull.digitalcdn.net/live/a9d69bc45b2c4a288ea7e5cacb5775d2/index.m3u8",
+          "logo": "https://static.flashscore.com/res/image/data/U7VD3hCr-hhkSSKkE.png",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "28/11_23:00_sportoto_ziraatbankasi"
+        }
+      ],
+      "displayTitle": "🔴 [23:00 28/11] Spor Toto vs Ziraat Bankasi",
+      "number": 9
+    },
+    {
+      "key": "29/11_00:00_energaindykpolazsolsztyn_stilongorzow",
+      "match_key": "29/11_00:00_energaindykpolazsolsztyn_stilongorzow",
+      "c_home": "stilongorzow",
+      "c_away": "energaindykpolazsolsztyn",
+      "homeTeam": "Stilon Gorzow",
+      "awayTeam": "Energa Indykpol Azs Olsztyn",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "00:00",
+      "date": "29/11",
+      "timestamp": 1795885200000,
+      "league": "OTHER",
+      "leagueName": "TAURON Liga",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [00:00 29/11] Stilon Gorzów vs Energa Indykpol AZS Olsztyn (Stilon Gorzów vs Energa Indykpol AZS Olsztyn) - F4K Sport",
+          "url": "https://abjp4cyaaaaaaaamaaaaaaaaaaaaa.live-sport-11.monomax.me/dash/index.mpd?aws.manifestfilter=video_codec:h264&manifest_filter=video_codec:H264",
+          "logo": "https://film4k.pl/icon.png",
+          "competition": "TAURON Liga",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "29/11_00:00_energaindykpolazsolsztyn_stilongorzow"
+        }
+      ],
+      "displayTitle": "🔴 [00:00 29/11] Stilon Gorzow vs Energa Indykpol Azs Olsztyn",
+      "number": 10
     },
     {
       "key": "29/11_02:45_genoa_intermilan",
@@ -1111,7 +877,7 @@
       "homeTeam": "Inter Milan",
       "awayTeam": "Genoa",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-      "awayLogo": "https://apiv3.apifootball.com/badges/4986_genoa.jpg",
+      "awayLogo": "https://img.cltvap.cc/football/team/0bb9d6f52ebc48018824c0e63bd5479d.png",
       "time": "02:45",
       "date": "29/11",
       "timestamp": 1795895100000,
@@ -1130,17 +896,6 @@
           "competition": "Italian Serie A",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "29/11_02:45_genoa_intermilan"
-        },
-        {
-          "name": "⚽ [02:45 29/11] Inter vs Genoa (Lương Không MÂN ĐÀN VÀO ĐÂY) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/79_internazionale.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/79_internazionale.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/4986_genoa.jpg",
-          "competition": "Serie A",
-          "group": "🍵 Xôi Chè TV",
-          "ref": "https://xoiche.live/",
           "match_key": "29/11_02:45_genoa_intermilan"
         },
         {
@@ -1181,7 +936,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 29/11] Inter Milan vs Genoa",
-      "number": 14
+      "number": 11
     },
     {
       "key": "29/11_02:45_bilbao_strasbourg",
@@ -1214,7 +969,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 29/11] Athletic Bilbao vs Strasbourg",
-      "number": 15
+      "number": 12
     },
     {
       "key": "29/11_02:45_ogcnice_troyes",
@@ -1256,7 +1011,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 29/11] Ogc Nice vs Troyes",
-      "number": 16
+      "number": 13
     },
     {
       "key": "29/11_02:45_lorient_parissaintgermain",
@@ -1298,7 +1053,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 29/11] Paris Saint Germain vs Lorient",
-      "number": 17
+      "number": 14
     },
     {
       "key": "29/11_02:45_lorient_psg",
@@ -1358,7 +1113,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 29/11] Paris Saint-Germain vs Lorient",
-      "number": 18
+      "number": 15
     },
     {
       "key": "29/11_03:00_alaves_realmadrid",
@@ -1429,7 +1184,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 29/11] Real Madrid vs Alaves",
-      "number": 19
+      "number": 16
     },
     {
       "key": "29/11_05:00_orlandomagic_washingtonwizards",
@@ -1469,7 +1224,7 @@
         }
       ],
       "displayTitle": "🏀 [05:00 29/11] Washington Wizards vs Orlando Magic",
-      "number": 20
+      "number": 17
     },
     {
       "key": "29/11_08:00_milwaukeebucks_oklahomacitythunder",
@@ -1509,7 +1264,7 @@
         }
       ],
       "displayTitle": "🏀 [08:00 29/11] Milwaukee Bucks vs Oklahoma City Thunder",
-      "number": 21
+      "number": 18
     },
     {
       "key": "29/11_08:30_houstonrockets_philadelphia76ers",
@@ -1549,7 +1304,7 @@
         }
       ],
       "displayTitle": "🏀 [08:30 29/11] Houston Rockets vs Philadelphia 76ers",
-      "number": 22
+      "number": 19
     },
     {
       "key": "29/11_17:00_orenburg_rodinamoscow",
@@ -1582,7 +1337,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 29/11] Orenburg vs Rodina Moscow",
-      "number": 23
+      "number": 20
     },
     {
       "key": "29/11_18:00_haiphong_viettel",
@@ -1615,7 +1370,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 29/11] Hai Phong vs The Cong Viettel",
-      "number": 24
+      "number": 21
     },
     {
       "key": "29/11_18:30_fiorentina_udinese",
@@ -1659,7 +1414,7 @@
         }
       ],
       "displayTitle": "⚽ [18:30 29/11] Udinese vs Fiorentina",
-      "number": 25
+      "number": 22
     },
     {
       "key": "29/11_19:00_everton_liverpool",
@@ -1701,7 +1456,7 @@
         }
       ],
       "displayTitle": "⚽ [19:00 29/11] Everton vs Liverpool",
-      "number": 26
+      "number": 23
     },
     {
       "key": "29/11_20:00_osasuna_valencia",
@@ -1734,7 +1489,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 29/11] Valencia vs Osasuna",
-      "number": 27
+      "number": 24
     },
     {
       "key": "29/11_21:00_napoli_sassuolo",
@@ -1767,7 +1522,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 29/11] Sassuolo vs Napoli",
-      "number": 28
+      "number": 25
     },
     {
       "key": "29/11_21:00_auxerre_marseille",
@@ -1811,7 +1566,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 29/11] Auxerre vs Marseille",
-      "number": 29
+      "number": 26
     },
     {
       "key": "29/11_21:05_brighton_newcastle",
@@ -1855,7 +1610,7 @@
         }
       ],
       "displayTitle": "⚽ [21:05 29/11] Brighton vs Newcastle United",
-      "number": 30
+      "number": 27
     },
     {
       "key": "29/11_21:05_crystalpalace_hullcity",
@@ -1899,7 +1654,7 @@
         }
       ],
       "displayTitle": "⚽ [21:05 29/11] Crystal Palace vs Hull",
-      "number": 31
+      "number": 28
     },
     {
       "key": "29/11_21:05_sunderland_tottenham",
@@ -1943,7 +1698,7 @@
         }
       ],
       "displayTitle": "⚽ [21:05 29/11] Sunderland vs Tottenham Hotspur",
-      "number": 32
+      "number": 29
     },
     {
       "key": "29/11_21:05_bournemouthafc_fulham",
@@ -1976,7 +1731,7 @@
         }
       ],
       "displayTitle": "⚽ [21:05 29/11] Fulham vs Bournemouth Afc",
-      "number": 33
+      "number": 30
     },
     {
       "key": "29/11_21:30_freiburg_leipzig",
@@ -2009,7 +1764,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 29/11] Sc Freiburg vs RB Leipzig",
-      "number": 34
+      "number": 31
     },
     {
       "key": "29/11_22:15_barcelona_deportivo",
@@ -2042,7 +1797,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 29/11] Deportivo La Coruna vs Barcelona",
-      "number": 35
+      "number": 32
     },
     {
       "key": "29/11_23:15_rennais_toulouse",
@@ -2075,7 +1830,7 @@
         }
       ],
       "displayTitle": "⚽ [23:15 29/11] Toulouse vs Rennais",
-      "number": 36
+      "number": 33
     },
     {
       "key": "29/11_23:30_arsenal_mancity",
@@ -2119,7 +1874,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 29/11] Arsenal vs Manchester City",
-      "number": 37
+      "number": 34
     },
     {
       "key": "29/11_23:30_augsburg_tsghoffenheim",
@@ -2152,7 +1907,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 29/11] Tsg Hoffenheim vs Augsburg",
-      "number": 38
+      "number": 35
     },
     {
       "key": "30/11_00:00_monza_roma",
@@ -2196,7 +1951,7 @@
         }
       ],
       "displayTitle": "⚽ [00:00 30/11] AS Roma vs Monza",
-      "number": 39
+      "number": 36
     },
     {
       "key": "30/11_00:30_celtavigo_villarreal",
@@ -2240,7 +1995,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 30/11] Celta Vigo vs Villarreal",
-      "number": 40
+      "number": 37
     },
     {
       "key": "30/11_01:30_dortmund_leverkusen",
@@ -2273,7 +2028,7 @@
         }
       ],
       "displayTitle": "⚽ [01:30 30/11] Borussia Dortmund vs Bayer Leverkusen",
-      "number": 41
+      "number": 38
     },
     {
       "key": "30/11_02:45_como_juventus",
@@ -2306,7 +2061,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 30/11] Como vs Juventus",
-      "number": 42
+      "number": 39
     },
     {
       "key": "30/11_02:45_lyon_monaco",
@@ -2327,8 +2082,8 @@
       "isCompleted": false,
       "sources": [
         {
-          "name": "⚽ [02:45 30/11] Lyon Vs As Monaco (BLV Gà Siêu Bệu) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/289650.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "name": "⚽ [02:45 30/11] Lyon Vs As Monaco (BLV Gà Siêu Tồ) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/cf612a87b09f469ebb367da53e07a45f.png",
           "home_logo": "https://img.cltvap.cc/football/team/aa3497ccbc2348199cbfcf3c9f9d9dec.png",
           "away_logo": "https://img.cltvap.cc/football/team/ef6e6571516e4389acafc239e71462bf.png",
@@ -2350,7 +2105,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 30/11] Lyon vs Monaco",
-      "number": 43
+      "number": 40
     },
     {
       "key": "30/11_03:00_realsociedad_sevilla",
@@ -2383,7 +2138,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 30/11] Real Sociedad vs Sevilla",
-      "number": 44
+      "number": 41
     },
     {
       "key": "30/11_18:00_kudrivka_metalist1925kharkiv",
@@ -2416,7 +2171,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 30/11] Kudrivka vs Metalist 1925 Kharkiv",
-      "number": 45
+      "number": 42
     },
     {
       "key": "30/11_23:00_bukovynachernivtsi_shakhtardonetsk",
@@ -2460,7 +2215,7 @@
         }
       ],
       "displayTitle": "⚽ [23:00 30/11] Shakhtar Donetsk vs Bukovyna",
-      "number": 46
+      "number": 43
     },
     {
       "key": "30/11_23:30_fakelvoronezh_spartakmoscow",
@@ -2493,7 +2248,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 30/11] Fakel Voronezh vs Spartak Moscow",
-      "number": 47
+      "number": 44
     },
     {
       "key": "30/11_23:40_alfahaheel_kazma",
@@ -2526,7 +2281,7 @@
         }
       ],
       "displayTitle": "⚽ [23:40 30/11] Kazma vs Al Fahaheel Sc",
-      "number": 48
+      "number": 45
     },
     {
       "key": "30/11_23:40_alqadisiya_alsalibikhaet",
@@ -2559,23 +2314,13 @@
         }
       ],
       "displayTitle": "⚽ [23:40 30/11] Al Salibikhaet vs Al Qadisiya Sc",
-      "number": 49
+      "number": 46
     }
   ],
   "source_groups": [
     {
       "name": "🐔 Gà Vàng / Tiếu Lâm",
       "channels": [
-        {
-          "name": "⚽ [00:00 29/11] Torino Vs Lazio (BLV Gà Ô Long) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/432017.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
-          "home_logo": "https://img.cltvap.cc/football/team/a2bb8abc4044455eaebc95b97e4f7192.png",
-          "away_logo": "https://img.cltvap.cc/football/team/a7d8df44da2f4c73a00009220fcd94a4.png",
-          "competition": "Italian Serie A",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "29/11_00:00_lazio_torino"
-        },
         {
           "name": "⚽ [00:30 29/11] Ipswich Town Vs Aston Villa (BLV Gà Siêu Ngố) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
@@ -2595,6 +2340,16 @@
           "competition": "Spanish La Liga",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "29/11_00:30_atleticomadrid_elche"
+        },
+        {
+          "name": "⚽ [00:00 29/11] Torino Vs Lazio (BLV Gà Ô Long) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/432017.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
+          "home_logo": "https://img.cltvap.cc/football/team/a2bb8abc4044455eaebc95b97e4f7192.png",
+          "away_logo": "https://img.cltvap.cc/football/team/a7d8df44da2f4c73a00009220fcd94a4.png",
+          "competition": "Italian Serie A",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "29/11_00:00_lazio_torino"
         },
         {
           "name": "⚽ [00:30 29/11] Vfb Stuttgart Vs Eintracht Frankfurt (BLV Gà Siêu Bệu) - Gà Vàng",
@@ -3007,8 +2762,8 @@
           "match_key": "30/11_00:30_celtavigo_villarreal"
         },
         {
-          "name": "⚽ [01:00 30/11] Gil Vicente Vs Estoril (BLV Gà Siêu Tồ) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "name": "⚽ [01:00 30/11] Gil Vicente Vs Estoril (BLV Gà Siêu Bệu) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/289650.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/944fcefc160f78322ddcc68ec995040e.png",
           "home_logo": "https://img.cltvap.cc/football/team/6a2005d20c872db3173d2bf995768055.png",
           "away_logo": "https://img.cltvap.cc/football/team/faeceacffbf35e28b7e71a5f90b6efdc.png",
@@ -3037,8 +2792,8 @@
           "match_key": "30/11_02:45_como_juventus"
         },
         {
-          "name": "⚽ [02:45 30/11] Lyon Vs As Monaco (BLV Gà Siêu Bệu) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/289650.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "name": "⚽ [02:45 30/11] Lyon Vs As Monaco (BLV Gà Siêu Tồ) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/cf612a87b09f469ebb367da53e07a45f.png",
           "home_logo": "https://img.cltvap.cc/football/team/aa3497ccbc2348199cbfcf3c9f9d9dec.png",
           "away_logo": "https://img.cltvap.cc/football/team/ef6e6571516e4389acafc239e71462bf.png",
@@ -3382,16 +3137,6 @@
           "match_key": "29/11_00:30_astonvilla_ipswich"
         },
         {
-          "name": "⚽ [02:45 29/11] Inter vs Genoa (Lương Không MÂN ĐÀN VÀO ĐÂY) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/79_internazionale.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/79_internazionale.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/4986_genoa.jpg",
-          "competition": "Serie A",
-          "group": "🍵 Xôi Chè TV",
-          "match_key": "29/11_02:45_genoa_intermilan"
-        },
-        {
           "name": "⚽ [02:45 29/11] PSG vs Lorient (BLV Khô Cay) - Xôi Chè",
           "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
           "logo": "https://apiv3.apifootball.com/badges/100_psg.jpg",
@@ -3585,22 +3330,6 @@
           "match_key": "29/11_00:00_energaindykpolazsolsztyn_stilongorzow"
         },
         {
-          "name": "⚽ [00:45 29/11] PSV Eindhoven vs Go Ahead Eagles (PSV Eindhoven vs Go Ahead Eagles) - F4K Sport",
-          "url": "https://live-sport-t.monomax.me/v1/01992c9b4ec7150b5c7326e61cf654/01992c9d54a6150b585a26647ab722/main.mpd?aws.manifestfilter=video_codec:h264&manifest_filter=video_codec:H264",
-          "logo": "https://film4k.pl/icon.png",
-          "competition": "Eredivisie",
-          "group": "F4K Sport",
-          "match_key": "29/11_00:45_goaheadeagles_psv"
-        },
-        {
-          "name": "⚽ [01:00 29/11] Sokół & Hagric Mogilno vs PGE Budowlani Łódź (Sokół & Hagric Mogilno vs PGE Budowlani Łódź) - F4K Sport",
-          "url": "https://live-sport-t.monomax.me/v1/01986500fe6b150b585a0500da85/019865170023150b5c730395d82f/index.mpd?aws.manifestfilter=video_codec:h264&manifest_filter=video_codec:H264",
-          "logo": "https://film4k.pl/icon.png",
-          "competition": "TAURON Liga Kobiet",
-          "group": "F4K Sport",
-          "match_key": "29/11_01:00_pgebudowlaniodz_sokohagricmogilno"
-        },
-        {
           "name": "🏎️ [00:55 29/11] Đua xe: Formula 1 Qatar Airways Qatar Grand Prix 2026: Đua phân hạng, 1 giờ , ngày 29/11, kênh TV360+ 12 (TV360+ 12) - F4K Sport",
           "url": "https://fo-hlc.tv360.vn/bpk-tv/465/output/index.mpd?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTU5MDA5NzQsInVyaSI6Ii9icGstdHYvNDY1L291dHB1dC9pbmRleC5tcGQifQ.AR0-rp03F7uhi2QWt2gT-xNorm9SevLziXYZXN_PUE4&minrate=0&maxrate=12000000&uid=294779473",
           "logo": "https://img-evg1.tv360.vn/image1/2026/11/25/17/1795603094468/522ae5b81bc0_1280_720.jpg",
@@ -3782,200 +3511,160 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "⚽ [LIVE 29/11] Ipswich Town vs Aston Villa (BLV THẠCH TÚ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912116_lhd.m3u8?auth_key=1795889409-0-0-f2091d60f7f7d7a97425bd7c86601944",
-          "logo": "https://sta.vnres.co/file/common/20260914/f04c175cdb83fc9fca5281ccb9f1a78e.jpg",
-          "competition": "ENG PR",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_00:30_astonvilla_ipswich"
-        },
-        {
           "name": "⚽ [LIVE 29/11] Torino vs Lazio (BLV CACAO) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-9912128_lhd.m3u8?txSecret=22585a50c4eab078e98ef57785c3c64d&txTime=6b0b5f51",
+          "url": "https://pull.niur.live/live/stream-9912128_lhd.m3u8?txSecret=6b0192df7637c9cf8fe7bbed31ce6d29&txTime=6b0b6311",
           "logo": "https://sta.vnres.co/file/common/20261120/5f3d8de95e5a8f2e5b3032d4e46a1c7a.jpg",
           "competition": "ITA D1",
           "group": "🐿️ SocoLive",
           "match_key": "29/11_00:00_lazio_torino"
         },
         {
-          "name": "⚽ [LIVE 29/11] Ipswich Town vs Aston Villa (BLV A BỆU) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1795889409-0-0-31d6d1dc6dc8d4f67fc28206f4c811d1",
-          "logo": "https://sta.vnres.co/file/common/20260830/683bbb96de277e28f88b1d08678ac124.png",
+          "name": "⚽ [LIVE 29/11] Ipswich Town vs Aston Villa (BLV THẠCH TÚ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912116_lhd.m3u8?auth_key=1795890369-0-0-b067b2fc191dd6a9c20b5445edf5ffeb",
+          "logo": "https://sta.vnres.co/file/common/20260914/f04c175cdb83fc9fca5281ccb9f1a78e.jpg",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
           "match_key": "29/11_00:30_astonvilla_ipswich"
         },
         {
-          "name": "⚽ [LIVE 29/11] Torino vs Lazio (BLV LUCAS) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-304148_lhd.m3u8?txSecret=ac4e8c699019cbf5b015bf4874566fe1&txTime=6b0b5f51",
-          "logo": "https://sta.vnres.co/file/common/20240921/29f418af36dd0862deb5b7daef605d6e.jpg",
-          "competition": "ITA D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_00:00_lazio_torino"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Torino vs Lazio (BLV CÒ) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-582342_lhd.m3u8?txSecret=3ed631aacbe58d60d75e694dcc30bcfc&txTime=6b0b5f51",
-          "logo": "https://sta.vnres.co/file/common/20261125/197976249fc2b48763350dc023278b09.jpg",
-          "competition": "ITA D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_00:00_lazio_torino"
-        },
-        {
           "name": "⚽ [LIVE 29/11] Ipswich Town vs Aston Villa (BLV TOMIA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1795889409-0-0-ef4df84b2cf7d627d8ea8c65dbabfd3e",
+          "url": "https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1795890369-0-0-dae1bb3e2a99bb3907d2329df4d5e934",
           "logo": "https://sta.vnres.co/file/common/20260930/5aa7f6299a4734f2756322a13c09e2fe.png",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
           "match_key": "29/11_00:30_astonvilla_ipswich"
         },
         {
-          "name": "⚽ [LIVE 29/11] Torino vs Lazio (BLV LÃO LÂM) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-527384_lhd.m3u8?txSecret=e0edbc846b59bbd9d3b48ac411c96f6b&txTime=6b0b5f51",
-          "logo": "https://sta.vnres.co/file/common/20250723/92e3a983ca9ebf07e2630a12672018ca.jpg",
-          "competition": "ITA D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_00:00_lazio_torino"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Torino vs Lazio (BLV LOKA) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-9912133_lhd.m3u8?txSecret=f90135859735109994068d13893f8d88&txTime=6b0b5f51",
-          "logo": "https://sta.vnres.co/file/common/20260411/c1490960e7f4b63fdc78206c576d2da8.png",
+          "name": "⚽ [LIVE 29/11] Torino vs Lazio (BLV CÒ) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-582342_lhd.m3u8?txSecret=b8c19288a1c4d44a0d41b3fbfa6c1748&txTime=6b0b6311",
+          "logo": "https://sta.vnres.co/file/common/20261125/197976249fc2b48763350dc023278b09.jpg",
           "competition": "ITA D1",
           "group": "🐿️ SocoLive",
           "match_key": "29/11_00:00_lazio_torino"
         },
         {
           "name": "⚽ [LIVE 29/11] Torino vs Lazio (BLV XUÂN SON) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-501412_lhd.m3u8?txSecret=18217f9ac37ed1125ed56f46483a981b&txTime=6b0b5f51",
+          "url": "https://pull.niur.live/live/stream-501412_lhd.m3u8?txSecret=a196e7ad0ed16b93f51f5dd42a331772&txTime=6b0b6311",
           "logo": "https://sta.vnres.co/file/common/20251230/ed05555c76c867229b3ced63a841aae2.png",
           "competition": "ITA D1",
           "group": "🐿️ SocoLive",
           "match_key": "29/11_00:00_lazio_torino"
         },
         {
-          "name": "⚽ [22:15 29/11] Malaga vs Athletic Club (BLV LONG) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912136_lhd.m3u8?auth_key=1795889409-0-0-1230e5e2a72c3acf594d33f5d981b092",
-          "logo": "https://sta.vnres.co/file/common/20261012/30e5b59bd6dc3e385012f73336e07bd5.jpg",
-          "competition": "SPA D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "28/11_22:15_bilbao_malaga"
-        },
-        {
           "name": "⚽ [LIVE 29/11] Ipswich Town vs Aston Villa (BLV LOGAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-552832_lhd.m3u8?auth_key=1795889409-0-0-49d55d40383af039e56dfc5bc997f92e",
+          "url": "https://pull.niues.live/live/stream-552832_lhd.m3u8?auth_key=1795890369-0-0-1c79fcb63cb57cd410fa3238157fdd58",
           "logo": "https://sta.vnres.co/file/common/20251111/6a43978efb637082f6eb906c1e7f1621.jpg",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
           "match_key": "29/11_00:30_astonvilla_ipswich"
         },
         {
-          "name": "⚽ [LIVE 29/11] Ipswich Town vs Aston Villa (BLV HEHE) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-622241_lhd.m3u8?auth_key=1795889409-0-0-57d8100483eb690501f45989f5910adb",
-          "logo": "https://sta.vnres.co/file/common/20261123/bd7eb6e3f62360d6389fde8c0eb726f2.jpg",
-          "competition": "ENG PR",
+          "name": "⚽ [LIVE 29/11] Torino vs Lazio (BLV LUCAS) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-304148_lhd.m3u8?txSecret=fddea9227a73d1aa1cd6390c3e904472&txTime=6b0b6311",
+          "logo": "https://sta.vnres.co/file/common/20240921/29f418af36dd0862deb5b7daef605d6e.jpg",
+          "competition": "ITA D1",
           "group": "🐿️ SocoLive",
-          "match_key": "29/11_00:30_astonvilla_ipswich"
+          "match_key": "29/11_00:00_lazio_torino"
         },
         {
           "name": "⚽ [LIVE 29/11] Ipswich Town vs Aston Villa (BLV PIRLO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912127_lhd.m3u8?auth_key=1795889409-0-0-bc96d3394ca3e6fc2eb629b58415ebdd",
+          "url": "https://pull.niues.live/live/stream-9912127_lhd.m3u8?auth_key=1795890369-0-0-1e5c790da41004050fdb06606263aa27",
           "logo": "https://sta.vnres.co/file/common/20250320/efe293015c817dee46ccc81fa5e934d7.jpg",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
           "match_key": "29/11_00:30_astonvilla_ipswich"
         },
         {
+          "name": "⚽ [LIVE 29/11] Ipswich Town vs Aston Villa (BLV HEHE) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-622241_lhd.m3u8?auth_key=1795890369-0-0-00b9fb686d3fb23c01f8cd9763c367c8",
+          "logo": "https://sta.vnres.co/file/common/20261123/bd7eb6e3f62360d6389fde8c0eb726f2.jpg",
+          "competition": "ENG PR",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_00:30_astonvilla_ipswich"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Torino vs Lazio (BLV LOKA) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-9912133_lhd.m3u8?txSecret=e650d4c70686908d35025314ab591907&txTime=6b0b6311",
+          "logo": "https://sta.vnres.co/file/common/20260411/c1490960e7f4b63fdc78206c576d2da8.png",
+          "competition": "ITA D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_00:00_lazio_torino"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Torino vs Lazio (BLV LÃO LÂM) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-527384_lhd.m3u8?txSecret=2b94642d7751c5f4dffdeb73717a1dae&txTime=6b0b6311",
+          "logo": "https://sta.vnres.co/file/common/20250723/92e3a983ca9ebf07e2630a12672018ca.jpg",
+          "competition": "ITA D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_00:00_lazio_torino"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Ipswich Town vs Aston Villa (BLV A BỆU) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1795890369-0-0-de6f9f85733e2a80cb78e0fa30507862",
+          "logo": "https://sta.vnres.co/file/common/20260830/683bbb96de277e28f88b1d08678ac124.png",
+          "competition": "ENG PR",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_00:30_astonvilla_ipswich"
+        },
+        {
           "name": "⚽ [LIVE 29/11] Elche CF vs Atletico Madrid (BLV KINH VÂN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-623743_lhd.m3u8?auth_key=1795889409-0-0-96ad1d005d4c2f8ae591450d530481d5",
+          "url": "https://pull.niues.live/live/stream-623743_lhd.m3u8?auth_key=1795890369-0-0-fe22f41354965b2fd9ddb85c017a0efb",
           "logo": "https://sta.vnres.co/file/common/20261119/00bb892d622aebb72ec5b9d356b065a7.png",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
           "match_key": "29/11_00:30_atleticomadrid_elche"
         },
         {
-          "name": "⚽ [LIVE 29/11] Malaga vs Athletic Club (BLV QUỐC KHÁNH) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912129_lhd.m3u8?auth_key=1795889409-0-0-1c2ccf7a5fe12f6c4b9501c1d8da1114",
-          "logo": "https://sta.vnres.co/file/common/20261022/110d1ff464d53729fa1afc1904891a38.jpg",
-          "competition": "SPA D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "28/11_22:15_bilbao_malaga"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Malaga vs Athletic Club (BLV WUKONG) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-511367_lhd.m3u8?auth_key=1795889409-0-0-8fa986fa7363e129084298b413050e19",
-          "logo": "https://sta.vnres.co/file/common/20251121/6d691b0b9dfd9eeb599401a2499400f0.png",
-          "competition": "SPA D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "28/11_22:15_bilbao_malaga"
-        },
-        {
           "name": "⚽ [LIVE 29/11] Angers SCO vs RC Lens (BLV A WIN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-536185_lhd.m3u8?auth_key=1795889409-0-0-209af73995a24f1a5cb6d00c883e12b8",
+          "url": "https://pull.niues.live/live/stream-536185_lhd.m3u8?auth_key=1795890369-0-0-95908ad5864aba5edadd8ebf40d10a9a",
           "logo": "https://sta.vnres.co/file/common/20250821/4599267bc7061b982db36b4dded95de2.jpg",
           "competition": "FRA D1",
           "group": "🐿️ SocoLive",
           "match_key": "28/11_23:15_angerssco_lens"
         },
         {
-          "name": "⚽ [LIVE 29/11] Malaga vs Athletic Club (BLV ĐỖ TÚ TÀI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-607552_lhd.m3u8?auth_key=1795889409-0-0-73b78686046670bcc2a6807063375bc3",
-          "logo": "https://sta.vnres.co/file/common/20260522/f2b4ef051d1e02300d2d5bf24f3828f0.png",
-          "competition": "SPA D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "28/11_22:15_bilbao_malaga"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Angers SCO vs RC Lens (BLV BẢY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-621843_lhd.m3u8?auth_key=1795889409-0-0-9e012efe53e47fe6412e67678cd9f3dc",
-          "logo": "https://sta.vnres.co/file/common/20261106/f26e7fa26c0409958b3f3ebac3befe71.jpg",
-          "competition": "FRA D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "28/11_23:15_angerssco_lens"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Angers SCO vs RC Lens (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1795889409-0-0-0f2392ea03c02d7e533538064715fe7b",
-          "logo": "https://sta.vnres.co/file/common/20261108/b7e05d79fe04e3753ab130c6c4f57881.jpg",
-          "competition": "FRA D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "28/11_23:15_angerssco_lens"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Angers SCO vs RC Lens (BLV A TÚ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912130_lhd.m3u8?auth_key=1795889409-0-0-51d6cf15dcf5f347a45c4b2bfce95b27",
-          "logo": "https://sta.vnres.co/file/common/20260607/678f6480ad0d1ca70b81555c3f8eed28.png",
-          "competition": "FRA D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "28/11_23:15_angerssco_lens"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Elche CF vs Atletico Madrid (BLV BOSS) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-620504_lhd.m3u8?auth_key=1795889409-0-0-02e5176b8c4857f6209847204dafa7d4",
-          "logo": "https://sta.vnres.co/file/common/20260802/d0b756ac34b8f00d22a6d687f86fe8b2.jpg",
-          "competition": "SPA D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_00:30_atleticomadrid_elche"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] VfB Stuttgart vs Eintracht Frankfurt (BLV ANH TÀI) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-406865_lhd.m3u8?txSecret=59759a26ea77f96a12f878a326ca227b&txTime=6b0b5f51",
-          "logo": "https://sta.vnres.co/file/common/20241220/6200343fea7ece69d7d92ae718616478.jpg",
-          "competition": "GER D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_00:30_frankfurt_stuttgart"
-        },
-        {
           "name": "⚽ [LIVE 29/11] Elche CF vs Atletico Madrid (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1795889409-0-0-0854da3a94b96ccf5f8a9aa7bb396e6b",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1795890369-0-0-b9fd9ea667d48823ec6b34eb6b13298d",
           "logo": "https://sta.vnres.co/file/common/20261031/6106c385532b3759581cc70e19003623.jpg",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
           "match_key": "29/11_00:30_atleticomadrid_elche"
         },
         {
+          "name": "⚽ [LIVE 29/11] Angers SCO vs RC Lens (BLV A TÚ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912130_lhd.m3u8?auth_key=1795890369-0-0-213cad56e1bf40d6960494ec9e3438e0",
+          "logo": "https://sta.vnres.co/file/common/20260607/678f6480ad0d1ca70b81555c3f8eed28.png",
+          "competition": "FRA D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "28/11_23:15_angerssco_lens"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Angers SCO vs RC Lens (BLV NHỊ CA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1795890369-0-0-bd8e1816bfe01acd33d910bb26c7638f",
+          "logo": "https://sta.vnres.co/file/common/20261108/b7e05d79fe04e3753ab130c6c4f57881.jpg",
+          "competition": "FRA D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "28/11_23:15_angerssco_lens"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Angers SCO vs RC Lens (BLV BẢY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-621843_lhd.m3u8?auth_key=1795890369-0-0-38f588655ccf9c50ca5434516e33323c",
+          "logo": "https://sta.vnres.co/file/common/20261106/f26e7fa26c0409958b3f3ebac3befe71.jpg",
+          "competition": "FRA D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "28/11_23:15_angerssco_lens"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] VfB Stuttgart vs Eintracht Frankfurt (BLV ANH TÀI) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-406865_lhd.m3u8?txSecret=b7aba9c43efbafcd401afa0bf2af014c&txTime=6b0b6311",
+          "logo": "https://sta.vnres.co/file/common/20241220/6200343fea7ece69d7d92ae718616478.jpg",
+          "competition": "GER D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_00:30_frankfurt_stuttgart"
+        },
+        {
           "name": "⚽ [LIVE 29/11] Elche CF vs Atletico Madrid (BLV ASHAHI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-626841_lhd.m3u8?auth_key=1795889409-0-0-429128cf6803679723e231aafca6e608",
+          "url": "https://pull.niues.live/live/stream-626841_lhd.m3u8?auth_key=1795890369-0-0-2eaac9fab3b9dcc6dcdee9e6d8dd2fc4",
           "logo": "https://sta.vnres.co/file/common/20261004/9216daa6a451e0195c32ed32619ee7dc.jpg",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
@@ -3983,7 +3672,7 @@
         },
         {
           "name": "⚽ [LIVE 29/11] Elche CF vs Atletico Madrid (BLV XO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912132_lhd.m3u8?auth_key=1795889409-0-0-5ea3144194a8a5167020023616b15bc0",
+          "url": "https://pull.niues.live/live/stream-9912132_lhd.m3u8?auth_key=1795890369-0-0-0e811994293a3af5e1559a4ef3b6f94f",
           "logo": "https://sta.vnres.co/file/common/20260613/cc7eb6fb9d74dfa083a48c861b135ae8.jpg",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
@@ -3991,27 +3680,51 @@
         },
         {
           "name": "⚽ [LIVE 29/11] VfB Stuttgart vs Eintracht Frankfurt (BLV VINFAST) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-617313_lhd.m3u8?auth_key=1795889409-0-0-4806b22228dc11ed82e9ebecead2b745",
+          "url": "https://pull.niues.live/live/stream-617313_lhd.m3u8?auth_key=1795890369-0-0-170647c0119875a0abdea39d376faf06",
           "logo": "https://sta.vnres.co/file/common/20261105/d7bbfd8440fc2b23e06f9de4ee686ac6.jpg",
           "competition": "GER D1",
           "group": "🐿️ SocoLive",
           "match_key": "29/11_00:30_frankfurt_stuttgart"
         },
         {
-          "name": "⚽ [LIVE 29/11] Elche CF vs Atletico Madrid (BLV RYO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-602019_lhd.m3u8?auth_key=1795889409-0-0-028c34c797b33be2eac1ea631bc742bc",
-          "logo": "https://sta.vnres.co/file/common/20260928/5f69ae469bdad805c99d02052617d937.png",
+          "name": "⚽ [LIVE 29/11] Elche CF vs Atletico Madrid (BLV BOSS) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-620504_lhd.m3u8?auth_key=1795890369-0-0-f9708469c44163c629006fdb09adb67a",
+          "logo": "https://sta.vnres.co/file/common/20260802/d0b756ac34b8f00d22a6d687f86fe8b2.jpg",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
           "match_key": "29/11_00:30_atleticomadrid_elche"
         },
         {
           "name": "⚽ [LIVE 29/11] VfB Stuttgart vs Eintracht Frankfurt (BLV VOI) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-9912114_lhd.m3u8?txSecret=3bc42519204208fc23a8c201d1b471d3&txTime=6b0b5f51",
+          "url": "https://pull.niur.live/live/stream-9912114_lhd.m3u8?txSecret=8c35e03b98e05556d0c8062c8284e950&txTime=6b0b6311",
           "logo": "https://sta.vnres.co/file/common/20261123/ad660ffd78e39f5cc3d614ea5b88fd25.png",
           "competition": "GER D1",
           "group": "🐿️ SocoLive",
           "match_key": "29/11_00:30_frankfurt_stuttgart"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] VfB Stuttgart vs Eintracht Frankfurt (BLV GIÓ) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-321443_lhd.m3u8?txSecret=f27029a3ad705a434a3b86e1e9af53c7&txTime=6b0b6311",
+          "logo": "https://sta.vnres.co/file/common/20260603/54289b9ef989aba74cff5bfdee1d4656.png",
+          "competition": "GER D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_00:30_frankfurt_stuttgart"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Elche CF vs Atletico Madrid (BLV RYO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-602019_lhd.m3u8?auth_key=1795890369-0-0-b85a12357e69d6df0b03c2d5516906a4",
+          "logo": "https://sta.vnres.co/file/common/20260928/5f69ae469bdad805c99d02052617d937.png",
+          "competition": "SPA D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_00:30_atleticomadrid_elche"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] PSV Eindhoven vs Go Ahead Eagles (BLV MP3) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-621840_lhd.m3u8?txSecret=59c68d0b12c4a89f88fb6d047df79525&txTime=6b0b6311",
+          "logo": "https://sta.vnres.co/file/common/20261114/425c1c4d5d6cffee96cf78a1b1071d35.png",
+          "competition": "HOL D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_00:45_goaheadeagles_psv"
         }
       ]
     },
@@ -4543,9 +4256,9 @@
       "home_score": "3",
       "away_score": "4",
       "league": "LALIGA",
-      "state": "in",
-      "is_completed": false,
-      "detail": "90'+4'",
+      "state": "post",
+      "is_completed": true,
+      "detail": "FT",
       "date": "2026-11-28T15:15Z"
     },
     {
@@ -4589,7 +4302,7 @@
       "league": "SERIE_A",
       "state": "in",
       "is_completed": false,
-      "detail": "9'",
+      "detail": "25'",
       "date": "2026-11-28T17:00Z"
     },
     {
@@ -4661,12 +4374,12 @@
     {
       "home_team": "Angers",
       "away_team": "Lens",
-      "home_score": "1",
+      "home_score": "2",
       "away_score": "1",
       "league": "LIGUE1",
       "state": "in",
       "is_completed": false,
-      "detail": "HT",
+      "detail": "51'",
       "date": "2026-11-28T16:15Z"
     },
     {
