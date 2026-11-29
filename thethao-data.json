@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 08:05:48",
+  "updated_at": "2026-11-29 08:21:40",
   "live_events": [
     {
       "key": "29/11_06:00_brooklynnets_charlottehornets",
@@ -21,7 +21,7 @@
       "sources": [
         {
           "name": "⚽ [LIVE 29/11] Charlotte Hornets vs Brooklyn Nets (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1795917849-0-0-1125b03e14d1cacee71d64491fe59ed3",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1795918809-0-0-825ad0e558f6e67fd8df38d09c9a7071",
           "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -30,7 +30,7 @@
         },
         {
           "name": "⚽ [LIVE 29/11] Charlotte Hornets vs Brooklyn Nets (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1795917849-0-0-beb59a4f57db8aa372415d648591b0af",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1795918809-0-0-d335e4a1c527851b61f13c23f97419a2",
           "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -87,6 +87,46 @@
       "number": 1
     },
     {
+      "key": "29/11_08:00_chicagobulls_indianapacers",
+      "match_key": "29/11_08:00_chicagobulls_indianapacers",
+      "c_home": "chicagobulls",
+      "c_away": "indianapacers",
+      "homeTeam": "Chicago Bulls",
+      "awayTeam": "Indiana Pacers",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "08:00",
+      "date": "29/11",
+      "timestamp": 1795914000000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [LIVE 29/11] Chicago Bulls vs Indiana Pacers (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1795918809-0-0-8f6933401ee9d27beada082977729819",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_08:00_chicagobulls_indianapacers"
+        },
+        {
+          "name": "🏀 [08:00 29/11] Chicago Bulls vs Indiana Pacers (BLV Ben) [hls] - Giờ Vàng TV",
+          "url": "https://pzhgifbkllliv.vcdn.cloud/1795879216_hd/1795879216_hd@720p.m3u8",
+          "logo": "https://cdn.keobongvip.digital/images/basketball-teams/c73eca8b9cc18ff386bf6ff4c1236b9e.png",
+          "competition": "",
+          "group": "⚡ Giờ Vàng TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "29/11_08:00_chicagobulls_indianapacers"
+        }
+      ],
+      "displayTitle": "🏀 [08:00 29/11] Chicago Bulls vs Indiana Pacers",
+      "number": 2
+    },
+    {
       "key": "29/11_08:00_milwaukeebucks_oklahomacitythunder",
       "match_key": "29/11_08:00_milwaukeebucks_oklahomacitythunder",
       "c_home": "milwaukeebucks",
@@ -133,20 +173,20 @@
         }
       ],
       "displayTitle": "🏀 [08:00 29/11] Milwaukee Bucks vs Oklahoma City Thunder",
-      "number": 2
+      "number": 3
     },
     {
-      "key": "29/11_08:00_chicagobulls_indianapacers",
-      "match_key": "29/11_08:00_chicagobulls_indianapacers",
-      "c_home": "chicagobulls",
-      "c_away": "indianapacers",
-      "homeTeam": "Chicago Bulls",
-      "awayTeam": "Indiana Pacers",
+      "key": "29/11_08:30_houstonrockets_philadelphia76ers",
+      "match_key": "29/11_08:30_houstonrockets_philadelphia76ers",
+      "c_home": "houstonrockets",
+      "c_away": "philadelphia76ers",
+      "homeTeam": "Houston Rockets",
+      "awayTeam": "Philadelphia 76ers",
       "homeLogo": "",
       "awayLogo": "",
-      "time": "08:00",
+      "time": "08:30",
       "date": "29/11",
-      "timestamp": 1795914000000,
+      "timestamp": 1795915800000,
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
@@ -154,117 +194,35 @@
       "isCompleted": false,
       "sources": [
         {
-          "name": "🏀 [08:00 29/11] Chicago Bulls vs Indiana Pacers (BLV Ben) [hls] - Giờ Vàng TV",
-          "url": "https://pzhgifbkllliv.vcdn.cloud/1795879216_hd/1795879216_hd@720p.m3u8",
-          "logo": "https://cdn.keobongvip.digital/images/basketball-teams/c73eca8b9cc18ff386bf6ff4c1236b9e.png",
-          "competition": "",
-          "group": "⚡ Giờ Vàng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "29/11_08:00_chicagobulls_indianapacers"
-        }
-      ],
-      "displayTitle": "🏀 [08:00 29/11] Chicago Bulls vs Indiana Pacers",
-      "number": 3
-    },
-    {
-      "key": "29/11_06:00_independiente_velezsarsfield",
-      "match_key": "29/11_06:00_independiente_velezsarsfield",
-      "c_home": "velezsarsfield",
-      "c_away": "independiente",
-      "homeTeam": "Velez Sarsfield",
-      "awayTeam": "Independiente",
-      "homeLogo": "https://img.cltvap.cc/football/team/a7faffc34e6a44468bbd57b558641eb9.png",
-      "awayLogo": "https://img.cltvap.cc/football/team/47174721b260fae6e833329c13c9f2ee.png",
-      "time": "06:00",
-      "date": "29/11",
-      "timestamp": 1795906800000,
-      "league": "OTHER",
-      "leagueName": "Argentina Division 1",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [06:00 29/11] Velez Sarsfield Vs Ca Independiente (BLV Gà Siêu Tốc) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/307240.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/0276a00c0277c8f1cba7b63bd59e281d.png",
-          "home_logo": "https://img.cltvap.cc/football/team/a7faffc34e6a44468bbd57b558641eb9.png",
-          "away_logo": "https://img.cltvap.cc/football/team/47174721b260fae6e833329c13c9f2ee.png",
-          "competition": "Argentina Division 1",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "29/11_06:00_independiente_velezsarsfield"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Velez Sarsfield vs CA Independiente (BLV CHIVAS) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-485739_lhd.m3u8?txSecret=fcc1037d225ae8fed2d015721c17693e&txTime=6b0bce69",
-          "logo": "https://sta.vnres.co/file/common/20241227/06e62c7bc4b2aa3e64a76a1b5af96d0b.jpg",
-          "competition": "ARG D1",
+          "name": "⚽ [LIVE 29/11] Houston Rockets vs Philadelphia 76ers (BLV ZERO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1795918809-0-0-a2ba18ab1256204f05ac49da4ebdb87a",
+          "logo": "https://sta.vnres.co/file/common/20261107/6a918eae054d1080f2ee99f4fa1a8da6.jpg",
+          "competition": "NBA",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
-          "match_key": "29/11_06:00_independiente_velezsarsfield"
+          "match_key": "29/11_08:30_houstonrockets_philadelphia76ers"
         },
         {
-          "name": "⚽ [06:00 29/11] Velez Sarsfield vs CA Independiente (BLV Gà Siêu Tốc) [hls] - Gà Vàng 33 TV",
-          "url": "https://live2.zktsva.app/live/307240.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/a7faffc34e6a44468bbd57b558641eb9.png",
-          "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "29/11_06:00_independiente_velezsarsfield"
-        },
-        {
-          "name": "⚽ [06:00 29/11] CLB Velez Sarsfield vs Independiente (BLV 247) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/90865415.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/2e02d3f27830c7f3642e6592e6b922dd.png!w80",
+          "name": "🏀 [08:30 29/11] 🟡 Houston Rockets vs Philadelphia 76ers (BLV LIPTON) [hls] - Cola TV",
+          "url": "https://live05.wecile.app/live/89756030.m3u8",
+          "logo": "https://img.cltvap.cc/basketball/team/bcfe797437f18526ff4e62177021f638.png!w80",
           "competition": "",
           "group": "⚡ Cola TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "29/11_06:00_independiente_velezsarsfield"
+          "match_key": "29/11_08:30_houstonrockets_philadelphia76ers"
         },
         {
-          "name": "⚽ [06:00 29/11] CLB Velez Sarsfield vs Independiente (BLV 247) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/90865415_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/2e02d3f27830c7f3642e6592e6b922dd.png!w80",
+          "name": "🏀 [08:30 29/11] 🟡 Houston Rockets vs Philadelphia 76ers (BLV LIPTON) [hls 2] - Cola TV",
+          "url": "https://live05.yefpwmc.app/live/89756030_tsc.m3u8",
+          "logo": "https://img.cltvap.cc/basketball/team/bcfe797437f18526ff4e62177021f638.png!w80",
           "competition": "",
           "group": "⚡ Cola TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "29/11_06:00_independiente_velezsarsfield"
+          "match_key": "29/11_08:30_houstonrockets_philadelphia76ers"
         }
       ],
-      "displayTitle": "🔴 [06:00 29/11] Velez Sarsfield vs Independiente",
+      "displayTitle": "🏀 [08:30 29/11] Houston Rockets vs Philadelphia 76ers",
       "number": 4
-    },
-    {
-      "key": "29/11_06:00_wargames2026_wwesurvivorseries",
-      "match_key": "29/11_06:00_wargames2026_wwesurvivorseries",
-      "c_home": "wwesurvivorseries",
-      "c_away": "wargames2026",
-      "homeTeam": "Wwe Survivor Series:",
-      "awayTeam": "Wargames 2026",
-      "homeLogo": "",
-      "awayLogo": "",
-      "time": "06:00",
-      "date": "29/11",
-      "timestamp": 1795906800000,
-      "league": "OTHER",
-      "leagueName": "Bóng đá Quốc tế",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "🥊 [06:00 29/11] 🥋 WWE Survivor Series: vs WarGames 2026 (BLV Cầy) [hls] - Giờ Vàng TV",
-          "url": "https://pzhgifbkllliv.vcdn.cloud/1795678804_hd/1795678804_hd@720p.m3u8",
-          "logo": "https://www.wwe.com/f/styles/wwe_16_9_xl/public/2026/08/20260812_RoadToSurvivorSeries_Announcement_1920x1080.jpg",
-          "competition": "",
-          "group": "⚡ Giờ Vàng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "29/11_06:00_wargames2026_wwesurvivorseries"
-        }
-      ],
-      "displayTitle": "🥊 [06:00 29/11] Wwe Survivor Series: vs Wargames 2026",
-      "number": 5
     },
     {
       "key": "29/11_07:00_bahiaba_botafogorj",
@@ -333,90 +291,79 @@
         }
       ],
       "displayTitle": "🔴 [07:00 29/11] Botafogo Rj vs Bahia",
-      "number": 6
+      "number": 5
     },
     {
-      "key": "29/11_08:00_atlas_toluca",
-      "match_key": "29/11_08:00_atlas_toluca",
+      "key": "29/11_LIVE_atlas_toluca",
+      "match_key": "29/11_LIVE_atlas_toluca",
       "c_home": "atlas",
       "c_away": "toluca",
       "homeTeam": "Atlas",
       "awayTeam": "Toluca",
-      "homeLogo": "https://img.cltvap.cc/football/team/a3316e9ee8fe7b3a279a10d61d0b2f87.png",
-      "awayLogo": "https://img.cltvap.cc/football/team/725ccd5793be6b4f8dd917170dd17d04.png",
-      "time": "08:00",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "LIVE",
       "date": "29/11",
-      "timestamp": 1795914000000,
+      "timestamp": 1795928400000,
       "league": "OTHER",
-      "leagueName": "Mexico Liga MX",
+      "leagueName": "MEX D1",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
       "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
-          "name": "⚽ [08:00 29/11] Atlas Vs Toluca (BLV Gà Siêu Tốc) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/307240.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/324d7a463a24c4cd35ef83456a1b8d05.png",
-          "home_logo": "https://img.cltvap.cc/football/team/a3316e9ee8fe7b3a279a10d61d0b2f87.png",
-          "away_logo": "https://img.cltvap.cc/football/team/725ccd5793be6b4f8dd917170dd17d04.png",
-          "competition": "Mexico Liga MX",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "29/11_08:00_atlas_toluca"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Atlas vs Toluca (BLV BÉO) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=4370531e99547e015713ae467ae90463&txTime=6b0bce69",
-          "logo": "https://sta.vnres.co/file/common/20251017/95aeab3d0e40306db5109d3e96afb8f4.jpg",
-          "competition": "MEX D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "29/11_08:00_atlas_toluca"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Atlas vs Toluca (BLV ĐỐM) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912110_lhd.m3u8?auth_key=1795917849-0-0-830602cf505681843fca7b40c7885efc",
-          "logo": "https://sta.vnres.co/file/common/20260920/a85d24f44ac3ce0cffc3c1c03a4d1947.png",
-          "competition": "MEX D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "29/11_08:00_atlas_toluca"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Atlas vs Toluca (BLV PEWPEW) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912135_lhd.m3u8?auth_key=1795917849-0-0-5d4124ea87e71e3ca595ca1340c44a4d",
-          "logo": "https://sta.vnres.co/file/common/20261010/6afa59cfe8ca9a57d45499933cb50376.jpg",
-          "competition": "MEX D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "29/11_08:00_atlas_toluca"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Atlas vs Toluca (BLV ZIZOU) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1795917849-0-0-66fc8f2baf7c78d8c7bdc31902b7de99",
-          "logo": "https://sta.vnres.co/file/common/20261129/48ee384f3b7eef0713f224c71587be7e.jpg",
-          "competition": "MEX D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "29/11_08:00_atlas_toluca"
-        },
-        {
           "name": "⚽ [LIVE 29/11] Atlas vs Toluca (BLV ENZO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1795917849-0-0-a6d2eaf35f8c77d0f2723f4e9a4fca38",
+          "url": "https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1795918809-0-0-c1584df19b835af8493d32b9f161f289",
           "logo": "https://sta.vnres.co/file/common/20260827/1d4f9eca02a381435aaec138589dd9ef.jpg",
           "competition": "MEX D1",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
-          "match_key": "29/11_08:00_atlas_toluca"
+          "match_key": "29/11_LIVE_atlas_toluca"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Atlas vs Toluca (BLV BÉO) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=518d8593c3801d75035426a0bb267179&txTime=6b0bd229",
+          "logo": "https://sta.vnres.co/file/common/20251017/95aeab3d0e40306db5109d3e96afb8f4.jpg",
+          "competition": "MEX D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_LIVE_atlas_toluca"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Atlas vs Toluca (BLV ĐỐM) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912110_lhd.m3u8?auth_key=1795918809-0-0-42c954f3bd1ee5cc9702895d61cca996",
+          "logo": "https://sta.vnres.co/file/common/20260920/a85d24f44ac3ce0cffc3c1c03a4d1947.png",
+          "competition": "MEX D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_LIVE_atlas_toluca"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Atlas vs Toluca (BLV PEWPEW) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912135_lhd.m3u8?auth_key=1795918809-0-0-079deee778df276b53d738014ae36d69",
+          "logo": "https://sta.vnres.co/file/common/20261010/6afa59cfe8ca9a57d45499933cb50376.jpg",
+          "competition": "MEX D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_LIVE_atlas_toluca"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Atlas vs Toluca (BLV ZIZOU) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1795918809-0-0-31a316c4c9ae6f5761fb4fc8b346fd62",
+          "logo": "https://sta.vnres.co/file/common/20261129/48ee384f3b7eef0713f224c71587be7e.jpg",
+          "competition": "MEX D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_LIVE_atlas_toluca"
         },
         {
           "name": "⚽ [LIVE 29/11] Atlas vs Toluca (BLV RAMBO) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-534055_lhd.m3u8?txSecret=2af5555ff79ced5313a7f613af80b61c&txTime=6b0bce69",
+          "url": "https://pull.niur.live/live/stream-534055_lhd.m3u8?txSecret=dd930718529091a13693e57a599b191c&txTime=6b0bd229",
           "logo": "https://sta.vnres.co/file/common/20260531/a44085bd0a0451b447f24abf420bc722.jpg",
           "competition": "MEX D1",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
-          "match_key": "29/11_08:00_atlas_toluca"
+          "match_key": "29/11_LIVE_atlas_toluca"
         },
         {
           "name": "⚽ [08:00 29/11] Atlas vs Toluca (BLV TEPPY) [hls] - Cola TV",
@@ -425,7 +372,7 @@
           "competition": "",
           "group": "⚡ Cola TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "29/11_08:00_atlas_toluca"
+          "match_key": "29/11_LIVE_atlas_toluca"
         },
         {
           "name": "⚽ [08:00 29/11] Atlas vs Toluca (BLV TEPPY) [hls 2] - Cola TV",
@@ -434,7 +381,7 @@
           "competition": "",
           "group": "⚡ Cola TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "29/11_08:00_atlas_toluca"
+          "match_key": "29/11_LIVE_atlas_toluca"
         },
         {
           "name": "⚽ [08:00 29/11] Atlas vs Toluca (BLV Raccoon) - Xôi Gấc TV",
@@ -443,78 +390,123 @@
           "competition": "",
           "group": "⚡ Xôi Gấc TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "29/11_08:00_atlas_toluca"
+          "match_key": "29/11_LIVE_atlas_toluca"
         }
       ],
-      "displayTitle": "🔴 [08:00 29/11] Atlas vs Toluca",
-      "number": 7
+      "displayTitle": "🔴 [LIVE 29/11] Atlas vs Toluca",
+      "number": 6
     },
     {
-      "key": "29/11_LIVE_atleticonacionalmedellin_independientesantafe",
-      "match_key": "29/11_LIVE_atleticonacionalmedellin_independientesantafe",
-      "c_home": "independientesantafe",
-      "c_away": "atleticonacionalmedellin",
-      "homeTeam": "Santa Fe",
-      "awayTeam": "Atletico Nacional",
+      "key": "29/11_LIVE_losangeles_stlouiscity",
+      "match_key": "29/11_LIVE_losangeles_stlouiscity",
+      "c_home": "losangeles",
+      "c_away": "stlouiscity",
+      "homeTeam": "Los Angeles",
+      "awayTeam": "St. Louis City Sc",
       "homeLogo": "",
       "awayLogo": "",
       "time": "LIVE",
       "date": "29/11",
       "timestamp": 1795928400000,
-      "league": "OTHER",
-      "leagueName": "COL D1",
+      "league": "MLS",
+      "leagueName": "MLS",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
       "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
-          "name": "⚽ [LIVE 29/11] Independiente Santa Fe vs Atletico Nacional Medellin (BLV JINWOO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-603255_lhd.m3u8?auth_key=1795917849-0-0-a5a02d89e9a4e6a8cf223400d2fc6dd5",
-          "logo": "https://sta.vnres.co/file/common/20261116/12995c79c2ef5d59c5f1eb49d49eb1b0.png",
-          "competition": "COL D1",
+          "name": "⚽ [LIVE 29/11] Los Angeles FC vs St. Louis City SC (BLV CUỘI) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912146_lhd.m3u8?auth_key=1795918809-0-0-859fda8fc4cdb77ccc3710ac55dfdf68",
+          "logo": "https://sta.vnres.co/file/common/20261125/d7e123aad69badb6c331ff288c8962e3.png",
+          "competition": "USA MLS",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
-          "match_key": "29/11_LIVE_atleticonacionalmedellin_independientesantafe"
+          "match_key": "29/11_LIVE_losangeles_stlouiscity"
         },
         {
-          "name": "⚽ [LIVE 29/11] Independiente Santa Fe vs Atletico Nacional Medellin (BLV KENCHU) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1795917849-0-0-08dd0416c04f5d966ba54863b65492ba",
-          "logo": "https://sta.vnres.co/file/common/20260817/eeaf8e9a562009c633db883c389eb16b.jpg",
-          "competition": "COL D1",
+          "name": "⚽ [LIVE 29/11] Los Angeles FC vs St. Louis City SC (BLV TYPN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912009_lhd.m3u8?auth_key=1795918809-0-0-ed31e54201cc6bc276e0ba4cad7ca460",
+          "logo": "https://sta.vnres.co/file/common/20261122/e3ef98fd52df7beafd30997ac8e16b7c.png",
+          "competition": "USA MLS",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
-          "match_key": "29/11_LIVE_atleticonacionalmedellin_independientesantafe"
+          "match_key": "29/11_LIVE_losangeles_stlouiscity"
         },
         {
-          "name": "⚽ [07:30 29/11] CLB Santa Fe vs Atletico Nacional (BLV ROCKSTAR) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/82054853.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/3e5d2a8571f005656c62c1b0bdbaae03.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "29/11_LIVE_atleticonacionalmedellin_independientesantafe"
+          "name": "⚽ [LIVE 29/11] Los Angeles FC vs St. Louis City SC (BLV TAP) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912041_lhd.m3u8?auth_key=1795918809-0-0-03c25f57e7b48447f23bd6db2be4ba17",
+          "logo": "https://sta.vnres.co/file/common/20260121/079db710976b60b0787b1e2729b56e56.jpg",
+          "competition": "USA MLS",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_LIVE_losangeles_stlouiscity"
         },
         {
-          "name": "⚽ [07:30 29/11] CLB Santa Fe vs Atletico Nacional (BLV ROCKSTAR) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/82054853_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/3e5d2a8571f005656c62c1b0bdbaae03.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "29/11_LIVE_atleticonacionalmedellin_independientesantafe"
+          "name": "⚽ [LIVE 29/11] Los Angeles FC vs St. Louis City SC (BLV A PÁO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-235232_lhd.m3u8?auth_key=1795918809-0-0-d22dc4fb4a4e856c09bc160fad68b839",
+          "logo": "https://sta.vnres.co/file/common/20261127/8e18c6b02c66a9618295ee6e934aa9b4.jpg",
+          "competition": "USA MLS",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_LIVE_losangeles_stlouiscity"
         },
         {
-          "name": "⚽ [07:30 29/11] Santa Fe vs Atletico Nacional (BLV Black Panther) - Xôi Gấc TV",
-          "url": "https://4ac07980a95d.ap-northeast-1.playback.live-video.net/api/video/v1/ap-northeast-1.256097482755.channel.yRoYzTTDSPZF.m3u8?expires=1795926928&signature=cyicS-q8YzjlhGa4JCwpVc5EM2baFB6nVk-39nXd-pA",
-          "logo": "https://xoigac.top/images/football/teams/1139.webp",
+          "name": "⚽ [LIVE 29/11] Los Angeles FC vs St. Louis City SC (BLV XO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912132_lhd.m3u8?auth_key=1795918809-0-0-b2d4b7a5c41ecf121409628fe58d5b09",
+          "logo": "https://sta.vnres.co/file/common/20260613/cc7eb6fb9d74dfa083a48c861b135ae8.jpg",
+          "competition": "USA MLS",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_LIVE_losangeles_stlouiscity"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Los Angeles FC vs St. Louis City SC (BLV TUẤN CÙI) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912138_lhd.m3u8?auth_key=1795918809-0-0-a59e24d38da3f90c27d20475eb59dc80",
+          "logo": "https://sta.vnres.co/file/common/20260710/2986a2ea0d4ca6c5c2462ea5eca7ae73.jpg",
+          "competition": "USA MLS",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_LIVE_losangeles_stlouiscity"
+        },
+        {
+          "name": "⚽ [08:30 29/11] 🟡 Los Angeles FC vs St. Louis City (BLV Chuối Sấy) [FHD] [hls] - Chuối Chiên TV",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_131610_3c117687.png",
           "competition": "",
-          "group": "⚡ Xôi Gấc TV",
+          "group": "⚡ Chuối Chiên TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "29/11_LIVE_atleticonacionalmedellin_independientesantafe"
+          "match_key": "29/11_LIVE_losangeles_stlouiscity"
+        },
+        {
+          "name": "⚽ [08:30 29/11] 🟡 Los Angeles FC vs St.Louis City (BLV NGƯỜI SÓI) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/lafc-louis-mls/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/25d9792e-22fa-4274-ab68-9aa491799004",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "29/11_LIVE_losangeles_stlouiscity"
+        },
+        {
+          "name": "⚽ [08:30 29/11] 🟡 Los Angeles FC vs St. Louis City (BLV Nếp Cẩm) [hls] - Sao Kê TV",
+          "url": "https://wtyi0525.edgemaxcdn.org/live/x4-hd-1111/playlist.m3u8",
+          "logo": "https://images.fotmob.com/image_resources/logo/teamlogo/867280.png",
+          "competition": "",
+          "group": "⚡ Sao Kê TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "29/11_LIVE_losangeles_stlouiscity"
+        },
+        {
+          "name": "⚽ [08:30 29/11] 🟡 Los Angeles FC vs St. Louis City SC (BLV Doanh Chính) - Vua Sân Cỏ TV",
+          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-2.m3u8",
+          "logo": "https://global-cdn.cdnx.tech/football/team/9c5ad5227377e12b87f77790d3d88c1c.png",
+          "competition": "",
+          "group": "⚡ Vua Sân Cỏ TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "29/11_LIVE_losangeles_stlouiscity"
         }
       ],
-      "displayTitle": "🔴 [LIVE 29/11] Santa Fe vs Atletico Nacional",
-      "number": 8
+      "displayTitle": "🔴 [LIVE 29/11] Los Angeles vs St. Louis City Sc",
+      "number": 7
     },
     {
       "key": "29/11_LIVE_cincinnati_nashville",
@@ -536,7 +528,7 @@
       "sources": [
         {
           "name": "⚽ [LIVE 29/11] FC Cincinnati vs Nashville SC (BLV CHAN ĐÊ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-621887_lhd.m3u8?auth_key=1795917849-0-0-899205e35a9c0df3bd3a1a62c5dbd1db",
+          "url": "https://pull.niues.live/live/stream-621887_lhd.m3u8?auth_key=1795918809-0-0-3e6bec63636aedfd46b121956bbf8f29",
           "logo": "https://sta.vnres.co/file/common/20260728/c2935ca02d759ee77531ff32719f1b21.png",
           "competition": "USA MLS",
           "group": "🐿️ SocoLive",
@@ -545,7 +537,7 @@
         },
         {
           "name": "⚽ [LIVE 29/11] FC Cincinnati vs Nashville SC (BLV KAN) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=07e75640c9e56716e8a57892ca164e72&txTime=6b0bce69",
+          "url": "https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=64734a2eb63b5afb9e6e2704181ff965&txTime=6b0bd229",
           "logo": "https://sta.vnres.co/file/common/20260930/a352002c4e633530ce9c667ce8bfef75.png",
           "competition": "USA MLS",
           "group": "🐿️ SocoLive",
@@ -554,7 +546,7 @@
         },
         {
           "name": "⚽ [LIVE 29/11] FC Cincinnati vs Nashville SC (BLV VIP) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-491873_lhd.m3u8?txSecret=29d1ab0bf8b5aa0b16e3e221bfe9ae0d&txTime=6b0bce69",
+          "url": "https://pull.niur.live/live/stream-491873_lhd.m3u8?txSecret=dcd0928406b5385fe31ae80fcc9da9e2&txTime=6b0bd229",
           "logo": "https://sta.vnres.co/file/common/20250723/6b83b847d8944b57cc13043bae9fa7a8.jpg",
           "competition": "USA MLS",
           "group": "🐿️ SocoLive",
@@ -563,7 +555,7 @@
         },
         {
           "name": "⚽ [LIVE 29/11] FC Cincinnati vs Nashville SC (BLV YONE) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-372746_lhd.m3u8?auth_key=1795917849-0-0-f8b58c565aa9aca71b52816344bcbf37",
+          "url": "https://pull.niues.live/live/stream-372746_lhd.m3u8?auth_key=1795918809-0-0-ff070cbdb8736028a43ac0985abf4655",
           "logo": "https://sta.vnres.co/file/common/20260924/a91b676f0c0421c21f0736714a9a8ecd.jpg",
           "competition": "USA MLS",
           "group": "🐿️ SocoLive",
@@ -617,7 +609,7 @@
         }
       ],
       "displayTitle": "🔴 [LIVE 29/11] Cincinnati vs Nashville",
-      "number": 9
+      "number": 8
     },
     {
       "key": "29/11_LIVE_institutodecordoba_riverplate",
@@ -639,7 +631,7 @@
       "sources": [
         {
           "name": "⚽ [LIVE 29/11] Instituto de Córdoba vs River Plate (BLV HUCK) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-623653_lhd.m3u8?auth_key=1795917849-0-0-670b8625aa97676446c34d65e33fdb94",
+          "url": "https://pull.niues.live/live/stream-623653_lhd.m3u8?auth_key=1795918809-0-0-b6814d7eaf1cf13381e215652c3ba8ad",
           "logo": "https://sta.vnres.co/file/common/20261009/92a8fcacc2a1fc05c8f139e677f3b11b.jpg",
           "competition": "ARG D1",
           "group": "🐿️ SocoLive",
@@ -648,7 +640,7 @@
         },
         {
           "name": "⚽ [LIVE 29/11] Instituto de Córdoba vs River Plate (BLV SẾU ĐẦU ĐỎ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-627318_lhd.m3u8?auth_key=1795917849-0-0-99142a417a51e7493b43f85e56a6edf8",
+          "url": "https://pull.niues.live/live/stream-627318_lhd.m3u8?auth_key=1795918809-0-0-aea4b317a3da9886fe9d6e006ce2171f",
           "logo": "https://sta.vnres.co/file/common/20261004/13267c0853ef192c3aa74db8f5027e16.jpg",
           "competition": "ARG D1",
           "group": "🐿️ SocoLive",
@@ -675,56 +667,74 @@
         }
       ],
       "displayTitle": "🔴 [LIVE 29/11] Instituto vs River Plate",
-      "number": 10
+      "number": 9
     },
     {
-      "key": "29/11_08:30_houstonrockets_philadelphia76ers",
-      "match_key": "29/11_08:30_houstonrockets_philadelphia76ers",
-      "c_home": "houstonrockets",
-      "c_away": "philadelphia76ers",
-      "homeTeam": "Houston Rockets",
-      "awayTeam": "Philadelphia 76ers",
+      "key": "29/11_LIVE_atleticonacionalmedellin_independientesantafe",
+      "match_key": "29/11_LIVE_atleticonacionalmedellin_independientesantafe",
+      "c_home": "independientesantafe",
+      "c_away": "atleticonacionalmedellin",
+      "homeTeam": "Santa Fe",
+      "awayTeam": "Atletico Nacional",
       "homeLogo": "",
       "awayLogo": "",
-      "time": "08:30",
+      "time": "LIVE",
       "date": "29/11",
-      "timestamp": 1795915800000,
-      "league": "NBA",
-      "leagueName": "NBA",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "timestamp": 1795928400000,
+      "league": "OTHER",
+      "leagueName": "COL D1",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
-          "name": "⚽ [LIVE 29/11] Houston Rockets vs Philadelphia 76ers (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1795917849-0-0-c12d0a10e3d396748ff3133d7cbe32b1",
-          "logo": "https://sta.vnres.co/file/common/20261107/6a918eae054d1080f2ee99f4fa1a8da6.jpg",
-          "competition": "NBA",
+          "name": "⚽ [LIVE 29/11] Independiente Santa Fe vs Atletico Nacional Medellin (BLV JINWOO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-603255_lhd.m3u8?auth_key=1795918809-0-0-e578879ecf1624f1be08c0a7fe7fe901",
+          "logo": "https://sta.vnres.co/file/common/20261116/12995c79c2ef5d59c5f1eb49d49eb1b0.png",
+          "competition": "COL D1",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
-          "match_key": "29/11_08:30_houstonrockets_philadelphia76ers"
+          "match_key": "29/11_LIVE_atleticonacionalmedellin_independientesantafe"
         },
         {
-          "name": "🏀 [08:30 29/11] 🟡 Houston Rockets vs Philadelphia 76ers (BLV LIPTON) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/89756030.m3u8",
-          "logo": "https://img.cltvap.cc/basketball/team/bcfe797437f18526ff4e62177021f638.png!w80",
+          "name": "⚽ [LIVE 29/11] Independiente Santa Fe vs Atletico Nacional Medellin (BLV KENCHU) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1795918809-0-0-e225514e95869a157f7249f19dced51d",
+          "logo": "https://sta.vnres.co/file/common/20260817/eeaf8e9a562009c633db883c389eb16b.jpg",
+          "competition": "COL D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/11_LIVE_atleticonacionalmedellin_independientesantafe"
+        },
+        {
+          "name": "⚽ [07:30 29/11] CLB Santa Fe vs Atletico Nacional (BLV ROCKSTAR) [hls] - Cola TV",
+          "url": "https://live05.wecile.app/live/82054853.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/3e5d2a8571f005656c62c1b0bdbaae03.png!w80",
           "competition": "",
           "group": "⚡ Cola TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "29/11_08:30_houstonrockets_philadelphia76ers"
+          "match_key": "29/11_LIVE_atleticonacionalmedellin_independientesantafe"
         },
         {
-          "name": "🏀 [08:30 29/11] 🟡 Houston Rockets vs Philadelphia 76ers (BLV LIPTON) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/89756030_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/basketball/team/bcfe797437f18526ff4e62177021f638.png!w80",
+          "name": "⚽ [07:30 29/11] CLB Santa Fe vs Atletico Nacional (BLV ROCKSTAR) [hls 2] - Cola TV",
+          "url": "https://live05.yefpwmc.app/live/82054853_tsc.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/3e5d2a8571f005656c62c1b0bdbaae03.png!w80",
           "competition": "",
           "group": "⚡ Cola TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "29/11_08:30_houstonrockets_philadelphia76ers"
+          "match_key": "29/11_LIVE_atleticonacionalmedellin_independientesantafe"
+        },
+        {
+          "name": "⚽ [07:30 29/11] Santa Fe vs Atletico Nacional (BLV Black Panther) - Xôi Gấc TV",
+          "url": "https://4ac07980a95d.ap-northeast-1.playback.live-video.net/api/video/v1/ap-northeast-1.256097482755.channel.yRoYzTTDSPZF.m3u8?expires=1795926928&signature=cyicS-q8YzjlhGa4JCwpVc5EM2baFB6nVk-39nXd-pA",
+          "logo": "https://xoigac.top/images/football/teams/1139.webp",
+          "competition": "",
+          "group": "⚡ Xôi Gấc TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "29/11_LIVE_atleticonacionalmedellin_independientesantafe"
         }
       ],
-      "displayTitle": "🏀 [08:30 29/11] Houston Rockets vs Philadelphia 76ers",
-      "number": 11
+      "displayTitle": "🔴 [LIVE 29/11] Santa Fe vs Atletico Nacional",
+      "number": 10
     },
     {
       "key": "29/11_17:00_orenburg_rodinamoscow",
@@ -775,7 +785,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 29/11] Orenburg vs Rodina Moscow 33 Tv",
-      "number": 12
+      "number": 11
     },
     {
       "key": "29/11_18:00_haiphong_viettel",
@@ -893,7 +903,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 29/11] Hai Phong vs The Cong Viettel",
-      "number": 13
+      "number": 12
     },
     {
       "key": "29/11_18:30_fiorentina_udinese",
@@ -991,7 +1001,7 @@
         }
       ],
       "displayTitle": "⚽ [18:30 29/11] Udinese vs Fiorentina",
-      "number": 14
+      "number": 13
     },
     {
       "key": "29/11_19:00_everton_liverpool",
@@ -1096,7 +1106,7 @@
         }
       ],
       "displayTitle": "⚽ [19:00 29/11] Everton vs Liverpool",
-      "number": 15
+      "number": 14
     },
     {
       "key": "29/11_20:00_osasuna_valencia",
@@ -1147,7 +1157,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 29/11] Valencia vs Osasuna",
-      "number": 16
+      "number": 15
     },
     {
       "key": "29/11_21:00_napoli_sassuolo",
@@ -1198,7 +1208,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 29/11] Sassuolo vs Napoli",
-      "number": 17
+      "number": 16
     },
     {
       "key": "29/11_21:00_auxerre_marseille",
@@ -1251,7 +1261,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 29/11] Auxerre vs Marseille",
-      "number": 18
+      "number": 17
     },
     {
       "key": "29/11_21:05_brighton_newcastle",
@@ -1340,7 +1350,7 @@
         }
       ],
       "displayTitle": "⚽ [21:05 29/11] Brighton vs Newcastle United",
-      "number": 19
+      "number": 18
     },
     {
       "key": "29/11_21:05_crystalpalace_hullcity",
@@ -1402,7 +1412,7 @@
         }
       ],
       "displayTitle": "⚽ [21:05 29/11] Crystal Palace vs Hull City",
-      "number": 20
+      "number": 19
     },
     {
       "key": "29/11_21:05_sunderland_tottenham",
@@ -1482,7 +1492,7 @@
         }
       ],
       "displayTitle": "⚽ [21:05 29/11] Sunderland vs Tottenham Hotspur",
-      "number": 21
+      "number": 20
     },
     {
       "key": "29/11_21:05_bournemouthafc_fulham",
@@ -1535,7 +1545,7 @@
         }
       ],
       "displayTitle": "⚽ [21:05 29/11] Fulham vs Bournemouth Afc",
-      "number": 22
+      "number": 21
     },
     {
       "key": "29/11_21:05_afcbournemouth_fulham",
@@ -1584,7 +1594,7 @@
         }
       ],
       "displayTitle": "⚽ [21:05 29/11] Fulham vs Afc Bournemouth",
-      "number": 23
+      "number": 22
     },
     {
       "key": "29/11_21:30_freiburg_leipzig",
@@ -1628,7 +1638,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 29/11] Freiburg vs RB Leipzig",
-      "number": 24
+      "number": 23
     },
     {
       "key": "29/11_22:15_barcelona_deportivo",
@@ -1670,7 +1680,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 29/11] Deportivo La Coruna vs Barcelona",
-      "number": 25
+      "number": 24
     },
     {
       "key": "29/11_22:15_barcelona_depacoruna",
@@ -1703,7 +1713,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 29/11] Dep. A Coruna vs Barcelona",
-      "number": 26
+      "number": 25
     },
     {
       "key": "29/11_23:15_rennais_toulouse",
@@ -1736,7 +1746,7 @@
         }
       ],
       "displayTitle": "⚽ [23:15 29/11] Toulouse vs Rennais",
-      "number": 27
+      "number": 26
     },
     {
       "key": "29/11_23:15_rennes_toulouse",
@@ -1767,7 +1777,7 @@
         }
       ],
       "displayTitle": "⚽ [23:15 29/11] Toulouse vs Rennes",
-      "number": 28
+      "number": 27
     },
     {
       "key": "29/11_23:30_arsenal_mancity",
@@ -1876,7 +1886,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 29/11] Arsenal vs Manchester City",
-      "number": 29
+      "number": 28
     },
     {
       "key": "29/11_23:30_augsburg_tsghoffenheim",
@@ -1918,7 +1928,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 29/11] Hoffenheim vs Augsburg",
-      "number": 30
+      "number": 29
     },
     {
       "key": "30/11_00:00_monza_roma",
@@ -1980,7 +1990,7 @@
         }
       ],
       "displayTitle": "⚽ [00:00 30/11] AS Roma vs Monza",
-      "number": 31
+      "number": 30
     },
     {
       "key": "30/11_00:30_celtavigo_villarreal",
@@ -2033,7 +2043,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 30/11] Celta Vigo vs Villarreal",
-      "number": 32
+      "number": 31
     },
     {
       "key": "30/11_01:30_dortmund_leverkusen",
@@ -2086,7 +2096,7 @@
         }
       ],
       "displayTitle": "⚽ [01:30 30/11] Borussia Dortmund vs Bayer Leverkusen",
-      "number": 33
+      "number": 32
     },
     {
       "key": "30/11_02:45_como_juventus",
@@ -2128,7 +2138,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 30/11] Como vs Juventus",
-      "number": 34
+      "number": 33
     },
     {
       "key": "30/11_02:45_lyon_monaco",
@@ -2181,7 +2191,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 30/11] Lyon vs Monaco",
-      "number": 35
+      "number": 34
     },
     {
       "key": "30/11_03:00_realsociedad_sevilla",
@@ -2214,7 +2224,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 30/11] Real Sociedad vs Sevilla",
-      "number": 36
+      "number": 35
     },
     {
       "key": "30/11_18:00_kudrivka_metalist1925kharkiv",
@@ -2247,7 +2257,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 30/11] Kudrivka vs Metalist 1925 Kharkiv",
-      "number": 37
+      "number": 36
     },
     {
       "key": "30/11_21:20_alqadisiya_alsalibikhaet",
@@ -2280,7 +2290,7 @@
         }
       ],
       "displayTitle": "⚽ [21:20 30/11] Al Salibikhaet vs Al Qadisiya Sc",
-      "number": 38
+      "number": 37
     },
     {
       "key": "30/11_23:00_bukovynachernivtsi_shakhtardonetsk",
@@ -2324,7 +2334,7 @@
         }
       ],
       "displayTitle": "⚽ [23:00 30/11] Shakhtar Donetsk vs Bukovyna",
-      "number": 39
+      "number": 38
     },
     {
       "key": "30/11_23:30_fakelvoronezh_spartakmoscow",
@@ -2357,7 +2367,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 30/11] Fakel Voronezh vs Spartak Moscow",
-      "number": 40
+      "number": 39
     },
     {
       "key": "30/11_23:40_alfahaheel_kazma",
@@ -2390,7 +2400,7 @@
         }
       ],
       "displayTitle": "⚽ [23:40 30/11] Kazma vs Al Fahaheel Sc",
-      "number": 41
+      "number": 40
     }
   ],
   "source_groups": [
@@ -2404,8 +2414,7 @@
           "home_logo": "https://img.cltvap.cc/football/team/a7faffc34e6a44468bbd57b558641eb9.png",
           "away_logo": "https://img.cltvap.cc/football/team/47174721b260fae6e833329c13c9f2ee.png",
           "competition": "Argentina Division 1",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "29/11_06:00_independiente_velezsarsfield"
+          "group": "🐔 Gà Vàng / Tiếu Lâm"
         },
         {
           "name": "⚽ [07:00 29/11] Botafogo Rj Vs Bahia Ba (BLV Gà Siêu Son) - Gà Vàng",
@@ -2416,16 +2425,6 @@
           "competition": "Brazilian Serie A",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "29/11_07:00_bahiaba_botafogorj"
-        },
-        {
-          "name": "⚽ [08:00 29/11] Atlas Vs Toluca (BLV Gà Siêu Tốc) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/307240.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/324d7a463a24c4cd35ef83456a1b8d05.png",
-          "home_logo": "https://img.cltvap.cc/football/team/a3316e9ee8fe7b3a279a10d61d0b2f87.png",
-          "away_logo": "https://img.cltvap.cc/football/team/725ccd5793be6b4f8dd917170dd17d04.png",
-          "competition": "Mexico Liga MX",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "29/11_08:00_atlas_toluca"
         },
         {
           "name": "⚽ [10:10 29/11] Club America Vs Rayados De Monterrey (BLV Gà Siêu Kiêu) - Gà Vàng",
@@ -3676,184 +3675,184 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "⚽ [LIVE 29/11] Los Angeles FC vs St. Louis City SC (BLV TAP) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912041_lhd.m3u8?auth_key=1795917849-0-0-24410699c8716e0c3d3b85fde1e35265",
-          "logo": "https://sta.vnres.co/file/common/20260121/079db710976b60b0787b1e2729b56e56.jpg",
-          "competition": "USA MLS",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_LIVE_losangeles_stlouiscity"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Independiente Santa Fe vs Atletico Nacional Medellin (BLV JINWOO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-603255_lhd.m3u8?auth_key=1795917849-0-0-a5a02d89e9a4e6a8cf223400d2fc6dd5",
-          "logo": "https://sta.vnres.co/file/common/20261116/12995c79c2ef5d59c5f1eb49d49eb1b0.png",
-          "competition": "COL D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_LIVE_atleticonacionalmedellin_independientesantafe"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Botafogo - RJ vs Bahia - BA (BLV CÁO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-597929_lhd.m3u8?auth_key=1795917849-0-0-ef8b9f6e3176d8445d5c9538d14585f8",
-          "logo": "https://sta.vnres.co/file/common/20260312/cb002ebc914e9240a9242c43ec27aacb.jpg",
-          "competition": "BRA D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_LIVE_bahiaba_rj"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] FC Cincinnati vs Nashville SC (BLV CHAN ĐÊ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-621887_lhd.m3u8?auth_key=1795917849-0-0-899205e35a9c0df3bd3a1a62c5dbd1db",
-          "logo": "https://sta.vnres.co/file/common/20260728/c2935ca02d759ee77531ff32719f1b21.png",
-          "competition": "USA MLS",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_LIVE_cincinnati_nashville"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Los Angeles FC vs St. Louis City SC (BLV A PÁO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-235232_lhd.m3u8?auth_key=1795917849-0-0-c8f6efa06e0def9f0ba7658f9a2136bf",
-          "logo": "https://sta.vnres.co/file/common/20261127/8e18c6b02c66a9618295ee6e934aa9b4.jpg",
-          "competition": "USA MLS",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_LIVE_losangeles_stlouiscity"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Los Angeles FC vs St. Louis City SC (BLV CUỘI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912146_lhd.m3u8?auth_key=1795917849-0-0-e14facd2473c23dcb278ee12698adf3c",
-          "logo": "https://sta.vnres.co/file/common/20261125/d7e123aad69badb6c331ff288c8962e3.png",
-          "competition": "USA MLS",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_LIVE_losangeles_stlouiscity"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Los Angeles FC vs St. Louis City SC (BLV TYPN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912009_lhd.m3u8?auth_key=1795917872-0-0-833c08acfca2950a319ba5d06ee78f3a",
-          "logo": "https://sta.vnres.co/file/common/20261122/e3ef98fd52df7beafd30997ac8e16b7c.png",
-          "competition": "USA MLS",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_LIVE_losangeles_stlouiscity"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Atlas vs Toluca (BLV BÉO) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=4370531e99547e015713ae467ae90463&txTime=6b0bce69",
-          "logo": "https://sta.vnres.co/file/common/20251017/95aeab3d0e40306db5109d3e96afb8f4.jpg",
-          "competition": "MEX D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_08:00_atlas_toluca"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Atlas vs Toluca (BLV ĐỐM) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912110_lhd.m3u8?auth_key=1795917849-0-0-830602cf505681843fca7b40c7885efc",
-          "logo": "https://sta.vnres.co/file/common/20260920/a85d24f44ac3ce0cffc3c1c03a4d1947.png",
-          "competition": "MEX D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_08:00_atlas_toluca"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Atlas vs Toluca (BLV PEWPEW) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912135_lhd.m3u8?auth_key=1795917849-0-0-5d4124ea87e71e3ca595ca1340c44a4d",
-          "logo": "https://sta.vnres.co/file/common/20261010/6afa59cfe8ca9a57d45499933cb50376.jpg",
-          "competition": "MEX D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_08:00_atlas_toluca"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Atlas vs Toluca (BLV ZIZOU) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1795917849-0-0-66fc8f2baf7c78d8c7bdc31902b7de99",
-          "logo": "https://sta.vnres.co/file/common/20261129/48ee384f3b7eef0713f224c71587be7e.jpg",
-          "competition": "MEX D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_08:00_atlas_toluca"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Atlas vs Toluca (BLV ENZO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1795917849-0-0-a6d2eaf35f8c77d0f2723f4e9a4fca38",
-          "logo": "https://sta.vnres.co/file/common/20260827/1d4f9eca02a381435aaec138589dd9ef.jpg",
-          "competition": "MEX D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_08:00_atlas_toluca"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] Independiente Santa Fe vs Atletico Nacional Medellin (BLV KENCHU) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1795917849-0-0-08dd0416c04f5d966ba54863b65492ba",
-          "logo": "https://sta.vnres.co/file/common/20260817/eeaf8e9a562009c633db883c389eb16b.jpg",
-          "competition": "COL D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_LIVE_atleticonacionalmedellin_independientesantafe"
-        },
-        {
           "name": "⚽ [LIVE 29/11] Botafogo - RJ vs Bahia - BA (BLV BÒ TƯƠI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-620797_lhd.m3u8?auth_key=1795917849-0-0-389e9f303e26d070d373048f838fca39",
+          "url": "https://pull.niues.live/live/stream-620797_lhd.m3u8?auth_key=1795918809-0-0-e6eadfd8f4ab3b8713d234069e7ff456",
           "logo": "https://sta.vnres.co/file/common/20261110/737feadacc3c7ef8abd61fe34f1a355c.png",
           "competition": "BRA D1",
           "group": "🐿️ SocoLive",
           "match_key": "29/11_LIVE_bahiaba_rj"
         },
         {
+          "name": "⚽ [LIVE 29/11] Atlas vs Toluca (BLV ENZO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1795918809-0-0-c1584df19b835af8493d32b9f161f289",
+          "logo": "https://sta.vnres.co/file/common/20260827/1d4f9eca02a381435aaec138589dd9ef.jpg",
+          "competition": "MEX D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_LIVE_atlas_toluca"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Atlas vs Toluca (BLV BÉO) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=518d8593c3801d75035426a0bb267179&txTime=6b0bd229",
+          "logo": "https://sta.vnres.co/file/common/20251017/95aeab3d0e40306db5109d3e96afb8f4.jpg",
+          "competition": "MEX D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_LIVE_atlas_toluca"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Atlas vs Toluca (BLV ĐỐM) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912110_lhd.m3u8?auth_key=1795918809-0-0-42c954f3bd1ee5cc9702895d61cca996",
+          "logo": "https://sta.vnres.co/file/common/20260920/a85d24f44ac3ce0cffc3c1c03a4d1947.png",
+          "competition": "MEX D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_LIVE_atlas_toluca"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Los Angeles FC vs St. Louis City SC (BLV CUỘI) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912146_lhd.m3u8?auth_key=1795918809-0-0-859fda8fc4cdb77ccc3710ac55dfdf68",
+          "logo": "https://sta.vnres.co/file/common/20261125/d7e123aad69badb6c331ff288c8962e3.png",
+          "competition": "USA MLS",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_LIVE_losangeles_stlouiscity"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Atlas vs Toluca (BLV PEWPEW) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912135_lhd.m3u8?auth_key=1795918809-0-0-079deee778df276b53d738014ae36d69",
+          "logo": "https://sta.vnres.co/file/common/20261010/6afa59cfe8ca9a57d45499933cb50376.jpg",
+          "competition": "MEX D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_LIVE_atlas_toluca"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] FC Cincinnati vs Nashville SC (BLV CHAN ĐÊ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-621887_lhd.m3u8?auth_key=1795918809-0-0-3e6bec63636aedfd46b121956bbf8f29",
+          "logo": "https://sta.vnres.co/file/common/20260728/c2935ca02d759ee77531ff32719f1b21.png",
+          "competition": "USA MLS",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_LIVE_cincinnati_nashville"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Atlas vs Toluca (BLV ZIZOU) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1795918809-0-0-31a316c4c9ae6f5761fb4fc8b346fd62",
+          "logo": "https://sta.vnres.co/file/common/20261129/48ee384f3b7eef0713f224c71587be7e.jpg",
+          "competition": "MEX D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_LIVE_atlas_toluca"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Los Angeles FC vs St. Louis City SC (BLV TYPN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912009_lhd.m3u8?auth_key=1795918809-0-0-ed31e54201cc6bc276e0ba4cad7ca460",
+          "logo": "https://sta.vnres.co/file/common/20261122/e3ef98fd52df7beafd30997ac8e16b7c.png",
+          "competition": "USA MLS",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_LIVE_losangeles_stlouiscity"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Los Angeles FC vs St. Louis City SC (BLV TAP) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912041_lhd.m3u8?auth_key=1795918809-0-0-03c25f57e7b48447f23bd6db2be4ba17",
+          "logo": "https://sta.vnres.co/file/common/20260121/079db710976b60b0787b1e2729b56e56.jpg",
+          "competition": "USA MLS",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_LIVE_losangeles_stlouiscity"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Botafogo - RJ vs Bahia - BA (BLV CÁO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-597929_lhd.m3u8?auth_key=1795918809-0-0-f6e49583d814aaaf8caf07f478127ba7",
+          "logo": "https://sta.vnres.co/file/common/20260312/cb002ebc914e9240a9242c43ec27aacb.jpg",
+          "competition": "BRA D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_LIVE_bahiaba_rj"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Los Angeles FC vs St. Louis City SC (BLV A PÁO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-235232_lhd.m3u8?auth_key=1795918809-0-0-d22dc4fb4a4e856c09bc160fad68b839",
+          "logo": "https://sta.vnres.co/file/common/20261127/8e18c6b02c66a9618295ee6e934aa9b4.jpg",
+          "competition": "USA MLS",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_LIVE_losangeles_stlouiscity"
+        },
+        {
           "name": "⚽ [LIVE 29/11] Atlas vs Toluca (BLV RAMBO) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-534055_lhd.m3u8?txSecret=2af5555ff79ced5313a7f613af80b61c&txTime=6b0bce69",
+          "url": "https://pull.niur.live/live/stream-534055_lhd.m3u8?txSecret=dd930718529091a13693e57a599b191c&txTime=6b0bd229",
           "logo": "https://sta.vnres.co/file/common/20260531/a44085bd0a0451b447f24abf420bc722.jpg",
           "competition": "MEX D1",
           "group": "🐿️ SocoLive",
-          "match_key": "29/11_08:00_atlas_toluca"
+          "match_key": "29/11_LIVE_atlas_toluca"
         },
         {
           "name": "⚽ [LIVE 29/11] FC Cincinnati vs Nashville SC (BLV KAN) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=07e75640c9e56716e8a57892ca164e72&txTime=6b0bce69",
+          "url": "https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=64734a2eb63b5afb9e6e2704181ff965&txTime=6b0bd229",
           "logo": "https://sta.vnres.co/file/common/20260930/a352002c4e633530ce9c667ce8bfef75.png",
           "competition": "USA MLS",
           "group": "🐿️ SocoLive",
           "match_key": "29/11_LIVE_cincinnati_nashville"
         },
         {
-          "name": "⚽ [LIVE 29/11] Charlotte Hornets vs Brooklyn Nets (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1795917849-0-0-1125b03e14d1cacee71d64491fe59ed3",
-          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_06:00_brooklynnets_charlottehornets"
-        },
-        {
           "name": "⚽ [LIVE 29/11] FC Cincinnati vs Nashville SC (BLV VIP) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-491873_lhd.m3u8?txSecret=29d1ab0bf8b5aa0b16e3e221bfe9ae0d&txTime=6b0bce69",
+          "url": "https://pull.niur.live/live/stream-491873_lhd.m3u8?txSecret=dcd0928406b5385fe31ae80fcc9da9e2&txTime=6b0bd229",
           "logo": "https://sta.vnres.co/file/common/20250723/6b83b847d8944b57cc13043bae9fa7a8.jpg",
           "competition": "USA MLS",
           "group": "🐿️ SocoLive",
           "match_key": "29/11_LIVE_cincinnati_nashville"
         },
         {
+          "name": "⚽ [LIVE 29/11] Charlotte Hornets vs Brooklyn Nets (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1795918809-0-0-825ad0e558f6e67fd8df38d09c9a7071",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_06:00_brooklynnets_charlottehornets"
+        },
+        {
           "name": "⚽ [LIVE 29/11] Velez Sarsfield vs CA Independiente (BLV CHIVAS) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-485739_lhd.m3u8?txSecret=fcc1037d225ae8fed2d015721c17693e&txTime=6b0bce69",
+          "url": "https://pull.niur.live/live/stream-485739_lhd.m3u8?txSecret=c0b128ef199bc172db9d85848e8a8ab0&txTime=6b0bd229",
           "logo": "https://sta.vnres.co/file/common/20241227/06e62c7bc4b2aa3e64a76a1b5af96d0b.jpg",
           "competition": "ARG D1",
           "group": "🐿️ SocoLive",
-          "match_key": "29/11_06:00_independiente_velezsarsfield"
-        },
-        {
-          "name": "⚽ [LIVE 29/11] FC Cincinnati vs Nashville SC (BLV YONE) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-372746_lhd.m3u8?auth_key=1795917849-0-0-f8b58c565aa9aca71b52816344bcbf37",
-          "logo": "https://sta.vnres.co/file/common/20260924/a91b676f0c0421c21f0736714a9a8ecd.jpg",
-          "competition": "USA MLS",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/11_LIVE_cincinnati_nashville"
+          "match_key": "29/11_LIVE_independiente_velezsarsfield"
         },
         {
           "name": "⚽ [LIVE 29/11] Charlotte Hornets vs Brooklyn Nets (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1795917849-0-0-beb59a4f57db8aa372415d648591b0af",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1795918809-0-0-d335e4a1c527851b61f13c23f97419a2",
           "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "29/11_06:00_brooklynnets_charlottehornets"
         },
         {
+          "name": "⚽ [LIVE 29/11] FC Cincinnati vs Nashville SC (BLV YONE) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-372746_lhd.m3u8?auth_key=1795918809-0-0-ff070cbdb8736028a43ac0985abf4655",
+          "logo": "https://sta.vnres.co/file/common/20260924/a91b676f0c0421c21f0736714a9a8ecd.jpg",
+          "competition": "USA MLS",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_LIVE_cincinnati_nashville"
+        },
+        {
           "name": "⚽ [LIVE 29/11] Instituto de Córdoba vs River Plate (BLV HUCK) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-623653_lhd.m3u8?auth_key=1795917849-0-0-670b8625aa97676446c34d65e33fdb94",
+          "url": "https://pull.niues.live/live/stream-623653_lhd.m3u8?auth_key=1795918809-0-0-b6814d7eaf1cf13381e215652c3ba8ad",
           "logo": "https://sta.vnres.co/file/common/20261009/92a8fcacc2a1fc05c8f139e677f3b11b.jpg",
           "competition": "ARG D1",
           "group": "🐿️ SocoLive",
           "match_key": "29/11_LIVE_institutodecordoba_riverplate"
         },
         {
+          "name": "⚽ [LIVE 29/11] Independiente Santa Fe vs Atletico Nacional Medellin (BLV JINWOO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-603255_lhd.m3u8?auth_key=1795918809-0-0-e578879ecf1624f1be08c0a7fe7fe901",
+          "logo": "https://sta.vnres.co/file/common/20261116/12995c79c2ef5d59c5f1eb49d49eb1b0.png",
+          "competition": "COL D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_LIVE_atleticonacionalmedellin_independientesantafe"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Independiente Santa Fe vs Atletico Nacional Medellin (BLV KENCHU) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1795918809-0-0-e225514e95869a157f7249f19dced51d",
+          "logo": "https://sta.vnres.co/file/common/20260817/eeaf8e9a562009c633db883c389eb16b.jpg",
+          "competition": "COL D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_LIVE_atleticonacionalmedellin_independientesantafe"
+        },
+        {
           "name": "⚽ [LIVE 29/11] Instituto de Córdoba vs River Plate (BLV SẾU ĐẦU ĐỎ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-627318_lhd.m3u8?auth_key=1795917849-0-0-99142a417a51e7493b43f85e56a6edf8",
+          "url": "https://pull.niues.live/live/stream-627318_lhd.m3u8?auth_key=1795918809-0-0-aea4b317a3da9886fe9d6e006ce2171f",
           "logo": "https://sta.vnres.co/file/common/20261004/13267c0853ef192c3aa74db8f5027e16.jpg",
           "competition": "ARG D1",
           "group": "🐿️ SocoLive",
@@ -3861,19 +3860,35 @@
         },
         {
           "name": "⚽ [LIVE 29/11] Houston Rockets vs Philadelphia 76ers (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1795917849-0-0-c12d0a10e3d396748ff3133d7cbe32b1",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1795918809-0-0-a2ba18ab1256204f05ac49da4ebdb87a",
           "logo": "https://sta.vnres.co/file/common/20261107/6a918eae054d1080f2ee99f4fa1a8da6.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "29/11_08:30_houstonrockets_philadelphia76ers"
         },
         {
+          "name": "⚽ [LIVE 29/11] Los Angeles FC vs St. Louis City SC (BLV XO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912132_lhd.m3u8?auth_key=1795918809-0-0-b2d4b7a5c41ecf121409628fe58d5b09",
+          "logo": "https://sta.vnres.co/file/common/20260613/cc7eb6fb9d74dfa083a48c861b135ae8.jpg",
+          "competition": "USA MLS",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_LIVE_losangeles_stlouiscity"
+        },
+        {
           "name": "⚽ [LIVE 29/11] Los Angeles FC vs St. Louis City SC (BLV TUẤN CÙI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912138_lhd.m3u8?auth_key=1795917849-0-0-82e4523be515dca8bca56394af206206",
+          "url": "https://pull.niues.live/live/stream-9912138_lhd.m3u8?auth_key=1795918809-0-0-a59e24d38da3f90c27d20475eb59dc80",
           "logo": "https://sta.vnres.co/file/common/20260710/2986a2ea0d4ca6c5c2462ea5eca7ae73.jpg",
           "competition": "USA MLS",
           "group": "🐿️ SocoLive",
           "match_key": "29/11_LIVE_losangeles_stlouiscity"
+        },
+        {
+          "name": "⚽ [LIVE 29/11] Chicago Bulls vs Indiana Pacers (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1795918809-0-0-8f6933401ee9d27beada082977729819",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/11_08:00_chicagobulls_indianapacers"
         }
       ]
     },
@@ -3893,8 +3908,7 @@
           "url": "https://pzhgifbkllliv.vcdn.cloud/1795678804_hd/1795678804_hd@720p.m3u8",
           "logo": "https://www.wwe.com/f/styles/wwe_16_9_xl/public/2026/08/20260812_RoadToSurvivorSeries_Announcement_1920x1080.jpg",
           "competition": "",
-          "group": "⚡ Giờ Vàng TV",
-          "match_key": "29/11_06:00_wargames2026_wwesurvivorseries"
+          "group": "⚡ Giờ Vàng TV"
         },
         {
           "name": "⚽ [07:00 29/11] Botafogo (RJ) vs Bahia(BA) (BLV Hấu) [hls] - Giờ Vàng TV",
@@ -3930,8 +3944,7 @@
           "url": "https://live2.zktsva.app/live/307240.m3u8",
           "logo": "https://img.cltvap.cc/football/team/a7faffc34e6a44468bbd57b558641eb9.png",
           "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "29/11_06:00_independiente_velezsarsfield"
+          "group": "⚡ Gà Vàng 33 TV"
         },
         {
           "name": "⚽ [07:00 29/11] Botafogo _ RJ vs Bahia _ BA (BLV Gà Siêu Son) [hls] - Gà Vàng 33 TV",
@@ -4031,16 +4044,14 @@
           "url": "https://live05.wecile.app/live/90865415.m3u8",
           "logo": "https://img.cltvap.cc/football/team/2e02d3f27830c7f3642e6592e6b922dd.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "29/11_06:00_independiente_velezsarsfield"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [06:00 29/11] CLB Velez Sarsfield vs Independiente (BLV 247) [hls 2] - Cola TV",
           "url": "https://live05.yefpwmc.app/live/90865415_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/2e02d3f27830c7f3642e6592e6b922dd.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "29/11_06:00_independiente_velezsarsfield"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "🏀 [06:00 29/11] Charlotte Hornets vs Brooklyn Nets (BLV POCARI) [hls] - Cola TV",
@@ -4112,7 +4123,7 @@
           "logo": "https://img.cltvap.cc/football/team/a3316e9ee8fe7b3a279a10d61d0b2f87.png!w80",
           "competition": "",
           "group": "⚡ Cola TV",
-          "match_key": "29/11_08:00_atlas_toluca"
+          "match_key": "29/11_LIVE_atlas_toluca"
         },
         {
           "name": "⚽ [08:00 29/11] Atlas vs Toluca (BLV TEPPY) [hls 2] - Cola TV",
@@ -4120,7 +4131,7 @@
           "logo": "https://img.cltvap.cc/football/team/a3316e9ee8fe7b3a279a10d61d0b2f87.png!w80",
           "competition": "",
           "group": "⚡ Cola TV",
-          "match_key": "29/11_08:00_atlas_toluca"
+          "match_key": "29/11_LIVE_atlas_toluca"
         },
         {
           "name": "🏀 [08:00 29/11] Milwaukee Bucks vs Oklahoma City Thunder (BLV TARZAAN) [hls] - Cola TV",
@@ -4381,7 +4392,7 @@
           "logo": "https://xoigac.top/uploads/stream-logos/2026-11/d2d8dc79dc364d489ada96412b7c1722.svg",
           "competition": "",
           "group": "⚡ Xôi Gấc TV",
-          "match_key": "29/11_08:00_atlas_toluca"
+          "match_key": "29/11_LIVE_atlas_toluca"
         }
       ]
     },
@@ -5409,34 +5420,34 @@
     {
       "home_team": "Charlotte Hornets",
       "away_team": "Brooklyn Nets",
-      "home_score": "96",
-      "away_score": "104",
+      "home_score": "101",
+      "away_score": "112",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "7:14 - 4th",
+      "detail": "4:00 - 4th",
       "date": "2026-11-28T23:00Z"
     },
     {
       "home_team": "Chicago Bulls",
       "away_team": "Indiana Pacers",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "12",
+      "away_score": "19",
       "league": "NBA",
-      "state": "pre",
+      "state": "in",
       "is_completed": false,
-      "detail": "11/28 - 8:00 PM EST",
+      "detail": "6:10 - 1st",
       "date": "2026-11-29T01:00Z"
     },
     {
       "home_team": "Milwaukee Bucks",
       "away_team": "Oklahoma City Thunder",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "7",
+      "away_score": "11",
       "league": "NBA",
-      "state": "pre",
+      "state": "in",
       "is_completed": false,
-      "detail": "11/28 - 8:00 PM EST",
+      "detail": "6:53 - 1st",
       "date": "2026-11-29T01:00Z"
     },
     {
