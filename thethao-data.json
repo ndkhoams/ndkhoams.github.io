@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 00:02:21",
+  "updated_at": "2026-12-01 00:17:30",
   "live_events": [
     {
       "key": "30/11_23:00_bukovynachernivtsi_shakhtardonetsk",
@@ -139,14 +139,139 @@
       "number": 3
     },
     {
+      "key": "01/12_00:30_atalanta_lecce",
+      "match_key": "01/12_00:30_atalanta_lecce",
+      "c_home": "lecce",
+      "c_away": "atalanta",
+      "homeTeam": "Lecce",
+      "awayTeam": "Atalanta",
+      "homeLogo": "https://apiv3.apifootball.com/badges/5010_lecce.jpg",
+      "awayLogo": "https://apiv3.apifootball.com/badges/85_atalanta.jpg",
+      "time": "00:30",
+      "date": "01/12",
+      "timestamp": 1796059800000,
+      "league": "SERIE_A",
+      "leagueName": "Serie A",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_seriea",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [00:30 01/12] Lecce Vs Atalanta (BLV Gà Siêu Nhí) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/301263.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
+          "home_logo": "https://img.cltvap.cc/football/team/28a386e37fde4527a230d963d6e0d8be.png",
+          "away_logo": "https://img.cltvap.cc/football/team/1fb162414c1d48018423ea8b749ac1b8.png",
+          "competition": "Italian Serie A",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "01/12_00:30_atalanta_lecce"
+        },
+        {
+          "name": "⚽ [00:30 01/12] Lecce vs Atalanta (BLV Khô Mật) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/5010_lecce.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/5010_lecce.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/85_atalanta.jpg",
+          "competition": "Serie A",
+          "group": "🍵 Xôi Chè TV",
+          "ref": "https://xoiche.live/",
+          "match_key": "01/12_00:30_atalanta_lecce"
+        },
+        {
+          "name": "⚽ [00:30 01/12] Lecce vs Atalanta (beIN ENGLISH FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2689/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "01/12_00:30_atalanta_lecce"
+        },
+        {
+          "name": "⚽ [LIVE 01/12] Lecce vs Atalanta (BLV CACAO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1796062569-0-0-d85b80f50f3e76380cbe2660b86ce4d5",
+          "logo": "https://sta.vnres.co/file/common/20261120/5f3d8de95e5a8f2e5b3032d4e46a1c7a.jpg",
+          "competition": "ITA D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "01/12_00:30_atalanta_lecce"
+        },
+        {
+          "name": "⚽ [LIVE 01/12] Lecce vs Atalanta (BLV ĐỐM) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912110_lhd.m3u8?auth_key=1796062569-0-0-4fe9297a6967012ac7b8d08134f3bd29",
+          "logo": "https://sta.vnres.co/file/common/20260920/a85d24f44ac3ce0cffc3c1c03a4d1947.png",
+          "competition": "ITA D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "01/12_00:30_atalanta_lecce"
+        },
+        {
+          "name": "⚽ [LIVE 01/12] Lecce vs Atalanta (BLV MESSI) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912141_lhd.m3u8?auth_key=1796062569-0-0-14bb1f65869f81a305ba74139d764406",
+          "logo": "https://sta.vnres.co/file/common/20260921/32dab24969cdc56b5a89699f44afb3d6.jpg",
+          "competition": "ITA D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "01/12_00:30_atalanta_lecce"
+        },
+        {
+          "name": "⚽ [LIVE 01/12] Lecce vs Atalanta (BLV XUÂN SON) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-501412_lhd.m3u8?txSecret=25bc769450363eaaacbafd52c5c79984&txTime=6b0e03b9",
+          "logo": "https://sta.vnres.co/file/common/20251230/ed05555c76c867229b3ced63a841aae2.png",
+          "competition": "ITA D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "01/12_00:30_atalanta_lecce"
+        },
+        {
+          "name": "⚽ [00:30 01/12] Lecce vs Atalanta (BLV NGƯỜI CÁO) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/lecce-atalanta-seriea/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/57bb610a-afa1-4fb2-9dde-8ef84e827501",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "01/12_00:30_atalanta_lecce"
+        },
+        {
+          "name": "⚽ [00:30 01/12] U.S. Lecce vs Atalanta B.C. (BLV BÍ ĐAO) [hls] - Cola TV",
+          "url": "https://live05.wecile.app/live/99121525.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/777d0840066313da8c0f85977e9178be.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "01/12_00:30_atalanta_lecce"
+        },
+        {
+          "name": "⚽ [00:30 01/12] U.S. Lecce vs Atalanta B.C. (BLV BÍ ĐAO) [hls 2] - Cola TV",
+          "url": "https://live05.yefpwmc.app/live/99121525_tsc.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/777d0840066313da8c0f85977e9178be.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "01/12_00:30_atalanta_lecce"
+        },
+        {
+          "name": "⚽ [00:30 01/12] Lecce vs Atalanta (BLV LÃM LÀNG) [geo] - Phá Làng TV",
+          "url": "https://pull.digitalcdn.net/live/14aa08bb48fa45b3b6727220b85f90aa/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "01/12_00:30_atalanta_lecce"
+        }
+      ],
+      "displayTitle": "🔴 [00:30 01/12] Lecce vs Atalanta",
+      "number": 4
+    },
+    {
       "key": "30/11_22:00_argentina_youth_mexico_youth",
       "match_key": "30/11_22:00_argentina_youth_mexico_youth",
       "c_home": "mexico_youth",
       "c_away": "argentina_youth",
       "homeTeam": "Mexico U17",
       "awayTeam": "Argentina U17",
-      "homeLogo": "https://img.cltvap.cc/football/team/3653cce234494bfbd33e077f4a028f66.png",
-      "awayLogo": "https://img.cltvap.cc/football/team/7d44a77ef7bf7d809287828b992f3007.png",
+      "homeLogo": "",
+      "awayLogo": "",
       "time": "22:00",
       "date": "30/11",
       "timestamp": 1796050800000,
@@ -156,17 +281,6 @@
       "isOngoing": true,
       "isCompleted": false,
       "sources": [
-        {
-          "name": "⚽ [22:00 30/11] Mexico U17 Vs Argentina U17 (BLV Gà Siêu Mõm) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/300523.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/8f1cede667dd40babe801d43821420aa.png",
-          "home_logo": "https://img.cltvap.cc/football/team/3653cce234494bfbd33e077f4a028f66.png",
-          "away_logo": "https://img.cltvap.cc/football/team/7d44a77ef7bf7d809287828b992f3007.png",
-          "competition": "FIFA U17 World Cup",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "30/11_22:00_argentina_youth_mexico_youth"
-        },
         {
           "name": "⚽ [22:00 30/11] Mexico U17 vs Argentina U17 (FOX SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
@@ -196,7 +310,7 @@
         },
         {
           "name": "⚽ [22:00 30/11] Mexico U17 vs Argentina U17 (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMzk3OS56dW5kcml4bWVkaWFwaXBlbGluZS5jb20vbGl2ZS9jaGFubmVsMTEubTN1OCIsInIiOiJodHRwczovL3hsei5kb21haW5rcXQuY2MvIn0.m3u8?exp=1796079666087&sig=jUzgWZVmhsiBkaCPvq0pnW",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMzk3OS56dW5kcml4bWVkaWFwaXBlbGluZS5jb20vbGl2ZS9jaGFubmVsMTEubTN1OCIsInIiOiJodHRwczovL3hsei5kb21haW5rcXQuY2MvIn0.m3u8?exp=1796080576716&sig=1OFb8AFY-tHl-BCXaT9ODm",
           "logo": "https://img.sofascore.com/api/v1/team/22629/image",
           "competition": "U17 World Championship",
           "group": "F4K Sport",
@@ -205,25 +319,11 @@
         },
         {
           "name": "⚽ [22:00 30/11] Mexico U17 vs Argentina U17 (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvWkpKSkpBQUFRUS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1796079666087&sig=_4be_t0qi1tZwwPmKfbHhq",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvWkpKSkpBQUFRUS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1796080576716&sig=sOLtSgNFNfCffod33K7st2",
           "logo": "https://img.sofascore.com/api/v1/team/22629/image",
           "competition": "U17 World Championship",
           "group": "F4K Sport",
           "ref": "https://film4k.pl/",
-          "match_key": "30/11_22:00_argentina_youth_mexico_youth"
-        },
-        {
-          "name": "⚽ [21:50 30/11] U17 Mexico vs U17 Argentina (TV360+ 7) - F4K Sport",
-          "url": "https://rr1-ateme.tv360.vn/live/eds/369369/DASH_DRM_MHL_2s_event2/index.mpd?cdntoken=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiL2xpdmUvZWRzLzM2OTM2OS9EQVNIX0RSTV9NSExfMnNfZXZlbnQyLyIsImV4cCI6MTc5NjA3NjgwMX0.sHjW2Z14RO9oTZ9cG1fQVoE4ojG3aaPLPozD4StOEnine6xUVk541TPJL1xzH4BPrYfnr8TpxkBHRW4gmHPTnA&screen=MHL&uid=294779473",
-          "logo": "https://img-evg1.tv360.vn/image1/2026/11/28/23/1795883223112/80d438d7624f_1280_720.png",
-          "competition": "",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "dash": true,
-          "clearKey": {
-            "keyId": "10244b0b86e45b5fa4d8089b24b5f566",
-            "key": "b7bf64fad4622ec88e429409c2c9997d"
-          },
           "match_key": "30/11_22:00_argentina_youth_mexico_youth"
         },
         {
@@ -282,82 +382,7 @@
         }
       ],
       "displayTitle": "🔴 [22:00 30/11] Mexico U17 vs Argentina U17",
-      "number": 4
-    },
-    {
-      "key": "30/11_22:00_metalurgirustavi_spaeri",
-      "match_key": "30/11_22:00_metalurgirustavi_spaeri",
-      "c_home": "metalurgirustavi",
-      "c_away": "spaeri",
-      "homeTeam": "Metalurgi Rustavi",
-      "awayTeam": "Spaeri 33 Tv",
-      "homeLogo": "https://img.cltvap.cc/football/team/cc6d0105f751057a74ad7580822737f7.png",
-      "awayLogo": "https://img.cltvap.cc/football/team/432c13e823ffcc46ee9255384e525629.png",
-      "time": "22:00",
-      "date": "30/11",
-      "timestamp": 1796050800000,
-      "league": "OTHER",
-      "leagueName": "Georgia Erovnuli Liga",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [22:00 30/11] Fc Metalurgi Rustavi Vs Spaeri Fc (BLV Gà Siêu Tốc) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/307240.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/20add0f0000a914f2e9179af8b4ce8bc.png",
-          "home_logo": "https://img.cltvap.cc/football/team/cc6d0105f751057a74ad7580822737f7.png",
-          "away_logo": "https://img.cltvap.cc/football/team/432c13e823ffcc46ee9255384e525629.png",
-          "competition": "Georgia Erovnuli Liga",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "30/11_22:00_metalurgirustavi_spaeri"
-        },
-        {
-          "name": "⚽ [22:00 30/11] FC Metalurgi Rustavi vs Spaeri FC (BLV Gà Siêu Tốc) [hls] - Gà Vàng 33 TV",
-          "url": "https://live2.zktsva.app/live/307240.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/cc6d0105f751057a74ad7580822737f7.png",
-          "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "30/11_22:00_metalurgirustavi_spaeri"
-        }
-      ],
-      "displayTitle": "🔴 [22:00 30/11] Metalurgi Rustavi vs Spaeri 33 Tv",
       "number": 5
-    },
-    {
-      "key": "30/11_22:00_tekstilshchikivanovo_yeniseykrasnoyarsk",
-      "match_key": "30/11_22:00_tekstilshchikivanovo_yeniseykrasnoyarsk",
-      "c_home": "tekstilshchikivanovo",
-      "c_away": "yeniseykrasnoyarsk",
-      "homeTeam": "Tekstilshchik Ivanovo",
-      "awayTeam": "Yenisey Krasnoyarsk",
-      "homeLogo": "https://img.cltvap.cc/football/team/196177834c196772674834c10a7d2870.png",
-      "awayLogo": "https://img.cltvap.cc/football/team/60b57ab9fe74604224f9835b289a64dd.png",
-      "time": "22:00",
-      "date": "30/11",
-      "timestamp": 1796050800000,
-      "league": "OTHER",
-      "leagueName": "Russian First League",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [22:00 30/11] Tekstilshchik Ivanovo Vs Yenisey Krasnoyarsk (BLV Gà Siêu Péo) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/303098.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/c3ca567177713d1924f670d62e5f9da9.png",
-          "home_logo": "https://img.cltvap.cc/football/team/196177834c196772674834c10a7d2870.png",
-          "away_logo": "https://img.cltvap.cc/football/team/60b57ab9fe74604224f9835b289a64dd.png",
-          "competition": "Russian First League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "30/11_22:00_tekstilshchikivanovo_yeniseykrasnoyarsk"
-        }
-      ],
-      "displayTitle": "🔴 [22:00 30/11] Tekstilshchik Ivanovo vs Yenisey Krasnoyarsk",
-      "number": 6
     },
     {
       "key": "30/11_22:00_alashkert_gandzasarkapan",
@@ -388,6 +413,37 @@
         }
       ],
       "displayTitle": "🔴 [22:00 30/11] Gandzasar Kapan vs Alashkert",
+      "number": 6
+    },
+    {
+      "key": "30/11_22:00_metalurgirustavi_spaeri33tv",
+      "match_key": "30/11_22:00_metalurgirustavi_spaeri33tv",
+      "c_home": "metalurgirustavi",
+      "c_away": "spaeri33tv",
+      "homeTeam": "Metalurgi Rustavi",
+      "awayTeam": "Spaeri 33 Tv",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "22:00",
+      "date": "30/11",
+      "timestamp": 1796050800000,
+      "league": "OTHER",
+      "leagueName": "Bóng đá Quốc tế",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [22:00 30/11] FC Metalurgi Rustavi vs Spaeri FC (BLV Gà Siêu Tốc) [hls] - Gà Vàng 33 TV",
+          "url": "https://live2.zktsva.app/live/307240.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/cc6d0105f751057a74ad7580822737f7.png",
+          "competition": "",
+          "group": "⚡ Gà Vàng 33 TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_22:00_metalurgirustavi_spaeri33tv"
+        }
+      ],
+      "displayTitle": "🔴 [22:00 30/11] Metalurgi Rustavi vs Spaeri 33 Tv",
       "number": 7
     },
     {
@@ -621,7 +677,7 @@
         },
         {
           "name": "⚽ [22:30 30/11] Spain U17 vs Uzbekistan U17 (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMzk3OS56dW5kcml4bWVkaWFwaXBlbGluZS5jb20vbGl2ZS9jaGFubmVsNi5tM3U4IiwiciI6Imh0dHBzOi8veGx6LmRvbWFpbmtxdC5jYy8ifQ.m3u8?exp=1796079666025&sig=vrpXlUaeOrd2MaZQmxkWax",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMzk3OS56dW5kcml4bWVkaWFwaXBlbGluZS5jb20vbGl2ZS9jaGFubmVsNi5tM3U4IiwiciI6Imh0dHBzOi8veGx6LmRvbWFpbmtxdC5jYy8ifQ.m3u8?exp=1796080576165&sig=H5qRxP2ltUb2UQbgtROt0j",
           "logo": "https://img.sofascore.com/api/v1/team/22479/image",
           "competition": "U17 World Championship",
           "group": "F4K Sport",
@@ -630,7 +686,7 @@
         },
         {
           "name": "⚽ [22:30 30/11] Spain U17 vs Uzbekistan U17 (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvWkpKSkpBQUFRUVFRLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796079666026&sig=qx7MBhjVV36ebJGAPlrtGm",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvWkpKSkpBQUFRUVFRLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796080576165&sig=hbH240gwExNblXpsorekfV",
           "logo": "https://img.sofascore.com/api/v1/team/22479/image",
           "competition": "U17 World Championship",
           "group": "F4K Sport",
@@ -742,7 +798,7 @@
         },
         {
           "name": "⚽ [22:30 30/11] Chile U17 vs Morocco U17 (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMzk3OS56dW5kcml4bWVkaWFwaXBlbGluZS5jb20vbGl2ZS9jaGFubmVsNC5tM3U4IiwiciI6Imh0dHBzOi8veGx6LmRvbWFpbmtxdC5jYy8ifQ.m3u8?exp=1796079666083&sig=ls8ld5fqcz0seqerqg8gf3",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMzk3OS56dW5kcml4bWVkaWFwaXBlbGluZS5jb20vbGl2ZS9jaGFubmVsNC5tM3U4IiwiciI6Imh0dHBzOi8veGx6LmRvbWFpbmtxdC5jYy8ifQ.m3u8?exp=1796080576131&sig=ey4i4Vie6krsj-G-bzGSwN",
           "logo": "https://img.sofascore.com/api/v1/team/48830/image",
           "competition": "U17 World Championship",
           "group": "F4K Sport",
@@ -751,7 +807,7 @@
         },
         {
           "name": "⚽ [22:30 30/11] Chile U17 vs Morocco U17 (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvWkpKSkpBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796079666083&sig=UFg_RKLC755gDDghrYcvhN",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvWkpKSkpBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796080576131&sig=ROD5n_b4vQV1BoPa-ymHon",
           "logo": "https://img.sofascore.com/api/v1/team/48830/image",
           "competition": "U17 World Championship",
           "group": "F4K Sport",
@@ -760,7 +816,7 @@
         },
         {
           "name": "⚽ [22:30 30/11] Chile U17 vs Morocco U17 (BLV RAMBO) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-534055_lhd.m3u8?txSecret=a068e20f0b2fc4edaefa2bfd97b7684e&txTime=6b0e0036",
+          "url": "https://pull.niur.live/live/stream-534055_lhd.m3u8?txSecret=e97abeb1f20e9a5a72de1774df397489&txTime=6b0e03b9",
           "logo": "https://sta.vnres.co/file/common/20260531/a44085bd0a0451b447f24abf420bc722.jpg",
           "competition": "WCU17",
           "group": "🐿️ SocoLive",
@@ -911,7 +967,7 @@
         },
         {
           "name": "⚽ [23:00 30/11] Göztepe vs Trabzonspor (SportzX Live) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvc2QtMS00NTgxMzgzLm0zdTg_dHhTZWNyZXQ9OTJmZjE4MmU2MDI3ZmZkYmE3OTZmNjcwZjlkZGM2YjcmdHhUaW1lPTZCMERBQzQ4IiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1796079666056&sig=eXwwTdK5vGaDVjgZQG73Pz",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvc2QtMS00NTgxMzgzLm0zdTg_dHhTZWNyZXQ9OTJmZjE4MmU2MDI3ZmZkYmE3OTZmNjcwZjlkZGM2YjcmdHhUaW1lPTZCMERBQzQ4IiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1796080576211&sig=CYQTerKe4Jb51bIeAjT-rX",
           "logo": "https://img.sofascore.com/api/v1/team/3054/image",
           "competition": "Super Lig",
           "group": "F4K Sport",
@@ -920,7 +976,7 @@
         },
         {
           "name": "⚽ [23:00 30/11] Göztepe vs Trabzonspor (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvSUlJSUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796079666056&sig=74vBeUQP2vERCRAbaZ140S",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvSUlJSUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796080576211&sig=mBjJ8h1sd8tIFFJ9wUDC94",
           "logo": "https://img.sofascore.com/api/v1/team/3054/image",
           "competition": "Super Lig",
           "group": "F4K Sport",
@@ -1018,7 +1074,7 @@
       "sources": [
         {
           "name": "⚽ [23:30 30/11] Finland vs Estonia (FIBA BASKET LIVE) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE1MTQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796079666106&sig=u-H3_Hkg_rnvng5IuvsS4O",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE1MTQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796080576235&sig=I-3B_FrMxzE-Y3u1kbSeIt",
           "logo": "https://img.sofascore.com/api/v1/team/25374/image",
           "competition": "FIBA EuroBasket",
           "group": "F4K Sport",
@@ -1027,7 +1083,7 @@
         },
         {
           "name": "⚽ [23:30 30/11] Finland vs Estonia (SportzX Live) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvc2QtMi0zOTMxMDgxLm0zdTg_dHhTZWNyZXQ9ZmE1YWFhNzZlMjIyYzg0ZDk2ZjU5OTllMDU2YTNhODQmdHhUaW1lPTZCMERBQzk0IiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1796079666106&sig=aDBQtiofc1QzRglNA8lsdC",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvc2QtMi0zOTMxMDgxLm0zdTg_dHhTZWNyZXQ9ZmE1YWFhNzZlMjIyYzg0ZDk2ZjU5OTllMDU2YTNhODQmdHhUaW1lPTZCMERBQzk0IiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1796080576235&sig=XmiNbm9HqYxS_Y-JJjVG4q",
           "logo": "https://img.sofascore.com/api/v1/team/25374/image",
           "competition": "FIBA EuroBasket",
           "group": "F4K Sport",
@@ -1036,7 +1092,7 @@
         },
         {
           "name": "⚽ [23:30 30/11] Finland vs Estonia (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMzk3OS56dW5kcml4bWVkaWFwaXBlbGluZS5jb20vbGl2ZS9jaGFubmVsMjUubTN1OCIsInIiOiJodHRwczovL3hsei5kb21haW5rcXQuY2MvIn0.m3u8?exp=1796079666106&sig=IF2Ia7qsvSPQy_xEovCqZI",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMzk3OS56dW5kcml4bWVkaWFwaXBlbGluZS5jb20vbGl2ZS9jaGFubmVsMjUubTN1OCIsInIiOiJodHRwczovL3hsei5kb21haW5rcXQuY2MvIn0.m3u8?exp=1796080576235&sig=c7LTBzCPqd7QjyyqOcsr8b",
           "logo": "https://img.sofascore.com/api/v1/team/25374/image",
           "competition": "FIBA EuroBasket",
           "group": "F4K Sport",
@@ -1045,7 +1101,7 @@
         },
         {
           "name": "⚽ [23:30 30/11] Finland vs Estonia (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvSUlJSUFBQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1796079666106&sig=jnEwiqA2r48BiEYFLTtZHv",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvSUlJSUFBQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1796080576235&sig=2NdSgiMGFBJOTs5IKf5kgl",
           "logo": "https://img.sofascore.com/api/v1/team/25374/image",
           "competition": "FIBA EuroBasket",
           "group": "F4K Sport",
@@ -1116,7 +1172,7 @@
       "sources": [
         {
           "name": "⚽ [00:00 01/12] Hungary vs Slovenia (FIBA BASKET LIVE) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE1MTYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796079666597&sig=454_8byVd_h3Vq81BRCn3i",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE1MTYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796080576655&sig=wFHVE1603MK6ttgGTonDSL",
           "logo": "https://img.sofascore.com/api/v1/team/25376/image",
           "competition": "FIBA EuroBasket",
           "group": "F4K Sport",
@@ -1125,7 +1181,7 @@
         },
         {
           "name": "⚽ [00:00 01/12] Hungary vs Slovenia (SportzX Live) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvc2QtMi0zOTMxMDg0Lm0zdTg_dHhTZWNyZXQ9NDNmNzBmYTNlOGEzOGJlMGZjN2YwZTMyOWNhZDVhMzcmdHhUaW1lPTZCMERCOTAwIiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1796079666597&sig=znJgGCqzpKY3i63hBWpeUB",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvc2QtMi0zOTMxMDg0Lm0zdTg_dHhTZWNyZXQ9NDNmNzBmYTNlOGEzOGJlMGZjN2YwZTMyOWNhZDVhMzcmdHhUaW1lPTZCMERCOTAwIiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1796080576655&sig=DCYeFH9IUq24Q6HUW65fl0",
           "logo": "https://img.sofascore.com/api/v1/team/25376/image",
           "competition": "FIBA EuroBasket",
           "group": "F4K Sport",
@@ -1134,7 +1190,7 @@
         },
         {
           "name": "⚽ [00:00 01/12] Hungary vs Slovenia (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMS5xdWlja3Njb3JlYm9hcmR6LmNvbS9saXZlL2NoYW5uZWw0MS9wbGF5bGlzdC5tM3U4P3dzU2VjcmV0PWJmYTU2NDU2MjVmOGY1ZGRhNDdmZmYyNGVjNjZiYzlkJndzQUJTVGltZT0xNzk2MDk1MTI0IiwiciI6Imh0dHBzOi8veGx6LmRvbWFpbmtxdC5jYy8ifQ.m3u8?exp=1796079666597&sig=JafI1bL3wzvozlMCCOp4Md",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMS5xdWlja3Njb3JlYm9hcmR6LmNvbS9saXZlL2NoYW5uZWw0MS9wbGF5bGlzdC5tM3U4P3dzU2VjcmV0PWJmYTU2NDU2MjVmOGY1ZGRhNDdmZmYyNGVjNjZiYzlkJndzQUJTVGltZT0xNzk2MDk1MTI0IiwiciI6Imh0dHBzOi8veGx6LmRvbWFpbmtxdC5jYy8ifQ.m3u8?exp=1796080576655&sig=h10k7_Su_OAdx9-C-0X_-h",
           "logo": "https://img.sofascore.com/api/v1/team/25376/image",
           "competition": "FIBA EuroBasket",
           "group": "F4K Sport",
@@ -1143,7 +1199,7 @@
         },
         {
           "name": "⚽ [LIVE 01/12] Hungary vs Slovenia (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796061669-0-0-c8ebfdefef442f9081a298116bea8894",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796062569-0-0-79c350591ac1ac5fd0a205b7602d1eb7",
           "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
           "competition": "WCPEU",
           "group": "🐿️ SocoLive",
@@ -1153,122 +1209,6 @@
       ],
       "displayTitle": "🔴 [00:00 01/12] Hungary vs Slovenia",
       "number": 21
-    },
-    {
-      "key": "01/12_00:30_atalanta_lecce",
-      "match_key": "01/12_00:30_atalanta_lecce",
-      "c_home": "lecce",
-      "c_away": "atalanta",
-      "homeTeam": "Lecce",
-      "awayTeam": "Atalanta",
-      "homeLogo": "https://apiv3.apifootball.com/badges/5010_lecce.jpg",
-      "awayLogo": "https://apiv3.apifootball.com/badges/85_atalanta.jpg",
-      "time": "00:30",
-      "date": "01/12",
-      "timestamp": 1796059800000,
-      "league": "SERIE_A",
-      "leagueName": "Serie A",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_seriea",
-      "isOngoing": false,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [00:30 01/12] Lecce Vs Atalanta (BLV Gà Siêu Nhí) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/301263.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
-          "home_logo": "https://img.cltvap.cc/football/team/28a386e37fde4527a230d963d6e0d8be.png",
-          "away_logo": "https://img.cltvap.cc/football/team/1fb162414c1d48018423ea8b749ac1b8.png",
-          "competition": "Italian Serie A",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "01/12_00:30_atalanta_lecce"
-        },
-        {
-          "name": "⚽ [00:30 01/12] Lecce vs Atalanta (BLV Khô Mật) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/5010_lecce.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/5010_lecce.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/85_atalanta.jpg",
-          "competition": "Serie A",
-          "group": "🍵 Xôi Chè TV",
-          "ref": "https://xoiche.live/",
-          "match_key": "01/12_00:30_atalanta_lecce"
-        },
-        {
-          "name": "⚽ [00:30 01/12] Lecce vs Atalanta (beIN ENGLISH FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2689/image",
-          "competition": "Serie A 🇮🇹",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "01/12_00:30_atalanta_lecce"
-        },
-        {
-          "name": "⚽ [LIVE 01/12] Lecce vs Atalanta (BLV MESSI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912141_lhd.m3u8?auth_key=1796061670-0-0-4c85f12a65d686ed5f3f06aa8fde912b",
-          "logo": "https://sta.vnres.co/file/common/20260921/32dab24969cdc56b5a89699f44afb3d6.jpg",
-          "competition": "ITA D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "01/12_00:30_atalanta_lecce"
-        },
-        {
-          "name": "⚽ [LIVE 01/12] Lecce vs Atalanta (BLV ĐỐM) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912110_lhd.m3u8?auth_key=1796061670-0-0-38a373c19ffba5189f0a92e74979ab9b",
-          "logo": "https://sta.vnres.co/file/common/20260920/a85d24f44ac3ce0cffc3c1c03a4d1947.png",
-          "competition": "ITA D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "01/12_00:30_atalanta_lecce"
-        },
-        {
-          "name": "⚽ [LIVE 01/12] Lecce vs Atalanta (BLV XUÂN SON) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-501412_lhd.m3u8?txSecret=b0a6e772df30ddf6ceaf08cc4ea57d60&txTime=6b0e0036",
-          "logo": "https://sta.vnres.co/file/common/20251230/ed05555c76c867229b3ced63a841aae2.png",
-          "competition": "ITA D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "01/12_00:30_atalanta_lecce"
-        },
-        {
-          "name": "⚽ [00:30 01/12] Lecce vs Atalanta (BLV NGƯỜI CÁO) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/lecce-atalanta-seriea/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/57bb610a-afa1-4fb2-9dde-8ef84e827501",
-          "competition": "",
-          "group": "⚡ S8 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "01/12_00:30_atalanta_lecce"
-        },
-        {
-          "name": "⚽ [00:30 01/12] U.S. Lecce vs Atalanta B.C. (BLV BÍ ĐAO) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/99121525.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/777d0840066313da8c0f85977e9178be.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "01/12_00:30_atalanta_lecce"
-        },
-        {
-          "name": "⚽ [00:30 01/12] U.S. Lecce vs Atalanta B.C. (BLV BÍ ĐAO) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/99121525_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/777d0840066313da8c0f85977e9178be.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "01/12_00:30_atalanta_lecce"
-        },
-        {
-          "name": "⚽ [00:30 01/12] Lecce vs Atalanta (BLV LÃM LÀNG) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/14aa08bb48fa45b3b6727220b85f90aa/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small",
-          "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "01/12_00:30_atalanta_lecce"
-        }
-      ],
-      "displayTitle": "⚽ [00:30 01/12] Lecce vs Atalanta",
-      "number": 22
     },
     {
       "key": "01/12_02:45_acmilan_cagliari",
@@ -1355,7 +1295,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 01/12] Cagliari vs AC Milan",
-      "number": 23
+      "number": 22
     },
     {
       "key": "01/12_03:00_getafe_rcdespanyoldebarcelona",
@@ -1435,7 +1375,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 01/12] Espanyol vs Getafe",
-      "number": 24
+      "number": 23
     },
     {
       "key": "01/12_07:00_charlottehornets_washingtonwizards",
@@ -1475,7 +1415,7 @@
         }
       ],
       "displayTitle": "🏀 [07:00 01/12] Charlotte Hornets vs Washington Wizards",
-      "number": 25
+      "number": 24
     },
     {
       "key": "01/12_07:00_denvernuggets_detroitpistons",
@@ -1515,7 +1455,7 @@
         }
       ],
       "displayTitle": "🏀 [07:00 01/12] Detroit Pistons vs Denver Nuggets",
-      "number": 26
+      "number": 25
     },
     {
       "key": "01/12_07:30_brooklynnets_oklahomacitythunder",
@@ -1555,7 +1495,7 @@
         }
       ],
       "displayTitle": "🏀 [07:30 01/12] Brooklyn Nets vs Oklahoma City Thunder",
-      "number": 27
+      "number": 26
     },
     {
       "key": "01/12_07:30_houstonrockets_losangeleslakers",
@@ -1595,7 +1535,7 @@
         }
       ],
       "displayTitle": "🏀 [07:30 01/12] Houston Rockets vs Los Angeles Lakers",
-      "number": 28
+      "number": 27
     },
     {
       "key": "01/12_08:00_dallasmavericks_doibongrobostonceltics",
@@ -1635,7 +1575,7 @@
         }
       ],
       "displayTitle": "🏀 [08:00 01/12] Dallas Mavericks vs Doi Bong Ro Boston Celtics",
-      "number": 29
+      "number": 28
     },
     {
       "key": "01/12_08:00_milwaukeebucks_tottenham",
@@ -1675,7 +1615,7 @@
         }
       ],
       "displayTitle": "🏀 [08:00 01/12] Milwaukee Bucks vs Tottenham Hotspur",
-      "number": 30
+      "number": 29
     },
     {
       "key": "01/12_17:00_pohangsteelers_shanghaiport",
@@ -1719,7 +1659,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 01/12] Pohang vs Shanghai Port",
-      "number": 31
+      "number": 30
     },
     {
       "key": "01/12_17:00_newcastle_visselkobe",
@@ -1761,7 +1701,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 01/12] Vissel Kobe vs Newcastle United",
-      "number": 32
+      "number": 31
     },
     {
       "key": "01/12_17:00_cahn_kashiwareysol",
@@ -1814,7 +1754,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 01/12] Kashiwa Reysol vs CAHN",
-      "number": 33
+      "number": 32
     },
     {
       "key": "01/12_19:15_beijingguoan_ratchaburi",
@@ -1847,7 +1787,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 01/12] Beijing Guoan vs Ratchaburi",
-      "number": 34
+      "number": 33
     },
     {
       "key": "01/12_19:15_buriramunited_kyotosanga",
@@ -1880,7 +1820,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 01/12] Buriram United vs Kyoto Sanga",
-      "number": 35
+      "number": 34
     },
     {
       "key": "01/12_19:15_daejeonhanacitizen_johordarultazim",
@@ -1913,7 +1853,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 01/12] Johor Darul Tazim vs Daejeon Hana Citizen",
-      "number": 36
+      "number": 35
     },
     {
       "key": "01/12_19:15_daejeon_johordt",
@@ -1946,7 +1886,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 01/12] Johor Dt vs Daejeon",
-      "number": 37
+      "number": 36
     },
     {
       "key": "01/12_21:20_alttadamonkuw_kuwait",
@@ -1979,7 +1919,7 @@
         }
       ],
       "displayTitle": "⚽ [21:20 01/12] Al Ttadamonkuw vs Kuwait",
-      "number": 38
+      "number": 37
     },
     {
       "key": "01/12_23:35_alsalmiya_kuwait",
@@ -2012,7 +1952,7 @@
         }
       ],
       "displayTitle": "⚽ [23:35 01/12] Kuwait vs Al Salmiya",
-      "number": 39
+      "number": 38
     },
     {
       "key": "02/12_03:00_coventrycity_ipswich",
@@ -2056,7 +1996,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 02/12] Coventry vs Ipswich Town",
-      "number": 40
+      "number": 39
     },
     {
       "key": "02/12_17:00_gambaosaka_jeonbukhyundaimotors",
@@ -2089,7 +2029,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 02/12] Jeonbuk Hyundai Motors vs Gamba Osaka",
-      "number": 41
+      "number": 40
     },
     {
       "key": "02/12_19:15_kashimaantlers_port",
@@ -2122,7 +2062,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 02/12] Port vs Kashima Antlers",
-      "number": 42
+      "number": 41
     }
   ],
   "source_groups": [
@@ -2981,7 +2921,7 @@
       "channels": [
         {
           "name": "⚽ [00:00 01/12] Hungary vs Slovenia (FIBA BASKET LIVE) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE1MTYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796079666597&sig=454_8byVd_h3Vq81BRCn3i",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE1MTYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796080576655&sig=wFHVE1603MK6ttgGTonDSL",
           "logo": "https://img.sofascore.com/api/v1/team/25376/image",
           "competition": "FIBA EuroBasket",
           "group": "F4K Sport",
@@ -2989,7 +2929,7 @@
         },
         {
           "name": "⚽ [00:00 01/12] Hungary vs Slovenia (SportzX Live) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvc2QtMi0zOTMxMDg0Lm0zdTg_dHhTZWNyZXQ9NDNmNzBmYTNlOGEzOGJlMGZjN2YwZTMyOWNhZDVhMzcmdHhUaW1lPTZCMERCOTAwIiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1796079666597&sig=znJgGCqzpKY3i63hBWpeUB",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvc2QtMi0zOTMxMDg0Lm0zdTg_dHhTZWNyZXQ9NDNmNzBmYTNlOGEzOGJlMGZjN2YwZTMyOWNhZDVhMzcmdHhUaW1lPTZCMERCOTAwIiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1796080576655&sig=DCYeFH9IUq24Q6HUW65fl0",
           "logo": "https://img.sofascore.com/api/v1/team/25376/image",
           "competition": "FIBA EuroBasket",
           "group": "F4K Sport",
@@ -2997,7 +2937,7 @@
         },
         {
           "name": "⚽ [00:00 01/12] Hungary vs Slovenia (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMS5xdWlja3Njb3JlYm9hcmR6LmNvbS9saXZlL2NoYW5uZWw0MS9wbGF5bGlzdC5tM3U4P3dzU2VjcmV0PWJmYTU2NDU2MjVmOGY1ZGRhNDdmZmYyNGVjNjZiYzlkJndzQUJTVGltZT0xNzk2MDk1MTI0IiwiciI6Imh0dHBzOi8veGx6LmRvbWFpbmtxdC5jYy8ifQ.m3u8?exp=1796079666597&sig=JafI1bL3wzvozlMCCOp4Md",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMS5xdWlja3Njb3JlYm9hcmR6LmNvbS9saXZlL2NoYW5uZWw0MS9wbGF5bGlzdC5tM3U4P3dzU2VjcmV0PWJmYTU2NDU2MjVmOGY1ZGRhNDdmZmYyNGVjNjZiYzlkJndzQUJTVGltZT0xNzk2MDk1MTI0IiwiciI6Imh0dHBzOi8veGx6LmRvbWFpbmtxdC5jYy8ifQ.m3u8?exp=1796080576655&sig=h10k7_Su_OAdx9-C-0X_-h",
           "logo": "https://img.sofascore.com/api/v1/team/25376/image",
           "competition": "FIBA EuroBasket",
           "group": "F4K Sport",
@@ -3189,7 +3129,7 @@
         },
         {
           "name": "⚽ [05:00 01/12] NZ vs IND (TAPMAD FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0NWFiZmIzYTFlYTU0MGE4MWMyYjQxYjc1MS8wMWExNDVhZTBhYzExNWZjNjAwYjFlM2U5NjgzZGEvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8ifQ.m3u8?exp=1796079667615&sig=K2iFqYCqPgv7iqRxvygkux",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0NWFiZmIzYTFlYTU0MGE4MWMyYjQxYjc1MS8wMWExNDVhZTBhYzExNWZjNjAwYjFlM2U5NjgzZGEvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8ifQ.m3u8?exp=1796080577794&sig=RhU-FMgb5qQ6Vs9IOO0Wk0",
           "logo": "https://img.sofascore.com/api/v1/team/187755/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -3197,7 +3137,7 @@
         },
         {
           "name": "⚽ [05:00 01/12] NZ vs IND (TEN SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3Rlbi1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1796079667615&sig=Su3UApKT9VWqra75zN-h6d",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3Rlbi1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1796080577794&sig=SuQ8j2di4p8m3q009X6cAe",
           "logo": "https://img.sofascore.com/api/v1/team/187755/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -3205,7 +3145,7 @@
         },
         {
           "name": "⚽ [05:00 01/12] NZ vs IND (SonyLiv (ENG)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjExOTkzMS9jcmljb2RpXzI5MTEvRU5HL3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTYwMzA5ODV-YWNsPS8qfmlkPTE3NDE3MDA2ODIyMjg1NDA5MTI4NjM1MDA1NDg2MjM1fmhtYWM9ODc3ZGZjMGVmNDdiOWViYWNlMTNkZGRiNjQ4YmNkMGRhMmQ4MjJiNGJhNTEzODhkODM3OWI5Nzg4NGFjZjcxYSIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796079667615&sig=c3ymMg8KywRA5NgQHEcNXC",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjExOTkzMS9jcmljb2RpXzI5MTEvRU5HL3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTYwMzA5ODV-YWNsPS8qfmlkPTE3NDE3MDA2ODIyMjg1NDA5MTI4NjM1MDA1NDg2MjM1fmhtYWM9ODc3ZGZjMGVmNDdiOWViYWNlMTNkZGRiNjQ4YmNkMGRhMmQ4MjJiNGJhNTEzODhkODM3OWI5Nzg4NGFjZjcxYSIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796080577794&sig=HD6nrKw-VM5xiNibgFQdL9",
           "logo": "https://img.sofascore.com/api/v1/team/187755/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -3213,7 +3153,7 @@
         },
         {
           "name": "⚽ [05:00 01/12] NZ vs IND (SonyLiv (HIN)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjExOTkyMS9jcmljb2RpXzI5MTEvSElOL3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTYwMzA5ODV-YWNsPS8qfmlkPTE3NDE3MDA2ODIyMjg1NDA5MTI4NjM1MDA1NDg2MjM1fmhtYWM9ODc3ZGZjMGVmNDdiOWViYWNlMTNkZGRiNjQ4YmNkMGRhMmQ4MjJiNGJhNTEzODhkODM3OWI5Nzg4NGFjZjcxYSIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796079667615&sig=WlpltImt0UhfVt5BFd_Nz3",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjExOTkyMS9jcmljb2RpXzI5MTEvSElOL3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTYwMzA5ODV-YWNsPS8qfmlkPTE3NDE3MDA2ODIyMjg1NDA5MTI4NjM1MDA1NDg2MjM1fmhtYWM9ODc3ZGZjMGVmNDdiOWViYWNlMTNkZGRiNjQ4YmNkMGRhMmQ4MjJiNGJhNTEzODhkODM3OWI5Nzg4NGFjZjcxYSIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796080577794&sig=daKn3wsUbJevGWC2-quylb",
           "logo": "https://img.sofascore.com/api/v1/team/187755/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -3221,7 +3161,7 @@
         },
         {
           "name": "⚽ [05:00 01/12] NZ vs IND (SonyLiv (TEL)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjExOTk0MS9jcmljb2RpXzI5MTEvVEVML3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTYwMzA5ODV-YWNsPS8qfmlkPTE3NDE3MDA2ODIyMjg1NDA5MTI4NjM1MDA1NDg2MjM1fmhtYWM9ODc3ZGZjMGVmNDdiOWViYWNlMTNkZGRiNjQ4YmNkMGRhMmQ4MjJiNGJhNTEzODhkODM3OWI5Nzg4NGFjZjcxYSIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796079667615&sig=QRuTnv2WcE2FPK9Qaz443g",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjExOTk0MS9jcmljb2RpXzI5MTEvVEVML3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTYwMzA5ODV-YWNsPS8qfmlkPTE3NDE3MDA2ODIyMjg1NDA5MTI4NjM1MDA1NDg2MjM1fmhtYWM9ODc3ZGZjMGVmNDdiOWViYWNlMTNkZGRiNjQ4YmNkMGRhMmQ4MjJiNGJhNTEzODhkODM3OWI5Nzg4NGFjZjcxYSIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796080577794&sig=3YL4ZwJY7wZzc-2V5Ksz3t",
           "logo": "https://img.sofascore.com/api/v1/team/187755/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -3229,7 +3169,7 @@
         },
         {
           "name": "⚽ [05:00 01/12] NZ vs IND (SonyLiv (TAM)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjExOTk1MS9jcmljb2RpXzI5MTEvVEFNL3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTYwMzA5ODV-YWNsPS8qfmlkPTE3NDE3MDA2ODIyMjg1NDA5MTI4NjM1MDA1NDg2MjM1fmhtYWM9ODc3ZGZjMGVmNDdiOWViYWNlMTNkZGRiNjQ4YmNkMGRhMmQ4MjJiNGJhNTEzODhkODM3OWI5Nzg4NGFjZjcxYSIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796079667615&sig=2NXp0C3ZO5fIFrsANy_3jE",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjExOTk1MS9jcmljb2RpXzI5MTEvVEFNL3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTYwMzA5ODV-YWNsPS8qfmlkPTE3NDE3MDA2ODIyMjg1NDA5MTI4NjM1MDA1NDg2MjM1fmhtYWM9ODc3ZGZjMGVmNDdiOWViYWNlMTNkZGRiNjQ4YmNkMGRhMmQ4MjJiNGJhNTEzODhkODM3OWI5Nzg4NGFjZjcxYSIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796080577794&sig=j70NfRF9F_QR8bOGic_fLw",
           "logo": "https://img.sofascore.com/api/v1/team/187755/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -3237,7 +3177,7 @@
         },
         {
           "name": "⚽ [05:00 01/12] NZ vs IND (SonyLiv (KAN)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjExOTc4Mi9jcmljb2RpXzI5MTEvS0FOL3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTYwMzA5ODV-YWNsPS8qfmlkPTE3NDE3MDA2ODIyMjg1NDA5MTI4NjM1MDA1NDg2MjM1fmhtYWM9ODc3ZGZjMGVmNDdiOWViYWNlMTNkZGRiNjQ4YmNkMGRhMmQ4MjJiNGJhNTEzODhkODM3OWI5Nzg4NGFjZjcxYSIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796079667615&sig=SHNxbqp4HXEQU9Nn8jDnXx",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjExOTc4Mi9jcmljb2RpXzI5MTEvS0FOL3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTYwMzA5ODV-YWNsPS8qfmlkPTE3NDE3MDA2ODIyMjg1NDA5MTI4NjM1MDA1NDg2MjM1fmhtYWM9ODc3ZGZjMGVmNDdiOWViYWNlMTNkZGRiNjQ4YmNkMGRhMmQ4MjJiNGJhNTEzODhkODM3OWI5Nzg4NGFjZjcxYSIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796080577794&sig=gGrwTBvmYHBt74lOAlgDZX",
           "logo": "https://img.sofascore.com/api/v1/team/187755/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -3389,80 +3329,72 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "⚽ [LIVE 01/12] Lecce vs Atalanta (BLV MESSI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912141_lhd.m3u8?auth_key=1796061670-0-0-4c85f12a65d686ed5f3f06aa8fde912b",
-          "logo": "https://sta.vnres.co/file/common/20260921/32dab24969cdc56b5a89699f44afb3d6.jpg",
-          "competition": "ITA D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "01/12_00:30_atalanta_lecce"
-        },
-        {
-          "name": "⚽ [LIVE 01/12] Goztepe vs Trabzonspor (BLV PEWPEW) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912135_lhd.m3u8?auth_key=1796061669-0-0-a716dbdd203a346a82c470461f7d5f33",
-          "logo": "https://sta.vnres.co/file/common/20261010/6afa59cfe8ca9a57d45499933cb50376.jpg",
-          "competition": "TUR D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "01/12_LIVE_goztepe_trabzonspor"
-        },
-        {
-          "name": "⚽ [23:00 01/12] Goztepe vs Trabzonspor (BLV LONG) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912136_lhd.m3u8?auth_key=1796061669-0-0-9a6f33772be851c5d84f8dfa83ef9284",
-          "logo": "https://sta.vnres.co/file/common/20261012/30e5b59bd6dc3e385012f73336e07bd5.jpg",
-          "competition": "TUR D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "01/12_LIVE_goztepe_trabzonspor"
-        },
-        {
-          "name": "⚽ [LIVE 01/12] Spain U17 vs Uzbekistan U17 (BLV TYPN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912009_lhd.m3u8?auth_key=1796061669-0-0-40e72ab52ac31217631959cf9510ac17",
-          "logo": "https://sta.vnres.co/file/common/20261122/e3ef98fd52df7beafd30997ac8e16b7c.png",
-          "competition": "WCU17",
-          "group": "🐿️ SocoLive",
-          "match_key": "01/12_LIVE_spain_youth_uzbekistan_youth"
-        },
-        {
-          "name": "⚽ [LIVE 01/12] Spain U17 vs Uzbekistan U17 (BLV HEHE) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-622241_lhd.m3u8?auth_key=1796061670-0-0-cc1b86e0252a82fb5e51b05f0d29a952",
-          "logo": "https://sta.vnres.co/file/common/20261123/bd7eb6e3f62360d6389fde8c0eb726f2.jpg",
-          "competition": "WCU17",
-          "group": "🐿️ SocoLive",
-          "match_key": "01/12_LIVE_spain_youth_uzbekistan_youth"
-        },
-        {
-          "name": "⚽ [LIVE 01/12] Goztepe vs Trabzonspor (BLV PIRLO) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-9912127_lhd.m3u8?txSecret=52a1e3933f60f2e724843bf4766f05fa&txTime=6b0e0035",
-          "logo": "https://sta.vnres.co/file/common/20250320/efe293015c817dee46ccc81fa5e934d7.jpg",
-          "competition": "TUR D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "01/12_LIVE_goztepe_trabzonspor"
-        },
-        {
-          "name": "⚽ [LIVE 01/12] Lecce vs Atalanta (BLV ĐỐM) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912110_lhd.m3u8?auth_key=1796061670-0-0-38a373c19ffba5189f0a92e74979ab9b",
-          "logo": "https://sta.vnres.co/file/common/20260920/a85d24f44ac3ce0cffc3c1c03a4d1947.png",
-          "competition": "ITA D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "01/12_00:30_atalanta_lecce"
-        },
-        {
           "name": "⚽ [LIVE 01/12] Spain U17 vs Uzbekistan U17 (BLV A PÁO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-235232_lhd.m3u8?auth_key=1796061669-0-0-650e8cb6bfb9edb8ee685b532fd1b470",
+          "url": "https://pull.niues.live/live/stream-235232_lhd.m3u8?auth_key=1796062569-0-0-1d2798aa5b75f8263a7e800a0f25d597",
           "logo": "https://sta.vnres.co/file/common/20261127/8e18c6b02c66a9618295ee6e934aa9b4.jpg",
           "competition": "WCU17",
           "group": "🐿️ SocoLive",
           "match_key": "01/12_LIVE_spain_youth_uzbekistan_youth"
         },
         {
+          "name": "⚽ [LIVE 01/12] Lecce vs Atalanta (BLV CACAO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1796062569-0-0-d85b80f50f3e76380cbe2660b86ce4d5",
+          "logo": "https://sta.vnres.co/file/common/20261120/5f3d8de95e5a8f2e5b3032d4e46a1c7a.jpg",
+          "competition": "ITA D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "01/12_00:30_atalanta_lecce"
+        },
+        {
           "name": "⚽ [LIVE 01/12] Goztepe vs Trabzonspor (BLV BÉO) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=ef57a5054a7b83d1baf1441c852e4c8a&txTime=6b0e0036",
+          "url": "https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=6cc715b1c45a19b3aa87a28e1ee5c2be&txTime=6b0e03b9",
           "logo": "https://sta.vnres.co/file/common/20251017/95aeab3d0e40306db5109d3e96afb8f4.jpg",
           "competition": "TUR D1",
           "group": "🐿️ SocoLive",
           "match_key": "01/12_LIVE_goztepe_trabzonspor"
         },
         {
+          "name": "⚽ [LIVE 01/12] Goztepe vs Trabzonspor (BLV PIRLO) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-9912127_lhd.m3u8?txSecret=24a8a812e1b98d1da4445d847f676fe4&txTime=6b0e03b9",
+          "logo": "https://sta.vnres.co/file/common/20250320/efe293015c817dee46ccc81fa5e934d7.jpg",
+          "competition": "TUR D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "01/12_LIVE_goztepe_trabzonspor"
+        },
+        {
+          "name": "⚽ [LIVE 01/12] Spain U17 vs Uzbekistan U17 (BLV TYPN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912009_lhd.m3u8?auth_key=1796062569-0-0-af6d807b69f8b7d15314486e450fed69",
+          "logo": "https://sta.vnres.co/file/common/20261122/e3ef98fd52df7beafd30997ac8e16b7c.png",
+          "competition": "WCU17",
+          "group": "🐿️ SocoLive",
+          "match_key": "01/12_LIVE_spain_youth_uzbekistan_youth"
+        },
+        {
+          "name": "⚽ [LIVE 01/12] Goztepe vs Trabzonspor (BLV PEWPEW) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912135_lhd.m3u8?auth_key=1796062569-0-0-50bfafff044a682f04f00bd1be51db22",
+          "logo": "https://sta.vnres.co/file/common/20261010/6afa59cfe8ca9a57d45499933cb50376.jpg",
+          "competition": "TUR D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "01/12_LIVE_goztepe_trabzonspor"
+        },
+        {
+          "name": "⚽ [LIVE 01/12] Lecce vs Atalanta (BLV ĐỐM) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912110_lhd.m3u8?auth_key=1796062569-0-0-4fe9297a6967012ac7b8d08134f3bd29",
+          "logo": "https://sta.vnres.co/file/common/20260920/a85d24f44ac3ce0cffc3c1c03a4d1947.png",
+          "competition": "ITA D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "01/12_00:30_atalanta_lecce"
+        },
+        {
+          "name": "⚽ [LIVE 01/12] Spain U17 vs Uzbekistan U17 (BLV HEHE) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-622241_lhd.m3u8?auth_key=1796062570-0-0-0dc966dfb8bace8b971214a26bf321e0",
+          "logo": "https://sta.vnres.co/file/common/20261123/bd7eb6e3f62360d6389fde8c0eb726f2.jpg",
+          "competition": "WCU17",
+          "group": "🐿️ SocoLive",
+          "match_key": "01/12_LIVE_spain_youth_uzbekistan_youth"
+        },
+        {
           "name": "⚽ [LIVE 01/12] Spain U17 vs Uzbekistan U17 (BLV Củ Cải) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1796061669-0-0-0faa8d3c009b4cd09f9d550446b8e78e",
+          "url": "https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1796062569-0-0-c5f39b732f9742c8fc4496a5b71e0157",
           "logo": "https://sta.vnres.co/file/common/20261130/b488ecf3e49645d5de604a273d8c2df2.jpg",
           "competition": "WCU17",
           "group": "🐿️ SocoLive",
@@ -3470,63 +3402,79 @@
         },
         {
           "name": "⚽ [LIVE 01/12] Fakel Voronezh vs Spartak Moscow (BLV 5 LỬA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-991140_lhd.m3u8?auth_key=1796061669-0-0-552bddd948de05bd21dda574c39338fd",
+          "url": "https://pull.niues.live/live/stream-991140_lhd.m3u8?auth_key=1796062569-0-0-e07a7e1bafc97221ce993aad63d0c79b",
           "logo": "https://sta.vnres.co/file/common/20240614/d900dd8841b1223c7b58554cde34df75.jpg",
           "competition": "RUS D1",
           "group": "🐿️ SocoLive",
           "match_key": "01/12_LIVE_fakelvoronezh_spartakmoscow"
         },
         {
-          "name": "⚽ [LIVE 01/12] Spain U17 vs Uzbekistan U17 (BLV LOKA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912133_lhd.m3u8?auth_key=1796061670-0-0-5e1bae1e220b45a08f881a14f73de317",
-          "logo": "https://sta.vnres.co/file/common/20260411/c1490960e7f4b63fdc78206c576d2da8.png",
-          "competition": "WCU17",
+          "name": "⚽ [LIVE 01/12] Besiktas JK vs Galatasaray (BLV KENCHU) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-9912124_lhd.m3u8?txSecret=ad2c6efbcc9341d5c77b4daef5abcf77&txTime=6b0e03ba",
+          "logo": "https://sta.vnres.co/file/common/20260817/eeaf8e9a562009c633db883c389eb16b.jpg",
+          "competition": "TUR D1",
           "group": "🐿️ SocoLive",
-          "match_key": "01/12_LIVE_spain_youth_uzbekistan_youth"
+          "match_key": "01/12_01:00_besiktasjk_galatasaray"
+        },
+        {
+          "name": "⚽ [23:00 01/12] Goztepe vs Trabzonspor (BLV LONG) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912136_lhd.m3u8?auth_key=1796062569-0-0-c3dc0339e569177321aacc63f764a3f4",
+          "logo": "https://sta.vnres.co/file/common/20261012/30e5b59bd6dc3e385012f73336e07bd5.jpg",
+          "competition": "TUR D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "01/12_LIVE_goztepe_trabzonspor"
         },
         {
           "name": "⚽ [LIVE 01/12] Goztepe vs Trabzonspor (BLV NGƯỜI CÁ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912143_lhd.m3u8?auth_key=1796061670-0-0-26fef74ca2685da1a8ebf889d2582ef3",
+          "url": "https://pull.niues.live/live/stream-9912143_lhd.m3u8?auth_key=1796062569-0-0-3ba965e160d308088db881240985dfec",
           "logo": "https://sta.vnres.co/file/common/20260908/25a8cd45f3d227a96b46e77ba0d942c2.png",
           "competition": "TUR D1",
           "group": "🐿️ SocoLive",
           "match_key": "01/12_LIVE_goztepe_trabzonspor"
         },
         {
-          "name": "⚽ [LIVE 01/12] Al Wehda Mecca vs Al Najma(KSA) (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1796061670-0-0-8b96407243272861e26e61a70a7c729c",
-          "logo": "https://sta.vnres.co/file/common/20261108/b7e05d79fe04e3753ab130c6c4f57881.jpg",
-          "competition": "KSA D1",
+          "name": "⚽ [LIVE 01/12] Spain U17 vs Uzbekistan U17 (BLV LOKA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912133_lhd.m3u8?auth_key=1796062569-0-0-7db79a36528774d613930044f5d975b3",
+          "logo": "https://sta.vnres.co/file/common/20260411/c1490960e7f4b63fdc78206c576d2da8.png",
+          "competition": "WCU17",
           "group": "🐿️ SocoLive",
-          "match_key": "01/12_LIVE_alnajma_alwehdamecca"
+          "match_key": "01/12_LIVE_spain_youth_uzbekistan_youth"
         },
         {
           "name": "⚽ [LIVE 01/12] Mexico U17 vs Argentina U17 (BLV A BỆU) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1796061670-0-0-32635a4c9c785302ad7431589d06810d",
+          "url": "https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1796062569-0-0-ed725e43a0114c5b407527d5b89d304f",
           "logo": "https://sta.vnres.co/file/common/20260830/683bbb96de277e28f88b1d08678ac124.png",
           "competition": "WCU17",
           "group": "🐿️ SocoLive",
           "match_key": "01/12_LIVE_argentina_youth_mexico_youth"
         },
         {
-          "name": "⚽ [LIVE 01/12] Benfica U23 vs Famalicao U23 (BLV GIÓ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-321443_lhd.m3u8?auth_key=1796061669-0-0-87dcbd1722ec35ddbc6fce4db0c63f97",
-          "logo": "https://sta.vnres.co/file/common/20260603/54289b9ef989aba74cff5bfdee1d4656.png",
-          "competition": "POR LRU23",
+          "name": "⚽ [LIVE 01/12] Lecce vs Atalanta (BLV MESSI) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912141_lhd.m3u8?auth_key=1796062569-0-0-14bb1f65869f81a305ba74139d764406",
+          "logo": "https://sta.vnres.co/file/common/20260921/32dab24969cdc56b5a89699f44afb3d6.jpg",
+          "competition": "ITA D1",
           "group": "🐿️ SocoLive",
-          "match_key": "01/12_03:15_benfica_famalicao"
+          "match_key": "01/12_00:30_atalanta_lecce"
         },
         {
           "name": "⚽ [LIVE 01/12] FC Shakhtar Donetsk vs FC Bukovyna Chernivtsi (BLV A WIN) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-536185_lhd.m3u8?txSecret=df5afdbab0bcc3fab9cd9756e612a278&txTime=6b0e0036",
+          "url": "https://pull.niur.live/live/stream-536185_lhd.m3u8?txSecret=d2bf9548f92736c6ea526631e3a7c143&txTime=6b0e03b9",
           "logo": "https://sta.vnres.co/file/common/20250821/4599267bc7061b982db36b4dded95de2.jpg",
           "competition": "UKR D1",
           "group": "🐿️ SocoLive",
           "match_key": "01/12_LIVE_bukovynachernivtsi_shakhtardonetsk"
         },
         {
+          "name": "⚽ [LIVE 01/12] Benfica U23 vs Famalicao U23 (BLV GIÓ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-321443_lhd.m3u8?auth_key=1796062569-0-0-263671deee3deeaf2db7a14b9bbfc1f5",
+          "logo": "https://sta.vnres.co/file/common/20260603/54289b9ef989aba74cff5bfdee1d4656.png",
+          "competition": "POR LRU23",
+          "group": "🐿️ SocoLive",
+          "match_key": "01/12_03:15_benfica_famalicao"
+        },
+        {
           "name": "⚽ [LIVE 01/12] Fakel Voronezh vs Spartak Moscow (BLV CHIVAS) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-485739_lhd.m3u8?txSecret=9e527aa8c0bf2b9967bea1fd6bfed898&txTime=6b0e0036",
+          "url": "https://pull.niur.live/live/stream-485739_lhd.m3u8?txSecret=0aaa09ce24763cde6aacb28b4204333f&txTime=6b0e03b9",
           "logo": "https://sta.vnres.co/file/common/20241227/06e62c7bc4b2aa3e64a76a1b5af96d0b.jpg",
           "competition": "RUS D1",
           "group": "🐿️ SocoLive",
@@ -3534,55 +3482,71 @@
         },
         {
           "name": "⚽ [LIVE 01/12] Fakel Voronezh vs Spartak Moscow (BLV TUẤN CÙI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912138_lhd.m3u8?auth_key=1796061669-0-0-9b849f44438ad0cc72fcfc6b9ee12abe",
+          "url": "https://pull.niues.live/live/stream-9912138_lhd.m3u8?auth_key=1796062569-0-0-8447c4a5d844ed2e36c3f45192dfc210",
           "logo": "https://sta.vnres.co/file/common/20260710/2986a2ea0d4ca6c5c2462ea5eca7ae73.jpg",
           "competition": "RUS D1",
           "group": "🐿️ SocoLive",
           "match_key": "01/12_LIVE_fakelvoronezh_spartakmoscow"
         },
         {
-          "name": "⚽ [LIVE 01/12] Spain U17 vs Uzbekistan U17 (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796061669-0-0-da5c7342c6df9555374def64b9545124",
-          "logo": "https://sta.vnres.co/file/common/20261031/6106c385532b3759581cc70e19003623.jpg",
-          "competition": "WCU17",
+          "name": "⚽ [LIVE 01/12] Hungary vs Slovenia (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796062569-0-0-79c350591ac1ac5fd0a205b7602d1eb7",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "competition": "WCPEU",
           "group": "🐿️ SocoLive",
-          "match_key": "01/12_LIVE_spain_youth_uzbekistan_youth"
+          "match_key": "01/12_00:00_hungary_slovenia"
         },
         {
           "name": "⚽ [LIVE 01/12] Chile U17 vs Morocco U17 (BLV A TÚ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912130_lhd.m3u8?auth_key=1796061670-0-0-48cbdf1557646bb7f091bd5249765f9d",
+          "url": "https://pull.niues.live/live/stream-9912130_lhd.m3u8?auth_key=1796062569-0-0-919fe00f3c46136ad09987461ad0938a",
           "logo": "https://sta.vnres.co/file/common/20260607/678f6480ad0d1ca70b81555c3f8eed28.png",
           "competition": "WCU17",
           "group": "🐿️ SocoLive",
           "match_key": "01/12_LIVE_chileu17_youth_morocco_youth"
         },
         {
-          "name": "⚽ [LIVE 01/12] Chile U17 vs Morocco U17 (BLV VOI) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-9912114_lhd.m3u8?txSecret=0bec45d8d91f6573a508bea1d249b934&txTime=6b0e0036",
-          "logo": "https://sta.vnres.co/file/common/20261123/ad660ffd78e39f5cc3d614ea5b88fd25.png",
+          "name": "⚽ [LIVE 01/12] Spain U17 vs Uzbekistan U17 (BLV REDBULL) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796062569-0-0-d899c04fda864e45e51297e0cbb6bd9c",
+          "logo": "https://sta.vnres.co/file/common/20261031/6106c385532b3759581cc70e19003623.jpg",
           "competition": "WCU17",
           "group": "🐿️ SocoLive",
-          "match_key": "01/12_LIVE_chileu17_youth_morocco_youth"
-        },
-        {
-          "name": "⚽ [LIVE 01/12] Fakel Voronezh vs Spartak Moscow (BLV PEANUT) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-620084_lhd.m3u8?auth_key=1796061670-0-0-4957b25be4a80f4696b81703c1b6f5b5",
-          "logo": "https://sta.vnres.co/file/common/20260713/cbd81ea71d49b5b5f074a5f56678a9b6.png",
-          "competition": "RUS D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "01/12_LIVE_fakelvoronezh_spartakmoscow"
+          "match_key": "01/12_LIVE_spain_youth_uzbekistan_youth"
         },
         {
           "name": "⚽ [LIVE 01/12] Benfica U23 vs Famalicao U23 (BLV XO) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-9912132_lhd.m3u8?txSecret=99ee704a0efff86d24a2325f376c94dd&txTime=6b0e0036",
+          "url": "https://pull.niur.live/live/stream-9912132_lhd.m3u8?txSecret=75285c094500dd2aa9b42ac006a0a68f&txTime=6b0e03b9",
           "logo": "https://sta.vnres.co/file/common/20260613/cc7eb6fb9d74dfa083a48c861b135ae8.jpg",
           "competition": "POR LRU23",
           "group": "🐿️ SocoLive",
           "match_key": "01/12_03:15_benfica_famalicao"
         },
         {
+          "name": "⚽ [LIVE 01/12] Chile U17 vs Morocco U17 (BLV VOI) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-9912114_lhd.m3u8?txSecret=ea5d5525ebcdc573f202af37774fd6e5&txTime=6b0e03b9",
+          "logo": "https://sta.vnres.co/file/common/20261123/ad660ffd78e39f5cc3d614ea5b88fd25.png",
+          "competition": "WCU17",
+          "group": "🐿️ SocoLive",
+          "match_key": "01/12_LIVE_chileu17_youth_morocco_youth"
+        },
+        {
+          "name": "⚽ [LIVE 01/12] FC Shakhtar Donetsk vs FC Bukovyna Chernivtsi (BLV BOSS) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-620504_lhd.m3u8?auth_key=1796062569-0-0-a62fa7f67bfa6f605808491112d30bd2",
+          "logo": "https://sta.vnres.co/file/common/20260802/d0b756ac34b8f00d22a6d687f86fe8b2.jpg",
+          "competition": "UKR D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "01/12_LIVE_bukovynachernivtsi_shakhtardonetsk"
+        },
+        {
+          "name": "⚽ [LIVE 01/12] Fakel Voronezh vs Spartak Moscow (BLV PEANUT) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-620084_lhd.m3u8?auth_key=1796062569-0-0-b2be9eb74369f8af39668a1c2676c6fa",
+          "logo": "https://sta.vnres.co/file/common/20260713/cbd81ea71d49b5b5f074a5f56678a9b6.png",
+          "competition": "RUS D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "01/12_LIVE_fakelvoronezh_spartakmoscow"
+        },
+        {
           "name": "⚽ [LIVE 01/12] Chile U17 vs Morocco U17 (BLV MP3) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-621840_lhd.m3u8?auth_key=1796061670-0-0-0d594e1c28414ff28d6c61fe79a75894",
+          "url": "https://pull.niues.live/live/stream-621840_lhd.m3u8?auth_key=1796062569-0-0-a5908c3d234b6dca2b344dd275193cae",
           "logo": "https://sta.vnres.co/file/common/20261114/425c1c4d5d6cffee96cf78a1b1071d35.png",
           "competition": "WCU17",
           "group": "🐿️ SocoLive",
@@ -3590,43 +3554,27 @@
         },
         {
           "name": "⚽ [LIVE 01/12] Chile U17 vs Morocco U17 (BLV RYO) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-602019_lhd.m3u8?txSecret=f5ac9c1cb70c24ccdac022f8d5d638f3&txTime=6b0e0036",
+          "url": "https://pull.niur.live/live/stream-602019_lhd.m3u8?txSecret=8e614b56e8dc7cbfbe1cbf1f50cfad9a&txTime=6b0e03b9",
           "logo": "https://sta.vnres.co/file/common/20260928/5f69ae469bdad805c99d02052617d937.png",
           "competition": "WCU17",
           "group": "🐿️ SocoLive",
           "match_key": "01/12_LIVE_chileu17_youth_morocco_youth"
         },
         {
-          "name": "⚽ [LIVE 01/12] Hungary vs Slovenia (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796061669-0-0-c8ebfdefef442f9081a298116bea8894",
-          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
-          "competition": "WCPEU",
-          "group": "🐿️ SocoLive",
-          "match_key": "01/12_00:00_hungary_slovenia"
-        },
-        {
-          "name": "⚽ [LIVE 01/12] FC Shakhtar Donetsk vs FC Bukovyna Chernivtsi (BLV BOSS) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-620504_lhd.m3u8?auth_key=1796061670-0-0-203bebda811a10e1807e37e46e8682d3",
-          "logo": "https://sta.vnres.co/file/common/20260802/d0b756ac34b8f00d22a6d687f86fe8b2.jpg",
-          "competition": "UKR D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "01/12_LIVE_bukovynachernivtsi_shakhtardonetsk"
-        },
-        {
-          "name": "⚽ [LIVE 01/12] Lecce vs Atalanta (BLV XUÂN SON) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-501412_lhd.m3u8?txSecret=b0a6e772df30ddf6ceaf08cc4ea57d60&txTime=6b0e0036",
-          "logo": "https://sta.vnres.co/file/common/20251230/ed05555c76c867229b3ced63a841aae2.png",
-          "competition": "ITA D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "01/12_00:30_atalanta_lecce"
-        },
-        {
           "name": "⚽ [LIVE 01/12] Chile U17 vs Morocco U17 (BLV BÚN ĐẬU) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-619561_lhd.m3u8?auth_key=1796061670-0-0-3a47fc1f38b9d737bbf92c6999083549",
+          "url": "https://pull.niues.live/live/stream-619561_lhd.m3u8?auth_key=1796062569-0-0-66e49033388b0999edca3e34824ecb3c",
           "logo": "https://sta.vnres.co/file/common/20261121/19f7690b25afd63542547418503faad2.jpg",
           "competition": "WCU17",
           "group": "🐿️ SocoLive",
           "match_key": "01/12_LIVE_chileu17_youth_morocco_youth"
+        },
+        {
+          "name": "⚽ [LIVE 01/12] Lecce vs Atalanta (BLV XUÂN SON) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-501412_lhd.m3u8?txSecret=25bc769450363eaaacbafd52c5c79984&txTime=6b0e03b9",
+          "logo": "https://sta.vnres.co/file/common/20251230/ed05555c76c867229b3ced63a841aae2.png",
+          "competition": "ITA D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "01/12_00:30_atalanta_lecce"
         }
       ]
     },
