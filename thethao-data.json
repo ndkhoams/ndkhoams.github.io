@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-11-30 06:45:00",
+  "updated_at": "2026-11-30 07:00:29",
   "live_events": [
+    {
+      "key": "30/11_05:00_phoenixsuns_utahjazz",
+      "match_key": "30/11_05:00_phoenixsuns_utahjazz",
+      "c_home": "utahjazz",
+      "c_away": "phoenixsuns",
+      "homeTeam": "Utah Jazz",
+      "awayTeam": "Phoenix Suns",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "05:00",
+      "date": "30/11",
+      "timestamp": 1795989600000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "🏀 [05:00 30/11] Utah Jazz vs Phoenix Suns (BLV Mason) [hls] - Giờ Vàng TV",
+          "url": "https://pzhgifbkllliv.vcdn.cloud/1795843167_hd/1795843167_hd@720p.m3u8",
+          "logo": "https://cdn.keobongvip.digital/images/basketball-teams/a0f2371dad505780cccd4cba8baa0610.png",
+          "competition": "",
+          "group": "⚡ Giờ Vàng TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_05:00_phoenixsuns_utahjazz"
+        }
+      ],
+      "displayTitle": "🏀 [05:00 30/11] Utah Jazz vs Phoenix Suns",
+      "number": 1
+    },
     {
       "key": "30/11_06:00_denvernuggets_torontoraptors",
       "match_key": "30/11_06:00_denvernuggets_torontoraptors",
@@ -21,7 +52,7 @@
       "sources": [
         {
           "name": "⚽ [LIVE 30/11] Toronto Raptors vs Denver Nuggets (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1795999389-0-0-38c8566ef57da7aa751256e5c278e277",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796000349-0-0-770124ebf32a78a82db04f02af3b90e0",
           "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -30,11 +61,20 @@
         },
         {
           "name": "⚽ [LIVE 30/11] Toronto Raptors vs Denver Nuggets (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1795999449-0-0-96e4f2327237bbe30dc4034a9e2f20d9",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796000349-0-0-7f9e1899ae00015a7c8376fa5ab6724b",
           "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
+          "match_key": "30/11_06:00_denvernuggets_torontoraptors"
+        },
+        {
+          "name": "🏀 [06:00 30/11] Toronto Raptors vs Denver Nuggets (BLV Nem) [hls] - Giờ Vàng TV",
+          "url": "https://pzhgifbkllliv.vcdn.cloud/1795843189_hd/1795843189_hd@720p.m3u8",
+          "logo": "https://cdn.keobongvip.digital/images/basketball-teams/3f61db02c20eb73e5f27948b3122f2fb.png",
+          "competition": "",
+          "group": "⚡ Giờ Vàng TV",
+          "ref": "https://tqm-mos.com/",
           "match_key": "30/11_06:00_denvernuggets_torontoraptors"
         },
         {
@@ -54,40 +94,27 @@
           "group": "⚡ Cola TV",
           "ref": "https://tqm-mos.com/",
           "match_key": "30/11_06:00_denvernuggets_torontoraptors"
+        },
+        {
+          "name": "🏀 [06:00 30/11] Toronto Raptors vs Denver Nuggets (BLV The Flash) - Xôi Gấc TV",
+          "url": "https://4ac07980a95d.ap-northeast-1.playback.live-video.net/api/video/v1/ap-northeast-1.256097482755.channel.fcgRStvWqepK.m3u8?expires=1796009731&signature=OXE_o3cjlgoDHJOjx5cnxAvWgcbqHvYbs49tuJQOrSo",
+          "logo": "https://xoigac.top/images/basketball/teams/159.webp",
+          "competition": "",
+          "group": "⚡ Xôi Gấc TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_06:00_denvernuggets_torontoraptors"
+        },
+        {
+          "name": "🏀 [06:00 30/11] Toronto Raptors vs Denver Nuggets (BLV Doctor Strange) - Xôi Gấc TV",
+          "url": "https://4ac07980a95d.ap-northeast-1.playback.live-video.net/api/video/v1/ap-northeast-1.256097482755.channel.IsDqp1cRXhlU.m3u8?expires=1796009733&signature=o6_QE0ijcIsj16gCFCmYzCclveN1cZAwz8B7hXmCzT8",
+          "logo": "https://xoigac.top/images/basketball/teams/159.webp",
+          "competition": "",
+          "group": "⚡ Xôi Gấc TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_06:00_denvernuggets_torontoraptors"
         }
       ],
       "displayTitle": "🏀 [06:00 30/11] Toronto Raptors vs Denver Nuggets",
-      "number": 1
-    },
-    {
-      "key": "30/11_06:00_neworleanspelicans_portlandtrailblazers",
-      "match_key": "30/11_06:00_neworleanspelicans_portlandtrailblazers",
-      "c_home": "portlandtrailblazers",
-      "c_away": "neworleanspelicans",
-      "homeTeam": "Portland Trail Blazers",
-      "awayTeam": "New Orleans Pelicans",
-      "homeLogo": "",
-      "awayLogo": "",
-      "time": "06:00",
-      "date": "30/11",
-      "timestamp": 1795993200000,
-      "league": "NBA",
-      "leagueName": "NBA",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [LIVE 30/11] Portland Trail Blazers vs New Orleans Pelicans (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1795999449-0-0-5a934e79385031a25df2539b10490e23",
-          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "30/11_06:00_neworleanspelicans_portlandtrailblazers"
-        }
-      ],
-      "displayTitle": "🏀 [06:00 30/11] Portland Trail Blazers vs New Orleans Pelicans",
       "number": 2
     },
     {
@@ -110,7 +137,7 @@
       "sources": [
         {
           "name": "⚽ [LIVE 30/11] New York Knicks vs Atlanta Hawks (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1795999449-0-0-f866cf9f53f190287c4d408e0f33c74a",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796000349-0-0-8a16a44ad895824093c1dbc0d7dcb828",
           "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -119,11 +146,38 @@
         },
         {
           "name": "⚽ [LIVE 30/11] New York Knicks vs Atlanta Hawks (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1795999449-0-0-74a847cc4385f5b033fc5d725117d784",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796000349-0-0-36232e9d69152e25f141fb1ce1430183",
           "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
+          "match_key": "30/11_06:00_atlantahawks_newyorkknicks"
+        },
+        {
+          "name": "🏀 [06:00 30/11] New York Knicks vs Atlanta Hawks (BLV Cầy) [hls] - Giờ Vàng TV",
+          "url": "https://pzhgifbkllliv.vcdn.cloud/1795843256_hd/1795843256_hd@720p.m3u8",
+          "logo": "https://cdn.keobongvip.digital/images/basketball-teams/c34850b658b2b7735d3bf51912e01bd1.png",
+          "competition": "",
+          "group": "⚡ Giờ Vàng TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_06:00_atlantahawks_newyorkknicks"
+        },
+        {
+          "name": "🏀 [06:00 30/11] New York Knicks vs Atlanta Hawks (BLV 247) [hls] - Cola TV",
+          "url": "https://live05.wecile.app/live/90865415.m3u8",
+          "logo": "https://img.cltvap.cc/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_06:00_atlantahawks_newyorkknicks"
+        },
+        {
+          "name": "🏀 [06:00 30/11] New York Knicks vs Atlanta Hawks (BLV 247) [hls 2] - Cola TV",
+          "url": "https://live05.yefpwmc.app/live/90865415_tsc.m3u8",
+          "logo": "https://img.cltvap.cc/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "ref": "https://tqm-mos.com/",
           "match_key": "30/11_06:00_atlantahawks_newyorkknicks"
         }
       ],
@@ -131,50 +185,81 @@
       "number": 3
     },
     {
-      "key": "30/11_04:30_athleticopr_mirassol",
-      "match_key": "30/11_04:30_athleticopr_mirassol",
-      "c_home": "mirassol",
-      "c_away": "athleticopr",
-      "homeTeam": "Mirassol",
-      "awayTeam": "Athletico-pr",
+      "key": "30/11_06:00_neworleanspelicans_portlandtrailblazers",
+      "match_key": "30/11_06:00_neworleanspelicans_portlandtrailblazers",
+      "c_home": "portlandtrailblazers",
+      "c_away": "neworleanspelicans",
+      "homeTeam": "Portland Trail Blazers",
+      "awayTeam": "New Orleans Pelicans",
       "homeLogo": "",
       "awayLogo": "",
-      "time": "04:30",
+      "time": "06:00",
       "date": "30/11",
-      "timestamp": 1795987800000,
-      "league": "OTHER",
-      "leagueName": "Bóng đá Quốc tế",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
+      "timestamp": 1795993200000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
       "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
-          "name": "⚽ [04:30 30/11] CLB Mirassol vs Athletico-PR (BLV BÍ ĐAO) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/99121525.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/b20645448c644b701286477f55b11e24.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "30/11_04:30_athleticopr_mirassol"
+          "name": "⚽ [LIVE 30/11] Portland Trail Blazers vs New Orleans Pelicans (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1796000349-0-0-66083be393e2e2d971cfccdb2f733706",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "30/11_06:00_neworleanspelicans_portlandtrailblazers"
         },
         {
-          "name": "⚽ [04:30 30/11] CLB Mirassol vs Athletico-PR (BLV BÍ ĐAO) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/99121525_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/b20645448c644b701286477f55b11e24.png!w80",
+          "name": "🏀 [06:00 30/11] Portland Trail Blazers vs New Orleans Pelicans (BLV Điếc) [hls] - Giờ Vàng TV",
+          "url": "https://pzhgifbkllliv.vcdn.cloud/1795843232_hd/1795843232_hd@720p.m3u8",
+          "logo": "https://cdn.keobongvip.digital/images/basketball-teams/ea86671a348a3277fa075840258d8bc7.png",
           "competition": "",
-          "group": "⚡ Cola TV",
+          "group": "⚡ Giờ Vàng TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "30/11_04:30_athleticopr_mirassol"
+          "match_key": "30/11_06:00_neworleanspelicans_portlandtrailblazers"
         }
       ],
-      "displayTitle": "🔴 [04:30 30/11] Mirassol vs Athletico-pr",
+      "displayTitle": "🏀 [06:00 30/11] Portland Trail Blazers vs New Orleans Pelicans",
       "number": 4
     },
     {
-      "key": "30/11_05:30_atleticomineiro_vascodegama",
-      "match_key": "30/11_05:30_atleticomineiro_vascodegama",
+      "key": "30/11_06:00_detroitpistons_orlandomagic",
+      "match_key": "30/11_06:00_detroitpistons_orlandomagic",
+      "c_home": "detroitpistons",
+      "c_away": "orlandomagic",
+      "homeTeam": "Detroit Pistons",
+      "awayTeam": "Orlando Magic",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "06:00",
+      "date": "30/11",
+      "timestamp": 1795993200000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "🏀 [06:00 30/11] Detroit Pistons vs Orlando Magic (BLV Vịt) [hls] - Giờ Vàng TV",
+          "url": "https://pzhgifbkllliv.vcdn.cloud/1795968948_hd/1795968948_hd@720p.m3u8",
+          "logo": "https://cdn.keobongvip.digital/images/basketball-teams/c4677b9a5c8823ad3070069d8741a809.png",
+          "competition": "",
+          "group": "⚡ Giờ Vàng TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_06:00_detroitpistons_orlandomagic"
+        }
+      ],
+      "displayTitle": "🏀 [06:00 30/11] Detroit Pistons vs Orlando Magic",
+      "number": 5
+    },
+    {
+      "key": "30/11_05:30_atleticomineiro_vasco",
+      "match_key": "30/11_05:30_atleticomineiro_vasco",
       "c_home": "atleticomineiro",
-      "c_away": "vascodegama",
+      "c_away": "vasco",
       "homeTeam": "Atletico Mineiro",
       "awayTeam": "Vasco",
       "homeLogo": "",
@@ -189,22 +274,13 @@
       "isCompleted": false,
       "sources": [
         {
-          "name": "⚽ [05:30 30/11] Atlético Mineiro vs Vasco de Gama (BLV NGƯỜI TRÂU) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/mineiro-vasco-brasa/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/813f97c0-d82f-4f27-b4c9-0f106319e623",
-          "competition": "",
-          "group": "⚡ S8 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "30/11_05:30_atleticomineiro_vascodegama"
-        },
-        {
           "name": "⚽ [05:30 30/11] CLB Atletico Mineiro vs Vasco (BLV PEPSI) [hls] - Cola TV",
           "url": "https://live05.wecile.app/live/59444581.m3u8",
           "logo": "https://img.cltvap.cc/football/team/079e86cebd6511ce807cc6073a3e26ee.png!w80",
           "competition": "",
           "group": "⚡ Cola TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "30/11_05:30_atleticomineiro_vascodegama"
+          "match_key": "30/11_05:30_atleticomineiro_vasco"
         },
         {
           "name": "⚽ [05:30 30/11] CLB Atletico Mineiro vs Vasco (BLV PEPSI) [hls 2] - Cola TV",
@@ -213,19 +289,50 @@
           "competition": "",
           "group": "⚡ Cola TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "30/11_05:30_atleticomineiro_vascodegama"
+          "match_key": "30/11_05:30_atleticomineiro_vasco"
         }
       ],
       "displayTitle": "🔴 [05:30 30/11] Atletico Mineiro vs Vasco",
-      "number": 5
+      "number": 6
+    },
+    {
+      "key": "30/11_05:30_atleticomg_vascodagama",
+      "match_key": "30/11_05:30_atleticomg_vascodagama",
+      "c_home": "atleticomg",
+      "c_away": "vascodagama",
+      "homeTeam": "Atletico-mg",
+      "awayTeam": "Vasco Da Gama",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "05:30",
+      "date": "30/11",
+      "timestamp": 1795991400000,
+      "league": "OTHER",
+      "leagueName": "Bóng đá Quốc tế",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [05:30 30/11] Atletico-MG vs Vasco DA Gama (BLV Hawkeye) - Xôi Gấc TV",
+          "url": "https://4ac07980a95d.ap-northeast-1.playback.live-video.net/api/video/v1/ap-northeast-1.256097482755.channel.fYRYqUqRV4gM.m3u8?expires=1796009729&signature=it2oVHv_a8RrM4_Gbye2H7JE3gXxC7urG7PVHZWNZ4M",
+          "logo": "https://xoigac.top/images/football/teams/1062.webp",
+          "competition": "",
+          "group": "⚡ Xôi Gấc TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_05:30_atleticomg_vascodagama"
+        }
+      ],
+      "displayTitle": "🔴 [05:30 30/11] Atletico-mg vs Vasco Da Gama",
+      "number": 7
     },
     {
       "key": "30/11_06:30_depindependientemedellin_deportivaoncecaldas",
       "match_key": "30/11_06:30_depindependientemedellin_deportivaoncecaldas",
       "c_home": "depindependientemedellin",
       "c_away": "deportivaoncecaldas",
-      "homeTeam": "Dep.independiente Medellin",
-      "awayTeam": "Deportiva Once Caldas",
+      "homeTeam": "Independiente Medellin",
+      "awayTeam": "Once Caldas",
       "homeLogo": "https://img.cltvap.cc/football/team/9a1ee5be318243119bc7dede91e375ea.png",
       "awayLogo": "https://img.cltvap.cc/football/team/b060f70150fe2b52fba8aa026a930c4e.png",
       "time": "06:30",
@@ -250,16 +357,52 @@
         },
         {
           "name": "⚽ [LIVE 30/11] Dep.Independiente Medellin vs Deportiva Once Caldas (BLV ASHAHI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-626841_lhd.m3u8?auth_key=1795999389-0-0-c1e136347fd7033172b974b736fc1a89",
+          "url": "https://pull.niues.live/live/stream-626841_lhd.m3u8?auth_key=1796000349-0-0-a723d6b18aa97dec39281733b158420c",
           "logo": "https://sta.vnres.co/file/common/20261004/9216daa6a451e0195c32ed32619ee7dc.jpg",
           "competition": "COL D1",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
           "match_key": "30/11_06:30_depindependientemedellin_deportivaoncecaldas"
+        },
+        {
+          "name": "⚽ [06:30 30/11] Independiente Medellín vs Once Caldas (BLV Chuối Sấy) [FHD] [hls] - Chuối Chiên TV",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8",
+          "logo": "https://media.chuoichientv.net/media/20260930_011303_48ab49d9.png",
+          "competition": "",
+          "group": "⚡ Chuối Chiên TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_06:30_depindependientemedellin_deportivaoncecaldas"
+        },
+        {
+          "name": "⚽ [06:30 30/11] Dep.Independiente Medellin vs Deportiva Once Caldas (BLV Gà Siêu Son) [hls] - Gà Vàng 33 TV",
+          "url": "https://live2.zktsva.app/live/306290.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/9a1ee5be318243119bc7dede91e375ea.png",
+          "competition": "",
+          "group": "⚡ Gà Vàng 33 TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_06:30_depindependientemedellin_deportivaoncecaldas"
+        },
+        {
+          "name": "⚽ [06:30 30/11] Independiente Medellín vs Once Caldas (BLV Nobita) [hls] - Sao Kê TV",
+          "url": "https://wtyi0525.edgemaxcdn.org/live/x3-hd-1111/playlist.m3u8",
+          "logo": "https://images.fotmob.com/image_resources/logo/teamlogo/2528.png",
+          "competition": "",
+          "group": "⚡ Sao Kê TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_06:30_depindependientemedellin_deportivaoncecaldas"
+        },
+        {
+          "name": "⚽ [06:30 30/11] Independiente Medellin vs Once Caldas (BLV Black Panther) - Xôi Gấc TV",
+          "url": "https://4ac07980a95d.ap-northeast-1.playback.live-video.net/api/video/v1/ap-northeast-1.256097482755.channel.9C5sDY4DeqIi.m3u8?expires=1796009736&signature=siZkJDZeMmDGJcvA_N_Jfh9e2Ciz-gRJcPuwVTKJ5Vg",
+          "logo": "https://xoigac.top/images/football/teams/1128.webp",
+          "competition": "",
+          "group": "⚡ Xôi Gấc TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_06:30_depindependientemedellin_deportivaoncecaldas"
         }
       ],
-      "displayTitle": "🔴 [06:30 30/11] Dep.independiente Medellin vs Deportiva Once Caldas",
-      "number": 6
+      "displayTitle": "🔴 [06:30 30/11] Independiente Medellin vs Once Caldas",
+      "number": 8
     },
     {
       "key": "30/11_06:30_indmedellin_oncecaldas",
@@ -292,7 +435,163 @@
         }
       ],
       "displayTitle": "🔴 [06:30 30/11] Ind. Medellin vs Once Caldas",
-      "number": 7
+      "number": 9
+    },
+    {
+      "key": "30/11_06:30_medellinindependiente_oncecaldas",
+      "match_key": "30/11_06:30_medellinindependiente_oncecaldas",
+      "c_home": "medellinindependiente",
+      "c_away": "oncecaldas",
+      "homeTeam": "Medellin Independiente",
+      "awayTeam": "Once Caldas",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "06:30",
+      "date": "30/11",
+      "timestamp": 1795995000000,
+      "league": "OTHER",
+      "leagueName": "Bóng đá Quốc tế",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [06:30 30/11] Medellin Independiente vs CLB Once Caldas (BLV BÍ ĐAO) [hls] - Cola TV",
+          "url": "https://live05.wecile.app/live/99121525.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/6eef3985d6a6d69a6e5374e27b13b35f.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_06:30_medellinindependiente_oncecaldas"
+        },
+        {
+          "name": "⚽ [06:30 30/11] Medellin Independiente vs CLB Once Caldas (BLV BÍ ĐAO) [hls 2] - Cola TV",
+          "url": "https://live05.yefpwmc.app/live/99121525_tsc.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/6eef3985d6a6d69a6e5374e27b13b35f.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_06:30_medellinindependiente_oncecaldas"
+        }
+      ],
+      "displayTitle": "🔴 [06:30 30/11] Medellin Independiente vs Once Caldas",
+      "number": 10
+    },
+    {
+      "key": "30/11_LIVE_bocajuniors_gimnasialaplata",
+      "match_key": "30/11_LIVE_bocajuniors_gimnasialaplata",
+      "c_home": "bocajuniors",
+      "c_away": "gimnasialaplata",
+      "homeTeam": "Boca Juniors",
+      "awayTeam": "Gimnasia La Plata",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "LIVE",
+      "date": "30/11",
+      "timestamp": 1796014800000,
+      "league": "OTHER",
+      "leagueName": "ARG D1",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [LIVE 30/11] Boca Juniors vs Gimnasia La Plata (BLV KENCHU) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1796000349-0-0-110ea70c9a58de9774ba90e27f773388",
+          "logo": "https://sta.vnres.co/file/common/20260817/eeaf8e9a562009c633db883c389eb16b.jpg",
+          "competition": "ARG D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "30/11_LIVE_bocajuniors_gimnasialaplata"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Boca Juniors vs Gimnasia La Plata (BLV KAN) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=676283f43bb5131cde36ce10a06df809&txTime=6b0d10ad",
+          "logo": "https://sta.vnres.co/file/common/20260930/a352002c4e633530ce9c667ce8bfef75.png",
+          "competition": "ARG D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "30/11_LIVE_bocajuniors_gimnasialaplata"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Boca Juniors vs Gimnasia La Plata (BLV CHAN ĐÊ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-621887_lhd.m3u8?auth_key=1796000349-0-0-0261cac9fa616064fc0a861fc7b55a0a",
+          "logo": "https://sta.vnres.co/file/common/20260728/c2935ca02d759ee77531ff32719f1b21.png",
+          "competition": "ARG D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "30/11_LIVE_bocajuniors_gimnasialaplata"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Boca Juniors vs Gimnasia La Plata (BLV JINWOO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-603255_lhd.m3u8?auth_key=1796000349-0-0-fcb2996ec3a22e633f6704a2db85f8cb",
+          "logo": "https://sta.vnres.co/file/common/20261116/12995c79c2ef5d59c5f1eb49d49eb1b0.png",
+          "competition": "ARG D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "30/11_LIVE_bocajuniors_gimnasialaplata"
+        },
+        {
+          "name": "⚽ [06:30 30/11] Boca Juniors vs CLB Gimnasia La Plata (BLV TEPPY) [hls] - Cola TV",
+          "url": "https://live05.wecile.app/live/33860426.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/9ed2c4f6adc51975cdbd2a93093e6a43.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_LIVE_bocajuniors_gimnasialaplata"
+        },
+        {
+          "name": "⚽ [06:30 30/11] Boca Juniors vs CLB Gimnasia La Plata (BLV TEPPY) [hls 2] - Cola TV",
+          "url": "https://live05.yefpwmc.app/live/33860426_tsc.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/9ed2c4f6adc51975cdbd2a93093e6a43.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_LIVE_bocajuniors_gimnasialaplata"
+        }
+      ],
+      "displayTitle": "🔴 [LIVE 30/11] Boca Juniors vs Gimnasia La Plata",
+      "number": 11
+    },
+    {
+      "key": "30/11_09:00_minnesotatimberwolves_sacramentokings",
+      "match_key": "30/11_09:00_minnesotatimberwolves_sacramentokings",
+      "c_home": "sacramentokings",
+      "c_away": "minnesotatimberwolves",
+      "homeTeam": "Sacramento Kings",
+      "awayTeam": "Minnesota Timberwolves",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "09:00",
+      "date": "30/11",
+      "timestamp": 1796004000000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "🏀 [09:00 30/11] Sacramento Kings vs Minnesota Timberwolves (BLV ROCKSTAR) [hls] - Cola TV",
+          "url": "https://live05.wecile.app/live/82054853.m3u8",
+          "logo": "https://img.cltvap.cc/basketball/team/1fc010aba7ac510b5364e5f76ca4f060.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_09:00_minnesotatimberwolves_sacramentokings"
+        },
+        {
+          "name": "🏀 [09:00 30/11] Sacramento Kings vs Minnesota Timberwolves (BLV ROCKSTAR) [hls 2] - Cola TV",
+          "url": "https://live05.yefpwmc.app/live/82054853_tsc.m3u8",
+          "logo": "https://img.cltvap.cc/basketball/team/1fc010aba7ac510b5364e5f76ca4f060.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_09:00_minnesotatimberwolves_sacramentokings"
+        }
+      ],
+      "displayTitle": "🏀 [09:00 30/11] Sacramento Kings vs Minnesota Timberwolves",
+      "number": 12
     },
     {
       "key": "30/11_18:00_kudrivka_metalist1925kharkiv",
@@ -322,10 +621,46 @@
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
           "match_key": "30/11_18:00_kudrivka_metalist1925kharkiv"
+        },
+        {
+          "name": "⚽ [18:00 30/11] Kudrivka vs Metalist 1925 Kharkiv (BLV Chuối Lá) [FHD] [hls] - Chuối Chiên TV",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125806_a20946c7.png",
+          "competition": "",
+          "group": "⚡ Chuối Chiên TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_18:00_kudrivka_metalist1925kharkiv"
+        },
+        {
+          "name": "⚽ [18:00 30/11] Kudrivka vs Metalist 1925 Kharkiv (BLV Gà Siêu Kiêu) [hls] - Gà Vàng 33 TV",
+          "url": "https://live2.zktsva.app/live/741294.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/93a284afbe83abb6ce3cfb28479988cd.png",
+          "competition": "",
+          "group": "⚡ Gà Vàng 33 TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_18:00_kudrivka_metalist1925kharkiv"
+        },
+        {
+          "name": "⚽ [18:00 30/11] Kudrivka vs FC Kharkiv (BLV Bút Chì) [hls] - Sao Kê TV",
+          "url": "https://wtyi0525.edgemaxcdn.org/live/x22-hd-1111/playlist.m3u8",
+          "logo": "https://images.fotmob.com/image_resources/logo/teamlogo/1763072.png",
+          "competition": "",
+          "group": "⚡ Sao Kê TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_18:00_kudrivka_metalist1925kharkiv"
+        },
+        {
+          "name": "⚽ [18:00 30/11] Kudrivka vs Metalist 1925 Kharkiv (BLV Doanh Chính) - Vua Sân Cỏ TV",
+          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-2.m3u8",
+          "logo": "https://global-cdn.cdnx.tech/football/team/93a284afbe83abb6ce3cfb28479988cd.png",
+          "competition": "",
+          "group": "⚡ Vua Sân Cỏ TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_18:00_kudrivka_metalist1925kharkiv"
         }
       ],
       "displayTitle": "⚽ [18:00 30/11] Kudrivka vs Metalist 1925 Kharkiv",
-      "number": 8
+      "number": 13
     },
     {
       "key": "30/11_21:20_alqadisiya_alsalibikhaet",
@@ -358,7 +693,7 @@
         }
       ],
       "displayTitle": "⚽ [21:20 30/11] Al Salibikhaet vs Al Qadisiya Sc",
-      "number": 9
+      "number": 14
     },
     {
       "key": "30/11_23:00_bukovynachernivtsi_shakhtardonetsk",
@@ -391,7 +726,7 @@
         }
       ],
       "displayTitle": "⚽ [23:00 30/11] Shakhtar Donetsk vs Bukovyna Chernivtsi",
-      "number": 10
+      "number": 15
     },
     {
       "key": "30/11_23:30_fakelvoronezh_spartakmoscow",
@@ -432,10 +767,19 @@
           "group": "🍵 Xôi Chè TV",
           "ref": "https://xoiche.live/",
           "match_key": "30/11_23:30_fakelvoronezh_spartakmoscow"
+        },
+        {
+          "name": "⚽ [23:30 30/11] Fakel Voronezh vs Spartak Moscow (BLV NGƯỜI NHỆN) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/fakel-spartak-rusprem/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/56550bbb-4707-41ce-800c-0a01d7339936",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_23:30_fakelvoronezh_spartakmoscow"
         }
       ],
       "displayTitle": "⚽ [23:30 30/11] Fakel Voronezh vs Spartak Moscow",
-      "number": 11
+      "number": 16
     },
     {
       "key": "30/11_23:40_alfahaheel_kazma",
@@ -468,7 +812,7 @@
         }
       ],
       "displayTitle": "⚽ [23:40 30/11] Kazma vs Al Fahaheel Sc",
-      "number": 12
+      "number": 17
     },
     {
       "key": "01/12_00:30_atalanta_lecce",
@@ -509,10 +853,28 @@
           "group": "🍵 Xôi Chè TV",
           "ref": "https://xoiche.live/",
           "match_key": "01/12_00:30_atalanta_lecce"
+        },
+        {
+          "name": "⚽ [00:30 01/12] Lecce vs Atalanta (BLV NGƯỜI CÁO) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/lecce-atalanta-seriea/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/57bb610a-afa1-4fb2-9dde-8ef84e827501",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "01/12_00:30_atalanta_lecce"
+        },
+        {
+          "name": "⚽ [00:30 01/12] Lecce vs Atalanta (BLV LÃM LÀNG) [geo] - Phá Làng TV",
+          "url": "https://pull1.digitalcdn.net/live/14aa08bb48fa45b3b6727220b85f90aa/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "01/12_00:30_atalanta_lecce"
         }
       ],
       "displayTitle": "⚽ [00:30 01/12] Lecce vs Atalanta",
-      "number": 13
+      "number": 18
     },
     {
       "key": "01/12_02:45_acmilan_cagliari",
@@ -542,17 +904,35 @@
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
           "match_key": "01/12_02:45_acmilan_cagliari"
+        },
+        {
+          "name": "⚽ [02:45 01/12] Cagliari vs AC Milan (BLV NGƯỜI NHỆN) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/cagi-milan-seriea/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/f20fd764-601a-4e64-8fe0-889f1663a64a",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "01/12_02:45_acmilan_cagliari"
+        },
+        {
+          "name": "⚽ [02:45 01/12] Cagliari vs Milan (BLV LÝ LONG) [geo] - Phá Làng TV",
+          "url": "https://pull1.digitalcdn.net/live/83d6d93eb1134dafa7ddef1eb39e06a8/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/kn54qllh6xwqvy9/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "01/12_02:45_acmilan_cagliari"
         }
       ],
       "displayTitle": "⚽ [02:45 01/12] Cagliari vs AC Milan",
-      "number": 14
+      "number": 19
     },
     {
       "key": "01/12_03:00_getafe_rcdespanyoldebarcelona",
       "match_key": "01/12_03:00_getafe_rcdespanyoldebarcelona",
       "c_home": "rcdespanyoldebarcelona",
       "c_away": "getafe",
-      "homeTeam": "Rcd Espanyol De Barcelona",
+      "homeTeam": "Espanyol",
       "awayTeam": "Getafe",
       "homeLogo": "https://img.cltvap.cc/football/team/4cafa9091c17436c940653e5d9982aed.png",
       "awayLogo": "https://img.cltvap.cc/football/team/46f7af864f494251bb2f5e916d22048a.png",
@@ -575,10 +955,19 @@
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
           "match_key": "01/12_03:00_getafe_rcdespanyoldebarcelona"
+        },
+        {
+          "name": "⚽ [03:00 01/12] Espanyol vs Getafe (BLV NGƯỜI CÁO) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/espanyol-getafe-laliga/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/b038da03-3220-4337-8a92-05b6fe72afbd",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "01/12_03:00_getafe_rcdespanyoldebarcelona"
         }
       ],
-      "displayTitle": "⚽ [03:00 01/12] Rcd Espanyol De Barcelona vs Getafe",
-      "number": 15
+      "displayTitle": "⚽ [03:00 01/12] Espanyol vs Getafe",
+      "number": 20
     },
     {
       "key": "01/12_17:00_pohangsteelers_shanghaiport",
@@ -622,7 +1011,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 01/12] Pohang vs Shanghai Port",
-      "number": 16
+      "number": 21
     },
     {
       "key": "01/12_17:00_newcastle_visselkobe",
@@ -666,7 +1055,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 01/12] Vissel Kobe vs Newcastle United",
-      "number": 17
+      "number": 22
     },
     {
       "key": "01/12_17:00_cahn_kashiwareysol",
@@ -699,7 +1088,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 01/12] Kashiwa Reysol vs CAHN",
-      "number": 18
+      "number": 23
     },
     {
       "key": "01/12_19:15_beijingguoan_ratchaburi",
@@ -732,7 +1121,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 01/12] Beijing Guoan vs Ratchaburi",
-      "number": 19
+      "number": 24
     },
     {
       "key": "01/12_19:15_buriramunited_kyotosanga",
@@ -765,7 +1154,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 01/12] Buriram United vs Kyoto Sanga",
-      "number": 20
+      "number": 25
     },
     {
       "key": "01/12_19:15_daejeonhanacitizen_johordarultazim",
@@ -798,7 +1187,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 01/12] Johor Darul Tazim vs Daejeon Hana Citizen",
-      "number": 21
+      "number": 26
     },
     {
       "key": "01/12_19:15_daejeon_johordt",
@@ -831,7 +1220,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 01/12] Johor Dt vs Daejeon",
-      "number": 22
+      "number": 27
     },
     {
       "key": "01/12_23:35_alsalmiya_kuwait",
@@ -864,7 +1253,7 @@
         }
       ],
       "displayTitle": "⚽ [23:35 01/12] Kuwait vs Al Salmiya",
-      "number": 23
+      "number": 28
     },
     {
       "key": "01/12_23:40_alttadamonkuw_kuwait",
@@ -897,7 +1286,7 @@
         }
       ],
       "displayTitle": "⚽ [23:40 01/12] Al Ttadamonkuw vs Kuwait",
-      "number": 24
+      "number": 29
     }
   ],
   "source_groups": [
@@ -1853,18 +2242,18 @@
         },
         {
           "name": "📺 TV360+ 1 (Trực tiếp) - TV360",
-          "url": "https://fo-hlc.tv360.vn/bpk-tv/198/output/index.mpd?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTU5OTk5ODMsInVyaSI6Ii9icGstdHYvMTk4L291dHB1dC9pbmRleC5tcGQifQ.atRID_2jP7fGUNvpMfTL1LLxNdzNx7pfeF2Fu6Q7flY&minrate=0&maxrate=12000000&uid=294779473",
+          "url": "https://rr1-ateme.tv360.vn/live/eds/198198/DASH_DRM_MHL_2s_event2/index.mpd?cdntoken=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiL2xpdmUvZWRzLzE5ODE5OC9EQVNIX0RSTV9NSExfMnNfZXZlbnQyLyIsImV4cCI6MTc5NjAxODM0Nn0.tOjgDZt0O8N1G8pU-vf39Ju8k5mpJopSaA5Yo_Xh6FcOzh5d_hPfBJbFZhIqvBGfyKkjozINU8zEjYJjWkpz4g&screen=MHL&uid=294779473",
           "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776266760359/ba1ca843cd06_480_270.png",
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "ffb0e442ac9859889ba2d0b25998f4d0",
-            "key": "c00ed704a19ae3c04239ce03348f01f7"
+            "keyId": "47404f622db3536c867b2545581aadb4",
+            "key": "9fbdc12cfe74564fd4329baa6a6d1968"
           }
         },
         {
           "name": "📺 TV360+ 2 (Trực tiếp) - TV360",
-          "url": "https://fo-hlc.tv360.vn/bpk-tv/199/output/index.mpd?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTYwMDAzMjgsInVyaSI6Ii9icGstdHYvMTk5L291dHB1dC9pbmRleC5tcGQifQ.zSASr7KSKRRLLjkAKliagj5elGFywDSz6I4sR4Q0AaA&minrate=0&maxrate=12000000&uid=294779473",
+          "url": "https://fo-hlc.tv360.vn/bpk-tv/199/output/index.mpd?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTYwMTgzNTIsInVyaSI6Ii9icGstdHYvMTk5L291dHB1dC9pbmRleC5tcGQifQ.cWKmrhi0pdG2etf_1__3d0K1gg_963AH2IguDbVLcmY&minrate=0&maxrate=12000000&uid=294779473",
           "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776266826697/9647033848f3_480_270.png",
           "group": "F4K Sport",
           "dash": true,
@@ -1875,7 +2264,7 @@
         },
         {
           "name": "📺 TV360+ 3 (Trực tiếp) - TV360",
-          "url": "https://fo-hlc.tv360.vn/bpk-tv/200/output/index.mpd?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTYwMDAzNDAsInVyaSI6Ii9icGstdHYvMjAwL291dHB1dC9pbmRleC5tcGQifQ.KVOxrVxFZ0WJN_bBO74BVHP5IbJgywXr1bSmnhv2rjo&minrate=0&maxrate=12000000&uid=294779473",
+          "url": "https://fo-hlc.tv360.vn/bpk-tv/200/output/index.mpd?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTYwMTgzNTgsInVyaSI6Ii9icGstdHYvMjAwL291dHB1dC9pbmRleC5tcGQifQ.S4Bv4sH6OA_eYfGBg2wA78RxG6wklluKBIF3t7U_Pzs&minrate=0&maxrate=12000000&uid=294779473",
           "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776266894249/af82cd28fcda_480_270.png",
           "group": "F4K Sport",
           "dash": true,
@@ -1927,7 +2316,7 @@
         },
         {
           "name": "📺 TV360+ 10 (Trực tiếp) - TV360",
-          "url": "https://rr1-ateme.tv360.vn/live/eds/449/HLS_Clean_MHL_2s/index.m3u8?cdntoken=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiL2xpdmUvZWRzLzQ0OS9ITFNfQ2xlYW5fTUhMXzJzLyIsImV4cCI6MTc5NjAwMDMwN30.d5TtKJWJCeZ3T3yoPHoDguQRpq87vo5V8ESL_UK-XFZWx3bS9v6O-HDiLXyo_N6mu0MZjjW8UexFM3nxKaRQWA&screen=MHL&uid=294779473",
+          "url": "https://rr1-ateme.tv360.vn/live/eds/449/HLS_Clean_MHL_2s/index.m3u8?cdntoken=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiL2xpdmUvZWRzLzQ0OS9ITFNfQ2xlYW5fTUhMXzJzLyIsImV4cCI6MTc5NjAxODM2NH0.xwloWq1UZcnlcxbAM_oivrzi07-r8pisj3jF6xUVbMJXVlOe18UFayBPC9k1vDjnPwEb5Ne96eyxB7FCPivCGw&screen=MHL&uid=294779473",
           "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776267388401/5f459b37721d_480_270.png",
           "group": "F4K Sport",
           "dash": false,
@@ -1974,227 +2363,191 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "⚽ [LIVE 30/11] Boca Juniors vs Gimnasia La Plata (BLV JINWOO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-603255_lhd.m3u8?auth_key=1795999389-0-0-4de07e5ec5c05a1f9ae6c04b80604ecc",
-          "logo": "https://sta.vnres.co/file/common/20261116/12995c79c2ef5d59c5f1eb49d49eb1b0.png",
-          "competition": "ARG D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "30/11_LIVE_bocajuniors_gimnasialaplata"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Toronto Raptors vs Denver Nuggets (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1795999389-0-0-38c8566ef57da7aa751256e5c278e277",
-          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "30/11_06:00_denvernuggets_torontoraptors"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Atlético Mineiro - MG vs Vasco da Gama Saf - RJ (BLV BÒ TƯƠI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-620797_lhd.m3u8?auth_key=1795999389-0-0-e9ac857852e5b315cd16fa847b0d216d",
-          "logo": "https://sta.vnres.co/file/common/20261110/737feadacc3c7ef8abd61fe34f1a355c.png",
-          "competition": "BRA D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "30/11_LIVE_mg_vascodagamasafrj"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Atlético Mineiro - MG vs Vasco da Gama Saf - RJ (BLV BÉO) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=729eb720fcbfb260e10024c678ad8142&txTime=6b0d0ced",
-          "logo": "https://sta.vnres.co/file/common/20251017/95aeab3d0e40306db5109d3e96afb8f4.jpg",
-          "competition": "BRA D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "30/11_LIVE_mg_vascodagamasafrj"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Dep.Independiente Medellin vs Deportiva Once Caldas (BLV ASHAHI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-626841_lhd.m3u8?auth_key=1795999389-0-0-c1e136347fd7033172b974b736fc1a89",
-          "logo": "https://sta.vnres.co/file/common/20261004/9216daa6a451e0195c32ed32619ee7dc.jpg",
-          "competition": "COL D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "30/11_06:30_depindependientemedellin_deportivaoncecaldas"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Portland Trail Blazers vs New Orleans Pelicans (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1795999449-0-0-5a934e79385031a25df2539b10490e23",
-          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "30/11_06:00_neworleanspelicans_portlandtrailblazers"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Boca Juniors vs Gimnasia La Plata (BLV KAN) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=b17e61a85ecf9f60902fd133be9e0419&txTime=6b0d0d29",
-          "logo": "https://sta.vnres.co/file/common/20260930/a352002c4e633530ce9c667ce8bfef75.png",
-          "competition": "ARG D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "30/11_LIVE_bocajuniors_gimnasialaplata"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Everton CD vs O.Higgins (BLV TOMIA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1795999449-0-0-e128ec875a75e8e3139feb3686f65fc7",
-          "logo": "https://sta.vnres.co/file/common/20260930/5aa7f6299a4734f2756322a13c09e2fe.png",
-          "competition": "CHI D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "30/11_LIVE_evertoncd_ohiggins"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] New York Knicks vs Atlanta Hawks (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1795999449-0-0-f866cf9f53f190287c4d408e0f33c74a",
-          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "30/11_06:00_atlantahawks_newyorkknicks"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Boca Juniors vs Gimnasia La Plata (BLV CHAN ĐÊ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-621887_lhd.m3u8?auth_key=1795999449-0-0-f1d97eca7848330250aede5eb6c5d840",
-          "logo": "https://sta.vnres.co/file/common/20260728/c2935ca02d759ee77531ff32719f1b21.png",
-          "competition": "ARG D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "30/11_LIVE_bocajuniors_gimnasialaplata"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Boca Juniors vs Gimnasia La Plata (BLV KENCHU) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1795999449-0-0-ec06937a5b07979a5b36de5000090075",
-          "logo": "https://sta.vnres.co/file/common/20260817/eeaf8e9a562009c633db883c389eb16b.jpg",
-          "competition": "ARG D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "30/11_LIVE_bocajuniors_gimnasialaplata"
-        },
-        {
           "name": "⚽ [LIVE 30/11] Union La Calera vs Universidad de Concepcion (BLV YONE) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-372746_lhd.m3u8?auth_key=1795999449-0-0-9699ccbde449b7099a4b056f51959ee9",
+          "url": "https://pull.niues.live/live/stream-372746_lhd.m3u8?auth_key=1796000349-0-0-ad40733fb2b1bb68ff56e2ba50fc8d3c",
           "logo": "https://sta.vnres.co/file/common/20260924/a91b676f0c0421c21f0736714a9a8ecd.jpg",
           "competition": "CHI D1",
           "group": "🐿️ SocoLive",
           "match_key": "30/11_LIVE_unionlacalera_universidaddeconcepcion"
         },
         {
-          "name": "⚽ [LIVE 30/11] Nublense vs Cobresal (BLV VINFAST) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-617313_lhd.m3u8?txSecret=2aff3e9b110635b17c0e3f1a8fe758c3&txTime=6b0d0d29",
-          "logo": "https://sta.vnres.co/file/common/20261105/d7bbfd8440fc2b23e06f9de4ee686ac6.jpg",
+          "name": "⚽ [LIVE 30/11] Everton CD vs O.Higgins (BLV TOMIA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1796000349-0-0-afe21ac4b7e3171de877b6aed5e37d9f",
+          "logo": "https://sta.vnres.co/file/common/20260930/5aa7f6299a4734f2756322a13c09e2fe.png",
           "competition": "CHI D1",
           "group": "🐿️ SocoLive",
-          "match_key": "30/11_LIVE_cobresal_nublense"
+          "match_key": "30/11_LIVE_evertoncd_ohiggins"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Boca Juniors vs Gimnasia La Plata (BLV KENCHU) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1796000349-0-0-110ea70c9a58de9774ba90e27f773388",
+          "logo": "https://sta.vnres.co/file/common/20260817/eeaf8e9a562009c633db883c389eb16b.jpg",
+          "competition": "ARG D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "30/11_LIVE_bocajuniors_gimnasialaplata"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Boca Juniors vs Gimnasia La Plata (BLV KAN) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=676283f43bb5131cde36ce10a06df809&txTime=6b0d10ad",
+          "logo": "https://sta.vnres.co/file/common/20260930/a352002c4e633530ce9c667ce8bfef75.png",
+          "competition": "ARG D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "30/11_LIVE_bocajuniors_gimnasialaplata"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Toronto Raptors vs Denver Nuggets (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796000349-0-0-770124ebf32a78a82db04f02af3b90e0",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "30/11_06:00_denvernuggets_torontoraptors"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Atlético Mineiro - MG vs Vasco da Gama Saf - RJ (BLV BÉO) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=2ff0a69d4e9057c417c196cb6be7d798&txTime=6b0d10ad",
+          "logo": "https://sta.vnres.co/file/common/20251017/95aeab3d0e40306db5109d3e96afb8f4.jpg",
+          "competition": "BRA D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "30/11_LIVE_mg_vascodagamasafrj"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Atlético Mineiro - MG vs Vasco da Gama Saf - RJ (BLV BÒ TƯƠI) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-620797_lhd.m3u8?auth_key=1796000349-0-0-ead8c307ce250a09569382eb4dd78bd3",
+          "logo": "https://sta.vnres.co/file/common/20261110/737feadacc3c7ef8abd61fe34f1a355c.png",
+          "competition": "BRA D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "30/11_LIVE_mg_vascodagamasafrj"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Toronto Raptors vs Denver Nuggets (BLV HUNTER) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796000349-0-0-7f9e1899ae00015a7c8376fa5ab6724b",
+          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "30/11_06:00_denvernuggets_torontoraptors"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Boca Juniors vs Gimnasia La Plata (BLV CHAN ĐÊ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-621887_lhd.m3u8?auth_key=1796000349-0-0-0261cac9fa616064fc0a861fc7b55a0a",
+          "logo": "https://sta.vnres.co/file/common/20260728/c2935ca02d759ee77531ff32719f1b21.png",
+          "competition": "ARG D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "30/11_LIVE_bocajuniors_gimnasialaplata"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Boca Juniors vs Gimnasia La Plata (BLV JINWOO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-603255_lhd.m3u8?auth_key=1796000349-0-0-fcb2996ec3a22e633f6704a2db85f8cb",
+          "logo": "https://sta.vnres.co/file/common/20261116/12995c79c2ef5d59c5f1eb49d49eb1b0.png",
+          "competition": "ARG D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "30/11_LIVE_bocajuniors_gimnasialaplata"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] New York Knicks vs Atlanta Hawks (BLV HENRY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796000349-0-0-8a16a44ad895824093c1dbc0d7dcb828",
+          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "30/11_06:00_atlantahawks_newyorkknicks"
         },
         {
           "name": "⚽ [LIVE 30/11] New York Knicks vs Atlanta Hawks (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1795999449-0-0-74a847cc4385f5b033fc5d725117d784",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796000349-0-0-36232e9d69152e25f141fb1ce1430183",
           "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "30/11_06:00_atlantahawks_newyorkknicks"
         },
         {
+          "name": "⚽ [LIVE 30/11] Portland Trail Blazers vs New Orleans Pelicans (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1796000349-0-0-66083be393e2e2d971cfccdb2f733706",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "30/11_06:00_neworleanspelicans_portlandtrailblazers"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Dep.Independiente Medellin vs Deportiva Once Caldas (BLV ASHAHI) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-626841_lhd.m3u8?auth_key=1796000349-0-0-a723d6b18aa97dec39281733b158420c",
+          "logo": "https://sta.vnres.co/file/common/20261004/9216daa6a451e0195c32ed32619ee7dc.jpg",
+          "competition": "COL D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "30/11_06:30_depindependientemedellin_deportivaoncecaldas"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Nublense vs Cobresal (BLV VINFAST) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-617313_lhd.m3u8?txSecret=21b720c0393bdd07b9362bf186f115c0&txTime=6b0d10ad",
+          "logo": "https://sta.vnres.co/file/common/20261105/d7bbfd8440fc2b23e06f9de4ee686ac6.jpg",
+          "competition": "CHI D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "30/11_LIVE_cobresal_nublense"
+        },
+        {
           "name": "⚽ [LIVE 30/11] Audax Italiano vs Palestino (BLV CANDY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-632877_lhd.m3u8?auth_key=1795999449-0-0-9f99fc3862097a25403576b7468522f0",
+          "url": "https://pull.niues.live/live/stream-632877_lhd.m3u8?auth_key=1796000349-0-0-d0f26e4e2162b4f11d8b3db896c81c62",
           "logo": "https://sta.vnres.co/file/common/20261124/c51895969b4cb8ca484208647bc58672.jpg",
           "competition": "CHI D1",
           "group": "🐿️ SocoLive",
           "match_key": "30/11_LIVE_audaxitaliano_palestino"
+        }
+      ]
+    },
+    {
+      "name": "⚡ Giờ Vàng TV",
+      "channels": [
+        {
+          "name": "🏉 [04:25 30/11] San Francisco 49ers vs Seattle Seahawks (BLV Riko) [hls] - Giờ Vàng TV",
+          "url": "https://pzhgifbkllliv.vcdn.cloud/1795843690_hd/1795843690_hd@720p.m3u8",
+          "logo": "https://static.flashscore.com/res/image/data/CMor3wZg-fsiWdyRa.png",
+          "competition": "",
+          "group": "⚡ Giờ Vàng TV"
         },
         {
-          "name": "⚽ [LIVE 30/11] Toronto Raptors vs Denver Nuggets (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1795999449-0-0-96e4f2327237bbe30dc4034a9e2f20d9",
-          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
+          "name": "⚽ [04:30 30/11] Corinthians Paulista (SP) vs Gremio (RS) (BLV Ngọng) [hls] - Giờ Vàng TV",
+          "url": "https://pzhgifbkllliv.vcdn.cloud/1795842826_hd/1795842826_hd@720p.m3u8",
+          "logo": "https://images.keovip88.net/images/teams/corinthians-paulista-sp.png",
+          "competition": "",
+          "group": "⚡ Giờ Vàng TV"
+        },
+        {
+          "name": "🏀 [05:00 30/11] Utah Jazz vs Phoenix Suns (BLV Mason) [hls] - Giờ Vàng TV",
+          "url": "https://pzhgifbkllliv.vcdn.cloud/1795843167_hd/1795843167_hd@720p.m3u8",
+          "logo": "https://cdn.keobongvip.digital/images/basketball-teams/a0f2371dad505780cccd4cba8baa0610.png",
+          "competition": "",
+          "group": "⚡ Giờ Vàng TV",
+          "match_key": "30/11_05:00_phoenixsuns_utahjazz"
+        },
+        {
+          "name": "🏀 [06:00 30/11] Toronto Raptors vs Denver Nuggets (BLV Nem) [hls] - Giờ Vàng TV",
+          "url": "https://pzhgifbkllliv.vcdn.cloud/1795843189_hd/1795843189_hd@720p.m3u8",
+          "logo": "https://cdn.keobongvip.digital/images/basketball-teams/3f61db02c20eb73e5f27948b3122f2fb.png",
+          "competition": "",
+          "group": "⚡ Giờ Vàng TV",
           "match_key": "30/11_06:00_denvernuggets_torontoraptors"
-        }
-      ]
-    },
-    {
-      "name": "⚡ S8 TV",
-      "channels": [
-        {
-          "name": "⚽ [00:00 30/11] AS Roma vs Monza (BLV NGƯỜI CÁO) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/roma-monza-seriea/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/8390cd0d-a66e-413e-a729-0d9271961c92",
-          "competition": "",
-          "group": "⚡ S8 TV"
         },
         {
-          "name": "⚽ [00:30 30/11] RC Celta vs Villarreal CF (BLV NGƯỜI NẶN) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/celta-villa-laliga/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/5de224c0-3c91-4c6c-a0d3-38841303e19a",
+          "name": "🏀 [06:00 30/11] Detroit Pistons vs Orlando Magic (BLV Vịt) [hls] - Giờ Vàng TV",
+          "url": "https://pzhgifbkllliv.vcdn.cloud/1795968948_hd/1795968948_hd@720p.m3u8",
+          "logo": "https://cdn.keobongvip.digital/images/basketball-teams/c4677b9a5c8823ad3070069d8741a809.png",
           "competition": "",
-          "group": "⚡ S8 TV"
+          "group": "⚡ Giờ Vàng TV",
+          "match_key": "30/11_06:00_detroitpistons_orlandomagic"
         },
         {
-          "name": "⚽ [01:30 30/11] Borussia Dortmund vs Bayer 04 Leverkusen (BLV NGƯỜI NHỆN) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/dortmund-leverkusen-bun/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/e365f441-728b-4f10-8fbd-0aeba66d4542",
+          "name": "🏀 [06:00 30/11] Portland Trail Blazers vs New Orleans Pelicans (BLV Điếc) [hls] - Giờ Vàng TV",
+          "url": "https://pzhgifbkllliv.vcdn.cloud/1795843232_hd/1795843232_hd@720p.m3u8",
+          "logo": "https://cdn.keobongvip.digital/images/basketball-teams/ea86671a348a3277fa075840258d8bc7.png",
           "competition": "",
-          "group": "⚡ S8 TV"
+          "group": "⚡ Giờ Vàng TV",
+          "match_key": "30/11_06:00_neworleanspelicans_portlandtrailblazers"
         },
         {
-          "name": "⚽ [02:45 30/11] Como vs Juventus (BLV NGƯỜI CAT) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/como-juv-seriea/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/6205827d-017c-4d48-9ab6-f78d542aee94",
+          "name": "🏀 [06:00 30/11] New York Knicks vs Atlanta Hawks (BLV Cầy) [hls] - Giờ Vàng TV",
+          "url": "https://pzhgifbkllliv.vcdn.cloud/1795843256_hd/1795843256_hd@720p.m3u8",
+          "logo": "https://cdn.keobongvip.digital/images/basketball-teams/c34850b658b2b7735d3bf51912e01bd1.png",
           "competition": "",
-          "group": "⚡ S8 TV"
-        },
-        {
-          "name": "⚽ [02:45 30/11] Lyon vs AS Monaco (BLV NGƯỜI CÁO) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/lyon-monaco-ligue1/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/21e30f4b-5e7d-4018-9a43-e01d9a02f714",
-          "competition": "",
-          "group": "⚡ S8 TV"
-        },
-        {
-          "name": "⚽ [03:30 30/11] FC Porto vs Sporting CP (BLV NGƯỜI BẠC) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/porto-sporting-ligapor/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/43cd9b16-3e5b-4fc0-88c8-01e1a801e8cd",
-          "competition": "",
-          "group": "⚡ S8 TV"
-        },
-        {
-          "name": "⚽ [05:30 30/11] Atlético Mineiro vs Vasco de Gama (BLV NGƯỜI TRÂU) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/mineiro-vasco-brasa/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/813f97c0-d82f-4f27-b4c9-0f106319e623",
-          "competition": "",
-          "group": "⚡ S8 TV",
-          "match_key": "30/11_05:30_atleticomineiro_vascodegama"
-        },
-        {
-          "name": "⚽ [08:00 30/11] Guadalajara vs Pachuca (BLV NGƯỜI SÓI) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/guada-pachuca-mexliga/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/e25aa537-5465-48c8-8591-4cb11f3eab11",
-          "competition": "",
-          "group": "⚡ S8 TV",
-          "match_key": "30/11_08:00_guadalajara_pachuca"
-        },
-        {
-          "name": "⚽ [10:00 30/11] Cruz Azul vs Club Leon (BLV NGƯỜI SÓI) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/azul-leon-mexliga/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/bae59623-ea7b-439c-acb4-ae259dab86e5",
-          "competition": "",
-          "group": "⚡ S8 TV",
-          "match_key": "30/11_10:00_clubleon_cruzazul"
-        }
-      ]
-    },
-    {
-      "name": "⚡ Sao Kê TV",
-      "channels": [
-        {
-          "name": "⚽ [00:00 30/11] Roma vs Monza (BLV Nếp Cẩm) [hls] - Sao Kê TV",
-          "url": "https://wtyi0525.edgemaxcdn.org/live/x4-hd-1111/playlist.m3u8",
-          "logo": "https://images.fotmob.com/image_resources/logo/teamlogo/8686.png",
-          "competition": "",
-          "group": "⚡ Sao Kê TV"
-        }
-      ]
-    },
-    {
-      "name": "⚡ Vua Sân Cỏ TV",
-      "channels": [
-        {
-          "name": "⚽ [00:00 30/11] AS Roma vs Monza (BLV Ngô Quyền) - Vua Sân Cỏ TV",
-          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-10.m3u8",
-          "logo": "https://global-cdn.cdnx.tech/football/team/7a192686d30c1ad031d2fb605eaf2f2a.png",
-          "competition": "",
-          "group": "⚡ Vua Sân Cỏ TV"
+          "group": "⚡ Giờ Vàng TV",
+          "match_key": "30/11_06:00_atlantahawks_newyorkknicks"
         }
       ]
     },
@@ -2202,70 +2555,12 @@
       "name": "⚡ Cola TV",
       "channels": [
         {
-          "name": "🏀 [00:00 30/11] Tây Ban Nha vs Hy Lạp (BLV POCARI) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/19919577.m3u8",
-          "logo": "https://img.cltvap.cc/basketball/team/14c0f8b13bd25bcaac3fa2a9a543d96c.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV"
-        },
-        {
-          "name": "🏀 [00:00 30/11] Tây Ban Nha vs Hy Lạp (BLV POCARI) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/19919577_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/basketball/team/14c0f8b13bd25bcaac3fa2a9a543d96c.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV"
-        },
-        {
-          "name": "⚽ [00:00 30/11] Silkeborg vs Câu lạc bộ AGF Aarhus (BLV AQUA) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/18812304.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/39a3e7650b6d913f15de2d68ef7ef4d4.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV"
-        },
-        {
-          "name": "⚽ [00:00 30/11] Silkeborg vs Câu lạc bộ AGF Aarhus (BLV AQUA) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/18812304_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/39a3e7650b6d913f15de2d68ef7ef4d4.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV"
-        },
-        {
-          "name": "⚽ [02:45 30/11] Olympique Lyonnais vs AS Monaco (BLV FANTA) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/16226575.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/92fb3cf79ea2ba919b94b04668e13491.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV"
-        },
-        {
-          "name": "⚽ [02:45 30/11] Olympique Lyonnais vs AS Monaco (BLV FANTA) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/16226575_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/92fb3cf79ea2ba919b94b04668e13491.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV"
-        },
-        {
-          "name": "⚽ [04:30 30/11] CLB Mirassol vs Athletico-PR (BLV BÍ ĐAO) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/99121525.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/b20645448c644b701286477f55b11e24.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "30/11_04:30_athleticopr_mirassol"
-        },
-        {
-          "name": "⚽ [04:30 30/11] CLB Mirassol vs Athletico-PR (BLV BÍ ĐAO) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/99121525_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/b20645448c644b701286477f55b11e24.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "30/11_04:30_athleticopr_mirassol"
-        },
-        {
           "name": "⚽ [05:30 30/11] CLB Atletico Mineiro vs Vasco (BLV PEPSI) [hls] - Cola TV",
           "url": "https://live05.wecile.app/live/59444581.m3u8",
           "logo": "https://img.cltvap.cc/football/team/079e86cebd6511ce807cc6073a3e26ee.png!w80",
           "competition": "",
           "group": "⚡ Cola TV",
-          "match_key": "30/11_05:30_atleticomineiro_vascodegama"
+          "match_key": "30/11_05:30_atleticomineiro_vasco"
         },
         {
           "name": "⚽ [05:30 30/11] CLB Atletico Mineiro vs Vasco (BLV PEPSI) [hls 2] - Cola TV",
@@ -2273,7 +2568,23 @@
           "logo": "https://img.cltvap.cc/football/team/079e86cebd6511ce807cc6073a3e26ee.png!w80",
           "competition": "",
           "group": "⚡ Cola TV",
-          "match_key": "30/11_05:30_atleticomineiro_vascodegama"
+          "match_key": "30/11_05:30_atleticomineiro_vasco"
+        },
+        {
+          "name": "🏀 [06:00 30/11] New York Knicks vs Atlanta Hawks (BLV 247) [hls] - Cola TV",
+          "url": "https://live05.wecile.app/live/90865415.m3u8",
+          "logo": "https://img.cltvap.cc/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "match_key": "30/11_06:00_atlantahawks_newyorkknicks"
+        },
+        {
+          "name": "🏀 [06:00 30/11] New York Knicks vs Atlanta Hawks (BLV 247) [hls 2] - Cola TV",
+          "url": "https://live05.yefpwmc.app/live/90865415_tsc.m3u8",
+          "logo": "https://img.cltvap.cc/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "match_key": "30/11_06:00_atlantahawks_newyorkknicks"
         },
         {
           "name": "🏀 [06:00 30/11] Toronto Raptors vs Denver Nuggets (BLV Cozy) [hls] - Cola TV",
@@ -2290,55 +2601,251 @@
           "competition": "",
           "group": "⚡ Cola TV",
           "match_key": "30/11_06:00_denvernuggets_torontoraptors"
+        },
+        {
+          "name": "⚽ [06:30 30/11] Boca Juniors vs CLB Gimnasia La Plata (BLV TEPPY) [hls] - Cola TV",
+          "url": "https://live05.wecile.app/live/33860426.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/9ed2c4f6adc51975cdbd2a93093e6a43.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "match_key": "30/11_LIVE_bocajuniors_gimnasialaplata"
+        },
+        {
+          "name": "⚽ [06:30 30/11] Boca Juniors vs CLB Gimnasia La Plata (BLV TEPPY) [hls 2] - Cola TV",
+          "url": "https://live05.yefpwmc.app/live/33860426_tsc.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/9ed2c4f6adc51975cdbd2a93093e6a43.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "match_key": "30/11_LIVE_bocajuniors_gimnasialaplata"
+        },
+        {
+          "name": "⚽ [06:30 30/11] Medellin Independiente vs CLB Once Caldas (BLV BÍ ĐAO) [hls] - Cola TV",
+          "url": "https://live05.wecile.app/live/99121525.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/6eef3985d6a6d69a6e5374e27b13b35f.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "match_key": "30/11_06:30_medellinindependiente_oncecaldas"
+        },
+        {
+          "name": "⚽ [06:30 30/11] Medellin Independiente vs CLB Once Caldas (BLV BÍ ĐAO) [hls 2] - Cola TV",
+          "url": "https://live05.yefpwmc.app/live/99121525_tsc.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/6eef3985d6a6d69a6e5374e27b13b35f.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "match_key": "30/11_06:30_medellinindependiente_oncecaldas"
+        },
+        {
+          "name": "🏀 [08:30 30/11] Golden State Warriors vs Los Angeles Clippers (BLV TARZAAN) [hls] - Cola TV",
+          "url": "https://live05.wecile.app/live/56998120.m3u8",
+          "logo": "https://img.cltvap.cc/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "match_key": "30/11_08:30_goldenstatewarriors_losangelesclippers"
+        },
+        {
+          "name": "🏀 [08:30 30/11] Golden State Warriors vs Los Angeles Clippers (BLV TARZAAN) [hls 2] - Cola TV",
+          "url": "https://live05.yefpwmc.app/live/56998120_tsc.m3u8",
+          "logo": "https://img.cltvap.cc/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "match_key": "30/11_08:30_goldenstatewarriors_losangelesclippers"
+        },
+        {
+          "name": "🏀 [09:00 30/11] Sacramento Kings vs Minnesota Timberwolves (BLV ROCKSTAR) [hls] - Cola TV",
+          "url": "https://live05.wecile.app/live/82054853.m3u8",
+          "logo": "https://img.cltvap.cc/basketball/team/1fc010aba7ac510b5364e5f76ca4f060.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "match_key": "30/11_09:00_minnesotatimberwolves_sacramentokings"
+        },
+        {
+          "name": "🏀 [09:00 30/11] Sacramento Kings vs Minnesota Timberwolves (BLV ROCKSTAR) [hls 2] - Cola TV",
+          "url": "https://live05.yefpwmc.app/live/82054853_tsc.m3u8",
+          "logo": "https://img.cltvap.cc/basketball/team/1fc010aba7ac510b5364e5f76ca4f060.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "match_key": "30/11_09:00_minnesotatimberwolves_sacramentokings"
+        },
+        {
+          "name": "⚽ [15:30 30/11] Thánh Đào vs PSMS Medan (BLV GIÀ LÀNG) [hls] - Cola TV",
+          "url": "https://live05.wecile.app/live/14830711.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/ad10831b954a4bb4563dee1ecc91e1bb.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "match_key": "30/11_15:30_psmsmedan_thanhdao"
+        },
+        {
+          "name": "⚽ [15:30 30/11] Thánh Đào vs PSMS Medan (BLV GIÀ LÀNG) [hls 2] - Cola TV",
+          "url": "https://live05.yefpwmc.app/live/14830711_tsc.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/ad10831b954a4bb4563dee1ecc91e1bb.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "match_key": "30/11_15:30_psmsmedan_thanhdao"
+        },
+        {
+          "name": "🏀 [17:00 30/11] Woori Wibee Nữ vs S-Birds Nữ (BLV LIPTON) [hls] - Cola TV",
+          "url": "https://live05.wecile.app/live/89756030.m3u8",
+          "logo": "https://img.cltvap.cc/basketball/team/372ebf16ae571d85ee98090b0ee60e41.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV"
+        },
+        {
+          "name": "🏀 [17:00 30/11] Woori Wibee Nữ vs S-Birds Nữ (BLV LIPTON) [hls 2] - Cola TV",
+          "url": "https://live05.yefpwmc.app/live/89756030_tsc.m3u8",
+          "logo": "https://img.cltvap.cc/basketball/team/372ebf16ae571d85ee98090b0ee60e41.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV"
+        },
+        {
+          "name": "⚽ [18:00 30/11] Lái xe đi vs Metalist 1925 (BLV REDBULL) [hls] - Cola TV",
+          "url": "https://live05.wecile.app/live/49572724.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/5eab2b12a063dde5bc6e048524c39909.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "match_key": "30/11_18:00_laixedi_metalist1925"
+        },
+        {
+          "name": "⚽ [18:00 30/11] Lái xe đi vs Metalist 1925 (BLV REDBULL) [hls 2] - Cola TV",
+          "url": "https://live05.yefpwmc.app/live/49572724_tsc.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/5eab2b12a063dde5bc6e048524c39909.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "match_key": "30/11_18:00_laixedi_metalist1925"
         }
       ]
     },
     {
-      "name": "⚡ Phá Làng TV",
+      "name": "⚡ Xôi Gấc TV",
       "channels": [
         {
-          "name": "⚽ [00:00 30/11] AS Roma vs Monza (BLV LÝ LẠNH LÙNG) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/503a5a9d1c534a23b41de316cbbaf2ed/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phel7m2wd/image/small",
+          "name": "⚽ [05:30 30/11] Atletico-MG vs Vasco DA Gama (BLV Hawkeye) - Xôi Gấc TV",
+          "url": "https://4ac07980a95d.ap-northeast-1.playback.live-video.net/api/video/v1/ap-northeast-1.256097482755.channel.fYRYqUqRV4gM.m3u8?expires=1796009729&signature=it2oVHv_a8RrM4_Gbye2H7JE3gXxC7urG7PVHZWNZ4M",
+          "logo": "https://xoigac.top/images/football/teams/1062.webp",
           "competition": "",
-          "group": "⚡ Phá Làng TV"
+          "group": "⚡ Xôi Gấc TV",
+          "match_key": "30/11_05:30_atleticomg_vascodagama"
         },
         {
-          "name": "⚽ [01:30 30/11] Dortmund vs Bayer Leverkusen (BLV LÃM LÀNG) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/59caf2f8fb1a4003b610587cb30fa1b9/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghe4nq82w/image/small",
+          "name": "🏀 [06:00 30/11] Toronto Raptors vs Denver Nuggets (BLV The Flash) - Xôi Gấc TV",
+          "url": "https://4ac07980a95d.ap-northeast-1.playback.live-video.net/api/video/v1/ap-northeast-1.256097482755.channel.fcgRStvWqepK.m3u8?expires=1796009731&signature=OXE_o3cjlgoDHJOjx5cnxAvWgcbqHvYbs49tuJQOrSo",
+          "logo": "https://xoigac.top/images/basketball/teams/159.webp",
           "competition": "",
-          "group": "⚡ Phá Làng TV"
+          "group": "⚡ Xôi Gấc TV",
+          "match_key": "30/11_06:00_denvernuggets_torontoraptors"
         },
         {
-          "name": "⚽ [02:45 30/11] Como vs Juventus (BLV LÝ LONG) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/4c0a7436ba414b9399216f6fcd0e758c/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/z8yomo4hnz4q0j6/image/small",
+          "name": "🏀 [06:00 30/11] Toronto Raptors vs Denver Nuggets (BLV Doctor Strange) - Xôi Gấc TV",
+          "url": "https://4ac07980a95d.ap-northeast-1.playback.live-video.net/api/video/v1/ap-northeast-1.256097482755.channel.IsDqp1cRXhlU.m3u8?expires=1796009733&signature=o6_QE0ijcIsj16gCFCmYzCclveN1cZAwz8B7hXmCzT8",
+          "logo": "https://xoigac.top/images/basketball/teams/159.webp",
           "competition": "",
-          "group": "⚡ Phá Làng TV"
+          "group": "⚡ Xôi Gấc TV",
+          "match_key": "30/11_06:00_denvernuggets_torontoraptors"
         },
         {
-          "name": "⚽ [03:00 30/11] Real Sociedad vs Sevilla (BLV LÝ LẦY LỘI) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/430cf088d6cc431d9e5ddc49d47afe64/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdd2ql07/image/small",
+          "name": "⚽ [06:30 30/11] Independiente Medellin vs Once Caldas (BLV Black Panther) - Xôi Gấc TV",
+          "url": "https://4ac07980a95d.ap-northeast-1.playback.live-video.net/api/video/v1/ap-northeast-1.256097482755.channel.9C5sDY4DeqIi.m3u8?expires=1796009736&signature=siZkJDZeMmDGJcvA_N_Jfh9e2Ciz-gRJcPuwVTKJ5Vg",
+          "logo": "https://xoigac.top/images/football/teams/1128.webp",
           "competition": "",
-          "group": "⚡ Phá Làng TV"
+          "group": "⚡ Xôi Gấc TV",
+          "match_key": "30/11_06:30_depindependientemedellin_deportivaoncecaldas"
+        }
+      ]
+    },
+    {
+      "name": "⚡ Chuối Chiên TV",
+      "channels": [
+        {
+          "name": "⚽ [06:30 30/11] Independiente Medellín vs Once Caldas (BLV Chuối Sấy) [FHD] [hls] - Chuối Chiên TV",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8",
+          "logo": "https://media.chuoichientv.net/media/20260930_011303_48ab49d9.png",
+          "competition": "",
+          "group": "⚡ Chuối Chiên TV",
+          "match_key": "30/11_06:30_depindependientemedellin_deportivaoncecaldas"
         },
         {
-          "name": "🏐 [14:30 30/11] Tây Ninh vs Quân Đội (BLV LÝ LIỀU LĨNH) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/eaad7c0109bf45cf87fe4a8e6a3c3be0/index.m3u8",
-          "logo": "https://thumb.wikimedia.org/wikipedia/vi/thumb/3/36/Logo_t%E1%BB%89nh_T%C3%A2y_Ninh_%282026%29.png/250px-Logo_t%E1%BB%89nh_T%C3%A2y_Ninh_%282026%29.png",
+          "name": "⚽ [08:07 30/11] Guadalajara Chivas vs Pachuca (BLV Chuối Tây) [FHD] [hls] - Chuối Chiên TV",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8",
+          "logo": "https://media.chuoichientv.net/media/20260724_223350_d469c078.png",
           "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "match_key": "30/11_14:30_india_tayninh"
+          "group": "⚡ Chuối Chiên TV",
+          "match_key": "30/11_08:00_guadalajara_pachuca"
         },
         {
-          "name": "⚽ [16:00 30/11] Thitsar Arman FC vs Yadanarbon (BLV Unknown) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/fcd89a66629248c39af4b00ed78705db/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/4wyrn4hvlv9q86p/image/small",
+          "name": "⚽ [10:00 30/11] Cruz Azul vs Leon (BLV Chuối Kem) [FHD] [hls] - Chuối Chiên TV",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_133409_6f6ed437.png",
           "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "match_key": "30/11_16:00_thitsararman_yadanarbon"
+          "group": "⚡ Chuối Chiên TV",
+          "match_key": "30/11_10:00_clubleon_cruzazul"
+        },
+        {
+          "name": "🏐 [14:00 30/11] Lavie Tây Ninh vs Quân Đội (BLV Chuối Lửa) [FHD] [hls] - Chuối Chiên TV",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8",
+          "logo": "https://media.chuoichientv.net/media/20251007_195306_687862cf.png",
+          "competition": "",
+          "group": "⚡ Chuối Chiên TV",
+          "match_key": "30/11_14:00_india_lavietayninh"
+        },
+        {
+          "name": "⚽ [15:30 30/11] Batavia FC vs PSMS Medan (BLV Chuối Nhỏ) [FHD] [hls] - Chuối Chiên TV",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8",
+          "logo": "https://media.chuoichientv.net/media/20261125_083956_84a39aa9.jpg",
+          "competition": "",
+          "group": "⚡ Chuối Chiên TV",
+          "match_key": "30/11_15:30_batavia_psmsmedan"
+        },
+        {
+          "name": "⚽ [18:00 30/11] Kudrivka vs Metalist 1925 Kharkiv (BLV Chuối Lá) [FHD] [hls] - Chuối Chiên TV",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125806_a20946c7.png",
+          "competition": "",
+          "group": "⚡ Chuối Chiên TV",
+          "match_key": "30/11_18:00_kudrivka_metalist1925kharkiv"
+        },
+        {
+          "name": "⚽ [20:00 30/11] Brazil U17 vs Mozambique U17 (BLV Chuối Chao) [FHD] [hls] - Chuối Chiên TV",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_145005_e0e97e34.png",
+          "competition": "",
+          "group": "⚡ Chuối Chiên TV",
+          "match_key": "30/11_20:00_brazil_youth_mozambiqueu17_youth"
+        },
+        {
+          "name": "⚽ [22:30 30/11] Spain U17 vs Uzbekistan U17 (BLV Chuối Già) [FHD] [hls] - Chuối Chiên TV",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_144525_05c41131.png",
+          "competition": "",
+          "group": "⚡ Chuối Chiên TV",
+          "match_key": "30/11_22:30_spain_youth_uzbekistan_youth"
+        }
+      ]
+    },
+    {
+      "name": "⚡ Khô Gà TV",
+      "channels": [
+        {
+          "name": "⚽ [06:30 30/11] Ind. Medellin vs Once Caldas (BLV Khô Cá) [hls] - Khô Gà TV",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/573_independiente-medellin.jpg",
+          "competition": "",
+          "group": "⚡ Khô Gà TV",
+          "match_key": "30/11_06:30_indmedellin_oncecaldas"
+        },
+        {
+          "name": "⚽ [19:30 30/11] Croatia U17 vs Uruguay U17 (BLV Khô Mật) [hls] - Khô Gà TV",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/23754_croatia-u17.jpg",
+          "competition": "",
+          "group": "⚡ Khô Gà TV",
+          "match_key": "30/11_19:30_croatia_youth_uruguay_youth"
+        },
+        {
+          "name": "⚽ [19:30 30/11] Italy U17 vs Tajikistan U17 (BLV Khô Cóc) [hls] - Khô Gà TV",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
+          "logo": "https://apiv3.apifootball.com/badges/8919_italy-u17.jpg",
+          "competition": "",
+          "group": "⚡ Khô Gà TV",
+          "match_key": "30/11_19:30_italy_youth_tajikistanu17_youth"
         }
       ]
     },
@@ -2346,11 +2853,528 @@
       "name": "⚡ Gà Vàng 33 TV",
       "channels": [
         {
-          "name": "⚽ [03:00 30/11] Real Sociedad vs Sevilla FC (BLV Gà Siêu Quỷ) [hls] - Gà Vàng 33 TV",
-          "url": "https://live2.zktsva.app/live/304565.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/7a53e6d23881468e94c000bc6db40c3a.png",
+          "name": "⚽ [06:30 30/11] Dep.Independiente Medellin vs Deportiva Once Caldas (BLV Gà Siêu Son) [hls] - Gà Vàng 33 TV",
+          "url": "https://live2.zktsva.app/live/306290.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/9a1ee5be318243119bc7dede91e375ea.png",
           "competition": "",
-          "group": "⚡ Gà Vàng 33 TV"
+          "group": "⚡ Gà Vàng 33 TV",
+          "match_key": "30/11_06:30_depindependientemedellin_deportivaoncecaldas"
+        },
+        {
+          "name": "⚽ [08:00 30/11] Club Deportivo Guadalajara vs Pachuca (BLV Gà Siêu Tốc) [hls] - Gà Vàng 33 TV",
+          "url": "https://live2.zktsva.app/live/307240.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/872867a492989e6a9a0785cfd0a40680.png",
+          "competition": "",
+          "group": "⚡ Gà Vàng 33 TV",
+          "match_key": "30/11_08:00_deportivo_pachuca"
+        },
+        {
+          "name": "⚽ [15:30 30/11] Persiku Kudus vs PSMS Medan (BLV Gà Ô Long) [hls] - Gà Vàng 33 TV",
+          "url": "https://live2.zktsva.app/live/432017.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/ad10831b954a4bb4563dee1ecc91e1bb.png",
+          "competition": "",
+          "group": "⚡ Gà Vàng 33 TV",
+          "match_key": "30/11_15:30_persikukudus_psmsmedan"
+        },
+        {
+          "name": "⚽ [17:30 30/11] Sreenidi Deccan vs Gokulam Kerala FC (BLV Gà Siêu Péo) [hls] - Gà Vàng 33 TV",
+          "url": "https://live2.zktsva.app/live/303098.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/ac0943dbb5e9a5b3efa8fe762e23330e.png",
+          "competition": "",
+          "group": "⚡ Gà Vàng 33 TV",
+          "match_key": "30/11_17:30_gokulamkerala_sreenidideccan"
+        },
+        {
+          "name": "⚽ [18:00 30/11] Kudrivka vs Metalist 1925 Kharkiv (BLV Gà Siêu Kiêu) [hls] - Gà Vàng 33 TV",
+          "url": "https://live2.zktsva.app/live/741294.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/93a284afbe83abb6ce3cfb28479988cd.png",
+          "competition": "",
+          "group": "⚡ Gà Vàng 33 TV",
+          "match_key": "30/11_18:00_kudrivka_metalist1925kharkiv"
+        }
+      ]
+    },
+    {
+      "name": "⚡ Sao Kê TV",
+      "channels": [
+        {
+          "name": "⚽ [06:30 30/11] Independiente Medellín vs Once Caldas (BLV Nobita) [hls] - Sao Kê TV",
+          "url": "https://wtyi0525.edgemaxcdn.org/live/x3-hd-1111/playlist.m3u8",
+          "logo": "https://images.fotmob.com/image_resources/logo/teamlogo/2528.png",
+          "competition": "",
+          "group": "⚡ Sao Kê TV",
+          "match_key": "30/11_06:30_depindependientemedellin_deportivaoncecaldas"
+        },
+        {
+          "name": "⚽ [08:07 30/11] Chivas vs Pachuca (BLV Tít) [hls] - Sao Kê TV",
+          "url": "https://wtyi0525.edgemaxcdn.org/live/x2-hd-1111/playlist.m3u8",
+          "logo": "https://images.fotmob.com/image_resources/logo/teamlogo/7807.png",
+          "competition": "",
+          "group": "⚡ Sao Kê TV",
+          "match_key": "30/11_08:07_chivas_pachuca"
+        },
+        {
+          "name": "⚽ [10:00 30/11] Cruz Azul vs León (BLV Teppy) [hls] - Sao Kê TV",
+          "url": "https://wtyi0525.edgemaxcdn.org/live/x31-hd-1111/playlist.m3u8",
+          "logo": "https://images.fotmob.com/image_resources/logo/teamlogo/6578.png",
+          "competition": "",
+          "group": "⚡ Sao Kê TV",
+          "match_key": "30/11_10:00_clubleon_cruzazul"
+        },
+        {
+          "name": "⚽ [14:00 30/11] Tây Ninh vs Quân Đội (BLV Kai) [hls] - Sao Kê TV",
+          "url": "https://wtyi0525.edgemaxcdn.org/live/x00-hd-1111/playlist.m3u8",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250722_081105_25024e07.png",
+          "competition": "",
+          "group": "⚡ Sao Kê TV",
+          "match_key": "30/11_14:00_india_lavietayninh"
+        },
+        {
+          "name": "⚽ [15:30 30/11] Persiku Kudus vs PSMS Medan (BLV Long Ruồi) [hls] - Sao Kê TV",
+          "url": "https://wtyi0525.edgemaxcdn.org/live/x1-hd-1111/playlist.m3u8",
+          "logo": "https://static.flashscore.com/res/image/data/WbAKEhS0-zu396SQA.png",
+          "competition": "",
+          "group": "⚡ Sao Kê TV",
+          "match_key": "30/11_15:30_persikukudus_psmsmedan"
+        },
+        {
+          "name": "⚽ [18:00 30/11] Kudrivka vs FC Kharkiv (BLV Bút Chì) [hls] - Sao Kê TV",
+          "url": "https://wtyi0525.edgemaxcdn.org/live/x22-hd-1111/playlist.m3u8",
+          "logo": "https://images.fotmob.com/image_resources/logo/teamlogo/1763072.png",
+          "competition": "",
+          "group": "⚡ Sao Kê TV",
+          "match_key": "30/11_18:00_kudrivka_metalist1925kharkiv"
+        },
+        {
+          "name": "⚽ [19:00 30/11] Adhyaksa Bekasi vs Semen Padang (BLV Nếp Cẩm) [hls] - Sao Kê TV",
+          "url": "https://wtyi0525.edgemaxcdn.org/live/x4-hd-1111/playlist.m3u8",
+          "logo": "https://static.flashscore.com/res/image/data/vHkauYUH-KtIzYkuA.png",
+          "competition": "",
+          "group": "⚡ Sao Kê TV",
+          "match_key": "30/11_19:00_adhyaksabekasi_semenpadang"
+        },
+        {
+          "name": "⚽ [20:00 30/11] Brazil U17 vs Mozambique U17 (BLV Ricky) [hls] - Sao Kê TV",
+          "url": "https://wtyi0525.edgemaxcdn.org/live/x83-hd-1111/playlist.m3u8",
+          "logo": "https://images.fotmob.com/image_resources/logo/teamlogo/5977.png",
+          "competition": "",
+          "group": "⚡ Sao Kê TV",
+          "match_key": "30/11_20:00_brazil_youth_mozambiqueu17_youth"
+        }
+      ]
+    },
+    {
+      "name": "⚡ S8 TV",
+      "channels": [
+        {
+          "name": "⚽ [08:00 30/11] Guadalajara vs Pachuca (BLV NGƯỜI SÓI) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/guada-pachuca-mexliga/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/e25aa537-5465-48c8-8591-4cb11f3eab11",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "match_key": "30/11_08:00_guadalajara_pachuca"
+        },
+        {
+          "name": "⚽ [10:00 30/11] Cruz Azul vs Club Leon (BLV NGƯỜI SÓI) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/azul-leon-mexliga/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/bae59623-ea7b-439c-acb4-ae259dab86e5",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "match_key": "30/11_10:00_clubleon_cruzazul"
+        },
+        {
+          "name": "⚽ [16:00 30/11] Thitsar Arman FC vs Yadanarbon FC (BLV NGƯỜI BẠC) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/thitsar-yada-myapro/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/fb31a486-db01-464e-ab9f-da42281ce272",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "match_key": "30/11_16:00_thitsararman_yadanarbon"
+        },
+        {
+          "name": "⚽ [18:00 30/11] Kudrivka vs Metalist Kharkiv (BLV NGƯỜI BẠC) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/kudriv-metalist-ukrprem/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/50a4d525-3b2e-4d61-b2b7-5b1c52b6d00a",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "match_key": "30/11_18:00_kudrivka_metalistkharkiv"
+        },
+        {
+          "name": "⚽ [19:45 30/11] Gol Gohar FC vs Fajr Sepasi (BLV NGƯỜI TRÂU) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/gohar-fajr-irnpro/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/39a498d9-de1e-4ead-b0c7-c9e954b699f5",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "match_key": "30/11_19:45_fajrsepasi_golgohar"
+        },
+        {
+          "name": "⚽ [21:00 30/11] Ural Yekaterinburg vs Shinnik Yaroslavl (BLV NGƯỜI CAT) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/ural-shinnik-rus1st/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/7852d4b1-b560-4cfd-ab8c-a881311ce0be",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "match_key": "30/11_21:00_shinnikyaroslavl_uralyekaterinburg"
+        },
+        {
+          "name": "⚽ [22:00 30/11] Gandzasar Kapan vs Alashkert (BLV NGƯỜI TRÂU) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/gandzasar-alashkert-armprem/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/9eedd4c5-fef4-4818-8374-69c08b42b01b",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "match_key": "30/11_22:00_alashkert_gandzasarkapan"
+        },
+        {
+          "name": "⚽ [22:30 30/11] Australia U17 vs Senegal U17 (BLV NGƯỜI RÂM) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/aus-sen-wcu17/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/0797f3c8-1541-40b8-bd30-a52baf4cf7dc",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "match_key": "30/11_22:30_australia_youth_senegal_youth"
+        },
+        {
+          "name": "⚽ [23:00 30/11] Goztepe vs Trabzonspor (BLV NGƯỜI NẶN) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/goztepe-trabz-tursup/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/f5b7598b-3717-40f9-9dd8-b89b6c5abf85",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "match_key": "30/11_23:00_goztepe_trabzonspor"
+        },
+        {
+          "name": "⚽ [23:00 30/11] Shakhtar Donestk vs FC Bukovyna Chernivtsi (BLV NGƯỜI THỎ) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/shakhtar-buko-ukrprem/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/290f401f-fd06-4e74-a0a2-f173cd6f5911",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "match_key": "30/11_23:00_bukovynachernivtsi_shakhtardonestk"
+        },
+        {
+          "name": "⚽ [23:30 30/11] Fakel Voronezh vs Spartak Moscow (BLV NGƯỜI NHỆN) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/fakel-spartak-rusprem/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/56550bbb-4707-41ce-800c-0a01d7339936",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "match_key": "30/11_23:30_fakelvoronezh_spartakmoscow"
+        },
+        {
+          "name": "⚽ [00:30 01/12] Lecce vs Atalanta (BLV NGƯỜI CÁO) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/lecce-atalanta-seriea/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/57bb610a-afa1-4fb2-9dde-8ef84e827501",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "match_key": "01/12_00:30_atalanta_lecce"
+        },
+        {
+          "name": "⚽ [01:00 01/12] Besiktas JK vs Galatasaray (BLV NGƯỜI THỎ) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/besik-galata-tursup/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/f0d8fb72-1fa1-4eb5-a2bf-58c89d7dc933",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "match_key": "01/12_01:00_besiktasjk_galatasaray"
+        },
+        {
+          "name": "⚽ [02:45 01/12] Cagliari vs AC Milan (BLV NGƯỜI NHỆN) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/cagi-milan-seriea/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/f20fd764-601a-4e64-8fe0-889f1663a64a",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "match_key": "01/12_02:45_acmilan_cagliari"
+        },
+        {
+          "name": "⚽ [03:00 01/12] Espanyol vs Getafe (BLV NGƯỜI CÁO) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/espanyol-getafe-laliga/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/b038da03-3220-4337-8a92-05b6fe72afbd",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "match_key": "01/12_03:00_getafe_rcdespanyoldebarcelona"
+        },
+        {
+          "name": "⚽ [03:15 01/12] Benfica vs FC Famalicao (BLV NGƯỜI SÓI) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/benfica-famali-ligapor/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/93258146-5f67-4747-b4c8-51687f0b6914",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "match_key": "01/12_03:15_benfica_famalicao"
+        },
+        {
+          "name": "⚽ [06:30 01/12] Danubio FC vs CA Juventud (BLV NGƯỜI SÓI) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/danubio-juventud-urucup/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/b574443a-3336-421b-a6dd-eead48ff3516",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "match_key": "01/12_06:30_danubio_juventud"
+        }
+      ]
+    },
+    {
+      "name": "⚡ Phá Làng TV",
+      "channels": [
+        {
+          "name": "🏐 [14:30 30/11] Tây Ninh vs Quân Đội (BLV LÝ LIỀU LĨNH) [geo] - Phá Làng TV",
+          "url": "https://pull1.digitalcdn.net/live/eaad7c0109bf45cf87fe4a8e6a3c3be0/index.m3u8",
+          "logo": "https://thumb.wikimedia.org/wikipedia/vi/thumb/3/36/Logo_t%E1%BB%89nh_T%C3%A2y_Ninh_%282026%29.png/250px-Logo_t%E1%BB%89nh_T%C3%A2y_Ninh_%282026%29.png",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "match_key": "30/11_14:00_india_lavietayninh"
+        },
+        {
+          "name": "⚽ [16:00 30/11] Thitsar Arman FC vs Yadanarbon (BLV Unknown) [geo] - Phá Làng TV",
+          "url": "https://pull1.digitalcdn.net/live/fcd89a66629248c39af4b00ed78705db/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/4wyrn4hvlv9q86p/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "match_key": "30/11_16:00_thitsararman_yadanarbon"
+        },
+        {
+          "name": "🏐 [16:30 30/11] Vĩnh Long vs Quân Đội (BLV LÃM LÀNG) [geo] - Phá Làng TV",
+          "url": "https://pull1.digitalcdn.net/live/73088eda82924503bc2593828a0455e8/index.m3u8",
+          "logo": "https://thumb.wikimedia.org/wikipedia/vi/thumb/6/68/Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png/250px-Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "match_key": "30/11_16:30_india_vinhlong"
+        },
+        {
+          "name": "⚽ [17:30 30/11] Sreenidi Deccan vs Gokulam Kerala FC (BLV LÝ LẠNH LÙNG) [geo] - Phá Làng TV",
+          "url": "https://pull1.digitalcdn.net/live/285101bc5c744c3ebca1b62c5f5aa813/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/3glrw7hydx0qdyj/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "match_key": "30/11_17:30_gokulamkerala_sreenidideccan"
+        },
+        {
+          "name": "🏐 [19:30 30/11] Tp Hồ Chí Minh vs Thanh Hóa (BLV LÝ LIỀU LĨNH) [geo] - Phá Làng TV",
+          "url": "https://pull1.digitalcdn.net/live/4494f07408ca47fe885a3cf852dd5e9a/index.m3u8",
+          "logo": "https://thumb.wikimedia.org/wikipedia/vi/thumb/1/12/Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg.png",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "match_key": "30/11_19:30_thanhhoa_tphcm"
+        },
+        {
+          "name": "⚽ [19:30 30/11] Croatia U17 vs Uruguay U17 (BLV LÝ LONG) [geo] - Phá Làng TV",
+          "url": "https://pull1.digitalcdn.net/live/59ce596912e54c1aafa75e70deac2e7b/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/2y8m4zh3jo9ql07/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "match_key": "30/11_19:30_croatia_youth_uruguay_youth"
+        },
+        {
+          "name": "⚽ [19:30 30/11] Croatia U17 vs Uruguay U17 (BLV Nhà đài) - Phá Làng TV",
+          "url": "https://lilive1.eu.cc/live/be440a41430e6f173bc9c10572bbdf74/playlist.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/2y8m4zh3jo9ql07/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "match_key": "30/11_19:30_croatia_youth_uruguay_youth"
+        },
+        {
+          "name": "⚽ [19:30 30/11] Italy U17 vs Tajikistan U17 (BLV LÝ LẠNH LÙNG) [geo] - Phá Làng TV",
+          "url": "https://pull1.digitalcdn.net/live/86c2a516c2df4911bbfe24fe75edab3b/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/l5ergphonwjr8k0/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "match_key": "30/11_19:30_italy_youth_tajikistanu17_youth"
+        },
+        {
+          "name": "⚽ [19:30 30/11] Italy U17 vs Tajikistan U17 (BLV Nhà đài) - Phá Làng TV",
+          "url": "https://lilive1.eu.cc/live/60488d2619d4167ecdc1ae51ab5a6bb3/playlist.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/l5ergphonwjr8k0/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "match_key": "30/11_19:30_italy_youth_tajikistanu17_youth"
+        },
+        {
+          "name": "⚽ [20:00 30/11] Brazil U17 vs Mozambique U17 (BLV LÃM LÀNG) [geo] - Phá Làng TV",
+          "url": "https://pull1.digitalcdn.net/live/481c202737744336b30950a044c580d0/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/x7lm7phkg8om2wd/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "match_key": "30/11_20:00_brazil_youth_mozambiqueu17_youth"
+        },
+        {
+          "name": "⚽ [20:00 30/11] Brazil U17 vs Mozambique U17 (BLV Nhà đài) - Phá Làng TV",
+          "url": "https://lilive1.eu.cc/live/f74d690bd2fe0417ed87828046ee9686/playlist.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/x7lm7phkg8om2wd/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "match_key": "30/11_20:00_brazil_youth_mozambiqueu17_youth"
+        },
+        {
+          "name": "⚽ [20:30 30/11] Bỉ U17 vs Ả Rập Xê Út U17 (BLV LÝ LẦY LỘI) [geo] - Phá Làng TV",
+          "url": "https://pull1.digitalcdn.net/live/171f4ca253434a5aa169ccb2a10f26dd/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/3glrw7hwy4kqdyj/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "match_key": "30/11_20:30_belgium_youth_saudiarabia_youth"
+        },
+        {
+          "name": "⚽ [20:30 30/11] Bỉ U17 vs Ả Rập Xê Út U17 (BLV Nhà đài) - Phá Làng TV",
+          "url": "https://lilive1.eu.cc/live/78a9c876dde778bf1bf494c8b87d461b/playlist.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/3glrw7hwy4kqdyj/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "match_key": "30/11_20:30_belgium_youth_saudiarabia_youth"
+        },
+        {
+          "name": "⚽ [22:00 30/11] Mexico U17 vs Argentina U17 (BLV LÝ LIỀU LĨNH) [geo] - Phá Làng TV",
+          "url": "https://pull1.digitalcdn.net/live/d335dd8ef17e4a11bf2f9f3b8fed5220/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/x7lm7phkkxjm2wd/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "match_key": "30/11_22:00_argentina_youth_mexico_youth"
+        },
+        {
+          "name": "⚽ [22:30 30/11] Tây Ban Nha U17 vs Uzbekistan U17 (BLV LÝ LONG) [geo] - Phá Làng TV",
+          "url": "https://pull1.digitalcdn.net/live/dc77535f3f5b4483b033de523bf993d3/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/4jwq2gh4elvm0ve/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "match_key": "30/11_22:30_spain_youth_uzbekistan_youth"
+        },
+        {
+          "name": "⚽ [23:00 30/11] Goztepe vs Trabzonspor (BLV LÝ LẦY LỘI) [geo] - Phá Làng TV",
+          "url": "https://pull1.digitalcdn.net/live/3a2ec54dbe184957b05e827bca988396/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/x7lm7phkw15m2wd/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "match_key": "30/11_23:00_goztepe_trabzonspor"
+        },
+        {
+          "name": "⚽ [00:30 01/12] Lecce vs Atalanta (BLV LÃM LÀNG) [geo] - Phá Làng TV",
+          "url": "https://pull1.digitalcdn.net/live/14aa08bb48fa45b3b6727220b85f90aa/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/kjw2r09hvnwrz84/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "match_key": "01/12_00:30_atalanta_lecce"
+        },
+        {
+          "name": "⚽ [01:00 01/12] Besiktas JK vs Galatasaray (BLV LÝ LẠNH LÙNG) [geo] - Phá Làng TV",
+          "url": "https://pull1.digitalcdn.net/live/c99e887ed6f94e61adf87ae2ee78f99a/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/gy0or5jhdpgqwzv/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "match_key": "01/12_01:00_besiktasjk_galatasaray"
+        },
+        {
+          "name": "⚽ [02:45 01/12] Cagliari vs Milan (BLV LÝ LONG) [geo] - Phá Làng TV",
+          "url": "https://pull1.digitalcdn.net/live/83d6d93eb1134dafa7ddef1eb39e06a8/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/kn54qllh6xwqvy9/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "match_key": "01/12_02:45_acmilan_cagliari"
+        },
+        {
+          "name": "🏐 [14:00 01/12] Đà Nẵng vs Khành Hòa (BLV LÃM LÀNG) [geo] - Phá Làng TV",
+          "url": "https://pull1.digitalcdn.net/live/503142d7b3b8474bbab71d8f7eb697a7/index.m3u8",
+          "logo": "https://thumb.wikimedia.org/wikipedia/vi/thumb/f/f6/Emblem_of_Da_Nang_City.png/250px-Emblem_of_Da_Nang_City.png",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "match_key": "01/12_14:00_danang_khanhhoa"
+        },
+        {
+          "name": "⚽ [15:30 01/12] Huda Huế vs PVF-CAND FC (BLV LÝ LÀNG LÁ) [geo] - Phá Làng TV",
+          "url": "https://pull1.digitalcdn.net/live/cb05b9fb34824fe395436d539d46dd24/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/k82rekh96p9repz/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "match_key": "01/12_15:30_hudahue_pvfcand"
+        },
+        {
+          "name": "🏐 [16:30 01/12] Hà Nội vs Quân Đội (BLV LÝ LIỀU LĨNH) [geo] - Phá Làng TV",
+          "url": "https://pull1.digitalcdn.net/live/0ccae8b0692142f89fdb82649729b21f/index.m3u8",
+          "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Logo_Hanoi.png/250px-Logo_Hanoi.png",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "match_key": "01/12_16:30_hanoi_india"
+        }
+      ]
+    },
+    {
+      "name": "⚡ Vua Sân Cỏ TV",
+      "channels": [
+        {
+          "name": "⚽ [18:00 30/11] Kudrivka vs Metalist 1925 Kharkiv (BLV Doanh Chính) - Vua Sân Cỏ TV",
+          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-2.m3u8",
+          "logo": "https://global-cdn.cdnx.tech/football/team/93a284afbe83abb6ce3cfb28479988cd.png",
+          "competition": "",
+          "group": "⚡ Vua Sân Cỏ TV",
+          "match_key": "30/11_18:00_kudrivka_metalist1925kharkiv"
+        },
+        {
+          "name": "⚽ [19:05 30/11] Al-Anwar Club vs Al Zulfi (BLV Tào Duệ) - Vua Sân Cỏ TV",
+          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-15.m3u8",
+          "logo": "https://global-cdn.cdnx.tech/football/team/112d2346959358934a9daf50169ba7b4.png",
+          "competition": "",
+          "group": "⚡ Vua Sân Cỏ TV",
+          "match_key": "30/11_19:05_alanwarclub_alzulfi"
+        },
+        {
+          "name": "⚽ [19:30 30/11] Italy U17 vs Tajikistan U17 (BLV Trần Cảnh) - Vua Sân Cỏ TV",
+          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-18.m3u8",
+          "logo": "https://global-cdn.cdnx.tech/football/team/775bc655c77d679c193f1982dac04668.png",
+          "competition": "",
+          "group": "⚡ Vua Sân Cỏ TV",
+          "match_key": "30/11_19:30_italy_youth_tajikistanu17_youth"
+        },
+        {
+          "name": "⚽ [19:35 30/11] Al Okhdood vs Hajer (BLV Huyền Diệp) - Vua Sân Cỏ TV",
+          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-4.m3u8",
+          "logo": "https://global-cdn.cdnx.tech/football/team/47edbc8776467d4a14314c82b25344ab.png",
+          "competition": "",
+          "group": "⚡ Vua Sân Cỏ TV",
+          "match_key": "30/11_19:35_alokhdood_hajer"
+        },
+        {
+          "name": "⚽ [20:30 30/11] Belgium U17 vs Saudi Arabia U17 (BLV Lê Lợi) - Vua Sân Cỏ TV",
+          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-6.m3u8",
+          "logo": "https://global-cdn.cdnx.tech/football/team/f40723ed94042ea9ea36bfb5ad4157b2.png",
+          "competition": "",
+          "group": "⚡ Vua Sân Cỏ TV",
+          "match_key": "30/11_20:30_belgium_youth_saudiarabia_youth"
+        },
+        {
+          "name": "⚽ [21:30 30/11] Ireland U17 vs Cote d'Ivoire U17 (BLV Lê Hoàn) - Vua Sân Cỏ TV",
+          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-5.m3u8",
+          "logo": "https://global-cdn.cdnx.tech/football/team/c940e50f90b9e73f42045c05d49c6e17.png",
+          "competition": "",
+          "group": "⚡ Vua Sân Cỏ TV",
+          "match_key": "30/11_21:30_cotedivoireu17_youth_ireland_youth"
+        },
+        {
+          "name": "⚽ [22:00 30/11] Mexico U17 vs Argentina U17 (BLV Nguyễn Ánh) - Vua Sân Cỏ TV",
+          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-11.m3u8",
+          "logo": "https://global-cdn.cdnx.tech/football/team/3653cce234494bfbd33e077f4a028f66.png",
+          "competition": "",
+          "group": "⚡ Vua Sân Cỏ TV",
+          "match_key": "30/11_22:00_argentina_youth_mexico_youth"
+        },
+        {
+          "name": "⚽ [22:15 30/11] Al Wehda Mecca vs Al Najma(KSA) (BLV Dương Kiên) - Vua Sân Cỏ TV",
+          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-3.m3u8",
+          "logo": "https://global-cdn.cdnx.tech/football/team/b510505e58cd138df949e152ab1c85f4.png",
+          "competition": "",
+          "group": "⚡ Vua Sân Cỏ TV",
+          "match_key": "30/11_22:15_alnajmaksa_alwehdamecca"
+        },
+        {
+          "name": "⚽ [22:30 30/11] Chile U17 vs Morocco U17 (BLV Nguyễn Đảm) - Vua Sân Cỏ TV",
+          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-12.m3u8",
+          "logo": "https://global-cdn.cdnx.tech/football/team/76b605730bd2606bbcb290f1244dac9a.png",
+          "competition": "",
+          "group": "⚡ Vua Sân Cỏ TV",
+          "match_key": "30/11_22:30_chileu17_youth_morocco_youth"
+        },
+        {
+          "name": "⚽ [22:30 30/11] Spain U17 vs Uzbekistan U17 (BLV Lưu Bang) - Vua Sân Cỏ TV",
+          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-7.m3u8",
+          "logo": "https://global-cdn.cdnx.tech/football/team/e5858bd2ddb51631a85b1af22f5a1a6a.png",
+          "competition": "",
+          "group": "⚡ Vua Sân Cỏ TV",
+          "match_key": "30/11_22:30_spain_youth_uzbekistan_youth"
+        },
+        {
+          "name": "⚽ [23:00 30/11] Goztepe vs Trabzonspor (BLV Trần Hoàng) - Vua Sân Cỏ TV",
+          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-19.m3u8",
+          "logo": "https://global-cdn.cdnx.tech/football/team/f05792a374a09fe90bc276305f1dc1e1.png",
+          "competition": "",
+          "group": "⚡ Vua Sân Cỏ TV",
+          "match_key": "30/11_23:00_goztepe_trabzonspor"
         }
       ]
     }
@@ -2711,56 +3735,56 @@
     {
       "home_team": "Utah Jazz",
       "away_team": "Phoenix Suns",
-      "home_score": "82",
-      "away_score": "82",
+      "home_score": "90",
+      "away_score": "85",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "34.1 - 3rd",
+      "detail": "7:24 - 4th",
       "date": "2026-11-29T22:00Z"
     },
     {
       "home_team": "Detroit Pistons",
       "away_team": "Orlando Magic",
-      "home_score": "25",
-      "away_score": "35",
+      "home_score": "41",
+      "away_score": "45",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "9:13 - 2nd",
+      "detail": "3:56 - 2nd",
       "date": "2026-11-29T23:00Z"
     },
     {
       "home_team": "New York Knicks",
       "away_team": "Atlanta Hawks",
-      "home_score": "30",
-      "away_score": "46",
+      "home_score": "45",
+      "away_score": "60",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "8:28 - 2nd",
+      "detail": "3:02 - 2nd",
       "date": "2026-11-29T23:00Z"
     },
     {
       "home_team": "Toronto Raptors",
       "away_team": "Denver Nuggets",
-      "home_score": "32",
-      "away_score": "29",
+      "home_score": "48",
+      "away_score": "46",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "10:21 - 2nd",
+      "detail": "3:49 - 2nd",
       "date": "2026-11-29T23:00Z"
     },
     {
       "home_team": "Portland Trail Blazers",
       "away_team": "New Orleans Pelicans",
-      "home_score": "25",
-      "away_score": "27",
+      "home_score": "39",
+      "away_score": "34",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "10:54 - 2nd",
+      "detail": "6:45 - 2nd",
       "date": "2026-11-29T23:00Z"
     },
     {
