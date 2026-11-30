@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 19:27:33",
+  "updated_at": "2026-11-30 19:41:59",
   "live_events": [
     {
       "key": "30/11_18:00_kudrivka_metalist1925kharkiv",
@@ -106,15 +106,6 @@
           "competition": "Indian League Division 1",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "30/11_17:30_gokulamkerala_sreenidideccan"
-        },
-        {
-          "name": "⚽ [17:30 30/11] Sreenidi Deccan vs Gokulam Kerala FC (BLV RAMBO) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-534055_lhd.m3u8?txSecret=b91a37e38c85c72861c92ecfed7c8fef&txTime=6b0dbfc1",
-          "logo": "https://sta.vnres.co/file/common/20260531/a44085bd0a0451b447f24abf420bc722.jpg",
-          "competition": "IND D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
           "match_key": "30/11_17:30_gokulamkerala_sreenidideccan"
         },
         {
@@ -688,6 +679,73 @@
       "number": 12
     },
     {
+      "key": "30/11_19:45_fajrsepasi_golgohar",
+      "match_key": "30/11_19:45_fajrsepasi_golgohar",
+      "c_home": "golgohar",
+      "c_away": "fajrsepasi",
+      "homeTeam": "Gol Gohar",
+      "awayTeam": "Fajr Sepasi",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "19:45",
+      "date": "30/11",
+      "timestamp": 1796042700000,
+      "league": "OTHER",
+      "leagueName": "Bóng đá Quốc tế",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [19:45 30/11] Gol Gohar FC vs Fajr Sepasi (BLV NGƯỜI TRÂU) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/gohar-fajr-irnpro/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/39a498d9-de1e-4ead-b0c7-c9e954b699f5",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "30/11_19:45_fajrsepasi_golgohar"
+        }
+      ],
+      "displayTitle": "🔴 [19:45 30/11] Gol Gohar vs Fajr Sepasi",
+      "number": 13
+    },
+    {
+      "key": "30/11_19:50_brazil_youth_u17mozambique_youth",
+      "match_key": "30/11_19:50_brazil_youth_u17mozambique_youth",
+      "c_home": "brazil_youth",
+      "c_away": "u17mozambique_youth",
+      "homeTeam": "Brazil U17",
+      "awayTeam": "U17 Mozambique",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "19:50",
+      "date": "30/11",
+      "timestamp": 1796043000000,
+      "league": "OTHER",
+      "leagueName": "U17 Quốc tế",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [19:50 30/11] U17 Brazil vs U17 Mozambique (TV360+ 14) - F4K Sport",
+          "url": "https://rr1-ateme.tv360.vn/live/eds/472472/DASH_DRM_MHL_2s_event2/index.mpd?cdntoken=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiL2xpdmUvZWRzLzQ3MjQ3Mi9EQVNIX0RSTV9NSExfMnNfZXZlbnQyLyIsImV4cCI6MTc5NjA1NjUxOH0.1LKfUnOpJ2Dk6fpdg4b6uuL9q5QV_suIHX-eBFdcUJOklZ-igHj8OHG3wAZgSQ68vQdLDnaB0LHoIEfTYhVWNQ&screen=MHL&uid=294779473",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/11/28/23/1795882252668/7c64fa351979_1280_720.png",
+          "competition": "",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "dash": true,
+          "clearKey": {
+            "keyId": "807890b3dba7517b90e568e8be4ddaa4",
+            "key": "bb89427403116b132f9fbb34cd616347"
+          },
+          "match_key": "30/11_19:50_brazil_youth_u17mozambique_youth"
+        }
+      ],
+      "displayTitle": "🔴 [19:50 30/11] Brazil U17 vs U17 Mozambique",
+      "number": 14
+    },
+    {
       "key": "30/11_21:20_alqadisiya_alsalibikhaet",
       "match_key": "30/11_21:20_alqadisiya_alsalibikhaet",
       "c_home": "alsalibikhaet",
@@ -718,7 +776,7 @@
         }
       ],
       "displayTitle": "⚽ [21:20 30/11] Al Salibikhaet vs Al Qadisiya Sc",
-      "number": 13
+      "number": 15
     },
     {
       "key": "30/11_23:00_bukovynachernivtsi_shakhtardonetsk",
@@ -769,7 +827,7 @@
         }
       ],
       "displayTitle": "⚽ [23:00 30/11] Shakhtar Donetsk vs Bukovyna",
-      "number": 14
+      "number": 16
     },
     {
       "key": "30/11_23:30_fakelvoronezh_spartakmoscow",
@@ -822,7 +880,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 30/11] Fakel Voronezh vs Spartak Moscow",
-      "number": 15
+      "number": 17
     },
     {
       "key": "30/11_23:40_alfahaheel_kazma",
@@ -855,7 +913,7 @@
         }
       ],
       "displayTitle": "⚽ [23:40 30/11] Kazma vs Al Fahaheel Sc",
-      "number": 16
+      "number": 18
     },
     {
       "key": "01/12_00:30_atalanta_lecce",
@@ -935,7 +993,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 01/12] Lecce vs Atalanta",
-      "number": 17
+      "number": 19
     },
     {
       "key": "01/12_02:45_acmilan_cagliari",
@@ -986,7 +1044,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 01/12] Cagliari vs AC Milan",
-      "number": 18
+      "number": 20
     },
     {
       "key": "01/12_03:00_getafe_rcdespanyoldebarcelona",
@@ -1039,7 +1097,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 01/12] Espanyol vs Getafe",
-      "number": 19
+      "number": 21
     },
     {
       "key": "01/12_17:00_pohangsteelers_shanghaiport",
@@ -1083,7 +1141,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 01/12] Pohang vs Shanghai Port",
-      "number": 20
+      "number": 22
     },
     {
       "key": "01/12_17:00_newcastle_visselkobe",
@@ -1125,7 +1183,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 01/12] Vissel Kobe vs Newcastle United",
-      "number": 21
+      "number": 23
     },
     {
       "key": "01/12_17:00_cahn_kashiwareysol",
@@ -1178,7 +1236,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 01/12] Kashiwa Reysol vs CAHN",
-      "number": 22
+      "number": 24
     },
     {
       "key": "01/12_19:15_beijingguoan_ratchaburi",
@@ -1211,7 +1269,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 01/12] Beijing Guoan vs Ratchaburi",
-      "number": 23
+      "number": 25
     },
     {
       "key": "01/12_19:15_buriramunited_kyotosanga",
@@ -1244,7 +1302,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 01/12] Buriram United vs Kyoto Sanga",
-      "number": 24
+      "number": 26
     },
     {
       "key": "01/12_19:15_daejeonhanacitizen_johordarultazim",
@@ -1277,7 +1335,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 01/12] Johor Darul Tazim vs Daejeon Hana Citizen",
-      "number": 25
+      "number": 27
     },
     {
       "key": "01/12_19:15_daejeon_johordt",
@@ -1310,7 +1368,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 01/12] Johor Dt vs Daejeon",
-      "number": 26
+      "number": 28
     },
     {
       "key": "01/12_21:20_alttadamonkuw_kuwait",
@@ -1343,7 +1401,7 @@
         }
       ],
       "displayTitle": "⚽ [21:20 01/12] Al Ttadamonkuw vs Kuwait",
-      "number": 27
+      "number": 29
     },
     {
       "key": "01/12_23:35_alsalmiya_kuwait",
@@ -1376,7 +1434,7 @@
         }
       ],
       "displayTitle": "⚽ [23:35 01/12] Kuwait vs Al Salmiya",
-      "number": 28
+      "number": 30
     },
     {
       "key": "02/12_03:00_coventrycity_ipswich",
@@ -1409,7 +1467,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 02/12] Coventry City vs Ipswich Town",
-      "number": 29
+      "number": 31
     },
     {
       "key": "02/12_17:00_gambaosaka_jeonbukhyundaimotors",
@@ -1442,7 +1500,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 02/12] Jeonbuk Hyundai Motors vs Gamba Osaka",
-      "number": 30
+      "number": 32
     },
     {
       "key": "02/12_19:15_kashimaantlers_port",
@@ -1475,13 +1533,43 @@
         }
       ],
       "displayTitle": "⚽ [19:15 02/12] Port vs Kashima Antlers",
-      "number": 31
+      "number": 33
     }
   ],
   "source_groups": [
     {
       "name": "🐔 Gà Vàng / Tiếu Lâm",
       "channels": [
+        {
+          "name": "⚽ [19:35 30/11] Al Okhdood Vs Hajer (BLV Gà Siêu Gáy) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/21d45d61bedc9b55780ced7ac5284099.png",
+          "home_logo": "https://img.cltvap.cc/football/team/47edbc8776467d4a14314c82b25344ab.png",
+          "away_logo": "https://img.cltvap.cc/football/team/cd395fd8e7ba7036a13ac241a0e090a5.png",
+          "competition": "Saudi Arabia Division 1",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "30/11_19:35_alokhdood_hajer"
+        },
+        {
+          "name": "⚽ [19:30 30/11] Italy U17 Vs Tajikistan U17 (BLV Gà Siêu Nhí) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/301263.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/8f1cede667dd40babe801d43821420aa.png",
+          "home_logo": "https://img.cltvap.cc/football/team/775bc655c77d679c193f1982dac04668.png",
+          "away_logo": "https://img.cltvap.cc/football/team/79d0360cd882c01f1ac008b3bb85feb3.png",
+          "competition": "FIFA U17 World Cup",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "30/11_19:30_italy_youth_tajikistanu17_youth"
+        },
+        {
+          "name": "⚽ [19:30 30/11] Croatia U17 Vs Uruguay U17 (BLV Gà Siêu Tồ) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/8f1cede667dd40babe801d43821420aa.png",
+          "home_logo": "https://img.cltvap.cc/football/team/0c383e8deecbd58d5cbdfd324132b91f.png",
+          "away_logo": "https://img.cltvap.cc/football/team/3068cfc254b9a77c7eac84c9565eeeab.png",
+          "competition": "FIFA U17 World Cup",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "30/11_19:30_croatia_youth_uruguay_youth"
+        },
         {
           "name": "⚽ [18:00 30/11] Kudrivka Vs Metalist 1925 Kharkiv (BLV Gà Siêu Kiêu) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/741294.m3u8|Referer=https://gavangtvttbdo.tv/",
@@ -1511,36 +1599,6 @@
           "competition": "Saudi Arabia Division 1",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "30/11_19:05_alanwarclub_alzulfi"
-        },
-        {
-          "name": "⚽ [19:30 30/11] Italy U17 Vs Tajikistan U17 (BLV Gà Siêu Nhí) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/301263.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/8f1cede667dd40babe801d43821420aa.png",
-          "home_logo": "https://img.cltvap.cc/football/team/775bc655c77d679c193f1982dac04668.png",
-          "away_logo": "https://img.cltvap.cc/football/team/79d0360cd882c01f1ac008b3bb85feb3.png",
-          "competition": "FIFA U17 World Cup",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "30/11_19:30_italy_youth_tajikistanu17_youth"
-        },
-        {
-          "name": "⚽ [19:30 30/11] Croatia U17 Vs Uruguay U17 (BLV Gà Siêu Tồ) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/8f1cede667dd40babe801d43821420aa.png",
-          "home_logo": "https://img.cltvap.cc/football/team/0c383e8deecbd58d5cbdfd324132b91f.png",
-          "away_logo": "https://img.cltvap.cc/football/team/3068cfc254b9a77c7eac84c9565eeeab.png",
-          "competition": "FIFA U17 World Cup",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "30/11_19:30_croatia_youth_uruguay_youth"
-        },
-        {
-          "name": "⚽ [19:35 30/11] Al Okhdood Vs Hajer (BLV Gà Siêu Gáy) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/21d45d61bedc9b55780ced7ac5284099.png",
-          "home_logo": "https://img.cltvap.cc/football/team/47edbc8776467d4a14314c82b25344ab.png",
-          "away_logo": "https://img.cltvap.cc/football/team/cd395fd8e7ba7036a13ac241a0e090a5.png",
-          "competition": "Saudi Arabia Division 1",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "30/11_19:35_alokhdood_hajer"
         },
         {
           "name": "⚽ [20:00 30/11] Nagaland Vs Dempo (BLV Gà Siêu Ngố) - Gà Vàng",
@@ -2128,16 +2186,6 @@
           "match_key": "30/11_20:30_belgium_youth_saudiarabia_youth"
         },
         {
-          "name": "⚽ [21:30 30/11] Ireland U17 vs Ivory Coast U17 (BLV Tam Mao) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/23186_republic-of-ireland-u17.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/23186_republic-of-ireland-u17.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/39214_ivory-coast-u17.jpg",
-          "competition": "FIFA U17 World Cup",
-          "group": "🍵 Xôi Chè TV",
-          "match_key": "30/11_21:30_ireland_youth_ivorycoastu17_youth"
-        },
-        {
           "name": "⚽ [22:00 30/11] Mexico U17 vs Argentina U17 (BLV Khô Mật) - Xôi Chè",
           "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
           "logo": "https://apiv3.apifootball.com/badges/8911_mexico-u17.jpg",
@@ -2388,82 +2436,6 @@
             "key": "b1e8e45770999a9207e2dbd69c71e653"
           },
           "match_key": "30/11_21:20_ireland_youth_russia_youth"
-        },
-        {
-          "name": "📺 TV360+ 1 (Trực tiếp) - TV360",
-          "url": "https://fo-hlc.tv360.vn/bpk-tv/198/output/index.mpd?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTYwNTQ4NjgsInVyaSI6Ii9icGstdHYvMTk4L291dHB1dC9pbmRleC5tcGQifQ.R35XLaPeGy1zPIn0r9uQG5nQytgbrQXnIWMZcY6V2qU&minrate=0&maxrate=12000000&uid=294779473",
-          "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776266760359/ba1ca843cd06_480_270.png",
-          "group": "F4K Sport",
-          "dash": true,
-          "clearKey": {
-            "keyId": "ffb0e442ac9859889ba2d0b25998f4d0",
-            "key": "c00ed704a19ae3c04239ce03348f01f7"
-          }
-        },
-        {
-          "name": "📺 TV360+ 2 (Trực tiếp) - TV360",
-          "url": "https://rr1-ateme.tv360.vn/live/eds/199199/DASH_DRM_MHL_2s_event2/index.mpd?cdntoken=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiL2xpdmUvZWRzLzE5OTE5OS9EQVNIX0RSTV9NSExfMnNfZXZlbnQyLyIsImV4cCI6MTc5NjA1NDg3NH0.8Rr6Qjs_kN-Z99OTKFGnHoUsDyIPU_vO_cXIUj39QsVWyeXdZFxfWZkN2pzu1OtJd5jUc-z5cPuBelcKJAl9IQ&screen=MHL&uid=294779473",
-          "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776266826697/9647033848f3_480_270.png",
-          "group": "F4K Sport",
-          "dash": true,
-          "clearKey": {
-            "keyId": "2c24f672f7715433a83953e74ae564b1",
-            "key": "10a63f9f2ccd81dfc4a05263c2fd1575"
-          }
-        },
-        {
-          "name": "📺 TV360+ 3 (Trực tiếp) - TV360",
-          "url": "https://rr1-ateme.tv360.vn/live/eds/200200/DASH_DRM_MHL_2s_event2/index.mpd?cdntoken=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiL2xpdmUvZWRzLzIwMDIwMC9EQVNIX0RSTV9NSExfMnNfZXZlbnQyLyIsImV4cCI6MTc5NjA1NDg3N30.t8FMutmvG-Dl4oSEPmQr0grLoX_mcOj2fCfE4J5LznorGM6Jg8lchlOjQEyjkWDDBp0YFMHCvjHbPCLlKI76Ug&screen=MHL&uid=294779473",
-          "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776266894249/af82cd28fcda_480_270.png",
-          "group": "F4K Sport",
-          "dash": true,
-          "clearKey": {
-            "keyId": "8405a15e96b35497bde131a29e7fb67e",
-            "key": "adb30d908915cf14760880240961a5ed"
-          }
-        },
-        {
-          "name": "📺 TV360+ 4 (Trực tiếp) - TV360",
-          "url": "https://rr1-ateme.tv360.vn/live/eds/201201/DASH_DRM_MHL_2s_event2/index.mpd?cdntoken=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiL2xpdmUvZWRzLzIwMTIwMS9EQVNIX0RSTV9NSExfMnNfZXZlbnQyLyIsImV4cCI6MTc5NjA1NjQ0M30.LLYLC6kPLAfy4XhqIXKJ4pT7NhGef2KH_aH6eb96WSXas6FFxt0Q5DE6qNqY5xJKnfuR2tvCteRK_XbFUM0dXQ&screen=MHL&uid=294779473",
-          "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776266956801/9a85754a5bd9_480_270.png",
-          "group": "F4K Sport",
-          "dash": true,
-          "clearKey": {
-            "keyId": "f6ae18fbe05a596da5c9ea312d3257e2",
-            "key": "9e1eda8e6c4405c3751300309eb5822c"
-          }
-        },
-        {
-          "name": "📺 TV360+ 9 (Trực tiếp) - TV360",
-          "url": "https://fo-hlc.tv360.vn/bpk-tv/379/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTYwNTY0NzksInVyaSI6Ii9icGstdHYvMzc5L291dHB1dC9pbmRleC5tM3U4In0.wt8C9KN30JtcL9n3DmfBuLSoPRzdbrbLfNHlfzOE_PI&minrate=0&maxrate=12000000&uid=294779473",
-          "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776267283364/c30a206da84a_480_270.png",
-          "group": "F4K Sport",
-          "dash": false,
-          "clearKey": null
-        },
-        {
-          "name": "📺 TV360+ 11 (Trực tiếp) - TV360",
-          "url": "https://rr1-ateme.tv360.vn/live/eds/450/HLS_Clean_MHL_2s/index.m3u8?cdntoken=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiL2xpdmUvZWRzLzQ1MC9ITFNfQ2xlYW5fTUhMXzJzLyIsImV4cCI6MTc5NjA1NjQ4Mn0.ylZikKGDgV0Zn2PVuhbQBXuplo-d3TnaoFqot4RfkGXPDFd_sLjX0yB0ntON7S77VGmyIY1zBAf58BClq_aRiA&screen=MHL&uid=294779473",
-          "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776267558745/5fc303f5ba08_480_270.png",
-          "group": "F4K Sport",
-          "dash": false,
-          "clearKey": null
-        },
-        {
-          "name": "📺 TV360 (Trực tiếp) - TV360",
-          "url": "https://rr1-ateme.tv360.vn/live/eds/427/HLS_Clean_MHL_2s/index.m3u8?cdntoken=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiL2xpdmUvZWRzLzQyNy9ITFNfQ2xlYW5fTUhMXzJzLyIsImV4cCI6MTc5NjA1NjUzMH0._vHjXV0ZcP-HyZtVpBGgwB5d3ZU9-PQ_76alHck1tkABgzSOSOfaTC_IbfoSMLhU623Q1Uwo-CDnqeD0lJ7I6w&screen=MHL&uid=294779473",
-          "logo": "https://img-evg1.tv360.vn/image1/2025/09/17/17/175810574912/a5f8181388ab_480_270.png",
-          "group": "F4K Sport",
-          "dash": false,
-          "clearKey": null
-        },
-        {
-          "name": "📺 Livestream 01 (Trực tiếp) - TV360",
-          "url": "https://livestream-evg8.tv360.vn/CGJs-5FjvYug8SLUujneFw/1796121507/manifest/livestream-04/master.m3u8?manifestfilter=video_bitrate:1-12767168&uid=294779473",
-          "logo": "https://img-evg1.tv360.vn/image1/2026/11/13/14/1794555156822/96350250891c_480_270.png",
-          "group": "F4K Sport",
-          "dash": false,
-          "clearKey": null
         }
       ]
     },
@@ -2471,200 +2443,199 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "⚽ [LIVE 30/11] Italy U17 vs Tajikistan U17 (BLV MESSI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912141_lhd.m3u8?auth_key=1796045169-0-0-e9ea60e9b3cdc936df1f7c55d8fca870",
-          "logo": "https://sta.vnres.co/file/common/20260921/32dab24969cdc56b5a89699f44afb3d6.jpg",
-          "competition": "WCU17",
-          "group": "🐿️ SocoLive"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Al Okhdood vs Hajer (BLV A BỆU) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1796045169-0-0-353c7c12c08c7a056d28f77332315648",
-          "logo": "https://sta.vnres.co/file/common/20260830/683bbb96de277e28f88b1d08678ac124.png",
-          "competition": "KSA D1",
-          "group": "🐿️ SocoLive"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Al-Anwar Club vs Al Zulfi (BLV TOMIA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1796045169-0-0-648b67e29a126bce368221a94734b45b",
-          "logo": "https://sta.vnres.co/file/common/20260930/5aa7f6299a4734f2756322a13c09e2fe.png",
-          "competition": "KSA D1",
-          "group": "🐿️ SocoLive"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Croatia U17 vs Uruguay U17 (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=2bf625bc324cd35aeee6c0b2d3f6dbe9&txTime=6b0dbfc1",
-          "logo": "https://sta.vnres.co/file/common/20261130/e839a793d89831211a8ac85201e629ac.png",
-          "competition": "WCU17",
-          "group": "🐿️ SocoLive"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Italy U17 vs Tajikistan U17 (BLV TYPN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912009_lhd.m3u8?auth_key=1796045169-0-0-46ce5b79915bf376d8902a3cd5afd367",
-          "logo": "https://sta.vnres.co/file/common/20261122/e3ef98fd52df7beafd30997ac8e16b7c.png",
-          "competition": "WCU17",
-          "group": "🐿️ SocoLive"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Italy U17 vs Tajikistan U17 (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796045169-0-0-15fd1dee40923e981c95f44f65206d41",
-          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
-          "competition": "WCU17",
-          "group": "🐿️ SocoLive"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Al-Anwar Club vs Al Zulfi (BLV THẠCH TÚ) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-9912116_lhd.m3u8?txSecret=bde24a1a71f34d83f7a8c9a57b939019&txTime=6b0dbfc1",
-          "logo": "https://sta.vnres.co/file/common/20260914/f04c175cdb83fc9fca5281ccb9f1a78e.jpg",
-          "competition": "KSA D1",
-          "group": "🐿️ SocoLive"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Al-Anwar Club vs Al Zulfi (BLV ANH TÀI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-406865_lhd.m3u8?auth_key=1796045169-0-0-ebfe61b288293bbdcede6c75e89e549e",
-          "logo": "https://sta.vnres.co/file/common/20241220/6200343fea7ece69d7d92ae718616478.jpg",
-          "competition": "KSA D1",
-          "group": "🐿️ SocoLive"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Al-Anwar Club vs Al Zulfi (BLV ENZO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1796045169-0-0-d3b990b2821b69f5a8fe634708d30674",
-          "logo": "https://sta.vnres.co/file/common/20260827/1d4f9eca02a381435aaec138589dd9ef.jpg",
-          "competition": "KSA D1",
-          "group": "🐿️ SocoLive"
-        },
-        {
           "name": "⚽ [LIVE 30/11] Italy U17 vs Tajikistan U17 (BLV SAO LA) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-9912140_lhd.m3u8?txSecret=c18087f8fe5ab3fa203858cbebfac88e&txTime=6b0dbfc1",
+          "url": "https://pull.niur.live/live/stream-9912140_lhd.m3u8?txSecret=4d3169bcc387ffbae55c2e579ac69253&txTime=6b0dc309",
           "logo": "https://sta.vnres.co/file/common/20261005/2b72a0469f61591dc16676f4ff5d1c78.jpg",
           "competition": "WCU17",
           "group": "🐿️ SocoLive"
         },
         {
           "name": "⚽ [LIVE 30/11] Italy U17 vs Tajikistan U17 (BLV A MÂN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-627718_lhd.m3u8?auth_key=1796045169-0-0-00bf2a4d5b30b250313f89b3c43cd9f0",
+          "url": "https://pull.niues.live/live/stream-627718_lhd.m3u8?auth_key=1796046009-0-0-bfae3dc54f165a5787f2b9e9a2a1531f",
           "logo": "https://sta.vnres.co/file/common/20260831/8c106fa0fe146cf7929663e53e921ba0.jpg",
           "competition": "WCU17",
           "group": "🐿️ SocoLive"
         },
         {
-          "name": "⚽ [LIVE 30/11] Italy U17 vs Tajikistan U17 (BLV CURRY) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-622240_lhd.m3u8?txSecret=088125d35e329db8e18fb0b16522b444&txTime=6b0dbfc1",
-          "logo": "https://sta.vnres.co/file/common/20261130/e91bdd82b2c76232265f023f7b59c737.jpg",
-          "competition": "WCU17",
-          "group": "🐿️ SocoLive"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Brazil U17 vs Mozambique U17 (BLV CUỘI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912146_lhd.m3u8?auth_key=1796045169-0-0-cf428ac0ad6f2e13e93e7ab58a2e9158",
-          "logo": "https://sta.vnres.co/file/common/20261125/d7e123aad69badb6c331ff288c8962e3.png",
-          "competition": "WCU17",
-          "group": "🐿️ SocoLive"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Al Okhdood vs Hajer (BLV LOKA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912133_lhd.m3u8?auth_key=1796045169-0-0-54c9269132793b20c57dc403679aa33b",
-          "logo": "https://sta.vnres.co/file/common/20260411/c1490960e7f4b63fdc78206c576d2da8.png",
+          "name": "⚽ [LIVE 30/11] Al-Anwar Club vs Al Zulfi (BLV TOMIA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1796046009-0-0-3b13a7e08b1eec6476178f3c2efa1f37",
+          "logo": "https://sta.vnres.co/file/common/20260930/5aa7f6299a4734f2756322a13c09e2fe.png",
           "competition": "KSA D1",
           "group": "🐿️ SocoLive"
         },
         {
-          "name": "⚽ [LIVE 30/11] Brazil U17 vs Mozambique U17 (BLV ALEX) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-532081_lhd.m3u8?auth_key=1796045169-0-0-8ecc750fa7d1e006933b6af84389695d",
-          "logo": "https://sta.vnres.co/file/common/20260729/32864b982ba0170f6ed062af85514671.jpg",
-          "competition": "WCU17",
+          "name": "⚽ [LIVE 30/11] Al-Anwar Club vs Al Zulfi (BLV THẠCH TÚ) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-9912116_lhd.m3u8?txSecret=bdb68787df127d7996f12eb037403081&txTime=6b0dc309",
+          "logo": "https://sta.vnres.co/file/common/20260914/f04c175cdb83fc9fca5281ccb9f1a78e.jpg",
+          "competition": "KSA D1",
           "group": "🐿️ SocoLive"
         },
         {
-          "name": "⚽ [17:30 30/11] Sreenidi Deccan vs Gokulam Kerala FC (BLV RAMBO) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-534055_lhd.m3u8?txSecret=b91a37e38c85c72861c92ecfed7c8fef&txTime=6b0dbfc1",
-          "logo": "https://sta.vnres.co/file/common/20260531/a44085bd0a0451b447f24abf420bc722.jpg",
-          "competition": "IND D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "30/11_17:30_gokulamkerala_sreenidideccan"
-        },
-        {
           "name": "⚽ [LIVE 30/11] Croatia U17 vs Uruguay U17 (BLV YONE) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-372746_lhd.m3u8?auth_key=1796045169-0-0-4d7c484ca8360bb80cb55558a9bea202",
+          "url": "https://pull.niues.live/live/stream-372746_lhd.m3u8?auth_key=1796046009-0-0-04779e1562dbc6073ee11071b3438836",
           "logo": "https://sta.vnres.co/file/common/20260924/a91b676f0c0421c21f0736714a9a8ecd.jpg",
           "competition": "WCU17",
           "group": "🐿️ SocoLive"
         },
         {
-          "name": "⚽ [LIVE 30/11] Sri Lanka vs Kuwait (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796045169-0-0-f52e1015d9aae708a27e0422fe050099",
-          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
-          "competition": "ACQ",
-          "group": "🐿️ SocoLive"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Sreenidi Deccan vs Gokulam Kerala FC (BLV CÁO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-597929_lhd.m3u8?auth_key=1796045169-0-0-18251690e2078ed6ebf2b3216ee0245c",
-          "logo": "https://sta.vnres.co/file/common/20260312/cb002ebc914e9240a9242c43ec27aacb.jpg",
-          "competition": "IND D1",
-          "group": "🐿️ SocoLive"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Sreenidi Deccan vs Gokulam Kerala FC (BLV ASHAHI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-626841_lhd.m3u8?auth_key=1796045173-0-0-3a69aaddaeb4ed2462019205daf0ed27",
-          "logo": "https://sta.vnres.co/file/common/20261004/9216daa6a451e0195c32ed32619ee7dc.jpg",
-          "competition": "IND D1",
-          "group": "🐿️ SocoLive"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Sreenidi Deccan vs Gokulam Kerala FC (BLV BÒ TƯƠI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-620797_lhd.m3u8?auth_key=1796045169-0-0-f401fec9f91f98e63a5b266409f3861a",
-          "logo": "https://sta.vnres.co/file/common/20261110/737feadacc3c7ef8abd61fe34f1a355c.png",
-          "competition": "IND D1",
-          "group": "🐿️ SocoLive"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Quezon Huskers vs Abra Weavers (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796045169-0-0-e3d2ac1f75be004857ecc0fd4e552175",
-          "logo": "https://sta.vnres.co/file/common/20261107/6a918eae054d1080f2ee99f4fa1a8da6.jpg",
-          "competition": "MPBL",
-          "group": "🐿️ SocoLive"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Novosibirsk W vs MBA Moscow W (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1796045169-0-0-c2aa4ba3a235f986c20bb257deedfdbb",
-          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
-          "competition": "RWBL",
-          "group": "🐿️ SocoLive"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Quezon Huskers vs Abra Weavers (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796045169-0-0-fa0531641d6bdad9ee9af237fbbe6a9a",
-          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
-          "competition": "MPBL",
-          "group": "🐿️ SocoLive"
-        },
-        {
-          "name": "⚽ [LIVE 30/11] Croatia U17 vs Uruguay U17 (BLV A TÚ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912130_lhd.m3u8?auth_key=1796045169-0-0-b419493d75a9fa2492f97a3aebab96dd",
-          "logo": "https://sta.vnres.co/file/common/20260607/678f6480ad0d1ca70b81555c3f8eed28.png",
+          "name": "⚽ [LIVE 30/11] Italy U17 vs Tajikistan U17 (BLV MESSI) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912141_lhd.m3u8?auth_key=1796046009-0-0-4e53d41f8b2fed5b4cc306b4366822f1",
+          "logo": "https://sta.vnres.co/file/common/20260921/32dab24969cdc56b5a89699f44afb3d6.jpg",
           "competition": "WCU17",
           "group": "🐿️ SocoLive"
         },
         {
-          "name": "⚽ [LIVE 30/11] Croatia U17 vs Uruguay U17 (BLV HUCK) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-623653_lhd.m3u8?auth_key=1796045169-0-0-a790dcd5e9e68ec4b3a558c76706099b",
-          "logo": "https://sta.vnres.co/file/common/20261009/92a8fcacc2a1fc05c8f139e677f3b11b.jpg",
+          "name": "⚽ [LIVE 30/11] Al-Anwar Club vs Al Zulfi (BLV ENZO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1796046009-0-0-7ec9378b849811972f297565a19e21f0",
+          "logo": "https://sta.vnres.co/file/common/20260827/1d4f9eca02a381435aaec138589dd9ef.jpg",
+          "competition": "KSA D1",
+          "group": "🐿️ SocoLive"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Italy U17 vs Tajikistan U17 (BLV TYPN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912009_lhd.m3u8?auth_key=1796046009-0-0-f912b8e66398f1f978a7544118b24e2e",
+          "logo": "https://sta.vnres.co/file/common/20261122/e3ef98fd52df7beafd30997ac8e16b7c.png",
+          "competition": "WCU17",
+          "group": "🐿️ SocoLive"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Croatia U17 vs Uruguay U17 (BLV CR Bưởi) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=ea6e4a69e721392b80b0349aaaefb0d8&txTime=6b0dc309",
+          "logo": "https://sta.vnres.co/file/common/20261130/e839a793d89831211a8ac85201e629ac.png",
+          "competition": "WCU17",
+          "group": "🐿️ SocoLive"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Al Okhdood vs Hajer (BLV A BỆU) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1796046009-0-0-78e072bd4da43d2f9f765284ea8849c9",
+          "logo": "https://sta.vnres.co/file/common/20260830/683bbb96de277e28f88b1d08678ac124.png",
+          "competition": "KSA D1",
+          "group": "🐿️ SocoLive"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Italy U17 vs Tajikistan U17 (BLV CURRY) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-622240_lhd.m3u8?txSecret=6ce034f17b5b9721c9d183479270a6fc&txTime=6b0dc309",
+          "logo": "https://sta.vnres.co/file/common/20261130/e91bdd82b2c76232265f023f7b59c737.jpg",
+          "competition": "WCU17",
+          "group": "🐿️ SocoLive"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Italy U17 vs Tajikistan U17 (BLV TẠ BIÊN GIỚI) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796046009-0-0-bdc82f38f5f1f3b046db5ac51f81990b",
+          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
+          "competition": "WCU17",
+          "group": "🐿️ SocoLive"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Al-Anwar Club vs Al Zulfi (BLV ANH TÀI) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-406865_lhd.m3u8?auth_key=1796046009-0-0-4404a7828cbe1506839bdaa58532a178",
+          "logo": "https://sta.vnres.co/file/common/20241220/6200343fea7ece69d7d92ae718616478.jpg",
+          "competition": "KSA D1",
+          "group": "🐿️ SocoLive"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Al Okhdood vs Hajer (BLV LOKA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912133_lhd.m3u8?auth_key=1796046009-0-0-bb5442bf878393e7b1e09d03a0a22ba7",
+          "logo": "https://sta.vnres.co/file/common/20260411/c1490960e7f4b63fdc78206c576d2da8.png",
+          "competition": "KSA D1",
+          "group": "🐿️ SocoLive"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Brazil U17 vs Mozambique U17 (BLV CUỘI) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912146_lhd.m3u8?auth_key=1796046009-0-0-4a838efc82b6746b6aaea499171889af",
+          "logo": "https://sta.vnres.co/file/common/20261125/d7e123aad69badb6c331ff288c8962e3.png",
+          "competition": "WCU17",
+          "group": "🐿️ SocoLive"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Brazil U17 vs Mozambique U17 (BLV PIRLO) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-9912127_lhd.m3u8?txSecret=312fc7e9a4140f5d584331ecf30bde58&txTime=6b0dc309",
+          "logo": "https://sta.vnres.co/file/common/20250320/efe293015c817dee46ccc81fa5e934d7.jpg",
+          "competition": "WCU17",
+          "group": "🐿️ SocoLive"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Brazil U17 vs Mozambique U17 (BLV ALEX) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-532081_lhd.m3u8?auth_key=1796046009-0-0-c35c2c336e8f7c8829c036e0ae1aa19c",
+          "logo": "https://sta.vnres.co/file/common/20260729/32864b982ba0170f6ed062af85514671.jpg",
+          "competition": "WCU17",
+          "group": "🐿️ SocoLive"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Brazil U17 vs Mozambique U17 (BLV PEWPEW) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912135_lhd.m3u8?auth_key=1796046009-0-0-9c191e3d6f812eb8e0c3e35f0456c97b",
+          "logo": "https://sta.vnres.co/file/common/20261010/6afa59cfe8ca9a57d45499933cb50376.jpg",
+          "competition": "WCU17",
+          "group": "🐿️ SocoLive"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Brazil U17 vs Mozambique U17 (BLV XUÂN SON) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-501412_lhd.m3u8?txSecret=24d7c004d3b2eee717b6d976171d4549&txTime=6b0dc309",
+          "logo": "https://sta.vnres.co/file/common/20251230/ed05555c76c867229b3ced63a841aae2.png",
+          "competition": "WCU17",
+          "group": "🐿️ SocoLive"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Brazil U17 vs Mozambique U17 (BLV KINH VÂN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-623743_lhd.m3u8?auth_key=1796046009-0-0-41942705b211fd0acef4cc7c7bf0f312",
+          "logo": "https://sta.vnres.co/file/common/20261119/00bb892d622aebb72ec5b9d356b065a7.png",
           "competition": "WCU17",
           "group": "🐿️ SocoLive"
         },
         {
           "name": "⚽ [LIVE 30/11] Croatia U17 vs Uruguay U17 (BLV QUỐC KHÁNH) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-9912129_lhd.m3u8?txSecret=92862ba7820df4e5a24ce6300f6e3740&txTime=6b0dbfc1",
+          "url": "https://pull.niur.live/live/stream-9912129_lhd.m3u8?txSecret=23cac489a0b3c88192b6b260b27c28b4&txTime=6b0dc309",
           "logo": "https://sta.vnres.co/file/common/20261022/110d1ff464d53729fa1afc1904891a38.jpg",
           "competition": "WCU17",
           "group": "🐿️ SocoLive"
         },
         {
+          "name": "⚽ [LIVE 30/11] Sri Lanka vs Kuwait (BLV HUNTER) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796046009-0-0-cb453890d409cfb13902aa8b2f775563",
+          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
+          "competition": "ACQ",
+          "group": "🐿️ SocoLive"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Croatia U17 vs Uruguay U17 (BLV A TÚ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912130_lhd.m3u8?auth_key=1796046009-0-0-7c28af338d5626cd6d5bf1b275e8f700",
+          "logo": "https://sta.vnres.co/file/common/20260607/678f6480ad0d1ca70b81555c3f8eed28.png",
+          "competition": "WCU17",
+          "group": "🐿️ SocoLive"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Quezon Huskers vs Abra Weavers (BLV ZERO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796046009-0-0-0d9cc4146e27a542d0976f91d9681efc",
+          "logo": "https://sta.vnres.co/file/common/20261107/6a918eae054d1080f2ee99f4fa1a8da6.jpg",
+          "competition": "MPBL",
+          "group": "🐿️ SocoLive"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Croatia U17 vs Uruguay U17 (BLV HUCK) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-623653_lhd.m3u8?auth_key=1796046009-0-0-cccbb1ac05f14d396985ed7acf627a06",
+          "logo": "https://sta.vnres.co/file/common/20261009/92a8fcacc2a1fc05c8f139e677f3b11b.jpg",
+          "competition": "WCU17",
+          "group": "🐿️ SocoLive"
+        },
+        {
           "name": "⚽ [LIVE 30/11] Croatia U17 vs Uruguay U17 (BLV BÚN ĐẬU) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-619561_lhd.m3u8?auth_key=1796045169-0-0-ce8ea498b437068ca66b9dc9c22588cd",
+          "url": "https://pull.niues.live/live/stream-619561_lhd.m3u8?auth_key=1796046009-0-0-a889929b60827b561ca833877816415f",
           "logo": "https://sta.vnres.co/file/common/20261121/19f7690b25afd63542547418503faad2.jpg",
           "competition": "WCU17",
+          "group": "🐿️ SocoLive"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Quezon Huskers vs Abra Weavers (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796046009-0-0-de25da15541308100681f2c2e6398746",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "competition": "MPBL",
+          "group": "🐿️ SocoLive"
+        },
+        {
+          "name": "⚽ [LIVE 30/11] Novosibirsk W vs MBA Moscow W (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1796046009-0-0-d6698d0a93848c4441630bf689fc3be4",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "RWBL",
           "group": "🐿️ SocoLive"
         }
       ]
