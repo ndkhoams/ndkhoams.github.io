@@ -21,6 +21,11 @@ class TimelineManager {
     this.categories = [];
     this.currentCatIndex = 0;
     this.epgUrl = 'https://lichphatsong.io.vn/epg.xml';
+    this.epgUrls = [
+      'https://lichphatsong.io.vn/epg.xml',
+      'https://vnepg.site/epg.xml'
+    ];
+    this.epgStatus = 'loading';
     this.nowTimer = null;
   }
 
@@ -254,7 +259,7 @@ class TimelineManager {
     const isActive = this.channelManager.currentIndex === ch.id;
     const logoSrc = ch.logo || '';
     const logoHtml = logoSrc 
-      ? `<img src="${logoSrc}" alt="${ch.name}" class="w-full h-full object-contain p-1" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"/>
+      ? `<img src="${logoSrc}" alt="${ch.name}" class="max-w-full max-h-full w-auto h-auto object-contain" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"/>
          <span style="display:none;" class="text-xs font-black text-[var(--orange)]">${ch.name.substring(0, 4)}</span>`
       : `<span class="text-xs font-black text-[var(--orange)]">${ch.name.substring(0, 4)}</span>`;
 
@@ -334,14 +339,21 @@ class TimelineManager {
     const rawId = (ch.epgId || '').toLowerCase().trim();
     const normId = this.normalizeKey(ch.epgId);
     const normName = this.normalizeKey(ch.name);
+    const altId = normId.replace(/th$/, '');
 
     let channelEpg = null;
     if (rawId && this.epgData[rawId]) {
       channelEpg = this.epgData[rawId];
     } else if (normId && this.epgMap[normId]) {
       channelEpg = this.epgMap[normId];
+    } else if (altId && this.epgMap[altId]) {
+      channelEpg = this.epgMap[altId];
     } else if (normName && this.epgMap[normName]) {
       channelEpg = this.epgMap[normName];
+    } else if (normId === 'vtv10' && this.epgMap['vtvcantho']) {
+      channelEpg = this.epgMap['vtvcantho'];
+    } else if (normId === 'vtvcantho' && this.epgMap['vtv10']) {
+      channelEpg = this.epgMap['vtv10'];
     }
 
     const now = new Date();
@@ -376,7 +388,20 @@ class TimelineManager {
       }
     }
 
-    // 2. Realistic Dynamic Schedule fallback so timeline is properly aligned
+    // 2. Show loading placeholder while EPG XML is still downloading
+    if (this.epgStatus === 'loading') {
+      return [{
+        title: 'Đang tải lịch phát sóng...',
+        desc: `Đang đồng bộ dữ liệu EPG cho ${ch.name}`,
+        startDate: new Date(windowStart),
+        stopDate: new Date(windowEnd),
+        leftPx: 0,
+        widthPx: this.totalSlots * 160 - 6,
+        isCurrent: true
+      }];
+    }
+
+    // 3. Realistic Dynamic Schedule fallback if EPG is unavailable for this channel
     return this.generateMockSchedule(ch, windowStart, windowEnd);
   }
 
@@ -474,26 +499,55 @@ class TimelineManager {
       if (window.tvplay_epgData && Object.keys(window.tvplay_epgData).length > 0) {
         this.epgData = window.tvplay_epgData;
         this.epgMap = window.tvplay_epgMap || {};
+        this.epgStatus = 'loaded';
         this.render();
         return;
       }
 
-      // Fetch live EPG XML
-      const res = await fetch(this.epgUrl);
-      if (!res.ok) return;
-      const xmlText = await res.text();
+      // Fetch live EPG XML (no-store to bypass stale SW/browser cache)
+      const urls = this.epgUrls || [this.epgUrl];
+      for (const url of urls) {
+        try {
+          const res = await fetch(url, { cache: 'no-store' });
+          if (!res.ok) continue;
+          const xmlText = await res.text();
+          if (!xmlText || !xmlText.includes('<programme')) continue;
 
-      this.parseEpgXml(xmlText);
-      window.tvplay_epgData = this.epgData;
-      window.tvplay_epgMap = this.epgMap;
+          this.parseEpgXml(xmlText);
+          if (Object.keys(this.epgData).length > 0) {
+            window.tvplay_epgData = this.epgData;
+            window.tvplay_epgMap = this.epgMap;
+            this.epgStatus = 'loaded';
+            this.render();
+            this.scrollToNow();
+            return;
+          }
+        } catch (innerErr) {
+          console.warn('[Timeline] EPG fetch failed for', url, innerErr);
+        }
+      }
+
+      this.epgStatus = 'error';
       this.render();
     } catch (err) {
+      this.epgStatus = 'error';
       console.warn('[Timeline] EPG fetch background warning:', err);
+      this.render();
     }
   }
 
+  decodeXmlEntities(str) {
+    if (!str) return '';
+    return str
+      .replace(/&amp;/g, '&')
+      .replace(/&lt;/g, '<')
+      .replace(/&gt;/g, '>')
+      .replace(/&quot;/g, '"')
+      .replace(/&#39;|&apos;/g, "'");
+  }
+
   parseEpgXml(xmlText) {
-    const progRegex = /<programme start="(\d{14}) \+0700" stop="(\d{14}) \+0700" channel="([^"]+)">\s*<title[^>]*>([^<]+)<\/title>(?:\s*<desc[^>]*>([^<]*)<\/desc>)?/g;
+    const progRegex = /<programme start="(\d{14})(?:\s*[+-]\d{4})?" stop="(\d{14})(?:\s*[+-]\d{4})?" channel="([^"]+)">\s*<title[^>]*>([^<]+)<\/title>(?:\s*<desc[^>]*>([^<]*)<\/desc>)?/g;
     let match;
     const epg = {};
     const map = {};
@@ -501,9 +555,9 @@ class TimelineManager {
     while ((match = progRegex.exec(xmlText)) !== null) {
       const startStr = match[1];
       const stopStr = match[2];
-      const rawChannelId = match[3].toLowerCase();
-      const title = match[4].trim();
-      const desc = (match[5] || '').trim();
+      const rawChannelId = match[3].toLowerCase().trim();
+      const title = this.decodeXmlEntities(match[4].trim());
+      const desc = this.decodeXmlEntities((match[5] || '').trim());
 
       const startDate = this.parseXmlDate(startStr);
       const stopDate = this.parseXmlDate(stopStr);

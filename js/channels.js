@@ -422,6 +422,24 @@ class ChannelManager {
         const logoMatch = line.match(/tvg-logo="([^"]*)"/i);
         if (logoMatch) currentChannel.logo = logoMatch[1];
 
+        // Extract tvg-id for EPG
+        const epgPreMatch = line.match(/tvg-id="([^"]*)"/i);
+        const rawEpgId = epgPreMatch ? epgPreMatch[1].toLowerCase().replace(/hd|\.vn$/g, '').trim() : '';
+        const uncroppedVtvLogos = {
+          'vtv1': 'https://freem3u.xyz/static/images/vtv/vtv1.png',
+          'vtv2': 'https://freem3u.xyz/static/images/vtv/vtv2.png',
+          'vtv3': 'https://freem3u.xyz/static/images/vtv/vtv3.png',
+          'vtv5': 'https://freem3u.xyz/static/images/vtv/vtv5.png',
+          'vtv6': 'https://freem3u.xyz/static/images/vtv/vtv6_new_2.png',
+          'vtv7': 'https://freem3u.xyz/static/images/vtv/vtv7.png',
+          'vtv8': 'https://freem3u.xyz/static/images/vtv/vtv8.png',
+          'vtv9': 'https://freem3u.xyz/static/images/vtv/vtv9.png',
+          'vtv10': 'https://freem3u.xyz/static/images/vtv/vtv10.png'
+        };
+        if (uncroppedVtvLogos[rawEpgId] && (!currentChannel.logo || currentChannel.logo.includes('postimg.cc'))) {
+          currentChannel.logo = uncroppedVtvLogos[rawEpgId];
+        }
+
         // Extract group-title
         const groupMatch = line.match(/group-title="([^"]*)"/i);
         if (groupMatch && groupMatch[1]) {
