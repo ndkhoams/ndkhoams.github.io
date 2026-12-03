@@ -471,7 +471,8 @@ class SportsManager {
           if (parsed && (parsed.live_events || Array.isArray(parsed))) {
             this.sportsData = parsed;
             const deduplicated = this.deduplicateEvents(parsed.live_events || []);
-            this.liveEvents = this.sortLiveEvents(deduplicated);
+            const active = this.filterAndNormalizeEvents(deduplicated, parsed);
+            this.liveEvents = this.sortLiveEvents(active);
             this.buildStandingsMap();
             this.renderSports(container);
             const countBadge = document.getElementById('sportsCountBadge');
@@ -536,7 +537,8 @@ class SportsManager {
         } catch (e) {}
 
         const deduplicated = this.deduplicateEvents(data.live_events || []);
-        this.liveEvents = this.sortLiveEvents(deduplicated);
+        const active = this.filterAndNormalizeEvents(deduplicated, data);
+        this.liveEvents = this.sortLiveEvents(active);
         this.buildStandingsMap();
         this.renderSports(container);
 
@@ -700,6 +702,128 @@ class SportsManager {
       }
     }
     return merged;
+  }
+
+  parseUpdatedAtMs(updatedAtStr) {
+    if (!updatedAtStr || typeof updatedAtStr !== 'string') return 0;
+    const m = updatedAtStr.trim().match(/^(\d{4})-(\d{2})-(\d{2})\s+(\d{2}):(\d{2}):(\d{2})$/);
+    if (!m) return 0;
+    const ts = Date.parse(`${m[1]}-${m[2]}-${m[3]}T${m[4]}:${m[5]}:${m[6]}+07:00`);
+    return Number.isNaN(ts) ? 0 : ts;
+  }
+
+  getEventTimestamp(evt, fx) {
+    if (evt && typeof evt.timestamp === 'number' && evt.timestamp > 0) return evt.timestamp;
+    if (fx && fx.date) {
+      const fts = Date.parse(fx.date);
+      if (!Number.isNaN(fts) && fts > 0) return fts;
+    }
+    const timeStr = (evt && evt.time) ? String(evt.time).trim() : '';
+    const tm = timeStr.match(/^(\d{1,2}):(\d{2})$/);
+    const dateStr = (evt && evt.date) ? String(evt.date).trim() : '';
+    const dm = dateStr.match(/^(\d{1,2})[\/\-](\d{1,2})$/);
+    if (tm && dm) {
+      const now = new Date();
+      let yr = now.getFullYear();
+      const d = parseInt(dm[1], 10);
+      const mo = parseInt(dm[2], 10);
+      if (now.getMonth() + 1 === 12 && mo === 1) yr += 1;
+      if (now.getMonth() + 1 === 1 && mo === 12) yr -= 1;
+      const iso = `${yr}-${String(mo).padStart(2, '0')}-${String(d).padStart(2, '0')}T${tm[1].padStart(2, '0')}:${tm[2]}:00+07:00`;
+      const parsed = Date.parse(iso);
+      if (!Number.isNaN(parsed)) return parsed;
+    }
+    return 0;
+  }
+
+  findFixtureForEvent(evt, fixtures) {
+    if (!evt || !Array.isArray(fixtures) || fixtures.length === 0) return null;
+    const h = this.normalizeName(this.toEnglishTeam(evt.homeTeam) || evt.homeTeam || '');
+    const a = this.normalizeName(this.toEnglishTeam(evt.awayTeam) || evt.awayTeam || '');
+    if (!h || !a) return null;
+    const evtTs = (typeof evt.timestamp === 'number' && evt.timestamp > 0) ? evt.timestamp : 0;
+    for (const fx of fixtures) {
+      const f1 = this.normalizeName(fx.home_team || '');
+      const f2 = this.normalizeName(fx.away_team || '');
+      if (!f1 || !f2) continue;
+      const m1 = (h.includes(f1) || f1.includes(h)) && (a.includes(f2) || f2.includes(a));
+      const m2 = (h.includes(f2) || f2.includes(h)) && (a.includes(f1) || f1.includes(a));
+      if (m1 || m2) {
+        if (evtTs > 0 && fx.date) {
+          const fts = Date.parse(fx.date);
+          if (!Number.isNaN(fts) && Math.abs(fts - evtTs) > 12 * 3600 * 1000) continue;
+        }
+        return fx;
+      }
+    }
+    return null;
+  }
+
+  isEventCompleted(evt, fixtures, updatedAtMs) {
+    if (!evt) return true;
+    if (evt.isCompleted === true) return true;
+
+    const timeUp = String(evt.time || '').toUpperCase().trim();
+    const titleUp = `${evt.name || ''} ${evt.displayTitle || ''}`.toUpperCase();
+    if (['FT', 'FINAL', 'KẾT THÚC', 'POSTPONED', 'CANCELED', 'CANCELLED'].includes(timeUp) ||
+        /\b(FT|FINAL|AET|POSTPONED|CANCELED|CANCELLED)\b|\(FT\)|\[FT\]|KẾT THÚC/.test(titleUp)) {
+      return true;
+    }
+
+    const fx = this.findFixtureForEvent(evt, fixtures);
+    const detailUp = fx ? String(fx.detail || '').toUpperCase() : '';
+    const fxState = fx ? String(fx.state || '').toLowerCase() : '';
+    if (fx && (fx.is_completed === true || fxState === 'post' ||
+        /\b(FT|FINAL|AET|AP|FULL TIME|POSTPONED|CANCELED|CANCELLED)\b/.test(detailUp))) {
+      return true;
+    }
+
+    const ts = this.getEventTimestamp(evt, fx);
+    if (ts > 0) {
+      const now = Date.now();
+      const isFresh = updatedAtMs > 0 && (now - updatedAtMs <= 45 * 60 * 1000);
+      const isFxIn = fx && (fxState === 'in' || detailUp.includes("'") || detailUp.includes('HT'));
+      const maxDurationMs = (isFxIn && isFresh) ? 165 * 60 * 1000 : 140 * 60 * 1000;
+      if (now - ts > maxDurationMs) {
+        return true;
+      }
+    }
+    return false;
+  }
+
+  isEventOngoing(evt, fixtures, updatedAtMs) {
+    if (this.isEventCompleted(evt, fixtures, updatedAtMs)) return false;
+
+    const fx = this.findFixtureForEvent(evt, fixtures);
+    const detailUp = fx ? String(fx.detail || '').toUpperCase() : '';
+    const fxState = fx ? String(fx.state || '').toLowerCase() : '';
+    const now = Date.now();
+    const isFresh = updatedAtMs > 0 && (now - updatedAtMs <= 45 * 60 * 1000);
+
+    if (fx && isFresh && (fxState === 'in' || detailUp.includes("'") || detailUp.includes('HT'))) {
+      return true;
+    }
+
+    const ts = this.getEventTimestamp(evt, fx);
+    if (ts > 0) {
+      const maxDurationMs = (fx && isFresh && fxState === 'in') ? 165 * 60 * 1000 : 140 * 60 * 1000;
+      return (now >= ts - 15 * 60 * 1000) && (now - ts <= maxDurationMs);
+    }
+
+    return evt.isOngoing === true || String(evt.time || '').toUpperCase().trim() === 'LIVE';
+  }
+
+  filterAndNormalizeEvents(events, data) {
+    if (!Array.isArray(events)) return [];
+    const fixtures = (data && Array.isArray(data.fixtures)) ? data.fixtures : [];
+    const updatedAtMs = this.parseUpdatedAtMs(data && data.updated_at);
+    return events
+      .filter(evt => !this.isEventCompleted(evt, fixtures, updatedAtMs))
+      .map(evt => ({
+        ...evt,
+        isCompleted: false,
+        isOngoing: this.isEventOngoing(evt, fixtures, updatedAtMs)
+      }));
   }
 
   sortLiveEvents(events) {
@@ -941,9 +1065,25 @@ class SportsManager {
       return;
     }
 
+    const fixtures = (this.sportsData && Array.isArray(this.sportsData.fixtures)) ? this.sportsData.fixtures : [];
+    const updatedAtMs = this.parseUpdatedAtMs(this.sportsData && this.sportsData.updated_at);
+    const visibleEvents = this.liveEvents.filter(evt => !this.isEventCompleted(evt, fixtures, updatedAtMs));
+
+    if (visibleEvents.length === 0) {
+      container.innerHTML = `
+        <div class="p-8 text-center text-sm text-[var(--label-2)] col-span-2 glass-card rounded-2xl">
+          Hiện tại không có trận đấu trực tiếp nào.
+        </div>
+      `;
+      const countBadge = document.getElementById('sportsCountBadge');
+      if (countBadge) countBadge.textContent = '0 trận đấu';
+      return;
+    }
+
     let html = '';
-    this.liveEvents.forEach((evt, idx) => {
-      const isLive = evt.isOngoing !== false;
+    visibleEvents.forEach((evt) => {
+      const idx = this.liveEvents.indexOf(evt);
+      const isLive = this.isEventOngoing(evt, fixtures, updatedAtMs);
       const sport = this.getSportInfo(evt);
       const league = sport.cleanLeague;
       const home = this.toEnglishTeam(evt.homeTeam) || 'Home Team';
@@ -1106,7 +1246,7 @@ class SportsManager {
     container.innerHTML = html;
 
     const countBadge = document.getElementById('sportsCountBadge');
-    if (countBadge) countBadge.textContent = `${this.liveEvents.length} trận đấu`;
+    if (countBadge) countBadge.textContent = `${visibleEvents.length} trận đấu`;
   }
 
   toggleMatchExpand(index) {
