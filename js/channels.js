@@ -941,7 +941,7 @@ class ChannelManager {
       this.player.playStream(ch.url, {
         name: ch.name,
         title: ch.isSports ? (sport ? `${sport.icon} ${cleanTitle}` : cleanTitle) : `${ch.name} (Trực tiếp)`,
-        subtitle: ch.isSports ? `Trực tiếp ${sport ? sport.name : 'thể thao'} • ${ch.group}` : `Phát từ nguồn: ${ch.group} • Nền tảng Apple Screens & Web`,
+        subtitle: ch.isSports ? `Trực tiếp ${sport ? sport.name : 'thể thao'} • ${ch.group}` : `Phát từ nguồn: ${ch.group}`,
         group: ch.group,
         dash: ch.dash,
         clearKey: ch.clearKey
