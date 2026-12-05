@@ -1,37 +1,6 @@
 {
-  "updated_at": "2026-12-05 12:33:41",
+  "updated_at": "2026-12-05 12:49:00",
   "live_events": [
-    {
-      "key": "05/12_LIVE_dallasmavericks_tottenham",
-      "match_key": "05/12_LIVE_dallasmavericks_tottenham",
-      "c_home": "dallasmavericks",
-      "c_away": "tottenham",
-      "homeTeam": "Dallas Mavericks",
-      "awayTeam": "Tottenham Hotspur",
-      "homeLogo": "",
-      "awayLogo": "",
-      "time": "LIVE",
-      "date": "05/12",
-      "timestamp": 0,
-      "league": "NBA",
-      "leagueName": "NBA",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [LIVE 05/12] Dallas Mavericks vs San Antonio Spurs (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796452074-0-0-38525df71530f8191e5b2111b25b44f7",
-          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "05/12_LIVE_dallasmavericks_tottenham"
-        }
-      ],
-      "displayTitle": "🏀 [LIVE 05/12] Dallas Mavericks vs Tottenham Hotspur",
-      "number": 1
-    },
     {
       "key": "05/12_LIVE_broadmeadowmagic_southmelbourne",
       "match_key": "05/12_LIVE_broadmeadowmagic_southmelbourne",
@@ -52,7 +21,7 @@
       "sources": [
         {
           "name": "⚽ [LIVE 05/12] Broadmeadow Magic vs South Melbourne (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796452330-0-0-7e3b7d7b04c539ab23f4f65b835d311b",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796453290-0-0-d0c1c9563c3945e486990b1b2b133126",
           "logo": "https://sta.vnres.co/file/common/20261204/6eb619e4d7fe0b9b6f4435ab1ebe3998.jpg",
           "competition": "AUS CH",
           "group": "🐿️ SocoLive",
@@ -61,7 +30,7 @@
         }
       ],
       "displayTitle": "🔴 [LIVE 05/12] Broadmeadow Magic vs South Melbourne",
-      "number": 2
+      "number": 1
     },
     {
       "key": "05/12_LIVE_anyangjungkwanjang_goyangsono",
@@ -83,7 +52,7 @@
       "sources": [
         {
           "name": "⚽ [LIVE 05/12] Goyang Sono vs Anyang JungKwanJang (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796452330-0-0-6315d868a466137c58d5577d010f9589",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796453290-0-0-70470cd5868ed0198fe12d997e9f6716",
           "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "KBL",
           "group": "🐿️ SocoLive",
@@ -92,7 +61,7 @@
         },
         {
           "name": "⚽ [LIVE 05/12] Goyang Sono vs Anyang JungKwanJang (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796452330-0-0-2cbf6bca7999986223421b52e1719642",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796453290-0-0-64caa1e4434d22aed2a7cfca5c8c644e",
           "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
           "competition": "KBL",
           "group": "🐿️ SocoLive",
@@ -101,91 +70,38 @@
         }
       ],
       "displayTitle": "🔴 [LIVE 05/12] Goyang Sono vs Anyang Jungkwanjang",
+      "number": 2
+    },
+    {
+      "key": "05/12_LIVE_cairnstaipans_southeastmelbourne",
+      "match_key": "05/12_LIVE_cairnstaipans_southeastmelbourne",
+      "c_home": "cairnstaipans",
+      "c_away": "southeastmelbourne",
+      "homeTeam": "Cairns Taipans",
+      "awayTeam": "South East Melbourne",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "LIVE",
+      "date": "05/12",
+      "timestamp": 0,
+      "league": "BASKETBALL",
+      "leagueName": "NBL",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [LIVE 05/12] Cairns Taipans vs South East Melbourne (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796453290-0-0-847c1d6703ca4f9384728077dbf1ee37",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "competition": "NBL",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "05/12_LIVE_cairnstaipans_southeastmelbourne"
+        }
+      ],
+      "displayTitle": "🏀 [LIVE 05/12] Cairns Taipans vs South East Melbourne",
       "number": 3
-    },
-    {
-      "key": "05/12_10:15_can_kuw",
-      "match_key": "05/12_10:15_can_kuw",
-      "c_home": "kuw",
-      "c_away": "can",
-      "homeTeam": "Kuw",
-      "awayTeam": "Can",
-      "homeLogo": "",
-      "awayLogo": "",
-      "time": "10:15",
-      "date": "05/12",
-      "timestamp": 1796440500000,
-      "league": "OTHER_SPORT",
-      "leagueName": "ICC CWC Challenge",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "🏆 [10:15 05/12] KUW vs CAN (ICC TV FHD) - F4K Sport",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796468769~acl=*%2Fchannel(vcg-01-ch-hd-07)%2F*~id=96bc7139-3edd-47ca-8f83-cfabcae165c5~data=hdntl,QjtJTg%3D%3D~hmac=02ba41bcd6e1ffb18652f3a370eabf32251d0a97ed26796ef9df0f5cf2be1a51/manifest.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187773/image",
-          "competition": "ICC CWC Challenge",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "OTHER_SPORT",
-          "match_key": "05/12_10:15_can_kuw"
-        },
-        {
-          "name": "🏆 [10:15 05/12] KUW vs CAN (ICC TV ALT) - F4K Sport",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796468769~acl=*%2Fchannel(vcg-01-ch-hd-07)%2F*~id=96bc7139-3edd-47ca-8f83-cfabcae165c5~data=hdntl,QjtJTg%3D%3D~hmac=02ba41bcd6e1ffb18652f3a370eabf32251d0a97ed26796ef9df0f5cf2be1a51/manifest.mpd?vcfilter=97fcb013-94b2-446e-8ab1-7334e684eaf5&",
-          "logo": "https://img.sofascore.com/api/v1/team/187773/image",
-          "competition": "ICC CWC Challenge",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "OTHER_SPORT",
-          "match_key": "05/12_10:15_can_kuw"
-        }
-      ],
-      "displayTitle": "🏆 [10:15 05/12] Kuw vs Can",
-      "number": 4
-    },
-    {
-      "key": "05/12_10:15_jsy_uae",
-      "match_key": "05/12_10:15_jsy_uae",
-      "c_home": "uae",
-      "c_away": "jsy",
-      "homeTeam": "UAE",
-      "awayTeam": "Jsy",
-      "homeLogo": "",
-      "awayLogo": "",
-      "time": "10:15",
-      "date": "05/12",
-      "timestamp": 1796440500000,
-      "league": "OTHER_SPORT",
-      "leagueName": "ICC CWC Challenge",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "🏆 [10:15 05/12] UAE vs JSY (ICC TV FHD) - F4K Sport",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796468895~acl=*%2Fchannel(vcg-01-ch-hd-06)%2F*~id=96bc7139-3edd-47ca-8f83-cfabcae165c5~data=hdntl,QjtJTg%3D%3D~hmac=ff41414754fade051f0bb0b1c5adf4210ddf23a75dae9135b761d9c0916a22ef/manifest.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187771/image",
-          "competition": "ICC CWC Challenge",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "OTHER_SPORT",
-          "match_key": "05/12_10:15_jsy_uae"
-        },
-        {
-          "name": "🏆 [10:15 05/12] UAE vs JSY (ICC TV ALT) - F4K Sport",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796468895~acl=*%2Fchannel(vcg-01-ch-hd-06)%2F*~id=96bc7139-3edd-47ca-8f83-cfabcae165c5~data=hdntl,QjtJTg%3D%3D~hmac=ff41414754fade051f0bb0b1c5adf4210ddf23a75dae9135b761d9c0916a22ef/manifest.mpd?vcfilter=0f13644c-0516-4e96-bf26-f0b047c371d1&",
-          "logo": "https://img.sofascore.com/api/v1/team/187771/image",
-          "competition": "ICC CWC Challenge",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "OTHER_SPORT",
-          "match_key": "05/12_10:15_jsy_uae"
-        }
-      ],
-      "displayTitle": "🏆 [10:15 05/12] UAE vs Jsy",
-      "number": 5
     },
     {
       "key": "05/12_12:00_nagoyagrampus_urawareddiamonds",
@@ -218,7 +134,7 @@
         }
       ],
       "displayTitle": "🔴 [12:00 05/12] Urawa Red Diamonds vs Nagoya Grampus",
-      "number": 6
+      "number": 4
     },
     {
       "key": "05/12_12:00_kyotosanga_tokyoverdy",
@@ -251,7 +167,7 @@
         }
       ],
       "displayTitle": "🔴 [12:00 05/12] Tokyo Verdy vs Kyoto Sanga",
-      "number": 7
+      "number": 5
     },
     {
       "key": "05/12_12:00_anyang_gwangjufootballclub",
@@ -317,7 +233,7 @@
         }
       ],
       "displayTitle": "🔴 [12:00 05/12] Anyang vs Gwangju",
-      "number": 8
+      "number": 6
     },
     {
       "key": "05/12_12:00_bucheon1995_jejusk",
@@ -339,7 +255,7 @@
       "sources": [
         {
           "name": "⚽ [12:00 05/12] Jeju SK vs Bucheon FC 1995 (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135096/index.m3u8?exp=1796470361290&sig=pOJHwzRlLN1q9uKNPGbuwN",
+          "url": "https://film4k.pl/api/livetv/stream/135096/index.m3u8?exp=1796471276986&sig=sea0Stq02DqfjwLF3DXQVh",
           "logo": "https://cdn.livetv-canada.club/3a42a263-e283-4869-99af-ecef68198c3d.png",
           "competition": "K-League",
           "group": "F4K Sport",
@@ -348,6 +264,72 @@
         }
       ],
       "displayTitle": "🔴 [12:00 05/12] Jeju Sk vs Bucheon 1995",
+      "number": 7
+    },
+    {
+      "key": "05/12_13:00_cerezoosaka_mitohollyhock",
+      "match_key": "05/12_13:00_cerezoosaka_mitohollyhock",
+      "c_home": "cerezoosaka",
+      "c_away": "mitohollyhock",
+      "homeTeam": "Cerezo Osaka",
+      "awayTeam": "Mito Hollyhock",
+      "homeLogo": "https://img.cltvap.cc/football/team/ab10ee503e539e55a9a11a9ff202405a.png",
+      "awayLogo": "https://img.cltvap.cc/football/team/9ead844240532c4e12d3eb45d2087924.png",
+      "time": "13:00",
+      "date": "05/12",
+      "timestamp": 1796450400000,
+      "league": "OTHER",
+      "leagueName": "Japanese J1 League",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [13:00 05/12] Cerezo Osaka Vs Mito Hollyhock (BLV Gà Siêu Tồ) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/aad52ee6d650628d65f1cc2b5cda10ab.png",
+          "home_logo": "https://img.cltvap.cc/football/team/ab10ee503e539e55a9a11a9ff202405a.png",
+          "away_logo": "https://img.cltvap.cc/football/team/9ead844240532c4e12d3eb45d2087924.png",
+          "competition": "Japanese J1 League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "05/12_13:00_cerezoosaka_mitohollyhock"
+        }
+      ],
+      "displayTitle": "🔴 [13:00 05/12] Cerezo Osaka vs Mito Hollyhock",
+      "number": 8
+    },
+    {
+      "key": "05/12_13:00_shimizuspulse_vvarennagasaki",
+      "match_key": "05/12_13:00_shimizuspulse_vvarennagasaki",
+      "c_home": "vvarennagasaki",
+      "c_away": "shimizuspulse",
+      "homeTeam": "V Varen Nagasaki",
+      "awayTeam": "Shimizu S Pulse",
+      "homeLogo": "https://img.cltvap.cc/football/team/b28ace839956d8eacce11926ea5e43b3.png",
+      "awayLogo": "https://img.cltvap.cc/football/team/fa4105f0408ef893d941e70ae003ab4c.png",
+      "time": "13:00",
+      "date": "05/12",
+      "timestamp": 1796450400000,
+      "league": "OTHER",
+      "leagueName": "Japanese J1 League",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [13:00 05/12] V Varen Nagasaki Vs Shimizu S Pulse (BLV Gà Siêu Nhí) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/301263.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/aad52ee6d650628d65f1cc2b5cda10ab.png",
+          "home_logo": "https://img.cltvap.cc/football/team/b28ace839956d8eacce11926ea5e43b3.png",
+          "away_logo": "https://img.cltvap.cc/football/team/fa4105f0408ef893d941e70ae003ab4c.png",
+          "competition": "Japanese J1 League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "05/12_13:00_shimizuspulse_vvarennagasaki"
+        }
+      ],
+      "displayTitle": "🔴 [13:00 05/12] V Varen Nagasaki vs Shimizu S Pulse",
       "number": 9
     },
     {
@@ -370,7 +352,7 @@
       "sources": [
         {
           "name": "⚽ [19:00 05/12] Kaiserslautern vs Greuther Fuerth (English) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135424/index.m3u8?exp=1796470362062&sig=-ibIitLHW6WyWu7wCIoNGz",
+          "url": "https://film4k.pl/api/livetv/stream/135424/index.m3u8?exp=1796471277306&sig=CAbdcr3ewu0T5eShkH0Bju",
           "logo": "https://cdn.livetv-canada.club/bbd79ecb-c4e3-448d-b5a5-fbb25f04571e.png",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -379,7 +361,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Kaiserslautern vs Greuther Fuerth (Czech) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135053/index.m3u8?exp=1796470362062&sig=IurDd1lvuG6AuNnB640Fz3",
+          "url": "https://film4k.pl/api/livetv/stream/135053/index.m3u8?exp=1796471277306&sig=BRf0eQbySisFVz54fpMeld",
           "logo": "https://cdn.livetv-canada.club/bbd79ecb-c4e3-448d-b5a5-fbb25f04571e.png",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -388,16 +370,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Kaiserslautern vs Greuther Fuerth (Serbian 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135313/index.m3u8?exp=1796470362062&sig=e1AX3VC5AlL4GkBdS7QJ1r",
-          "logo": "https://cdn.livetv-canada.club/bbd79ecb-c4e3-448d-b5a5-fbb25f04571e.png",
-          "competition": "2 Bundesliga",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "05/12_19:00_greutherfuerth_kaiserslautern"
-        },
-        {
-          "name": "⚽ [19:00 05/12] Kaiserslautern vs Greuther Fuerth (German) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135441/index.m3u8?exp=1796470362062&sig=swFJA8YyuSLwh8fPAd5ict",
+          "url": "https://film4k.pl/api/livetv/stream/135313/index.m3u8?exp=1796471277306&sig=jhojM_fTCsXjKU2nVqr879",
           "logo": "https://cdn.livetv-canada.club/bbd79ecb-c4e3-448d-b5a5-fbb25f04571e.png",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -406,7 +379,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Kaiserslautern vs Greuther Fuerth (Serbian 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135524/index.m3u8?exp=1796470362062&sig=BmInmpZThoISXQJ5qrMJQ1",
+          "url": "https://film4k.pl/api/livetv/stream/135524/index.m3u8?exp=1796471277306&sig=243pCESzwSdBsqXZjPCTr0",
           "logo": "https://cdn.livetv-canada.club/bbd79ecb-c4e3-448d-b5a5-fbb25f04571e.png",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -415,7 +388,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Kaiserslautern vs Greuther Fuerth (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135455/index.m3u8?exp=1796470362062&sig=QFmAJy6sZKznlPxJ8mgau5",
+          "url": "https://film4k.pl/api/livetv/stream/135455/index.m3u8?exp=1796471277306&sig=j1GFEXUCuAHuiFqBGNz5-s",
           "logo": "https://cdn.livetv-canada.club/bbd79ecb-c4e3-448d-b5a5-fbb25f04571e.png",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -446,16 +419,7 @@
       "sources": [
         {
           "name": "⚽ [19:00 05/12] Nuernberg vs Bochum (Russian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134969/index.m3u8?exp=1796470361815&sig=98H9ov0VnkyQleyqZTHaFQ",
-          "logo": "https://cdn.livetv-canada.club/5a9630d8-3d49-4140-864a-1e6c14903bc4.svg",
-          "competition": "2 Bundesliga",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "05/12_19:00_bochum_nuernberg"
-        },
-        {
-          "name": "⚽ [19:00 05/12] Nuernberg vs Bochum (Hebrew) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134981/index.m3u8?exp=1796470361815&sig=MeCqOEBcrWvJRJe_fGcahG",
+          "url": "https://film4k.pl/api/livetv/stream/134969/index.m3u8?exp=1796471277184&sig=mog1rXK0n3UrYRFB-PnRm2",
           "logo": "https://cdn.livetv-canada.club/5a9630d8-3d49-4140-864a-1e6c14903bc4.svg",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -464,7 +428,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Nuernberg vs Bochum (German) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135443/index.m3u8?exp=1796470361815&sig=oU1zc3QAI7AytkBqbMDMH1",
+          "url": "https://film4k.pl/api/livetv/stream/135443/index.m3u8?exp=1796471277184&sig=kHV0vpkW6Jxv6TNtNPIGPK",
           "logo": "https://cdn.livetv-canada.club/5a9630d8-3d49-4140-864a-1e6c14903bc4.svg",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -473,7 +437,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Nuernberg vs Bochum (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135539/index.m3u8?exp=1796470361815&sig=_fsT4wKAXBH20eKbynSHrZ",
+          "url": "https://film4k.pl/api/livetv/stream/135539/index.m3u8?exp=1796471277184&sig=tJhTzaxObZwrcEgNQpDzcH",
           "logo": "https://cdn.livetv-canada.club/5a9630d8-3d49-4140-864a-1e6c14903bc4.svg",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -482,7 +446,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Nuernberg vs Bochum (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135457/index.m3u8?exp=1796470361815&sig=24ymfCZRxXuihceOfrbxiR",
+          "url": "https://film4k.pl/api/livetv/stream/135457/index.m3u8?exp=1796471277184&sig=7sELDnJ_BEcagOJ1L3ujhW",
           "logo": "https://cdn.livetv-canada.club/5a9630d8-3d49-4140-864a-1e6c14903bc4.svg",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -491,7 +455,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Nuernberg vs Bochum (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135463/index.m3u8?exp=1796470361815&sig=WEAg_XcGjAMkNXdV3-KS6i",
+          "url": "https://film4k.pl/api/livetv/stream/135463/index.m3u8?exp=1796471277184&sig=Y6_WLr-uptvoiTbwn53RI9",
           "logo": "https://cdn.livetv-canada.club/5a9630d8-3d49-4140-864a-1e6c14903bc4.svg",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -500,7 +464,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Nuernberg vs Bochum (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135470/index.m3u8?exp=1796470361815&sig=XvQg3W5rcaJHyaO_XHS27a",
+          "url": "https://film4k.pl/api/livetv/stream/135470/index.m3u8?exp=1796471277184&sig=ZMTBbYobP922PYfrGB7qaT",
           "logo": "https://cdn.livetv-canada.club/5a9630d8-3d49-4140-864a-1e6c14903bc4.svg",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -564,7 +528,7 @@
         },
         {
           "name": "⚽ [19:30 05/12] Chelsea vs Liverpool (Spanish 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134727/index.m3u8?exp=1796470362097&sig=njOEWt_A9hppV8zmJoQwHJ",
+          "url": "https://film4k.pl/api/livetv/stream/134744/index.m3u8?exp=1796471278033&sig=LA4jXU2KlP7e4Usaxf1ige",
           "logo": "https://cdn.livetv-canada.club/5174299e-479f-42db-b8a0-1cb770963602.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -573,7 +537,16 @@
         },
         {
           "name": "⚽ [19:30 05/12] Chelsea vs Liverpool (Spanish 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134802/index.m3u8?exp=1796470362097&sig=LkF0HksuHhE6cpz6hSO_xb",
+          "url": "https://film4k.pl/api/livetv/stream/134802/index.m3u8?exp=1796471278033&sig=vI4SiDKXYq1hBc6ER9U88G",
+          "logo": "https://cdn.livetv-canada.club/5174299e-479f-42db-b8a0-1cb770963602.svg",
+          "competition": "Premier League",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "05/12_19:30_chelsea_liverpool"
+        },
+        {
+          "name": "⚽ [19:30 05/12] Chelsea vs Liverpool (Georgian) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135263/index.m3u8?exp=1796471278033&sig=jrTbERaBk7D8FjizhSXr89",
           "logo": "https://cdn.livetv-canada.club/5174299e-479f-42db-b8a0-1cb770963602.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -582,7 +555,7 @@
         },
         {
           "name": "⚽ [19:30 05/12] Chelsea vs Liverpool (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135529/index.m3u8?exp=1796470362097&sig=1iICBURcP0toXr_eUD_4OS",
+          "url": "https://film4k.pl/api/livetv/stream/135529/index.m3u8?exp=1796471278033&sig=zM7nm0g7ybojW_ug6KBZ0G",
           "logo": "https://cdn.livetv-canada.club/5174299e-479f-42db-b8a0-1cb770963602.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -690,7 +663,7 @@
         },
         {
           "name": "⚽ [20:00 05/12] Racing Santander vs Deportivo La Coruna (English) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135462/index.m3u8?exp=1796470362979&sig=Hr24epHcB4nKYTpaobPL5U",
+          "url": "https://film4k.pl/api/livetv/stream/135462/index.m3u8?exp=1796471278661&sig=JUBDxuylUvvsle93gv8QU7",
           "logo": "https://cdn.livetv-canada.club/e06907d0-8167-4250-874e-a2adc35a0809.png",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -699,7 +672,7 @@
         },
         {
           "name": "⚽ [20:00 05/12] Racing Santander vs Deportivo La Coruna (German) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134760/index.m3u8?exp=1796470362979&sig=f7tziEbFhrRtsFzNMuct_u",
+          "url": "https://film4k.pl/api/livetv/stream/134760/index.m3u8?exp=1796471278661&sig=y-g92oCKMZoQvUenHBHfAI",
           "logo": "https://cdn.livetv-canada.club/e06907d0-8167-4250-874e-a2adc35a0809.png",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -708,7 +681,7 @@
         },
         {
           "name": "⚽ [20:00 05/12] Racing Santander vs Deportivo La Coruna (Spanish 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134764/index.m3u8?exp=1796470362979&sig=fxilX9IRuKAjy2CRbJEZxF",
+          "url": "https://film4k.pl/api/livetv/stream/134764/index.m3u8?exp=1796471278661&sig=vU0Ds_i9pfeXOohHhoOkRn",
           "logo": "https://cdn.livetv-canada.club/e06907d0-8167-4250-874e-a2adc35a0809.png",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -717,7 +690,7 @@
         },
         {
           "name": "⚽ [20:00 05/12] Racing Santander vs Deportivo La Coruna (Spanish 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134798/index.m3u8?exp=1796470362979&sig=QIpek3uArkg_HDjwYs1Rz6",
+          "url": "https://film4k.pl/api/livetv/stream/134798/index.m3u8?exp=1796471278661&sig=6lE3TM6QaWNYfEhPWQ01w0",
           "logo": "https://cdn.livetv-canada.club/e06907d0-8167-4250-874e-a2adc35a0809.png",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -726,7 +699,7 @@
         },
         {
           "name": "⚽ [20:00 05/12] Racing Santander vs Deportivo La Coruna (Russian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134941/index.m3u8?exp=1796470362979&sig=GSWumX6VJi5EDPiVnMjqWX",
+          "url": "https://film4k.pl/api/livetv/stream/134941/index.m3u8?exp=1796471278661&sig=jhxL5jCo5AOHH_qjeEM9iD",
           "logo": "https://cdn.livetv-canada.club/e06907d0-8167-4250-874e-a2adc35a0809.png",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -735,7 +708,16 @@
         },
         {
           "name": "⚽ [20:00 05/12] Racing Santander vs Deportivo La Coruna (Czech) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135033/index.m3u8?exp=1796470362979&sig=nxPM5Si83p5yGfqbgbM2Y3",
+          "url": "https://film4k.pl/api/livetv/stream/135033/index.m3u8?exp=1796471278661&sig=9aqAdIVHm10-dytmcktn10",
+          "logo": "https://cdn.livetv-canada.club/e06907d0-8167-4250-874e-a2adc35a0809.png",
+          "competition": "Primera Division",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "05/12_20:00_deportivo_santander"
+        },
+        {
+          "name": "⚽ [20:00 05/12] Racing Santander vs Deportivo La Coruna (Slovak) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135519/index.m3u8?exp=1796471278661&sig=CHQaMqbp_6mC7I9y_PE7MK",
           "logo": "https://cdn.livetv-canada.club/e06907d0-8167-4250-874e-a2adc35a0809.png",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -788,7 +770,7 @@
         },
         {
           "name": "⚽ [21:00 05/12] Monza vs Como (English 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134966/index.m3u8?exp=1796470363430&sig=0L2e1_88ZC2bjxEK9ZJQEw",
+          "url": "https://film4k.pl/api/livetv/stream/134966/index.m3u8?exp=1796471278956&sig=gm33BHAOibD7X-0Vq-MiMQ",
           "logo": "https://cdn.livetv-canada.club/e552d740-6d24-4f21-93e2-e5155c9f4e31.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -797,7 +779,7 @@
         },
         {
           "name": "⚽ [21:00 05/12] Monza vs Como (English 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135460/index.m3u8?exp=1796470363430&sig=RhJ0ijtYvVFS4P99tQxUjn",
+          "url": "https://film4k.pl/api/livetv/stream/135460/index.m3u8?exp=1796471278956&sig=jX0F4tFbXhVpySd_0neszJ",
           "logo": "https://cdn.livetv-canada.club/e552d740-6d24-4f21-93e2-e5155c9f4e31.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -806,7 +788,7 @@
         },
         {
           "name": "⚽ [21:00 05/12] Monza vs Como (Russian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134948/index.m3u8?exp=1796470363430&sig=0sPYVVAMbOer9Fbod1z26r",
+          "url": "https://film4k.pl/api/livetv/stream/134948/index.m3u8?exp=1796471278956&sig=VGr7oZ5O5st8DmJ-c99Kte",
           "logo": "https://cdn.livetv-canada.club/e552d740-6d24-4f21-93e2-e5155c9f4e31.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -815,7 +797,7 @@
         },
         {
           "name": "⚽ [21:00 05/12] Monza vs Como (Czech) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135041/index.m3u8?exp=1796470363430&sig=aMfiVfkoDNNVdlrMzdJ0VW",
+          "url": "https://film4k.pl/api/livetv/stream/135041/index.m3u8?exp=1796471278956&sig=hed87Iv_YKyttTKeJkXn9P",
           "logo": "https://cdn.livetv-canada.club/e552d740-6d24-4f21-93e2-e5155c9f4e31.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -824,7 +806,7 @@
         },
         {
           "name": "⚽ [21:00 05/12] Monza vs Como (Romanian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135151/index.m3u8?exp=1796470363430&sig=ldkOEzk1JtxdSdo26IedfC",
+          "url": "https://film4k.pl/api/livetv/stream/135151/index.m3u8?exp=1796471278956&sig=PoiE1o3QEIMAbQySkTvXYK",
           "logo": "https://cdn.livetv-canada.club/e552d740-6d24-4f21-93e2-e5155c9f4e31.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -833,7 +815,7 @@
         },
         {
           "name": "⚽ [21:00 05/12] Monza vs Como (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135525/index.m3u8?exp=1796470363430&sig=7O3RbHK89ug0Uxi-PTnquR",
+          "url": "https://film4k.pl/api/livetv/stream/135525/index.m3u8?exp=1796471278956&sig=OdijIGJ6cojfIsNbZEBi3b",
           "logo": "https://cdn.livetv-canada.club/e552d740-6d24-4f21-93e2-e5155c9f4e31.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -842,7 +824,7 @@
         },
         {
           "name": "⚽ [21:00 05/12] Monza vs Como (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135044/index.m3u8?exp=1796470363431&sig=jVwZKhC_UR1dhIFM0RDGot",
+          "url": "https://film4k.pl/api/livetv/stream/135044/index.m3u8?exp=1796471278956&sig=MhV9HpmMvdmbjFu6Nwn5kA",
           "logo": "https://cdn.livetv-canada.club/e552d740-6d24-4f21-93e2-e5155c9f4e31.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -851,7 +833,7 @@
         },
         {
           "name": "⚽ [21:00 05/12] Monza vs Como (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135172/index.m3u8?exp=1796470363431&sig=TjlCo_urST8VNYHQiC_VoF",
+          "url": "https://film4k.pl/api/livetv/stream/135172/index.m3u8?exp=1796471278956&sig=KsCZnay6IlHk7ACF4PaJCB",
           "logo": "https://cdn.livetv-canada.club/e552d740-6d24-4f21-93e2-e5155c9f4e31.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -893,7 +875,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] RB Leipzig vs Mainz 05 (English) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135453/index.m3u8?exp=1796470364012&sig=xSDuSttyAp1-QB7qdWJmYG",
+          "url": "https://film4k.pl/api/livetv/stream/135453/index.m3u8?exp=1796471279554&sig=M0lSgYz_whrMQ1Ie_3iPwH",
           "logo": "https://cdn.livetv-canada.club/12fd45bb-841f-4376-890a-77ac7df935f4.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -902,7 +884,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] RB Leipzig vs Mainz 05 (Spanish) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135078/index.m3u8?exp=1796470364012&sig=fXY0InT6it0nzO8mKENQHz",
+          "url": "https://film4k.pl/api/livetv/stream/135078/index.m3u8?exp=1796471279554&sig=KQUcJG62l78jtX5z2GljDK",
           "logo": "https://cdn.livetv-canada.club/12fd45bb-841f-4376-890a-77ac7df935f4.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -911,7 +893,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] RB Leipzig vs Mainz 05 (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135187/index.m3u8?exp=1796470364012&sig=S7jk41we03KJaK6SUKB2Yj",
+          "url": "https://film4k.pl/api/livetv/stream/135187/index.m3u8?exp=1796471279554&sig=xse88-AGONK9Wk0pp0C5w1",
           "logo": "https://cdn.livetv-canada.club/12fd45bb-841f-4376-890a-77ac7df935f4.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -920,7 +902,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] RB Leipzig vs Mainz 05 (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135449/index.m3u8?exp=1796470364012&sig=yxEvq3Wxz2TugQCoXSWYx3",
+          "url": "https://film4k.pl/api/livetv/stream/135449/index.m3u8?exp=1796471279554&sig=206cZugyK-LLFo8r4Iti30",
           "logo": "https://cdn.livetv-canada.club/12fd45bb-841f-4376-890a-77ac7df935f4.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -929,7 +911,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] RB Leipzig vs Mainz 05 (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135464/index.m3u8?exp=1796470364012&sig=2pcRAJ71TGI5CGSHWoRpzs",
+          "url": "https://film4k.pl/api/livetv/stream/135464/index.m3u8?exp=1796471279554&sig=4yMoBsucT9SqQ-epT4-ysz",
           "logo": "https://cdn.livetv-canada.club/12fd45bb-841f-4376-890a-77ac7df935f4.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -938,7 +920,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] RB Leipzig vs Mainz 05 (HD 4) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135471/index.m3u8?exp=1796470364012&sig=Z-B6ibEYqq861sYjJtSClf",
+          "url": "https://film4k.pl/api/livetv/stream/135471/index.m3u8?exp=1796471279554&sig=-74Ef8xc3uIS-dP3BM5d0P",
           "logo": "https://cdn.livetv-canada.club/12fd45bb-841f-4376-890a-77ac7df935f4.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -1024,7 +1006,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Freiburg vs Hoffenheim (Ukrainian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135127/index.m3u8?exp=1796470363821&sig=IFLg5eT5NVQaSf0oI-Wctt",
+          "url": "https://film4k.pl/api/livetv/stream/135127/index.m3u8?exp=1796471279637&sig=RsG0TFai2BlGn1lkFYgepE",
           "logo": "https://cdn.livetv-canada.club/8d3bc617-0c3c-41a1-abe9-13449be80fe7.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -1033,7 +1015,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Freiburg vs Hoffenheim (German) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135444/index.m3u8?exp=1796470363821&sig=XozE1Ng2SudUzAp7ns8YpF",
+          "url": "https://film4k.pl/api/livetv/stream/135444/index.m3u8?exp=1796471279637&sig=eG5xtlU476WX_bXDFdzvl0",
           "logo": "https://cdn.livetv-canada.club/8d3bc617-0c3c-41a1-abe9-13449be80fe7.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -1042,7 +1024,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Freiburg vs Hoffenheim (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135552/index.m3u8?exp=1796470363821&sig=TqtgvfpND3FeZRbBzOUihc",
+          "url": "https://film4k.pl/api/livetv/stream/135552/index.m3u8?exp=1796471279637&sig=cpIGMXT0FIXJm4bCN5X3-u",
           "logo": "https://cdn.livetv-canada.club/8d3bc617-0c3c-41a1-abe9-13449be80fe7.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -1051,7 +1033,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Freiburg vs Hoffenheim (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135448/index.m3u8?exp=1796470363822&sig=Dc2kTbR5qmjizr3QBKRYJp",
+          "url": "https://film4k.pl/api/livetv/stream/135448/index.m3u8?exp=1796471279637&sig=rVKLdkFs7R8VXoBMxhpWcI",
           "logo": "https://cdn.livetv-canada.club/8d3bc617-0c3c-41a1-abe9-13449be80fe7.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -1060,7 +1042,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Freiburg vs Hoffenheim (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135458/index.m3u8?exp=1796470363822&sig=o0yr1W5K7dmrQlQTXAiLwv",
+          "url": "https://film4k.pl/api/livetv/stream/135458/index.m3u8?exp=1796471279637&sig=hsUHy8SUfoGyaxysywBjh3",
           "logo": "https://cdn.livetv-canada.club/8d3bc617-0c3c-41a1-abe9-13449be80fe7.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -1091,7 +1073,7 @@
       "sources": [
         {
           "name": "⚽ [21:30 05/12] Augsburg vs FC Koeln (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135350/index.m3u8?exp=1796470363790&sig=_sKhk2o7XPvMbDnk8LsO1W",
+          "url": "https://film4k.pl/api/livetv/stream/135350/index.m3u8?exp=1796471279441&sig=6Uo7uP9hhTCh4oU_PYfIMR",
           "logo": "https://cdn.livetv-canada.club/e6ac2f31-d026-4647-9f69-d4ce4105b95a.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -1100,7 +1082,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Augsburg vs FC Koeln (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135446/index.m3u8?exp=1796470363790&sig=RTaNV-Zlfl9trffvMogIVh",
+          "url": "https://film4k.pl/api/livetv/stream/135446/index.m3u8?exp=1796471279441&sig=ya_whGpFTmeKQUM_IwaIOO",
           "logo": "https://cdn.livetv-canada.club/e6ac2f31-d026-4647-9f69-d4ce4105b95a.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -1109,7 +1091,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Augsburg vs FC Koeln (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135475/index.m3u8?exp=1796470363790&sig=mIsfEThhkNvkjVTge3Vbti",
+          "url": "https://film4k.pl/api/livetv/stream/135475/index.m3u8?exp=1796471279441&sig=NFDM5k2aoiw165ugB3z8t1",
           "logo": "https://cdn.livetv-canada.club/e6ac2f31-d026-4647-9f69-d4ce4105b95a.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -1140,7 +1122,7 @@
       "sources": [
         {
           "name": "⚽ [21:30 05/12] Bayer Leverkusen vs Borussia Moenchengladbach (English) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135454/index.m3u8?exp=1796470364140&sig=t2I-w43PifESEgWtJhGEQA",
+          "url": "https://film4k.pl/api/livetv/stream/135454/index.m3u8?exp=1796471279445&sig=4OtN2bOKvaoOUrBf_C4hjk",
           "logo": "https://cdn.livetv-canada.club/52bda40e-c0db-4339-9c7a-4c97b9ab30d2.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -1149,16 +1131,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Bayer Leverkusen vs Borussia Moenchengladbach (Czech) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135054/index.m3u8?exp=1796470364140&sig=erWDuLHVZJw8cwx-u2ETkR",
-          "logo": "https://cdn.livetv-canada.club/52bda40e-c0db-4339-9c7a-4c97b9ab30d2.svg",
-          "competition": "Bundesliga",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "05/12_21:30_borussiamoenchengladbach_leverkusen"
-        },
-        {
-          "name": "⚽ [21:30 05/12] Bayer Leverkusen vs Borussia Moenchengladbach (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135315/index.m3u8?exp=1796470364140&sig=b5U_FtASgEtuttiTA8ush-",
+          "url": "https://film4k.pl/api/livetv/stream/135054/index.m3u8?exp=1796471279445&sig=ZhQaDrxXSJYzRQ_rKv2UVr",
           "logo": "https://cdn.livetv-canada.club/52bda40e-c0db-4339-9c7a-4c97b9ab30d2.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -1167,7 +1140,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Bayer Leverkusen vs Borussia Moenchengladbach (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134974/index.m3u8?exp=1796470364140&sig=1crhrpAiSvsi9zrQEVpaxD",
+          "url": "https://film4k.pl/api/livetv/stream/134974/index.m3u8?exp=1796471279445&sig=Kt047RHfQy-t9Fdc2apzhj",
           "logo": "https://cdn.livetv-canada.club/52bda40e-c0db-4339-9c7a-4c97b9ab30d2.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -1176,7 +1149,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Bayer Leverkusen vs Borussia Moenchengladbach (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135419/index.m3u8?exp=1796470364140&sig=GEZn41aNJAfzkWx7BFQwM1",
+          "url": "https://film4k.pl/api/livetv/stream/135419/index.m3u8?exp=1796471279445&sig=OPtrq_saDMKPvuxNGwdJdn",
           "logo": "https://cdn.livetv-canada.club/52bda40e-c0db-4339-9c7a-4c97b9ab30d2.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -1185,16 +1158,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Bayer Leverkusen vs Borussia Moenchengladbach (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135447/index.m3u8?exp=1796470364140&sig=lOA3biiJLgekX4f7a_wzPo",
-          "logo": "https://cdn.livetv-canada.club/52bda40e-c0db-4339-9c7a-4c97b9ab30d2.svg",
-          "competition": "Bundesliga",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "05/12_21:30_borussiamoenchengladbach_leverkusen"
-        },
-        {
-          "name": "⚽ [21:30 05/12] Bayer Leverkusen vs Borussia Moenchengladbach (HD 4) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135542/index.m3u8?exp=1796470364140&sig=psNqhRP_nyS7q7Vf0RjnxI",
+          "url": "https://film4k.pl/api/livetv/stream/135542/index.m3u8?exp=1796471279445&sig=EKL6oGxquHc8XhLWfpVP8W",
           "logo": "https://cdn.livetv-canada.club/52bda40e-c0db-4339-9c7a-4c97b9ab30d2.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -1225,7 +1189,7 @@
       "sources": [
         {
           "name": "⚽ [21:30 05/12] Union Berlin vs Hamburger SV (English) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135425/index.m3u8?exp=1796470363917&sig=5oqtPZUJs43dIBTRtU67Qt",
+          "url": "https://film4k.pl/api/livetv/stream/135425/index.m3u8?exp=1796471279548&sig=mv-z362gVcaKlSbrFb7S52",
           "logo": "https://cdn.livetv-canada.club/9cd52e99-2be2-4c6b-ad2d-94b172953620.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -1234,7 +1198,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Union Berlin vs Hamburger SV (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135450/index.m3u8?exp=1796470363917&sig=HkK3Lx4Xo3GB3CKOZmJwco",
+          "url": "https://film4k.pl/api/livetv/stream/135473/index.m3u8?exp=1796471279548&sig=ksQblRUMUnlBlejkzzt-tj",
           "logo": "https://cdn.livetv-canada.club/9cd52e99-2be2-4c6b-ad2d-94b172953620.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -1243,7 +1207,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Union Berlin vs Hamburger SV (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135473/index.m3u8?exp=1796470363917&sig=PnwpgC3bPfC2xr53GHOsFh",
+          "url": "https://film4k.pl/api/livetv/stream/135477/index.m3u8?exp=1796471279548&sig=1F6UFXWM1hPF--eDHlCstZ",
           "logo": "https://cdn.livetv-canada.club/9cd52e99-2be2-4c6b-ad2d-94b172953620.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -1252,16 +1216,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Union Berlin vs Hamburger SV (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135477/index.m3u8?exp=1796470363917&sig=nXR1AImwLd_MQqx0XKQTHR",
-          "logo": "https://cdn.livetv-canada.club/9cd52e99-2be2-4c6b-ad2d-94b172953620.svg",
-          "competition": "Bundesliga",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "05/12_21:30_hamburgersv_unionberlin"
-        },
-        {
-          "name": "⚽ [21:30 05/12] Union Berlin vs Hamburger SV (HD 4) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135562/index.m3u8?exp=1796470363917&sig=V0qAAcTaMEt3DhH4D1ZRDy",
+          "url": "https://film4k.pl/api/livetv/stream/135562/index.m3u8?exp=1796471279548&sig=e5TCPgDtunHGx41KmigZ7H",
           "logo": "https://cdn.livetv-canada.club/9cd52e99-2be2-4c6b-ad2d-94b172953620.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -1313,8 +1268,17 @@
           "match_key": "05/12_22:00_astonvilla_crystalpalace"
         },
         {
+          "name": "⚽ [22:00 05/12] Aston Villa vs Crystal Palace (Russian) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135092/index.m3u8?exp=1796471280744&sig=VMMmH0wyjpU3RNHsIX3aFA",
+          "logo": "https://cdn.livetv-canada.club/42a87241-ae8d-4949-9461-819cfc37affa.svg",
+          "competition": "Premier League",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "05/12_22:00_astonvilla_crystalpalace"
+        },
+        {
           "name": "⚽ [22:00 05/12] Aston Villa vs Crystal Palace (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134740/index.m3u8?exp=1796470364844&sig=YHlDYIpqAXj3MGKWhwGZoe",
+          "url": "https://film4k.pl/api/livetv/stream/134740/index.m3u8?exp=1796471280744&sig=yjMmeLd6rIazjTJ5MgNPyL",
           "logo": "https://cdn.livetv-canada.club/42a87241-ae8d-4949-9461-819cfc37affa.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -1323,7 +1287,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Aston Villa vs Crystal Palace (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134972/index.m3u8?exp=1796470364844&sig=mCoe0xSP0r1o0H9MowTgxF",
+          "url": "https://film4k.pl/api/livetv/stream/134972/index.m3u8?exp=1796471280744&sig=vaH4EmfCE3IxT68jFTmeLp",
           "logo": "https://cdn.livetv-canada.club/42a87241-ae8d-4949-9461-819cfc37affa.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -1332,7 +1296,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Aston Villa vs Crystal Palace (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134982/index.m3u8?exp=1796470364844&sig=lGvudzdIxnv0BGYtyqe-h_",
+          "url": "https://film4k.pl/api/livetv/stream/134982/index.m3u8?exp=1796471280744&sig=bLCMwNZqFWRGAH_JE5Aycf",
           "logo": "https://cdn.livetv-canada.club/42a87241-ae8d-4949-9461-819cfc37affa.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -1341,7 +1305,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Aston Villa vs Crystal Palace (HD 4) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135134/index.m3u8?exp=1796470364844&sig=VVqkBBuBu5RvgrEtld9Sg0",
+          "url": "https://film4k.pl/api/livetv/stream/135134/index.m3u8?exp=1796471280744&sig=al21Yci2zDl0buoWkMrtRp",
           "logo": "https://cdn.livetv-canada.club/42a87241-ae8d-4949-9461-819cfc37affa.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -1350,7 +1314,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Aston Villa vs Crystal Palace (HD 5) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135245/index.m3u8?exp=1796470364844&sig=B_pX79pacf0IoWSA0xAAa5",
+          "url": "https://film4k.pl/api/livetv/stream/135245/index.m3u8?exp=1796471280744&sig=IHPH8yH2BFm7QoqwB6Plfp",
           "logo": "https://cdn.livetv-canada.club/42a87241-ae8d-4949-9461-819cfc37affa.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -1359,7 +1323,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Aston Villa vs Crystal Palace (HD 6) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135405/index.m3u8?exp=1796470364844&sig=LvdYGOOWtmoH5zgLbqB5MK",
+          "url": "https://film4k.pl/api/livetv/stream/135405/index.m3u8?exp=1796471280744&sig=haYrlTAawaAr7vKhfyi0BS",
           "logo": "https://cdn.livetv-canada.club/42a87241-ae8d-4949-9461-819cfc37affa.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -1412,7 +1376,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] AFC Bournemouth vs Hull City (French) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/132172/index.m3u8?exp=1796470364771&sig=yJ8C6lxMfojjbioEmpaIff",
+          "url": "https://film4k.pl/api/livetv/stream/132172/index.m3u8?exp=1796471280588&sig=9oLWbbXHm9a9fxGpvRcK_Q",
           "logo": "https://cdn.livetv-canada.club/c05bef20-761d-4751-af20-024fb4d70d34.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -1421,7 +1385,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] AFC Bournemouth vs Hull City (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135063/index.m3u8?exp=1796470364771&sig=QeMDFbDVxvGYaN6mkq9eOH",
+          "url": "https://film4k.pl/api/livetv/stream/135063/index.m3u8?exp=1796471280588&sig=gmByEfiQd5dvE0eCXwr98T",
           "logo": "https://cdn.livetv-canada.club/c05bef20-761d-4751-af20-024fb4d70d34.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -1430,7 +1394,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] AFC Bournemouth vs Hull City (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135344/index.m3u8?exp=1796470364771&sig=QJxUBPsa_wq7to_Llcu1U9",
+          "url": "https://film4k.pl/api/livetv/stream/135344/index.m3u8?exp=1796471280588&sig=5bX-qTp-KzJKhrBdVe-SoI",
           "logo": "https://cdn.livetv-canada.club/c05bef20-761d-4751-af20-024fb4d70d34.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -1439,7 +1403,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] AFC Bournemouth vs Hull City (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135345/index.m3u8?exp=1796470364771&sig=2di5u0QanT8-RH9JrZnZrh",
+          "url": "https://film4k.pl/api/livetv/stream/135345/index.m3u8?exp=1796471280588&sig=5cpmVU7p9i439eTg-wFvxq",
           "logo": "https://cdn.livetv-canada.club/c05bef20-761d-4751-af20-024fb4d70d34.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -1448,7 +1412,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] AFC Bournemouth vs Hull City (HD 4) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135346/index.m3u8?exp=1796470364772&sig=OYruOQJb5FDN6QYUoQqA2z",
+          "url": "https://film4k.pl/api/livetv/stream/135346/index.m3u8?exp=1796471280588&sig=v_i9Hk8xXliChGuxcPT-An",
           "logo": "https://cdn.livetv-canada.club/c05bef20-761d-4751-af20-024fb4d70d34.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -1457,7 +1421,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] AFC Bournemouth vs Hull City (HD 5) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135347/index.m3u8?exp=1796470364772&sig=ReusUFfOpDJIXiWlO8UdBa",
+          "url": "https://film4k.pl/api/livetv/stream/135347/index.m3u8?exp=1796471280588&sig=tRPDX_ZEDnEYPovrQkuQT_",
           "logo": "https://cdn.livetv-canada.club/c05bef20-761d-4751-af20-024fb4d70d34.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -1466,7 +1430,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] AFC Bournemouth vs Hull City (HD 6) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135406/index.m3u8?exp=1796470364772&sig=QcMSRMX9mv5ZcQAzMOBV9H",
+          "url": "https://film4k.pl/api/livetv/stream/135406/index.m3u8?exp=1796471280588&sig=UAyo9e1fUMkUw3gZIKtkmk",
           "logo": "https://cdn.livetv-canada.club/c05bef20-761d-4751-af20-024fb4d70d34.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -1475,7 +1439,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] AFC Bournemouth vs Hull City (HD 7) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135415/index.m3u8?exp=1796470364772&sig=r0nAWgY579NctxIVyLP1YZ",
+          "url": "https://film4k.pl/api/livetv/stream/135415/index.m3u8?exp=1796471280588&sig=CkIhRj1GAZD9b8GEmayllj",
           "logo": "https://cdn.livetv-canada.club/c05bef20-761d-4751-af20-024fb4d70d34.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -1528,7 +1492,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Leeds United vs Ipswich Town (French) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/132171/index.m3u8?exp=1796470364741&sig=tJQTyNwT38mK0UyN3fijmP",
+          "url": "https://film4k.pl/api/livetv/stream/132171/index.m3u8?exp=1796471280531&sig=igu851-S23Yi5kQGEYMOsO",
           "logo": "https://cdn.livetv-canada.club/87e6faaa-7afd-4a7f-9741-17d5bac0501b.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -1537,7 +1501,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Leeds United vs Ipswich Town (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135356/index.m3u8?exp=1796470364741&sig=cg24btTx2D09g_QXk5fJth",
+          "url": "https://film4k.pl/api/livetv/stream/135356/index.m3u8?exp=1796471280531&sig=JBSz6jNQn_y-jVvqT6nbPf",
           "logo": "https://cdn.livetv-canada.club/87e6faaa-7afd-4a7f-9741-17d5bac0501b.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -1546,7 +1510,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Leeds United vs Ipswich Town (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135561/index.m3u8?exp=1796470364741&sig=b1WjsoElwV2fCiivp-Rz7p",
+          "url": "https://film4k.pl/api/livetv/stream/135561/index.m3u8?exp=1796471280531&sig=ETmdb6OPr6t0oQOa40vM4Y",
           "logo": "https://cdn.livetv-canada.club/87e6faaa-7afd-4a7f-9741-17d5bac0501b.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -1610,7 +1574,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Manchester United vs Coventry City (Spanish) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134728/index.m3u8?exp=1796470364932&sig=DA7dsSkWwJ8AUTjFPVBsIg",
+          "url": "https://film4k.pl/api/livetv/stream/134728/index.m3u8?exp=1796471280612&sig=69yKDEWMWtQrKLfveyaU5y",
           "logo": "https://cdn.livetv-canada.club/4f868a07-38fa-4caa-93d4-84297cabe91c.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -1619,7 +1583,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Manchester United vs Coventry City (Georgian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135264/index.m3u8?exp=1796470364932&sig=ppX8BBDE6wN9Argh_XNZDF",
+          "url": "https://film4k.pl/api/livetv/stream/135264/index.m3u8?exp=1796471280612&sig=miQNYjf21hpfIuoJ1X7xkb",
           "logo": "https://cdn.livetv-canada.club/4f868a07-38fa-4caa-93d4-84297cabe91c.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -1628,7 +1592,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Manchester United vs Coventry City (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135546/index.m3u8?exp=1796470364932&sig=QDmv8OvXMkPwJQ0yuozdX6",
+          "url": "https://film4k.pl/api/livetv/stream/135546/index.m3u8?exp=1796471280612&sig=HKAYtNCaQ9MDfKAHXp0p6d",
           "logo": "https://cdn.livetv-canada.club/4f868a07-38fa-4caa-93d4-84297cabe91c.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -1637,7 +1601,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Manchester United vs Coventry City (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135119/index.m3u8?exp=1796470364932&sig=Sk2rAS6wdQfhdpNZ76gHLo",
+          "url": "https://film4k.pl/api/livetv/stream/135059/index.m3u8?exp=1796471280612&sig=NlFCTmeQ-Z9DSxnVLDxAe7",
           "logo": "https://cdn.livetv-canada.club/4f868a07-38fa-4caa-93d4-84297cabe91c.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -1646,7 +1610,16 @@
         },
         {
           "name": "⚽ [22:00 05/12] Manchester United vs Coventry City (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135180/index.m3u8?exp=1796470364932&sig=8dtcqnBfWUG9cKMvm39yld",
+          "url": "https://film4k.pl/api/livetv/stream/135119/index.m3u8?exp=1796471280612&sig=AYrLcHFRieSU9ibTO0JjpF",
+          "logo": "https://cdn.livetv-canada.club/4f868a07-38fa-4caa-93d4-84297cabe91c.svg",
+          "competition": "Premier League",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "05/12_22:00_coventrycity_manutd"
+        },
+        {
+          "name": "⚽ [22:00 05/12] Manchester United vs Coventry City (HD 3) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135180/index.m3u8?exp=1796471280612&sig=AnzBWMlgElLMHM5LvP0cCH",
           "logo": "https://cdn.livetv-canada.club/4f868a07-38fa-4caa-93d4-84297cabe91c.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -1710,7 +1683,7 @@
       "sources": [
         {
           "name": "⚽ [22:00 05/12] Sweden vs Scotland (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135049/index.m3u8?exp=1796470364692&sig=DeMEAo9j9HCoaBr8-g8Qa3",
+          "url": "https://film4k.pl/api/livetv/stream/135049/index.m3u8?exp=1796471280712&sig=AwOfEIUUWFshRPUfVD8-a7",
           "logo": "https://cdn.livetv-canada.club/c5e7a871-9e92-4da6-a71a-4271128faabe.png",
           "competition": "World Cup Qualification",
           "group": "F4K Sport",
@@ -1741,7 +1714,7 @@
       "sources": [
         {
           "name": "⚽ [22:00 05/12] Wigan Athletic vs Barnsley (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135272/index.m3u8?exp=1796470365456&sig=a2e5M_CXrYz5pa2l0jZ_Us",
+          "url": "https://film4k.pl/api/livetv/stream/135272/index.m3u8?exp=1796471281304&sig=V9EJKmrPUr2N5JpohRNyde",
           "logo": "https://cdn.livetv-canada.club/bbc44bb1-7bc4-43c4-8916-952921f32026.svg",
           "competition": "FA Cup",
           "group": "F4K Sport",
@@ -1772,7 +1745,7 @@
       "sources": [
         {
           "name": "⚽ [22:10 05/12] Austria vs Switzerland (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135073/index.m3u8?exp=1796470366455&sig=TYMTD68pkdLmVsM-cyS4zm",
+          "url": "https://film4k.pl/api/livetv/stream/135073/index.m3u8?exp=1796471282534&sig=QBwRhtOuphnn_da-rslXzd",
           "logo": "https://cdn.livetv-canada.club/34ee63ce-5418-46b6-a7f5-58feeb603c3e.png",
           "competition": "World Cup Qualification",
           "group": "F4K Sport",
@@ -1814,7 +1787,7 @@
         },
         {
           "name": "⚽ [22:15 05/12] Rayo Vallecano vs Levante (Slovak) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135520/index.m3u8?exp=1796470366627&sig=s5P82s1pA_82Wcz-CJ4E5-",
+          "url": "https://film4k.pl/api/livetv/stream/135520/index.m3u8?exp=1796471282704&sig=yBxY_N5tQoVuXwMvD4M3i5",
           "logo": "https://cdn.livetv-canada.club/72c988b2-8897-44cb-a517-1710387a5671.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -1823,7 +1796,7 @@
         },
         {
           "name": "⚽ [22:15 05/12] Rayo Vallecano vs Levante (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134734/index.m3u8?exp=1796470366627&sig=yTNwEZaGVEDCuISa7KR4Uw",
+          "url": "https://film4k.pl/api/livetv/stream/134734/index.m3u8?exp=1796471282704&sig=FHfE5qlp0oTrq66GW2vsY6",
           "logo": "https://cdn.livetv-canada.club/72c988b2-8897-44cb-a517-1710387a5671.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -1832,7 +1805,7 @@
         },
         {
           "name": "⚽ [22:15 05/12] Rayo Vallecano vs Levante (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134761/index.m3u8?exp=1796470366627&sig=NwvZIwlZpV_kUM9Pwh8ULC",
+          "url": "https://film4k.pl/api/livetv/stream/134761/index.m3u8?exp=1796471282704&sig=bjYs2ihoCzpd0PubeDDsXQ",
           "logo": "https://cdn.livetv-canada.club/72c988b2-8897-44cb-a517-1710387a5671.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -1841,7 +1814,7 @@
         },
         {
           "name": "⚽ [22:15 05/12] Rayo Vallecano vs Levante (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134765/index.m3u8?exp=1796470366627&sig=urzZCbieVCP2vmtMAujBXu",
+          "url": "https://film4k.pl/api/livetv/stream/134765/index.m3u8?exp=1796471282704&sig=cjjA_1FUzxtWCNuSmUF-O8",
           "logo": "https://cdn.livetv-canada.club/72c988b2-8897-44cb-a517-1710387a5671.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -1850,7 +1823,7 @@
         },
         {
           "name": "⚽ [22:15 05/12] Rayo Vallecano vs Levante (HD 4) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134799/index.m3u8?exp=1796470366627&sig=FTlTZAzWZvAgVzOO7dv8_D",
+          "url": "https://film4k.pl/api/livetv/stream/134988/index.m3u8?exp=1796471282704&sig=wspemHt_lvIcM875GZORIi",
           "logo": "https://cdn.livetv-canada.club/72c988b2-8897-44cb-a517-1710387a5671.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -1859,16 +1832,7 @@
         },
         {
           "name": "⚽ [22:15 05/12] Rayo Vallecano vs Levante (HD 5) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134988/index.m3u8?exp=1796470366627&sig=tpGElKvDGwCPmoZ0lAZ3KY",
-          "logo": "https://cdn.livetv-canada.club/72c988b2-8897-44cb-a517-1710387a5671.svg",
-          "competition": "Primera Division",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "05/12_22:15_levante_rayovallecano"
-        },
-        {
-          "name": "⚽ [22:15 05/12] Rayo Vallecano vs Levante (HD 6) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135034/index.m3u8?exp=1796470366627&sig=2jtvZsQ4c3kFvnyOuMCgzN",
+          "url": "https://film4k.pl/api/livetv/stream/135034/index.m3u8?exp=1796471282704&sig=LSb6G_JEOZ4s7zadkuSjtu",
           "logo": "https://cdn.livetv-canada.club/72c988b2-8897-44cb-a517-1710387a5671.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -1918,6 +1882,15 @@
           "group": "🍵 Xôi Chè TV",
           "ref": "https://xoiche.live/",
           "match_key": "05/12_23:15_auxerre_losclille"
+        },
+        {
+          "name": "⚽ [23:15 05/12] Lille vs Auxerre (Russian) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/134970/index.m3u8?exp=1796471283231&sig=QwglR_4cCjAF7XGsb6xpsr",
+          "logo": "https://cdn.livetv-canada.club/024366bc-19f4-45da-8cc3-34554c1ca24a.svg",
+          "competition": "Ligue 1",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "05/12_23:15_auxerre_losclille"
         }
       ],
       "displayTitle": "⚽ [23:15 05/12] Lille vs Auxerre",
@@ -1954,7 +1927,7 @@
         },
         {
           "name": "⚽ [00:00 06/12] Frosinone vs Inter (English) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134967/index.m3u8?exp=1796470367752&sig=GBs-RgsZDoagcCivWo6_r-",
+          "url": "https://film4k.pl/api/livetv/stream/134967/index.m3u8?exp=1796471283693&sig=uu_A3jM1QDpMs-WsTdUCWR",
           "logo": "https://cdn.livetv-canada.club/76f06425-723c-48bd-bc67-916f22b5a7a8.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -1963,7 +1936,7 @@
         },
         {
           "name": "⚽ [00:00 06/12] Frosinone vs Inter (Spanish) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134803/index.m3u8?exp=1796470367752&sig=5GdSvt6lfZ9C8oBDfaj5CM",
+          "url": "https://film4k.pl/api/livetv/stream/134803/index.m3u8?exp=1796471283693&sig=tE-a6P70DXV_VKVfOw_qiC",
           "logo": "https://cdn.livetv-canada.club/76f06425-723c-48bd-bc67-916f22b5a7a8.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -1972,7 +1945,7 @@
         },
         {
           "name": "⚽ [00:00 06/12] Frosinone vs Inter (Danish) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135011/index.m3u8?exp=1796470367752&sig=r6pAzZCqS5iTj7o1HNgWhH",
+          "url": "https://film4k.pl/api/livetv/stream/135011/index.m3u8?exp=1796471283693&sig=emqhso3_Vi78RnLNFMQk7F",
           "logo": "https://cdn.livetv-canada.club/76f06425-723c-48bd-bc67-916f22b5a7a8.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -1981,7 +1954,7 @@
         },
         {
           "name": "⚽ [00:00 06/12] Frosinone vs Inter (Czech) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135042/index.m3u8?exp=1796470367752&sig=LrleHFgC2iqdJjeUylN0ce",
+          "url": "https://film4k.pl/api/livetv/stream/135042/index.m3u8?exp=1796471283693&sig=4NB4TKqjU-ZpgRByH4Oc8f",
           "logo": "https://cdn.livetv-canada.club/76f06425-723c-48bd-bc67-916f22b5a7a8.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -1990,7 +1963,7 @@
         },
         {
           "name": "⚽ [00:00 06/12] Frosinone vs Inter (Romanian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135152/index.m3u8?exp=1796470367752&sig=K2BkIydUwVHrH809bR8_-8",
+          "url": "https://film4k.pl/api/livetv/stream/135152/index.m3u8?exp=1796471283693&sig=Ru6JHZArOYPMLgtIY2CprT",
           "logo": "https://cdn.livetv-canada.club/76f06425-723c-48bd-bc67-916f22b5a7a8.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -1999,7 +1972,7 @@
         },
         {
           "name": "⚽ [00:00 06/12] Frosinone vs Inter (Bulgarian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135173/index.m3u8?exp=1796470367752&sig=gW1upT_LIQ3iuPQqEFfQQ0",
+          "url": "https://film4k.pl/api/livetv/stream/135173/index.m3u8?exp=1796471283693&sig=h8wapM767UCGSTsNs2H81Z",
           "logo": "https://cdn.livetv-canada.club/76f06425-723c-48bd-bc67-916f22b5a7a8.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -2008,7 +1981,7 @@
         },
         {
           "name": "⚽ [00:00 06/12] Frosinone vs Inter (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135547/index.m3u8?exp=1796470367752&sig=zFJsMpuvtEikJ85-JGkoq6",
+          "url": "https://film4k.pl/api/livetv/stream/135547/index.m3u8?exp=1796471283693&sig=R7MhSxfIx7t7PUOazY-KkN",
           "logo": "https://cdn.livetv-canada.club/76f06425-723c-48bd-bc67-916f22b5a7a8.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -2053,6 +2026,37 @@
       "number": 30
     },
     {
+      "key": "06/12_00:00_ireland_poland",
+      "match_key": "06/12_00:00_ireland_poland",
+      "c_home": "ireland",
+      "c_away": "poland",
+      "homeTeam": "Ireland",
+      "awayTeam": "Poland",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "00:00",
+      "date": "06/12",
+      "timestamp": 1796490000000,
+      "league": "WC_QUAL",
+      "leagueName": "World Cup Qualifiers",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [00:00 06/12] Ireland vs Poland (HD) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135284/index.m3u8?exp=1796471283794&sig=0sehI_9K6rlnmCJS0vv3I6",
+          "logo": "https://cdn.livetv-canada.club/ea5758b0-3057-4bfa-8408-47992c2ff63f.png",
+          "competition": "World Cup Qualification",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "06/12_00:00_ireland_poland"
+        }
+      ],
+      "displayTitle": "⚽ [00:00 06/12] Ireland vs Poland",
+      "number": 31
+    },
+    {
       "key": "06/12_00:15_dover_leicester",
       "match_key": "06/12_00:15_dover_leicester",
       "c_home": "dover",
@@ -2072,7 +2076,7 @@
       "sources": [
         {
           "name": "⚽ [00:15 06/12] Dover vs Leicester City (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135047/index.m3u8?exp=1796470368229&sig=NabBvoNsBZoXeNH-WMxlzW",
+          "url": "https://film4k.pl/api/livetv/stream/135047/index.m3u8?exp=1796471284108&sig=V-J-mSCWMBjdM7HXnp1T9J",
           "logo": "https://cdn.livetv-canada.club/cef71df4-132e-4534-af0f-b87ce7774cc9.png",
           "competition": "FA Cup",
           "group": "F4K Sport",
@@ -2081,16 +2085,7 @@
         },
         {
           "name": "⚽ [00:15 06/12] Dover vs Leicester City (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135274/index.m3u8?exp=1796470368229&sig=rYc62AuH_ugTw39w8LJhTa",
-          "logo": "https://cdn.livetv-canada.club/cef71df4-132e-4534-af0f-b87ce7774cc9.png",
-          "competition": "FA Cup",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "06/12_00:15_dover_leicester"
-        },
-        {
-          "name": "⚽ [00:15 06/12] Dover vs Leicester City (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135329/index.m3u8?exp=1796470368229&sig=Ygig0UauCtId2OkOb6FYbe",
+          "url": "https://film4k.pl/api/livetv/stream/135274/index.m3u8?exp=1796471284108&sig=yjD6OZ95XHH_5KZB1sDMv_",
           "logo": "https://cdn.livetv-canada.club/cef71df4-132e-4534-af0f-b87ce7774cc9.png",
           "competition": "FA Cup",
           "group": "F4K Sport",
@@ -2108,7 +2103,7 @@
         }
       ],
       "displayTitle": "⚽ [00:15 06/12] Dover vs Leicester City",
-      "number": 31
+      "number": 32
     },
     {
       "key": "06/12_00:30_brighton_nottingham",
@@ -2141,7 +2136,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Nottingham Forest vs Brighton & Hove Albion (English) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134620/index.m3u8?exp=1796470368578&sig=ZTk1xcqpYdCzWMuGHmCIZ6",
+          "url": "https://film4k.pl/api/livetv/stream/134620/index.m3u8?exp=1796471284393&sig=ag7mjFJpFJhaG_LfRgwxSN",
           "logo": "https://cdn.livetv-canada.club/ffe12da0-273c-4476-bd08-974f2b0e13d7.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -2150,7 +2145,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Nottingham Forest vs Brighton & Hove Albion (Spanish) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134731/index.m3u8?exp=1796470368578&sig=Sil6xboqPq2NahqVkTQypD",
+          "url": "https://film4k.pl/api/livetv/stream/134731/index.m3u8?exp=1796471284393&sig=J2P-KB1pLoNSa_hEAxROdY",
           "logo": "https://cdn.livetv-canada.club/ffe12da0-273c-4476-bd08-974f2b0e13d7.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -2159,7 +2154,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Nottingham Forest vs Brighton & Hove Albion (Georgian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135265/index.m3u8?exp=1796470368578&sig=0k55UrF5a4iPI7QB_Vesa2",
+          "url": "https://film4k.pl/api/livetv/stream/135265/index.m3u8?exp=1796471284393&sig=FV5jiEaT7t9CfGHIw7T84-",
           "logo": "https://cdn.livetv-canada.club/ffe12da0-273c-4476-bd08-974f2b0e13d7.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -2168,7 +2163,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Nottingham Forest vs Brighton & Hove Albion (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135531/index.m3u8?exp=1796470368578&sig=ZMAXO3holTIabuuPtIdSc8",
+          "url": "https://film4k.pl/api/livetv/stream/135531/index.m3u8?exp=1796471284393&sig=3VSq2H5sqKstXv5Zv8vo1y",
           "logo": "https://cdn.livetv-canada.club/ffe12da0-273c-4476-bd08-974f2b0e13d7.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -2176,8 +2171,17 @@
           "match_key": "06/12_00:30_brighton_nottingham"
         },
         {
-          "name": "⚽ [00:30 06/12] Nottingham Forest vs Brighton & Hove Albion (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135017/index.m3u8?exp=1796470368578&sig=uYeUbsMQg9WkeF7u_QF2dT",
+          "name": "⚽ [00:30 06/12] Nottingham Forest vs Brighton & Hove Albion (HD 1) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135017/index.m3u8?exp=1796471284393&sig=yuCjV3c0tAsu-4bhsliZOv",
+          "logo": "https://cdn.livetv-canada.club/ffe12da0-273c-4476-bd08-974f2b0e13d7.svg",
+          "competition": "Premier League",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "06/12_00:30_brighton_nottingham"
+        },
+        {
+          "name": "⚽ [00:30 06/12] Nottingham Forest vs Brighton & Hove Albion (HD 2) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135060/index.m3u8?exp=1796471284393&sig=TN1Aqmb6uRTYUvEv1vnabV",
           "logo": "https://cdn.livetv-canada.club/ffe12da0-273c-4476-bd08-974f2b0e13d7.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -2186,7 +2190,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 06/12] Nottingham Forest vs Brighton",
-      "number": 32
+      "number": 33
     },
     {
       "key": "06/12_00:30_realsociedad_villarreal",
@@ -2219,7 +2223,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Villarreal vs Real Sociedad (Spanish) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134976/index.m3u8?exp=1796470368531&sig=OAbm5rNVtxHMI9COtjbHpp",
+          "url": "https://film4k.pl/api/livetv/stream/134976/index.m3u8?exp=1796471284454&sig=1gClnOVQ5bmqxMX9HodkuE",
           "logo": "https://cdn.livetv-canada.club/fa283bb8-f21e-4aa6-b5c1-6d49b66c5b1d.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -2228,7 +2232,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Villarreal vs Real Sociedad (Russian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135093/index.m3u8?exp=1796470368531&sig=cwBQIslCI8WZ7y0E5iwvWR",
+          "url": "https://film4k.pl/api/livetv/stream/135093/index.m3u8?exp=1796471284454&sig=Vu42fwrNWxcrDwZ-Nn87GW",
           "logo": "https://cdn.livetv-canada.club/fa283bb8-f21e-4aa6-b5c1-6d49b66c5b1d.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -2237,7 +2241,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Villarreal vs Real Sociedad (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135316/index.m3u8?exp=1796470368531&sig=F7-XUU6Xdkc-c0IUIuuK0G",
+          "url": "https://film4k.pl/api/livetv/stream/135316/index.m3u8?exp=1796471284454&sig=MeMlGDbUjBV17UkS7DvWmj",
           "logo": "https://cdn.livetv-canada.club/fa283bb8-f21e-4aa6-b5c1-6d49b66c5b1d.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -2246,7 +2250,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Villarreal vs Real Sociedad (Slovak) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135521/index.m3u8?exp=1796470368531&sig=hfg0y8wwSv7GHcjKjqd_3J",
+          "url": "https://film4k.pl/api/livetv/stream/135521/index.m3u8?exp=1796471284454&sig=Goi_7xs6lmPUo32bryzpl2",
           "logo": "https://cdn.livetv-canada.club/fa283bb8-f21e-4aa6-b5c1-6d49b66c5b1d.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -2255,7 +2259,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Villarreal vs Real Sociedad (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134735/index.m3u8?exp=1796470368531&sig=h_TsFOvi504h6oADpXXb7D",
+          "url": "https://film4k.pl/api/livetv/stream/134735/index.m3u8?exp=1796471284454&sig=xiNSMW92EKI9GIcr5V4tP9",
           "logo": "https://cdn.livetv-canada.club/fa283bb8-f21e-4aa6-b5c1-6d49b66c5b1d.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -2264,7 +2268,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Villarreal vs Real Sociedad (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134762/index.m3u8?exp=1796470368531&sig=OjIokRtk6cBvAYXyaWSSf3",
+          "url": "https://film4k.pl/api/livetv/stream/134762/index.m3u8?exp=1796471284454&sig=f6SfRryL3p7b7G3oMvKPF0",
           "logo": "https://cdn.livetv-canada.club/fa283bb8-f21e-4aa6-b5c1-6d49b66c5b1d.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -2273,7 +2277,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Villarreal vs Real Sociedad (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134800/index.m3u8?exp=1796470368531&sig=laq1NKZHBDhOMOYNGZ3EEj",
+          "url": "https://film4k.pl/api/livetv/stream/134800/index.m3u8?exp=1796471284454&sig=tHsoszLEgiAIGMYhXV_Emy",
           "logo": "https://cdn.livetv-canada.club/fa283bb8-f21e-4aa6-b5c1-6d49b66c5b1d.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -2315,7 +2319,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 06/12] Villarreal vs Real Sociedad",
-      "number": 33
+      "number": 34
     },
     {
       "key": "06/12_00:30_bremen_frankfurt",
@@ -2348,7 +2352,16 @@
         },
         {
           "name": "⚽ [00:30 06/12] Eintracht Frankfurt vs Werder Bremen (English) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135426/index.m3u8?exp=1796470368699&sig=iYFsq3RNLWCcjKLvnslzFc",
+          "url": "https://film4k.pl/api/livetv/stream/135426/index.m3u8?exp=1796471284660&sig=t_0InEcI8wRNSCa9BBEw3F",
+          "logo": "https://cdn.livetv-canada.club/f44c829b-a95e-4361-8a4e-dc41bcdbb63c.svg",
+          "competition": "Bundesliga",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "06/12_00:30_bremen_frankfurt"
+        },
+        {
+          "name": "⚽ [00:30 06/12] Eintracht Frankfurt vs Werder Bremen (Czech) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135055/index.m3u8?exp=1796471284660&sig=6Vxpt183wIYxYjzK6Q-ZPV",
           "logo": "https://cdn.livetv-canada.club/f44c829b-a95e-4361-8a4e-dc41bcdbb63c.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -2357,7 +2370,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Eintracht Frankfurt vs Werder Bremen (Ukrainian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135128/index.m3u8?exp=1796470368699&sig=Rp1z8OC97hse_Q6IC-GH7S",
+          "url": "https://film4k.pl/api/livetv/stream/135128/index.m3u8?exp=1796471284660&sig=R0TNw3f16GEcRuUodqaprD",
           "logo": "https://cdn.livetv-canada.club/f44c829b-a95e-4361-8a4e-dc41bcdbb63c.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -2366,7 +2379,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Eintracht Frankfurt vs Werder Bremen (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135540/index.m3u8?exp=1796470368699&sig=z-wgtyb_sTpLH7-35AhuUK",
+          "url": "https://film4k.pl/api/livetv/stream/135540/index.m3u8?exp=1796471284660&sig=hHZFJpuzhWwvDJlBBInpqT",
           "logo": "https://cdn.livetv-canada.club/f44c829b-a95e-4361-8a4e-dc41bcdbb63c.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -2375,7 +2388,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Eintracht Frankfurt vs Werder Bremen (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134975/index.m3u8?exp=1796470368699&sig=oetP_SaJ30gQf2weWZCHL7",
+          "url": "https://film4k.pl/api/livetv/stream/134975/index.m3u8?exp=1796471284660&sig=EjEwzWh0_2YUIf3Jx0_fRO",
           "logo": "https://cdn.livetv-canada.club/f44c829b-a95e-4361-8a4e-dc41bcdbb63c.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -2384,7 +2397,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Eintracht Frankfurt vs Werder Bremen (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134983/index.m3u8?exp=1796470368699&sig=ePQy9oUMoNfZ7rx76ZnFsI",
+          "url": "https://film4k.pl/api/livetv/stream/134983/index.m3u8?exp=1796471284660&sig=jGY6k6prEm1-G42gLidhvb",
           "logo": "https://cdn.livetv-canada.club/f44c829b-a95e-4361-8a4e-dc41bcdbb63c.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -2393,7 +2406,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 06/12] Eintracht Frankfurt vs Werder Bremen",
-      "number": 34
+      "number": 35
     },
     {
       "key": "06/12_00:30_england_ukraine",
@@ -2415,7 +2428,7 @@
       "sources": [
         {
           "name": "⚽ [00:30 06/12] England vs Ukraine (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135050/index.m3u8?exp=1796470368548&sig=lrSS4MaTz4eg78kOPk00z8",
+          "url": "https://film4k.pl/api/livetv/stream/135050/index.m3u8?exp=1796471284269&sig=8y04-CsP1phRCaWxNk3hKC",
           "logo": "https://cdn.livetv-canada.club/64f24275-4cae-48cc-93c9-e4a3bed48873.svg",
           "competition": "World Cup Qualification",
           "group": "F4K Sport",
@@ -2424,7 +2437,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] England vs Ukraine (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135088/index.m3u8?exp=1796470368548&sig=VUkmFVYuCDqR4xVTTzoe4G",
+          "url": "https://film4k.pl/api/livetv/stream/135088/index.m3u8?exp=1796471284269&sig=iaASN3CxAjRMErZmcuraT6",
           "logo": "https://cdn.livetv-canada.club/64f24275-4cae-48cc-93c9-e4a3bed48873.svg",
           "competition": "World Cup Qualification",
           "group": "F4K Sport",
@@ -2433,7 +2446,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] England vs Ukraine (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135574/index.m3u8?exp=1796470368548&sig=ESoTUYFmZJn26CpoUPsvcX",
+          "url": "https://film4k.pl/api/livetv/stream/135574/index.m3u8?exp=1796471284269&sig=6N04gwaBYJtEGUvgduzqTx",
           "logo": "https://cdn.livetv-canada.club/64f24275-4cae-48cc-93c9-e4a3bed48873.svg",
           "competition": "World Cup Qualification",
           "group": "F4K Sport",
@@ -2442,7 +2455,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 06/12] England vs Ukraine",
-      "number": 35
+      "number": 36
     },
     {
       "key": "06/12_02:45_angers_monaco",
@@ -2475,7 +2488,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 06/12] Monaco vs Angers",
-      "number": 36
+      "number": 37
     },
     {
       "key": "06/12_03:00_barcelona_celtavigo",
@@ -2508,7 +2521,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 06/12] Barcelona vs Celta Vigo",
-      "number": 37
+      "number": 38
     },
     {
       "key": "06/12_18:00_shanghaiport_yunnanyukun",
@@ -2541,7 +2554,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 06/12] Shanghai Port vs Yunnan Yukun",
-      "number": 38
+      "number": 39
     },
     {
       "key": "06/12_21:00_everton_fulham",
@@ -2574,7 +2587,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 06/12] Everton vs Fulham",
-      "number": 39
+      "number": 40
     },
     {
       "key": "06/12_21:00_atalanta_lazio",
@@ -2607,7 +2620,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 06/12] Lazio vs Atalanta",
-      "number": 40
+      "number": 41
     },
     {
       "key": "06/12_21:30_dortmund_schalke",
@@ -2640,7 +2653,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 06/12] Schalke vs Borussia Dortmund",
-      "number": 41
+      "number": 42
     },
     {
       "key": "06/12_22:15_bilbao_realmadrid",
@@ -2684,7 +2697,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 06/12] Athletic Bilbao vs Real Madrid",
-      "number": 42
+      "number": 43
     },
     {
       "key": "07/12_00:30_getafe_valencia",
@@ -2717,7 +2730,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 07/12] Getafe vs Valencia",
-      "number": 43
+      "number": 44
     },
     {
       "key": "07/12_02:45_acmilan_parma",
@@ -2750,7 +2763,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 07/12] AC Milan vs Parma",
-      "number": 44
+      "number": 45
     },
     {
       "key": "07/12_23:00_alittihad_alwasl",
@@ -2783,7 +2796,7 @@
         }
       ],
       "displayTitle": "⚽ [23:00 07/12] Al Wasl vs Al Ittihad",
-      "number": 45
+      "number": 46
     }
   ],
   "source_groups": [
@@ -3361,38 +3374,6 @@
       "name": "F4K Sport",
       "channels": [
         {
-          "name": "🏒 [10:00 05/12] Anaheim Ducks vs Seattle Kraken (English) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135423/index.m3u8?exp=1796470361429&sig=BsvlQ-SI3RYn3AJpa6hJ_r",
-          "logo": "https://cdn.livetv-canada.club/39234a99-9b91-47f8-aca5-4b3d92d31b24.svg",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
-          "name": "🏒 [10:00 05/12] Anaheim Ducks vs Seattle Kraken (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134805/index.m3u8?exp=1796470361429&sig=SFIWYPJVJtQ0bS6K-uDJgK",
-          "logo": "https://cdn.livetv-canada.club/39234a99-9b91-47f8-aca5-4b3d92d31b24.svg",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
-          "name": "🏒 [10:00 05/12] Anaheim Ducks vs Seattle Kraken (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134807/index.m3u8?exp=1796470361429&sig=1nSbuEf71byHogWDtPe5bQ",
-          "logo": "https://cdn.livetv-canada.club/39234a99-9b91-47f8-aca5-4b3d92d31b24.svg",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
-          "name": "🏒 [10:00 05/12] Anaheim Ducks vs Seattle Kraken (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134808/index.m3u8?exp=1796470361429&sig=-O4-qGW8-6EvVFpC4S24f6",
-          "logo": "https://cdn.livetv-canada.club/39234a99-9b91-47f8-aca5-4b3d92d31b24.svg",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
           "name": "🏒 [10:00 05/12] Ducks vs Kraken (SKY SPORTS MIX) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/3675/image",
@@ -3418,7 +3399,7 @@
         },
         {
           "name": "🏒 [10:00 05/12] Ducks vs Kraken (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE4MzYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796470361231&sig=e8JuhT8Oh3D3cB-saN78e5",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE4MzYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796471276615&sig=PorvjuUO8c0Bh8FYIPnTCd",
           "logo": "https://img.sofascore.com/api/v1/team/3675/image",
           "competition": "NHL",
           "group": "F4K Sport",
@@ -3430,8 +3411,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187773/image",
           "competition": "ICC CWC Challenge",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "05/12_10:15_can_kuw"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [10:15 05/12] KUW vs CAN (ICC TV ALT) - F4K Sport",
@@ -3439,8 +3419,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187773/image",
           "competition": "ICC CWC Challenge",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "05/12_10:15_can_kuw"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [10:15 05/12] UAE vs JSY (ICC TV FHD) - F4K Sport",
@@ -3448,8 +3427,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187771/image",
           "competition": "ICC CWC Challenge",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "05/12_10:15_jsy_uae"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [10:15 05/12] UAE vs JSY (ICC TV ALT) - F4K Sport",
@@ -3457,12 +3435,11 @@
           "logo": "https://img.sofascore.com/api/v1/team/187771/image",
           "competition": "ICC CWC Challenge",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "05/12_10:15_jsy_uae"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "⚽ [12:00 05/12] Jeju SK vs Bucheon FC 1995 (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135096/index.m3u8?exp=1796470361290&sig=pOJHwzRlLN1q9uKNPGbuwN",
+          "url": "https://film4k.pl/api/livetv/stream/135096/index.m3u8?exp=1796471276986&sig=sea0Stq02DqfjwLF3DXQVh",
           "logo": "https://cdn.livetv-canada.club/3a42a263-e283-4869-99af-ecef68198c3d.png",
           "competition": "K-League",
           "group": "F4K Sport",
@@ -3470,7 +3447,7 @@
         },
         {
           "name": "⚽ [17:00 05/12] Akron Togliatti vs FC Orenburg (Russian 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134934/index.m3u8?exp=1796470361253&sig=Pzb1DlxaOL-WkJB4ZaKrIT",
+          "url": "https://film4k.pl/api/livetv/stream/134934/index.m3u8?exp=1796471277031&sig=4IG-jpzGPVqreglkuQOMEL",
           "logo": "https://cdn.livetv-canada.club/631ce02e-3540-4c70-beab-98fcac504628.png",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -3478,7 +3455,7 @@
         },
         {
           "name": "⚽ [17:00 05/12] Akron Togliatti vs FC Orenburg (Russian 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134938/index.m3u8?exp=1796470361253&sig=Y5j6Os8NtXVQC8SLL0usi1",
+          "url": "https://film4k.pl/api/livetv/stream/134938/index.m3u8?exp=1796471277031&sig=jH9txv0IQhJQFnarc8BXC4",
           "logo": "https://cdn.livetv-canada.club/631ce02e-3540-4c70-beab-98fcac504628.png",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -3486,7 +3463,7 @@
         },
         {
           "name": "⚽ [17:00 05/12] Akron Togliatti vs FC Orenburg (Russian 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135122/index.m3u8?exp=1796470361253&sig=M6UWNXJIR2HfaPtPXYemOU",
+          "url": "https://film4k.pl/api/livetv/stream/135122/index.m3u8?exp=1796471277031&sig=RtVpXy8hK3pUVM-EZV8eQG",
           "logo": "https://cdn.livetv-canada.club/631ce02e-3540-4c70-beab-98fcac504628.png",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -3494,7 +3471,7 @@
         },
         {
           "name": "⚽ [17:00 05/12] Akron Togliatti vs FC Orenburg (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135523/index.m3u8?exp=1796470361253&sig=JTaUUiIo9n__T0Tgah7Uvq",
+          "url": "https://film4k.pl/api/livetv/stream/135523/index.m3u8?exp=1796471277031&sig=AdGKxsFPrBEXTG4dJjICyc",
           "logo": "https://cdn.livetv-canada.club/631ce02e-3540-4c70-beab-98fcac504628.png",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -3502,7 +3479,7 @@
         },
         {
           "name": "⚽ [18:00 05/12] FC Porto B vs Academica (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135108/index.m3u8?exp=1796470361767&sig=KUn-2QqwrRlb0PaScxYzif",
+          "url": "https://film4k.pl/api/livetv/stream/135108/index.m3u8?exp=1796471277375&sig=Mer140bLXgpLHXGUKhM5M9",
           "logo": "https://cdn.livetv-canada.club/9136cc99-96f4-4634-9193-298b490884d7.png",
           "competition": "Segunda Liga",
           "group": "F4K Sport",
@@ -3510,7 +3487,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Kaiserslautern vs Greuther Fuerth (English) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135424/index.m3u8?exp=1796470362062&sig=-ibIitLHW6WyWu7wCIoNGz",
+          "url": "https://film4k.pl/api/livetv/stream/135424/index.m3u8?exp=1796471277306&sig=CAbdcr3ewu0T5eShkH0Bju",
           "logo": "https://cdn.livetv-canada.club/bbd79ecb-c4e3-448d-b5a5-fbb25f04571e.png",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -3518,7 +3495,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Kaiserslautern vs Greuther Fuerth (Czech) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135053/index.m3u8?exp=1796470362062&sig=IurDd1lvuG6AuNnB640Fz3",
+          "url": "https://film4k.pl/api/livetv/stream/135053/index.m3u8?exp=1796471277306&sig=BRf0eQbySisFVz54fpMeld",
           "logo": "https://cdn.livetv-canada.club/bbd79ecb-c4e3-448d-b5a5-fbb25f04571e.png",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -3526,15 +3503,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Kaiserslautern vs Greuther Fuerth (Serbian 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135313/index.m3u8?exp=1796470362062&sig=e1AX3VC5AlL4GkBdS7QJ1r",
-          "logo": "https://cdn.livetv-canada.club/bbd79ecb-c4e3-448d-b5a5-fbb25f04571e.png",
-          "competition": "2 Bundesliga",
-          "group": "F4K Sport",
-          "match_key": "05/12_19:00_greutherfuerth_kaiserslautern"
-        },
-        {
-          "name": "⚽ [19:00 05/12] Kaiserslautern vs Greuther Fuerth (German) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135441/index.m3u8?exp=1796470362062&sig=swFJA8YyuSLwh8fPAd5ict",
+          "url": "https://film4k.pl/api/livetv/stream/135313/index.m3u8?exp=1796471277306&sig=jhojM_fTCsXjKU2nVqr879",
           "logo": "https://cdn.livetv-canada.club/bbd79ecb-c4e3-448d-b5a5-fbb25f04571e.png",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -3542,7 +3511,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Kaiserslautern vs Greuther Fuerth (Serbian 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135524/index.m3u8?exp=1796470362062&sig=BmInmpZThoISXQJ5qrMJQ1",
+          "url": "https://film4k.pl/api/livetv/stream/135524/index.m3u8?exp=1796471277306&sig=243pCESzwSdBsqXZjPCTr0",
           "logo": "https://cdn.livetv-canada.club/bbd79ecb-c4e3-448d-b5a5-fbb25f04571e.png",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -3550,7 +3519,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Kaiserslautern vs Greuther Fuerth (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135455/index.m3u8?exp=1796470362062&sig=QFmAJy6sZKznlPxJ8mgau5",
+          "url": "https://film4k.pl/api/livetv/stream/135455/index.m3u8?exp=1796471277306&sig=j1GFEXUCuAHuiFqBGNz5-s",
           "logo": "https://cdn.livetv-canada.club/bbd79ecb-c4e3-448d-b5a5-fbb25f04571e.png",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -3558,15 +3527,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Nuernberg vs Bochum (Russian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134969/index.m3u8?exp=1796470361815&sig=98H9ov0VnkyQleyqZTHaFQ",
-          "logo": "https://cdn.livetv-canada.club/5a9630d8-3d49-4140-864a-1e6c14903bc4.svg",
-          "competition": "2 Bundesliga",
-          "group": "F4K Sport",
-          "match_key": "05/12_19:00_bochum_nuernberg"
-        },
-        {
-          "name": "⚽ [19:00 05/12] Nuernberg vs Bochum (Hebrew) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134981/index.m3u8?exp=1796470361815&sig=MeCqOEBcrWvJRJe_fGcahG",
+          "url": "https://film4k.pl/api/livetv/stream/134969/index.m3u8?exp=1796471277184&sig=mog1rXK0n3UrYRFB-PnRm2",
           "logo": "https://cdn.livetv-canada.club/5a9630d8-3d49-4140-864a-1e6c14903bc4.svg",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -3574,7 +3535,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Nuernberg vs Bochum (German) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135443/index.m3u8?exp=1796470361815&sig=oU1zc3QAI7AytkBqbMDMH1",
+          "url": "https://film4k.pl/api/livetv/stream/135443/index.m3u8?exp=1796471277184&sig=kHV0vpkW6Jxv6TNtNPIGPK",
           "logo": "https://cdn.livetv-canada.club/5a9630d8-3d49-4140-864a-1e6c14903bc4.svg",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -3582,7 +3543,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Nuernberg vs Bochum (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135539/index.m3u8?exp=1796470361815&sig=_fsT4wKAXBH20eKbynSHrZ",
+          "url": "https://film4k.pl/api/livetv/stream/135539/index.m3u8?exp=1796471277184&sig=tJhTzaxObZwrcEgNQpDzcH",
           "logo": "https://cdn.livetv-canada.club/5a9630d8-3d49-4140-864a-1e6c14903bc4.svg",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -3590,7 +3551,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Nuernberg vs Bochum (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135457/index.m3u8?exp=1796470361815&sig=24ymfCZRxXuihceOfrbxiR",
+          "url": "https://film4k.pl/api/livetv/stream/135457/index.m3u8?exp=1796471277184&sig=7sELDnJ_BEcagOJ1L3ujhW",
           "logo": "https://cdn.livetv-canada.club/5a9630d8-3d49-4140-864a-1e6c14903bc4.svg",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -3598,7 +3559,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Nuernberg vs Bochum (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135463/index.m3u8?exp=1796470361815&sig=WEAg_XcGjAMkNXdV3-KS6i",
+          "url": "https://film4k.pl/api/livetv/stream/135463/index.m3u8?exp=1796471277184&sig=Y6_WLr-uptvoiTbwn53RI9",
           "logo": "https://cdn.livetv-canada.club/5a9630d8-3d49-4140-864a-1e6c14903bc4.svg",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -3606,7 +3567,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Nuernberg vs Bochum (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135470/index.m3u8?exp=1796470361815&sig=XvQg3W5rcaJHyaO_XHS27a",
+          "url": "https://film4k.pl/api/livetv/stream/135470/index.m3u8?exp=1796471277184&sig=ZMTBbYobP922PYfrGB7qaT",
           "logo": "https://cdn.livetv-canada.club/5a9630d8-3d49-4140-864a-1e6c14903bc4.svg",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -3614,7 +3575,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Karlsruher SC vs Holstein Kiel (German) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135442/index.m3u8?exp=1796470361942&sig=jM3ch4VDQOXWdg_ws25SVp",
+          "url": "https://film4k.pl/api/livetv/stream/135442/index.m3u8?exp=1796471277289&sig=yNGgE-v1YHPKdMmK5LCMsA",
           "logo": "https://cdn.livetv-canada.club/6ecf3b93-2712-498b-9284-e1593b99eef5.png",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -3622,7 +3583,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Karlsruher SC vs Holstein Kiel (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135330/index.m3u8?exp=1796470361942&sig=YieU4rGvd5Pmml17ytlB60",
+          "url": "https://film4k.pl/api/livetv/stream/135330/index.m3u8?exp=1796471277289&sig=vkXnIz4MRE54ayURx6-hU5",
           "logo": "https://cdn.livetv-canada.club/6ecf3b93-2712-498b-9284-e1593b99eef5.png",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -3630,7 +3591,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Karlsruher SC vs Holstein Kiel (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135456/index.m3u8?exp=1796470361942&sig=FmS4adjK_obRY0soLog5ke",
+          "url": "https://film4k.pl/api/livetv/stream/135456/index.m3u8?exp=1796471277289&sig=vGn6dC2OOq0oh5P28Wm3N5",
           "logo": "https://cdn.livetv-canada.club/6ecf3b93-2712-498b-9284-e1593b99eef5.png",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -3638,7 +3599,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Karlsruher SC vs Holstein Kiel (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135472/index.m3u8?exp=1796470361942&sig=uHsa3nlQA0VXadZrPYofbv",
+          "url": "https://film4k.pl/api/livetv/stream/135472/index.m3u8?exp=1796471277289&sig=YMi-2n6m9YAaDQLfa6ggtn",
           "logo": "https://cdn.livetv-canada.club/6ecf3b93-2712-498b-9284-e1593b99eef5.png",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -3646,7 +3607,7 @@
         },
         {
           "name": "⚽ [19:00 05/12] Karlsruher SC vs Holstein Kiel (HD 4) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135476/index.m3u8?exp=1796470361942&sig=a2TGTOqQn6iqcSKqCMu8iE",
+          "url": "https://film4k.pl/api/livetv/stream/135476/index.m3u8?exp=1796471277289&sig=0ibYErVqLqxUsf1RHTjRcN",
           "logo": "https://cdn.livetv-canada.club/6ecf3b93-2712-498b-9284-e1593b99eef5.png",
           "competition": "2 Bundesliga",
           "group": "F4K Sport",
@@ -3654,7 +3615,7 @@
         },
         {
           "name": "⚽ [19:15 05/12] Rodina vs CSKA Moscow (Russian 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134935/index.m3u8?exp=1796470361960&sig=jDmnY5cJ1d7XAOY_k04cTv",
+          "url": "https://film4k.pl/api/livetv/stream/134935/index.m3u8?exp=1796471277876&sig=XajWW2ATcRwWFzsVaK5TAE",
           "logo": "https://cdn.livetv-canada.club/b863021b-f0c3-4d2b-86d5-ecdc8ee6d9b5.png",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -3662,7 +3623,7 @@
         },
         {
           "name": "⚽ [19:15 05/12] Rodina vs CSKA Moscow (Russian 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134939/index.m3u8?exp=1796470361960&sig=0gtWSfMNSmvYsXsQPWeXl4",
+          "url": "https://film4k.pl/api/livetv/stream/134939/index.m3u8?exp=1796471277876&sig=ts7FCU1SjnKWt4F30DWe9-",
           "logo": "https://cdn.livetv-canada.club/b863021b-f0c3-4d2b-86d5-ecdc8ee6d9b5.png",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -3670,7 +3631,7 @@
         },
         {
           "name": "⚽ [19:15 05/12] Rodina vs CSKA Moscow (Russian 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135081/index.m3u8?exp=1796470361960&sig=PuRIAoxUwLe3eYxgR4CMc2",
+          "url": "https://film4k.pl/api/livetv/stream/135081/index.m3u8?exp=1796471277876&sig=ww2SXAdyw0bWGdCbCjJJue",
           "logo": "https://cdn.livetv-canada.club/b863021b-f0c3-4d2b-86d5-ecdc8ee6d9b5.png",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -3678,7 +3639,7 @@
         },
         {
           "name": "⚽ [19:15 05/12] Rodina vs CSKA Moscow (Russian 4) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135123/index.m3u8?exp=1796470361960&sig=IhiEV7r7Hh6ZE96MyQbqAI",
+          "url": "https://film4k.pl/api/livetv/stream/135123/index.m3u8?exp=1796471277876&sig=amZMs0UP6-jFAfArVDpchi",
           "logo": "https://cdn.livetv-canada.club/b863021b-f0c3-4d2b-86d5-ecdc8ee6d9b5.png",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -3686,7 +3647,7 @@
         },
         {
           "name": "⚽ [19:15 05/12] Rodina vs CSKA Moscow (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135565/index.m3u8?exp=1796470361960&sig=Fv2irYPFd5AOeeeosfBTNT",
+          "url": "https://film4k.pl/api/livetv/stream/135565/index.m3u8?exp=1796471277876&sig=btbvWYfUL5nx5z1C_CPlmp",
           "logo": "https://cdn.livetv-canada.club/b863021b-f0c3-4d2b-86d5-ecdc8ee6d9b5.png",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -3694,7 +3655,7 @@
         },
         {
           "name": "⚽ [19:30 05/12] Chelsea vs Liverpool (Spanish 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134727/index.m3u8?exp=1796470362097&sig=njOEWt_A9hppV8zmJoQwHJ",
+          "url": "https://film4k.pl/api/livetv/stream/134744/index.m3u8?exp=1796471278033&sig=LA4jXU2KlP7e4Usaxf1ige",
           "logo": "https://cdn.livetv-canada.club/5174299e-479f-42db-b8a0-1cb770963602.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -3702,7 +3663,15 @@
         },
         {
           "name": "⚽ [19:30 05/12] Chelsea vs Liverpool (Spanish 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134802/index.m3u8?exp=1796470362097&sig=LkF0HksuHhE6cpz6hSO_xb",
+          "url": "https://film4k.pl/api/livetv/stream/134802/index.m3u8?exp=1796471278033&sig=vI4SiDKXYq1hBc6ER9U88G",
+          "logo": "https://cdn.livetv-canada.club/5174299e-479f-42db-b8a0-1cb770963602.svg",
+          "competition": "Premier League",
+          "group": "F4K Sport",
+          "match_key": "05/12_19:30_chelsea_liverpool"
+        },
+        {
+          "name": "⚽ [19:30 05/12] Chelsea vs Liverpool (Georgian) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135263/index.m3u8?exp=1796471278033&sig=jrTbERaBk7D8FjizhSXr89",
           "logo": "https://cdn.livetv-canada.club/5174299e-479f-42db-b8a0-1cb770963602.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -3710,7 +3679,7 @@
         },
         {
           "name": "⚽ [19:30 05/12] Chelsea vs Liverpool (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135529/index.m3u8?exp=1796470362097&sig=1iICBURcP0toXr_eUD_4OS",
+          "url": "https://film4k.pl/api/livetv/stream/135529/index.m3u8?exp=1796471278033&sig=zM7nm0g7ybojW_ug6KBZ0G",
           "logo": "https://cdn.livetv-canada.club/5174299e-479f-42db-b8a0-1cb770963602.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -3718,7 +3687,7 @@
         },
         {
           "name": "⚽ [19:30 05/12] Middlesbrough vs Derby County (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134917/index.m3u8?exp=1796470362031&sig=S5ZihXd9D05L8XGmYxqf0b",
+          "url": "https://film4k.pl/api/livetv/stream/134917/index.m3u8?exp=1796471277922&sig=j17BDmFAX4yrXlWgXnLkbD",
           "logo": "https://cdn.livetv-canada.club/f9657b59-ada7-4366-b605-f6c9e31e6272.png",
           "competition": "Championship",
           "group": "F4K Sport",
@@ -3726,7 +3695,15 @@
         },
         {
           "name": "⚽ [19:30 05/12] Middlesbrough vs Derby County (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135015/index.m3u8?exp=1796470362031&sig=p2Wvdn0MnaOk_MpcaW6e2l",
+          "url": "https://film4k.pl/api/livetv/stream/134990/index.m3u8?exp=1796471277922&sig=EZd_PKtZ0SCVVmnAi-v8t8",
+          "logo": "https://cdn.livetv-canada.club/f9657b59-ada7-4366-b605-f6c9e31e6272.png",
+          "competition": "Championship",
+          "group": "F4K Sport",
+          "match_key": "05/12_19:30_derbycounty_middlesbrough"
+        },
+        {
+          "name": "⚽ [19:30 05/12] Middlesbrough vs Derby County (HD 3) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135015/index.m3u8?exp=1796471277922&sig=XAJJFQuJY47zZdn_ja7yUb",
           "logo": "https://cdn.livetv-canada.club/f9657b59-ada7-4366-b605-f6c9e31e6272.png",
           "competition": "Championship",
           "group": "F4K Sport",
@@ -3734,7 +3711,7 @@
         },
         {
           "name": "⚽ [19:30 05/12] Bolton Wanderers vs Blackburn Rovers (Ukrainian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135126/index.m3u8?exp=1796470362059&sig=F_oM6fWKaiEg9mOkKp07KL",
+          "url": "https://film4k.pl/api/livetv/stream/135126/index.m3u8?exp=1796471277990&sig=ws6epvzLSE4sSlfTIJSHtg",
           "logo": "https://cdn.livetv-canada.club/a5acad12-a076-427f-9237-fb5fb3aa458a.svg",
           "competition": "Championship",
           "group": "F4K Sport",
@@ -3742,7 +3719,7 @@
         },
         {
           "name": "⚽ [19:30 05/12] Bolton Wanderers vs Blackburn Rovers (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135545/index.m3u8?exp=1796470362059&sig=Jv1yRM_p84Fr9o3RWyQlL1",
+          "url": "https://film4k.pl/api/livetv/stream/135545/index.m3u8?exp=1796471277990&sig=4GfsKnuIdwp3YCRhnKoIbV",
           "logo": "https://cdn.livetv-canada.club/a5acad12-a076-427f-9237-fb5fb3aa458a.svg",
           "competition": "Championship",
           "group": "F4K Sport",
@@ -3750,7 +3727,7 @@
         },
         {
           "name": "⚽ [19:30 05/12] Bolton Wanderers vs Blackburn Rovers (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135186/index.m3u8?exp=1796470362059&sig=UG2CO91BQIrC50NVGPY17D",
+          "url": "https://film4k.pl/api/livetv/stream/135186/index.m3u8?exp=1796471277990&sig=U8EwMs9YtpfdBMyPIOpQ0t",
           "logo": "https://cdn.livetv-canada.club/a5acad12-a076-427f-9237-fb5fb3aa458a.svg",
           "competition": "Championship",
           "group": "F4K Sport",
@@ -3758,7 +3735,7 @@
         },
         {
           "name": "⚽ [19:30 05/12] Bolton Wanderers vs Blackburn Rovers (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135293/index.m3u8?exp=1796470362059&sig=yCCTrRzINug9DVnMvq5Wbr",
+          "url": "https://film4k.pl/api/livetv/stream/135293/index.m3u8?exp=1796471277990&sig=Z87kWmT0RJEYjm1uT1JUBu",
           "logo": "https://cdn.livetv-canada.club/a5acad12-a076-427f-9237-fb5fb3aa458a.svg",
           "competition": "Championship",
           "group": "F4K Sport",
@@ -3766,7 +3743,7 @@
         },
         {
           "name": "⚽ [19:30 05/12] Bolton Wanderers vs Blackburn Rovers (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135326/index.m3u8?exp=1796470362059&sig=V2UWbIyP2w8XBO4bhNIHBN",
+          "url": "https://film4k.pl/api/livetv/stream/135326/index.m3u8?exp=1796471277990&sig=bYsRSi999OdjjnDdYDJGaC",
           "logo": "https://cdn.livetv-canada.club/a5acad12-a076-427f-9237-fb5fb3aa458a.svg",
           "competition": "Championship",
           "group": "F4K Sport",
@@ -3774,7 +3751,7 @@
         },
         {
           "name": "⚽ [19:30 05/12] Bolton Wanderers vs Blackburn Rovers (HD 4) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135571/index.m3u8?exp=1796470362059&sig=yjX0WqmKwEy-R4mIosHR_Z",
+          "url": "https://film4k.pl/api/livetv/stream/135571/index.m3u8?exp=1796471277990&sig=dM9O6ks-iyAiavhCGySOXT",
           "logo": "https://cdn.livetv-canada.club/a5acad12-a076-427f-9237-fb5fb3aa458a.svg",
           "competition": "Championship",
           "group": "F4K Sport",
@@ -3782,7 +3759,7 @@
         },
         {
           "name": "⚽ [19:30 05/12] Bristol City vs Swansea City (English) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134956/index.m3u8?exp=1796470362310&sig=cqX0DovTSj6XsJOIdBPFGt",
+          "url": "https://film4k.pl/api/livetv/stream/134956/index.m3u8?exp=1796471278250&sig=X0DjAq3bRow4E4cNP7JP95",
           "logo": "https://cdn.livetv-canada.club/1174a86e-2288-4737-a530-3e9fe266ac87.svg",
           "competition": "Championship",
           "group": "F4K Sport",
@@ -3806,7 +3783,7 @@
         },
         {
           "name": "⚽ [20:00 05/12] Racing Santander vs Deportivo La Coruna (English) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135462/index.m3u8?exp=1796470362979&sig=Hr24epHcB4nKYTpaobPL5U",
+          "url": "https://film4k.pl/api/livetv/stream/135462/index.m3u8?exp=1796471278661&sig=JUBDxuylUvvsle93gv8QU7",
           "logo": "https://cdn.livetv-canada.club/e06907d0-8167-4250-874e-a2adc35a0809.png",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -3814,7 +3791,7 @@
         },
         {
           "name": "⚽ [20:00 05/12] Racing Santander vs Deportivo La Coruna (German) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134760/index.m3u8?exp=1796470362979&sig=f7tziEbFhrRtsFzNMuct_u",
+          "url": "https://film4k.pl/api/livetv/stream/134760/index.m3u8?exp=1796471278661&sig=y-g92oCKMZoQvUenHBHfAI",
           "logo": "https://cdn.livetv-canada.club/e06907d0-8167-4250-874e-a2adc35a0809.png",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -3822,7 +3799,7 @@
         },
         {
           "name": "⚽ [20:00 05/12] Racing Santander vs Deportivo La Coruna (Spanish 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134764/index.m3u8?exp=1796470362979&sig=fxilX9IRuKAjy2CRbJEZxF",
+          "url": "https://film4k.pl/api/livetv/stream/134764/index.m3u8?exp=1796471278661&sig=vU0Ds_i9pfeXOohHhoOkRn",
           "logo": "https://cdn.livetv-canada.club/e06907d0-8167-4250-874e-a2adc35a0809.png",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -3830,7 +3807,7 @@
         },
         {
           "name": "⚽ [20:00 05/12] Racing Santander vs Deportivo La Coruna (Spanish 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134798/index.m3u8?exp=1796470362979&sig=QIpek3uArkg_HDjwYs1Rz6",
+          "url": "https://film4k.pl/api/livetv/stream/134798/index.m3u8?exp=1796471278661&sig=6lE3TM6QaWNYfEhPWQ01w0",
           "logo": "https://cdn.livetv-canada.club/e06907d0-8167-4250-874e-a2adc35a0809.png",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -3838,7 +3815,7 @@
         },
         {
           "name": "⚽ [20:00 05/12] Racing Santander vs Deportivo La Coruna (Russian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134941/index.m3u8?exp=1796470362979&sig=GSWumX6VJi5EDPiVnMjqWX",
+          "url": "https://film4k.pl/api/livetv/stream/134941/index.m3u8?exp=1796471278661&sig=jhxL5jCo5AOHH_qjeEM9iD",
           "logo": "https://cdn.livetv-canada.club/e06907d0-8167-4250-874e-a2adc35a0809.png",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -3846,7 +3823,15 @@
         },
         {
           "name": "⚽ [20:00 05/12] Racing Santander vs Deportivo La Coruna (Czech) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135033/index.m3u8?exp=1796470362979&sig=nxPM5Si83p5yGfqbgbM2Y3",
+          "url": "https://film4k.pl/api/livetv/stream/135033/index.m3u8?exp=1796471278661&sig=9aqAdIVHm10-dytmcktn10",
+          "logo": "https://cdn.livetv-canada.club/e06907d0-8167-4250-874e-a2adc35a0809.png",
+          "competition": "Primera Division",
+          "group": "F4K Sport",
+          "match_key": "05/12_20:00_deportivo_santander"
+        },
+        {
+          "name": "⚽ [20:00 05/12] Racing Santander vs Deportivo La Coruna (Slovak) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135519/index.m3u8?exp=1796471278661&sig=CHQaMqbp_6mC7I9y_PE7MK",
           "logo": "https://cdn.livetv-canada.club/e06907d0-8167-4250-874e-a2adc35a0809.png",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -3862,7 +3847,7 @@
         },
         {
           "name": "⚽ [20:45 05/12] Cracovia vs Widzew Lodz (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135268/index.m3u8?exp=1796470363133&sig=-UfVJJCJ1PzY7YCHKICdjF",
+          "url": "https://film4k.pl/api/livetv/stream/135268/index.m3u8?exp=1796471278921&sig=SN107oqnyRHlq95yU9WAoV",
           "logo": "https://cdn.livetv-canada.club/283bf7b5-5f85-41ad-9237-41ad50586725.png",
           "competition": "Ekstraklasa",
           "group": "F4K Sport",
@@ -3870,7 +3855,7 @@
         },
         {
           "name": "⚽ [21:00 05/12] Monza vs Como (English 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134966/index.m3u8?exp=1796470363430&sig=0L2e1_88ZC2bjxEK9ZJQEw",
+          "url": "https://film4k.pl/api/livetv/stream/134966/index.m3u8?exp=1796471278956&sig=gm33BHAOibD7X-0Vq-MiMQ",
           "logo": "https://cdn.livetv-canada.club/e552d740-6d24-4f21-93e2-e5155c9f4e31.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -3878,7 +3863,7 @@
         },
         {
           "name": "⚽ [21:00 05/12] Monza vs Como (English 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135460/index.m3u8?exp=1796470363430&sig=RhJ0ijtYvVFS4P99tQxUjn",
+          "url": "https://film4k.pl/api/livetv/stream/135460/index.m3u8?exp=1796471278956&sig=jX0F4tFbXhVpySd_0neszJ",
           "logo": "https://cdn.livetv-canada.club/e552d740-6d24-4f21-93e2-e5155c9f4e31.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -3886,7 +3871,7 @@
         },
         {
           "name": "⚽ [21:00 05/12] Monza vs Como (Russian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134948/index.m3u8?exp=1796470363430&sig=0sPYVVAMbOer9Fbod1z26r",
+          "url": "https://film4k.pl/api/livetv/stream/134948/index.m3u8?exp=1796471278956&sig=VGr7oZ5O5st8DmJ-c99Kte",
           "logo": "https://cdn.livetv-canada.club/e552d740-6d24-4f21-93e2-e5155c9f4e31.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -3894,7 +3879,7 @@
         },
         {
           "name": "⚽ [21:00 05/12] Monza vs Como (Czech) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135041/index.m3u8?exp=1796470363430&sig=aMfiVfkoDNNVdlrMzdJ0VW",
+          "url": "https://film4k.pl/api/livetv/stream/135041/index.m3u8?exp=1796471278956&sig=hed87Iv_YKyttTKeJkXn9P",
           "logo": "https://cdn.livetv-canada.club/e552d740-6d24-4f21-93e2-e5155c9f4e31.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -3902,7 +3887,7 @@
         },
         {
           "name": "⚽ [21:00 05/12] Monza vs Como (Romanian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135151/index.m3u8?exp=1796470363430&sig=ldkOEzk1JtxdSdo26IedfC",
+          "url": "https://film4k.pl/api/livetv/stream/135151/index.m3u8?exp=1796471278956&sig=PoiE1o3QEIMAbQySkTvXYK",
           "logo": "https://cdn.livetv-canada.club/e552d740-6d24-4f21-93e2-e5155c9f4e31.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -3910,7 +3895,7 @@
         },
         {
           "name": "⚽ [21:00 05/12] Monza vs Como (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135525/index.m3u8?exp=1796470363430&sig=7O3RbHK89ug0Uxi-PTnquR",
+          "url": "https://film4k.pl/api/livetv/stream/135525/index.m3u8?exp=1796471278956&sig=OdijIGJ6cojfIsNbZEBi3b",
           "logo": "https://cdn.livetv-canada.club/e552d740-6d24-4f21-93e2-e5155c9f4e31.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -3918,7 +3903,7 @@
         },
         {
           "name": "⚽ [21:00 05/12] Monza vs Como (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135044/index.m3u8?exp=1796470363431&sig=jVwZKhC_UR1dhIFM0RDGot",
+          "url": "https://film4k.pl/api/livetv/stream/135044/index.m3u8?exp=1796471278956&sig=MhV9HpmMvdmbjFu6Nwn5kA",
           "logo": "https://cdn.livetv-canada.club/e552d740-6d24-4f21-93e2-e5155c9f4e31.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -3926,7 +3911,7 @@
         },
         {
           "name": "⚽ [21:00 05/12] Monza vs Como (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135172/index.m3u8?exp=1796470363431&sig=TjlCo_urST8VNYHQiC_VoF",
+          "url": "https://film4k.pl/api/livetv/stream/135172/index.m3u8?exp=1796471278956&sig=KsCZnay6IlHk7ACF4PaJCB",
           "logo": "https://cdn.livetv-canada.club/e552d740-6d24-4f21-93e2-e5155c9f4e31.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -3934,7 +3919,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Zenit St. Petersburg vs Baltika (Russian 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134936/index.m3u8?exp=1796470363717&sig=fpWRnehq4Iu5_a72myontI",
+          "url": "https://film4k.pl/api/livetv/stream/134936/index.m3u8?exp=1796471279276&sig=NJdZ-SwvcB2pgG8XRQwS0x",
           "logo": "https://cdn.livetv-canada.club/0c0e83c4-c617-4f14-9293-4ce08fae4996.png",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -3942,7 +3927,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Zenit St. Petersburg vs Baltika (Russian 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135052/index.m3u8?exp=1796470363717&sig=wYPw5XbvNWLV6Jeh77VWfk",
+          "url": "https://film4k.pl/api/livetv/stream/135052/index.m3u8?exp=1796471279276&sig=YIr5IwyB0io-Fs95L64PZ-",
           "logo": "https://cdn.livetv-canada.club/0c0e83c4-c617-4f14-9293-4ce08fae4996.png",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -3950,7 +3935,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Zenit St. Petersburg vs Baltika (Russian 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135074/index.m3u8?exp=1796470363718&sig=S_g3RimzvJhNLn3LVqsWNK",
+          "url": "https://film4k.pl/api/livetv/stream/135074/index.m3u8?exp=1796471279276&sig=GSZXpcydIFX_HbbVBMbpq1",
           "logo": "https://cdn.livetv-canada.club/0c0e83c4-c617-4f14-9293-4ce08fae4996.png",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -3958,15 +3943,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Zenit St. Petersburg vs Baltika (Russian 4) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135082/index.m3u8?exp=1796470363718&sig=CG1aC2i8XUGxaLz7BgtjhJ",
-          "logo": "https://cdn.livetv-canada.club/0c0e83c4-c617-4f14-9293-4ce08fae4996.png",
-          "competition": "Premier League",
-          "group": "F4K Sport",
-          "match_key": "05/12_21:30_baltika_zenitstpetersburg"
-        },
-        {
-          "name": "⚽ [21:30 05/12] Zenit St. Petersburg vs Baltika (Russian 5) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135124/index.m3u8?exp=1796470363718&sig=mKp4w1r3VJRns-z5fSf_hb",
+          "url": "https://film4k.pl/api/livetv/stream/135124/index.m3u8?exp=1796471279276&sig=E5gWYYCIP4H4UvO4cEqHl7",
           "logo": "https://cdn.livetv-canada.club/0c0e83c4-c617-4f14-9293-4ce08fae4996.png",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -3974,7 +3951,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Zenit St. Petersburg vs Baltika (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135533/index.m3u8?exp=1796470363718&sig=7WADlFYRiwump2GgO76KCB",
+          "url": "https://film4k.pl/api/livetv/stream/135533/index.m3u8?exp=1796471279276&sig=pKpxtCzRWLxr-iUE0M7ik8",
           "logo": "https://cdn.livetv-canada.club/0c0e83c4-c617-4f14-9293-4ce08fae4996.png",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -3982,7 +3959,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Augsburg vs FC Koeln (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135350/index.m3u8?exp=1796470363790&sig=_sKhk2o7XPvMbDnk8LsO1W",
+          "url": "https://film4k.pl/api/livetv/stream/135350/index.m3u8?exp=1796471279441&sig=6Uo7uP9hhTCh4oU_PYfIMR",
           "logo": "https://cdn.livetv-canada.club/e6ac2f31-d026-4647-9f69-d4ce4105b95a.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -3990,7 +3967,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Augsburg vs FC Koeln (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135446/index.m3u8?exp=1796470363790&sig=RTaNV-Zlfl9trffvMogIVh",
+          "url": "https://film4k.pl/api/livetv/stream/135446/index.m3u8?exp=1796471279441&sig=ya_whGpFTmeKQUM_IwaIOO",
           "logo": "https://cdn.livetv-canada.club/e6ac2f31-d026-4647-9f69-d4ce4105b95a.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -3998,7 +3975,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Augsburg vs FC Koeln (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135475/index.m3u8?exp=1796470363790&sig=mIsfEThhkNvkjVTge3Vbti",
+          "url": "https://film4k.pl/api/livetv/stream/135475/index.m3u8?exp=1796471279441&sig=NFDM5k2aoiw165ugB3z8t1",
           "logo": "https://cdn.livetv-canada.club/e6ac2f31-d026-4647-9f69-d4ce4105b95a.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4006,7 +3983,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Bayer Leverkusen vs Borussia Moenchengladbach (English) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135454/index.m3u8?exp=1796470364140&sig=t2I-w43PifESEgWtJhGEQA",
+          "url": "https://film4k.pl/api/livetv/stream/135454/index.m3u8?exp=1796471279445&sig=4OtN2bOKvaoOUrBf_C4hjk",
           "logo": "https://cdn.livetv-canada.club/52bda40e-c0db-4339-9c7a-4c97b9ab30d2.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4014,15 +3991,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Bayer Leverkusen vs Borussia Moenchengladbach (Czech) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135054/index.m3u8?exp=1796470364140&sig=erWDuLHVZJw8cwx-u2ETkR",
-          "logo": "https://cdn.livetv-canada.club/52bda40e-c0db-4339-9c7a-4c97b9ab30d2.svg",
-          "competition": "Bundesliga",
-          "group": "F4K Sport",
-          "match_key": "05/12_21:30_borussiamoenchengladbach_leverkusen"
-        },
-        {
-          "name": "⚽ [21:30 05/12] Bayer Leverkusen vs Borussia Moenchengladbach (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135315/index.m3u8?exp=1796470364140&sig=b5U_FtASgEtuttiTA8ush-",
+          "url": "https://film4k.pl/api/livetv/stream/135054/index.m3u8?exp=1796471279445&sig=ZhQaDrxXSJYzRQ_rKv2UVr",
           "logo": "https://cdn.livetv-canada.club/52bda40e-c0db-4339-9c7a-4c97b9ab30d2.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4030,7 +3999,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Bayer Leverkusen vs Borussia Moenchengladbach (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134974/index.m3u8?exp=1796470364140&sig=1crhrpAiSvsi9zrQEVpaxD",
+          "url": "https://film4k.pl/api/livetv/stream/134974/index.m3u8?exp=1796471279445&sig=Kt047RHfQy-t9Fdc2apzhj",
           "logo": "https://cdn.livetv-canada.club/52bda40e-c0db-4339-9c7a-4c97b9ab30d2.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4038,7 +4007,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Bayer Leverkusen vs Borussia Moenchengladbach (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135419/index.m3u8?exp=1796470364140&sig=GEZn41aNJAfzkWx7BFQwM1",
+          "url": "https://film4k.pl/api/livetv/stream/135419/index.m3u8?exp=1796471279445&sig=OPtrq_saDMKPvuxNGwdJdn",
           "logo": "https://cdn.livetv-canada.club/52bda40e-c0db-4339-9c7a-4c97b9ab30d2.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4046,15 +4015,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Bayer Leverkusen vs Borussia Moenchengladbach (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135447/index.m3u8?exp=1796470364140&sig=lOA3biiJLgekX4f7a_wzPo",
-          "logo": "https://cdn.livetv-canada.club/52bda40e-c0db-4339-9c7a-4c97b9ab30d2.svg",
-          "competition": "Bundesliga",
-          "group": "F4K Sport",
-          "match_key": "05/12_21:30_borussiamoenchengladbach_leverkusen"
-        },
-        {
-          "name": "⚽ [21:30 05/12] Bayer Leverkusen vs Borussia Moenchengladbach (HD 4) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135542/index.m3u8?exp=1796470364140&sig=psNqhRP_nyS7q7Vf0RjnxI",
+          "url": "https://film4k.pl/api/livetv/stream/135542/index.m3u8?exp=1796471279445&sig=EKL6oGxquHc8XhLWfpVP8W",
           "logo": "https://cdn.livetv-canada.club/52bda40e-c0db-4339-9c7a-4c97b9ab30d2.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4062,7 +4023,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Freiburg vs Hoffenheim (Ukrainian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135127/index.m3u8?exp=1796470363821&sig=IFLg5eT5NVQaSf0oI-Wctt",
+          "url": "https://film4k.pl/api/livetv/stream/135127/index.m3u8?exp=1796471279637&sig=RsG0TFai2BlGn1lkFYgepE",
           "logo": "https://cdn.livetv-canada.club/8d3bc617-0c3c-41a1-abe9-13449be80fe7.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4070,7 +4031,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Freiburg vs Hoffenheim (German) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135444/index.m3u8?exp=1796470363821&sig=XozE1Ng2SudUzAp7ns8YpF",
+          "url": "https://film4k.pl/api/livetv/stream/135444/index.m3u8?exp=1796471279637&sig=eG5xtlU476WX_bXDFdzvl0",
           "logo": "https://cdn.livetv-canada.club/8d3bc617-0c3c-41a1-abe9-13449be80fe7.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4078,7 +4039,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Freiburg vs Hoffenheim (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135552/index.m3u8?exp=1796470363821&sig=TqtgvfpND3FeZRbBzOUihc",
+          "url": "https://film4k.pl/api/livetv/stream/135552/index.m3u8?exp=1796471279637&sig=cpIGMXT0FIXJm4bCN5X3-u",
           "logo": "https://cdn.livetv-canada.club/8d3bc617-0c3c-41a1-abe9-13449be80fe7.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4086,7 +4047,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Freiburg vs Hoffenheim (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135448/index.m3u8?exp=1796470363822&sig=Dc2kTbR5qmjizr3QBKRYJp",
+          "url": "https://film4k.pl/api/livetv/stream/135448/index.m3u8?exp=1796471279637&sig=rVKLdkFs7R8VXoBMxhpWcI",
           "logo": "https://cdn.livetv-canada.club/8d3bc617-0c3c-41a1-abe9-13449be80fe7.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4094,7 +4055,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Freiburg vs Hoffenheim (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135458/index.m3u8?exp=1796470363822&sig=o0yr1W5K7dmrQlQTXAiLwv",
+          "url": "https://film4k.pl/api/livetv/stream/135458/index.m3u8?exp=1796471279637&sig=hsUHy8SUfoGyaxysywBjh3",
           "logo": "https://cdn.livetv-canada.club/8d3bc617-0c3c-41a1-abe9-13449be80fe7.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4102,7 +4063,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] RB Leipzig vs Mainz 05 (English) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135453/index.m3u8?exp=1796470364012&sig=xSDuSttyAp1-QB7qdWJmYG",
+          "url": "https://film4k.pl/api/livetv/stream/135453/index.m3u8?exp=1796471279554&sig=M0lSgYz_whrMQ1Ie_3iPwH",
           "logo": "https://cdn.livetv-canada.club/12fd45bb-841f-4376-890a-77ac7df935f4.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4110,7 +4071,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] RB Leipzig vs Mainz 05 (Spanish) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135078/index.m3u8?exp=1796470364012&sig=fXY0InT6it0nzO8mKENQHz",
+          "url": "https://film4k.pl/api/livetv/stream/135078/index.m3u8?exp=1796471279554&sig=KQUcJG62l78jtX5z2GljDK",
           "logo": "https://cdn.livetv-canada.club/12fd45bb-841f-4376-890a-77ac7df935f4.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4118,7 +4079,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] RB Leipzig vs Mainz 05 (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135187/index.m3u8?exp=1796470364012&sig=S7jk41we03KJaK6SUKB2Yj",
+          "url": "https://film4k.pl/api/livetv/stream/135187/index.m3u8?exp=1796471279554&sig=xse88-AGONK9Wk0pp0C5w1",
           "logo": "https://cdn.livetv-canada.club/12fd45bb-841f-4376-890a-77ac7df935f4.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4126,7 +4087,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] RB Leipzig vs Mainz 05 (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135449/index.m3u8?exp=1796470364012&sig=yxEvq3Wxz2TugQCoXSWYx3",
+          "url": "https://film4k.pl/api/livetv/stream/135449/index.m3u8?exp=1796471279554&sig=206cZugyK-LLFo8r4Iti30",
           "logo": "https://cdn.livetv-canada.club/12fd45bb-841f-4376-890a-77ac7df935f4.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4134,7 +4095,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] RB Leipzig vs Mainz 05 (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135464/index.m3u8?exp=1796470364012&sig=2pcRAJ71TGI5CGSHWoRpzs",
+          "url": "https://film4k.pl/api/livetv/stream/135464/index.m3u8?exp=1796471279554&sig=4yMoBsucT9SqQ-epT4-ysz",
           "logo": "https://cdn.livetv-canada.club/12fd45bb-841f-4376-890a-77ac7df935f4.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4142,7 +4103,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] RB Leipzig vs Mainz 05 (HD 4) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135471/index.m3u8?exp=1796470364012&sig=Z-B6ibEYqq861sYjJtSClf",
+          "url": "https://film4k.pl/api/livetv/stream/135471/index.m3u8?exp=1796471279554&sig=-74Ef8xc3uIS-dP3BM5d0P",
           "logo": "https://cdn.livetv-canada.club/12fd45bb-841f-4376-890a-77ac7df935f4.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4150,7 +4111,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Union Berlin vs Hamburger SV (English) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135425/index.m3u8?exp=1796470363917&sig=5oqtPZUJs43dIBTRtU67Qt",
+          "url": "https://film4k.pl/api/livetv/stream/135425/index.m3u8?exp=1796471279548&sig=mv-z362gVcaKlSbrFb7S52",
           "logo": "https://cdn.livetv-canada.club/9cd52e99-2be2-4c6b-ad2d-94b172953620.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4158,7 +4119,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Union Berlin vs Hamburger SV (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135450/index.m3u8?exp=1796470363917&sig=HkK3Lx4Xo3GB3CKOZmJwco",
+          "url": "https://film4k.pl/api/livetv/stream/135473/index.m3u8?exp=1796471279548&sig=ksQblRUMUnlBlejkzzt-tj",
           "logo": "https://cdn.livetv-canada.club/9cd52e99-2be2-4c6b-ad2d-94b172953620.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4166,7 +4127,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Union Berlin vs Hamburger SV (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135473/index.m3u8?exp=1796470363917&sig=PnwpgC3bPfC2xr53GHOsFh",
+          "url": "https://film4k.pl/api/livetv/stream/135477/index.m3u8?exp=1796471279548&sig=1F6UFXWM1hPF--eDHlCstZ",
           "logo": "https://cdn.livetv-canada.club/9cd52e99-2be2-4c6b-ad2d-94b172953620.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4174,15 +4135,7 @@
         },
         {
           "name": "⚽ [21:30 05/12] Union Berlin vs Hamburger SV (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135477/index.m3u8?exp=1796470363917&sig=nXR1AImwLd_MQqx0XKQTHR",
-          "logo": "https://cdn.livetv-canada.club/9cd52e99-2be2-4c6b-ad2d-94b172953620.svg",
-          "competition": "Bundesliga",
-          "group": "F4K Sport",
-          "match_key": "05/12_21:30_hamburgersv_unionberlin"
-        },
-        {
-          "name": "⚽ [21:30 05/12] Union Berlin vs Hamburger SV (HD 4) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135562/index.m3u8?exp=1796470363917&sig=V0qAAcTaMEt3DhH4D1ZRDy",
+          "url": "https://film4k.pl/api/livetv/stream/135562/index.m3u8?exp=1796471279548&sig=e5TCPgDtunHGx41KmigZ7H",
           "logo": "https://cdn.livetv-canada.club/9cd52e99-2be2-4c6b-ad2d-94b172953620.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4190,7 +4143,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Aalesund vs Bodoe/Glimt (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135075/index.m3u8?exp=1796470364380&sig=2Sc6_mNIW591zGhAP6tFXW",
+          "url": "https://film4k.pl/api/livetv/stream/135075/index.m3u8?exp=1796471279995&sig=5LueDAObtyYoEGwluDTXBO",
           "logo": "https://cdn.livetv-canada.club/e1cde563-cfc4-4663-8d30-dc1ffafbf532.png",
           "competition": "Eliteserien",
           "group": "F4K Sport",
@@ -4198,7 +4151,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] AFC Bournemouth vs Hull City (French) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/132172/index.m3u8?exp=1796470364771&sig=yJ8C6lxMfojjbioEmpaIff",
+          "url": "https://film4k.pl/api/livetv/stream/132172/index.m3u8?exp=1796471280588&sig=9oLWbbXHm9a9fxGpvRcK_Q",
           "logo": "https://cdn.livetv-canada.club/c05bef20-761d-4751-af20-024fb4d70d34.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4206,7 +4159,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] AFC Bournemouth vs Hull City (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135063/index.m3u8?exp=1796470364771&sig=QeMDFbDVxvGYaN6mkq9eOH",
+          "url": "https://film4k.pl/api/livetv/stream/135063/index.m3u8?exp=1796471280588&sig=gmByEfiQd5dvE0eCXwr98T",
           "logo": "https://cdn.livetv-canada.club/c05bef20-761d-4751-af20-024fb4d70d34.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4214,7 +4167,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] AFC Bournemouth vs Hull City (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135344/index.m3u8?exp=1796470364771&sig=QJxUBPsa_wq7to_Llcu1U9",
+          "url": "https://film4k.pl/api/livetv/stream/135344/index.m3u8?exp=1796471280588&sig=5bX-qTp-KzJKhrBdVe-SoI",
           "logo": "https://cdn.livetv-canada.club/c05bef20-761d-4751-af20-024fb4d70d34.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4222,7 +4175,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] AFC Bournemouth vs Hull City (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135345/index.m3u8?exp=1796470364771&sig=2di5u0QanT8-RH9JrZnZrh",
+          "url": "https://film4k.pl/api/livetv/stream/135345/index.m3u8?exp=1796471280588&sig=5cpmVU7p9i439eTg-wFvxq",
           "logo": "https://cdn.livetv-canada.club/c05bef20-761d-4751-af20-024fb4d70d34.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4230,7 +4183,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] AFC Bournemouth vs Hull City (HD 4) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135346/index.m3u8?exp=1796470364772&sig=OYruOQJb5FDN6QYUoQqA2z",
+          "url": "https://film4k.pl/api/livetv/stream/135346/index.m3u8?exp=1796471280588&sig=v_i9Hk8xXliChGuxcPT-An",
           "logo": "https://cdn.livetv-canada.club/c05bef20-761d-4751-af20-024fb4d70d34.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4238,7 +4191,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] AFC Bournemouth vs Hull City (HD 5) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135347/index.m3u8?exp=1796470364772&sig=ReusUFfOpDJIXiWlO8UdBa",
+          "url": "https://film4k.pl/api/livetv/stream/135347/index.m3u8?exp=1796471280588&sig=tRPDX_ZEDnEYPovrQkuQT_",
           "logo": "https://cdn.livetv-canada.club/c05bef20-761d-4751-af20-024fb4d70d34.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4246,7 +4199,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] AFC Bournemouth vs Hull City (HD 6) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135406/index.m3u8?exp=1796470364772&sig=QcMSRMX9mv5ZcQAzMOBV9H",
+          "url": "https://film4k.pl/api/livetv/stream/135406/index.m3u8?exp=1796471280588&sig=UAyo9e1fUMkUw3gZIKtkmk",
           "logo": "https://cdn.livetv-canada.club/c05bef20-761d-4751-af20-024fb4d70d34.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4254,7 +4207,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] AFC Bournemouth vs Hull City (HD 7) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135415/index.m3u8?exp=1796470364772&sig=r0nAWgY579NctxIVyLP1YZ",
+          "url": "https://film4k.pl/api/livetv/stream/135415/index.m3u8?exp=1796471280588&sig=CkIhRj1GAZD9b8GEmayllj",
           "logo": "https://cdn.livetv-canada.club/c05bef20-761d-4751-af20-024fb4d70d34.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4262,7 +4215,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Leeds United vs Ipswich Town (French) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/132171/index.m3u8?exp=1796470364741&sig=tJQTyNwT38mK0UyN3fijmP",
+          "url": "https://film4k.pl/api/livetv/stream/132171/index.m3u8?exp=1796471280531&sig=igu851-S23Yi5kQGEYMOsO",
           "logo": "https://cdn.livetv-canada.club/87e6faaa-7afd-4a7f-9741-17d5bac0501b.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4270,7 +4223,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Leeds United vs Ipswich Town (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135356/index.m3u8?exp=1796470364741&sig=cg24btTx2D09g_QXk5fJth",
+          "url": "https://film4k.pl/api/livetv/stream/135356/index.m3u8?exp=1796471280531&sig=JBSz6jNQn_y-jVvqT6nbPf",
           "logo": "https://cdn.livetv-canada.club/87e6faaa-7afd-4a7f-9741-17d5bac0501b.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4278,15 +4231,23 @@
         },
         {
           "name": "⚽ [22:00 05/12] Leeds United vs Ipswich Town (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135561/index.m3u8?exp=1796470364741&sig=b1WjsoElwV2fCiivp-Rz7p",
+          "url": "https://film4k.pl/api/livetv/stream/135561/index.m3u8?exp=1796471280531&sig=ETmdb6OPr6t0oQOa40vM4Y",
           "logo": "https://cdn.livetv-canada.club/87e6faaa-7afd-4a7f-9741-17d5bac0501b.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
           "match_key": "05/12_22:00_ipswich_leeds"
         },
         {
+          "name": "⚽ [22:00 05/12] Aston Villa vs Crystal Palace (Russian) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135092/index.m3u8?exp=1796471280744&sig=VMMmH0wyjpU3RNHsIX3aFA",
+          "logo": "https://cdn.livetv-canada.club/42a87241-ae8d-4949-9461-819cfc37affa.svg",
+          "competition": "Premier League",
+          "group": "F4K Sport",
+          "match_key": "05/12_22:00_astonvilla_crystalpalace"
+        },
+        {
           "name": "⚽ [22:00 05/12] Aston Villa vs Crystal Palace (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134740/index.m3u8?exp=1796470364844&sig=YHlDYIpqAXj3MGKWhwGZoe",
+          "url": "https://film4k.pl/api/livetv/stream/134740/index.m3u8?exp=1796471280744&sig=yjMmeLd6rIazjTJ5MgNPyL",
           "logo": "https://cdn.livetv-canada.club/42a87241-ae8d-4949-9461-819cfc37affa.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4294,7 +4255,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Aston Villa vs Crystal Palace (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134972/index.m3u8?exp=1796470364844&sig=mCoe0xSP0r1o0H9MowTgxF",
+          "url": "https://film4k.pl/api/livetv/stream/134972/index.m3u8?exp=1796471280744&sig=vaH4EmfCE3IxT68jFTmeLp",
           "logo": "https://cdn.livetv-canada.club/42a87241-ae8d-4949-9461-819cfc37affa.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4302,7 +4263,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Aston Villa vs Crystal Palace (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134982/index.m3u8?exp=1796470364844&sig=lGvudzdIxnv0BGYtyqe-h_",
+          "url": "https://film4k.pl/api/livetv/stream/134982/index.m3u8?exp=1796471280744&sig=bLCMwNZqFWRGAH_JE5Aycf",
           "logo": "https://cdn.livetv-canada.club/42a87241-ae8d-4949-9461-819cfc37affa.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4310,7 +4271,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Aston Villa vs Crystal Palace (HD 4) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135134/index.m3u8?exp=1796470364844&sig=VVqkBBuBu5RvgrEtld9Sg0",
+          "url": "https://film4k.pl/api/livetv/stream/135134/index.m3u8?exp=1796471280744&sig=al21Yci2zDl0buoWkMrtRp",
           "logo": "https://cdn.livetv-canada.club/42a87241-ae8d-4949-9461-819cfc37affa.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4318,7 +4279,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Aston Villa vs Crystal Palace (HD 5) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135245/index.m3u8?exp=1796470364844&sig=B_pX79pacf0IoWSA0xAAa5",
+          "url": "https://film4k.pl/api/livetv/stream/135245/index.m3u8?exp=1796471280744&sig=IHPH8yH2BFm7QoqwB6Plfp",
           "logo": "https://cdn.livetv-canada.club/42a87241-ae8d-4949-9461-819cfc37affa.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4326,7 +4287,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Aston Villa vs Crystal Palace (HD 6) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135405/index.m3u8?exp=1796470364844&sig=LvdYGOOWtmoH5zgLbqB5MK",
+          "url": "https://film4k.pl/api/livetv/stream/135405/index.m3u8?exp=1796471280744&sig=haYrlTAawaAr7vKhfyi0BS",
           "logo": "https://cdn.livetv-canada.club/42a87241-ae8d-4949-9461-819cfc37affa.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4334,7 +4295,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Manchester United vs Coventry City (Spanish) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134728/index.m3u8?exp=1796470364932&sig=DA7dsSkWwJ8AUTjFPVBsIg",
+          "url": "https://film4k.pl/api/livetv/stream/134728/index.m3u8?exp=1796471280612&sig=69yKDEWMWtQrKLfveyaU5y",
           "logo": "https://cdn.livetv-canada.club/4f868a07-38fa-4caa-93d4-84297cabe91c.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4342,7 +4303,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Manchester United vs Coventry City (Georgian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135264/index.m3u8?exp=1796470364932&sig=ppX8BBDE6wN9Argh_XNZDF",
+          "url": "https://film4k.pl/api/livetv/stream/135264/index.m3u8?exp=1796471280612&sig=miQNYjf21hpfIuoJ1X7xkb",
           "logo": "https://cdn.livetv-canada.club/4f868a07-38fa-4caa-93d4-84297cabe91c.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4350,7 +4311,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Manchester United vs Coventry City (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135546/index.m3u8?exp=1796470364932&sig=QDmv8OvXMkPwJQ0yuozdX6",
+          "url": "https://film4k.pl/api/livetv/stream/135546/index.m3u8?exp=1796471280612&sig=HKAYtNCaQ9MDfKAHXp0p6d",
           "logo": "https://cdn.livetv-canada.club/4f868a07-38fa-4caa-93d4-84297cabe91c.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4358,7 +4319,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Manchester United vs Coventry City (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135119/index.m3u8?exp=1796470364932&sig=Sk2rAS6wdQfhdpNZ76gHLo",
+          "url": "https://film4k.pl/api/livetv/stream/135059/index.m3u8?exp=1796471280612&sig=NlFCTmeQ-Z9DSxnVLDxAe7",
           "logo": "https://cdn.livetv-canada.club/4f868a07-38fa-4caa-93d4-84297cabe91c.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4366,7 +4327,15 @@
         },
         {
           "name": "⚽ [22:00 05/12] Manchester United vs Coventry City (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135180/index.m3u8?exp=1796470364932&sig=8dtcqnBfWUG9cKMvm39yld",
+          "url": "https://film4k.pl/api/livetv/stream/135119/index.m3u8?exp=1796471280612&sig=AYrLcHFRieSU9ibTO0JjpF",
+          "logo": "https://cdn.livetv-canada.club/4f868a07-38fa-4caa-93d4-84297cabe91c.svg",
+          "competition": "Premier League",
+          "group": "F4K Sport",
+          "match_key": "05/12_22:00_coventrycity_manutd"
+        },
+        {
+          "name": "⚽ [22:00 05/12] Manchester United vs Coventry City (HD 3) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135180/index.m3u8?exp=1796471280612&sig=AnzBWMlgElLMHM5LvP0cCH",
           "logo": "https://cdn.livetv-canada.club/4f868a07-38fa-4caa-93d4-84297cabe91c.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4374,7 +4343,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Sweden vs Scotland (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135049/index.m3u8?exp=1796470364692&sig=DeMEAo9j9HCoaBr8-g8Qa3",
+          "url": "https://film4k.pl/api/livetv/stream/135049/index.m3u8?exp=1796471280712&sig=AwOfEIUUWFshRPUfVD8-a7",
           "logo": "https://cdn.livetv-canada.club/c5e7a871-9e92-4da6-a71a-4271128faabe.png",
           "competition": "World Cup Qualification",
           "group": "F4K Sport",
@@ -4382,7 +4351,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Stoke City vs Queens Park Rangers (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135568/index.m3u8?exp=1796470364875&sig=0UIpAM4d2MFS_eTFUNO956",
+          "url": "https://film4k.pl/api/livetv/stream/135568/index.m3u8?exp=1796471280634&sig=hVqem4hiD6KpsYi-ukInZJ",
           "logo": "https://cdn.livetv-canada.club/d4cae825-68b1-4001-8df1-d07020f35d2f.svg",
           "competition": "Championship",
           "group": "F4K Sport",
@@ -4390,7 +4359,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Charlton Athletic vs Birmingham City (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134958/index.m3u8?exp=1796470365171&sig=KfiF1E-66PcvFf0ms2AeYP",
+          "url": "https://film4k.pl/api/livetv/stream/134958/index.m3u8?exp=1796471280622&sig=Y9NIQmM3FPsyHCSvisOyp0",
           "logo": "https://cdn.livetv-canada.club/a833283f-7f22-418d-9ad8-9280a1503d11.png",
           "competition": "Championship",
           "group": "F4K Sport",
@@ -4398,7 +4367,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Wolverhampton Wanderers vs Southampton (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134991/index.m3u8?exp=1796470365042&sig=Ih2gKt4QdMhygB4P3eBgyw",
+          "url": "https://film4k.pl/api/livetv/stream/134991/index.m3u8?exp=1796471280852&sig=bQLMjI1IsQ6G7W08koCZve",
           "logo": "https://cdn.livetv-canada.club/f02fa682-b6bf-4a0c-9ed3-b443e3b033d5.svg",
           "competition": "Championship",
           "group": "F4K Sport",
@@ -4406,7 +4375,7 @@
         },
         {
           "name": "⚽ [22:00 05/12] Wigan Athletic vs Barnsley (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135272/index.m3u8?exp=1796470365456&sig=a2e5M_CXrYz5pa2l0jZ_Us",
+          "url": "https://film4k.pl/api/livetv/stream/135272/index.m3u8?exp=1796471281304&sig=V9EJKmrPUr2N5JpohRNyde",
           "logo": "https://cdn.livetv-canada.club/bbc44bb1-7bc4-43c4-8916-952921f32026.svg",
           "competition": "FA Cup",
           "group": "F4K Sport",
@@ -4430,7 +4399,7 @@
         },
         {
           "name": "⚽ [22:10 05/12] Austria vs Switzerland (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135073/index.m3u8?exp=1796470366455&sig=TYMTD68pkdLmVsM-cyS4zm",
+          "url": "https://film4k.pl/api/livetv/stream/135073/index.m3u8?exp=1796471282534&sig=QBwRhtOuphnn_da-rslXzd",
           "logo": "https://cdn.livetv-canada.club/34ee63ce-5418-46b6-a7f5-58feeb603c3e.png",
           "competition": "World Cup Qualification",
           "group": "F4K Sport",
@@ -4438,7 +4407,7 @@
         },
         {
           "name": "⚽ [22:15 05/12] Rayo Vallecano vs Levante (Slovak) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135520/index.m3u8?exp=1796470366627&sig=s5P82s1pA_82Wcz-CJ4E5-",
+          "url": "https://film4k.pl/api/livetv/stream/135520/index.m3u8?exp=1796471282704&sig=yBxY_N5tQoVuXwMvD4M3i5",
           "logo": "https://cdn.livetv-canada.club/72c988b2-8897-44cb-a517-1710387a5671.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -4446,7 +4415,7 @@
         },
         {
           "name": "⚽ [22:15 05/12] Rayo Vallecano vs Levante (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134734/index.m3u8?exp=1796470366627&sig=yTNwEZaGVEDCuISa7KR4Uw",
+          "url": "https://film4k.pl/api/livetv/stream/134734/index.m3u8?exp=1796471282704&sig=FHfE5qlp0oTrq66GW2vsY6",
           "logo": "https://cdn.livetv-canada.club/72c988b2-8897-44cb-a517-1710387a5671.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -4454,7 +4423,7 @@
         },
         {
           "name": "⚽ [22:15 05/12] Rayo Vallecano vs Levante (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134761/index.m3u8?exp=1796470366627&sig=NwvZIwlZpV_kUM9Pwh8ULC",
+          "url": "https://film4k.pl/api/livetv/stream/134761/index.m3u8?exp=1796471282704&sig=bjYs2ihoCzpd0PubeDDsXQ",
           "logo": "https://cdn.livetv-canada.club/72c988b2-8897-44cb-a517-1710387a5671.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -4462,7 +4431,7 @@
         },
         {
           "name": "⚽ [22:15 05/12] Rayo Vallecano vs Levante (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134765/index.m3u8?exp=1796470366627&sig=urzZCbieVCP2vmtMAujBXu",
+          "url": "https://film4k.pl/api/livetv/stream/134765/index.m3u8?exp=1796471282704&sig=cjjA_1FUzxtWCNuSmUF-O8",
           "logo": "https://cdn.livetv-canada.club/72c988b2-8897-44cb-a517-1710387a5671.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -4470,7 +4439,7 @@
         },
         {
           "name": "⚽ [22:15 05/12] Rayo Vallecano vs Levante (HD 4) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134799/index.m3u8?exp=1796470366627&sig=FTlTZAzWZvAgVzOO7dv8_D",
+          "url": "https://film4k.pl/api/livetv/stream/134988/index.m3u8?exp=1796471282704&sig=wspemHt_lvIcM875GZORIi",
           "logo": "https://cdn.livetv-canada.club/72c988b2-8897-44cb-a517-1710387a5671.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -4478,15 +4447,7 @@
         },
         {
           "name": "⚽ [22:15 05/12] Rayo Vallecano vs Levante (HD 5) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134988/index.m3u8?exp=1796470366627&sig=tpGElKvDGwCPmoZ0lAZ3KY",
-          "logo": "https://cdn.livetv-canada.club/72c988b2-8897-44cb-a517-1710387a5671.svg",
-          "competition": "Primera Division",
-          "group": "F4K Sport",
-          "match_key": "05/12_22:15_levante_rayovallecano"
-        },
-        {
-          "name": "⚽ [22:15 05/12] Rayo Vallecano vs Levante (HD 6) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135034/index.m3u8?exp=1796470366627&sig=2jtvZsQ4c3kFvnyOuMCgzN",
+          "url": "https://film4k.pl/api/livetv/stream/135034/index.m3u8?exp=1796471282704&sig=LSb6G_JEOZ4s7zadkuSjtu",
           "logo": "https://cdn.livetv-canada.club/72c988b2-8897-44cb-a517-1710387a5671.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -4501,8 +4462,16 @@
           "match_key": "05/12_22:15_eibar_sabadell"
         },
         {
-          "name": "⚽ [22:30 05/12] Willem II vs Feyenoord (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135239/index.m3u8?exp=1796470366787&sig=UcynTP206_Pu-AykANoOzW",
+          "name": "⚽ [22:30 05/12] Willem II vs Feyenoord (HD 1) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135239/index.m3u8?exp=1796471282761&sig=OAG9um7Ve1qmwSJk0f5VFH",
+          "logo": "https://cdn.livetv-canada.club/a97a53ef-4ce3-4e40-a695-1de484ba4411.svg",
+          "competition": "Eredivisie",
+          "group": "F4K Sport",
+          "match_key": "05/12_22:30_feyenoord_willemii"
+        },
+        {
+          "name": "⚽ [22:30 05/12] Willem II vs Feyenoord (HD 2) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135341/index.m3u8?exp=1796471282761&sig=GNVS-4JIvzY3FEa7E0k4BD",
           "logo": "https://cdn.livetv-canada.club/a97a53ef-4ce3-4e40-a695-1de484ba4411.svg",
           "competition": "Eredivisie",
           "group": "F4K Sport",
@@ -4510,7 +4479,7 @@
         },
         {
           "name": "⚽ [22:30 05/12] Nacional vs Benfica (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134942/index.m3u8?exp=1796470366964&sig=JyGgr35PbyCQvK3ODlGDlU",
+          "url": "https://film4k.pl/api/livetv/stream/134942/index.m3u8?exp=1796471282922&sig=4B-K5LC6LOBYojYjAI2hto",
           "logo": "https://cdn.livetv-canada.club/05d90a07-bed1-4ab1-96cc-9d92849a466d.png",
           "competition": "Primeira Liga",
           "group": "F4K Sport",
@@ -4518,15 +4487,7 @@
         },
         {
           "name": "⚽ [22:30 05/12] Nacional vs Benfica (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135192/index.m3u8?exp=1796470366964&sig=QZ9O9KUQ9VQNmp_c51Gf8o",
-          "logo": "https://cdn.livetv-canada.club/05d90a07-bed1-4ab1-96cc-9d92849a466d.png",
-          "competition": "Primeira Liga",
-          "group": "F4K Sport",
-          "match_key": "05/12_22:30_benfica_nacional"
-        },
-        {
-          "name": "⚽ [22:30 05/12] Nacional vs Benfica (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135278/index.m3u8?exp=1796470366964&sig=awfCD2ZZgtyw1KdpnksbvO",
+          "url": "https://film4k.pl/api/livetv/stream/135278/index.m3u8?exp=1796471282922&sig=M9j89LRlQ0XvPG8fVYfcb_",
           "logo": "https://cdn.livetv-canada.club/05d90a07-bed1-4ab1-96cc-9d92849a466d.png",
           "competition": "Primeira Liga",
           "group": "F4K Sport",
@@ -4558,15 +4519,23 @@
         },
         {
           "name": "⚽ [23:00 05/12] AGF vs Randers FC (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135332/index.m3u8?exp=1796470366921&sig=V0a7RK6PXrEkYruPNk4cA8",
+          "url": "https://film4k.pl/api/livetv/stream/135332/index.m3u8?exp=1796471282918&sig=mot68OqxO6t4duB7SarSPD",
           "logo": "https://cdn.livetv-canada.club/1f7a13f8-361e-4e2f-862d-60edd890f224.svg",
           "competition": "Superliga",
           "group": "F4K Sport",
           "match_key": "05/12_23:00_agf_randers"
         },
         {
+          "name": "⚽ [23:00 05/12] Istanbul Basaksehir vs Fenerbahce (Russian) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/134979/index.m3u8?exp=1796471283065&sig=YMGjYjeHSS4xOZ5Ve-YOku",
+          "logo": "https://cdn.livetv-canada.club/163418a9-a2cf-433c-8c70-6fdab8a78e9f.png",
+          "competition": "Super League",
+          "group": "F4K Sport",
+          "match_key": "05/12_23:00_fenerbahce_istanbulbasaksehir"
+        },
+        {
           "name": "⚽ [23:00 05/12] Istanbul Basaksehir vs Fenerbahce (Kazakh) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135131/index.m3u8?exp=1796470367114&sig=1UsPPnp3ymzym8g9OKUGKn",
+          "url": "https://film4k.pl/api/livetv/stream/135131/index.m3u8?exp=1796471283065&sig=HTB7xzK-tlVrtMIEUo5N6M",
           "logo": "https://cdn.livetv-canada.club/163418a9-a2cf-433c-8c70-6fdab8a78e9f.png",
           "competition": "Super League",
           "group": "F4K Sport",
@@ -4574,7 +4543,7 @@
         },
         {
           "name": "⚽ [23:00 05/12] Istanbul Basaksehir vs Fenerbahce (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135526/index.m3u8?exp=1796470367114&sig=X_TMsdoIR3Pv2Jjfa01NmF",
+          "url": "https://film4k.pl/api/livetv/stream/135526/index.m3u8?exp=1796471283065&sig=Oaa0pn9pf92RDowrORrsBa",
           "logo": "https://cdn.livetv-canada.club/163418a9-a2cf-433c-8c70-6fdab8a78e9f.png",
           "competition": "Super League",
           "group": "F4K Sport",
@@ -4582,7 +4551,7 @@
         },
         {
           "name": "⚽ [23:00 05/12] Istanbul Basaksehir vs Fenerbahce (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135336/index.m3u8?exp=1796470367114&sig=jxxfB_l2nq68oFZp4lNGhd",
+          "url": "https://film4k.pl/api/livetv/stream/135336/index.m3u8?exp=1796471283065&sig=Rz2Spj8yUtLp-v6OQHmyjG",
           "logo": "https://cdn.livetv-canada.club/163418a9-a2cf-433c-8c70-6fdab8a78e9f.png",
           "competition": "Super League",
           "group": "F4K Sport",
@@ -4597,8 +4566,16 @@
           "match_key": "05/12_23:00_fenerbahce_istanbulbasaksehir"
         },
         {
+          "name": "⚽ [23:15 05/12] Lille vs Auxerre (Russian) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/134970/index.m3u8?exp=1796471283231&sig=QwglR_4cCjAF7XGsb6xpsr",
+          "logo": "https://cdn.livetv-canada.club/024366bc-19f4-45da-8cc3-34554c1ca24a.svg",
+          "competition": "Ligue 1",
+          "group": "F4K Sport",
+          "match_key": "05/12_23:15_auxerre_losclille"
+        },
+        {
           "name": "⚽ [23:30 05/12] Motor Lublin vs Lech Poznan (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135269/index.m3u8?exp=1796470367417&sig=8q3bXTciI24itGMWwNVmux",
+          "url": "https://film4k.pl/api/livetv/stream/135269/index.m3u8?exp=1796471283282&sig=C3bFSh1dK2K0QKEeRtAHXN",
           "logo": "https://cdn.livetv-canada.club/fa5f0848-9839-411d-b3c7-df4404fe4e50.png",
           "competition": "Ekstraklasa",
           "group": "F4K Sport",
@@ -4606,7 +4583,7 @@
         },
         {
           "name": "⚽ [23:30 05/12] Sporting Charleroi vs St.Truiden (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134639/index.m3u8?exp=1796470367606&sig=v3oRHi9Rrk8jfLmmKfareH",
+          "url": "https://film4k.pl/api/livetv/stream/134639/index.m3u8?exp=1796471283349&sig=3mhT0yxs8yy83igDaCzjvp",
           "logo": "https://cdn.livetv-canada.club/3508430b-28cc-4d94-b467-c335dd8d3f68.png",
           "competition": "Cup",
           "group": "F4K Sport",
@@ -4614,7 +4591,7 @@
         },
         {
           "name": "⚽ [23:45 05/12] FK Akhmat vs Lokomotiv Moscow (Russian 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134937/index.m3u8?exp=1796470367514&sig=Gqf_Jrcaa9yI8zNFToefTX",
+          "url": "https://film4k.pl/api/livetv/stream/134937/index.m3u8?exp=1796471283517&sig=9Tevlxs-JoWqXI9Hmo3Gii",
           "logo": "https://cdn.livetv-canada.club/a0b24398-6164-44eb-a4e5-48258b4a0cda.png",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4622,7 +4599,7 @@
         },
         {
           "name": "⚽ [23:45 05/12] FK Akhmat vs Lokomotiv Moscow (Russian 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134940/index.m3u8?exp=1796470367514&sig=dp9aTnKbWyUHE88GXnx9Oo",
+          "url": "https://film4k.pl/api/livetv/stream/134940/index.m3u8?exp=1796471283517&sig=t2gPOOQNjeYiID7FcK9qPa",
           "logo": "https://cdn.livetv-canada.club/a0b24398-6164-44eb-a4e5-48258b4a0cda.png",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4630,7 +4607,7 @@
         },
         {
           "name": "⚽ [23:45 05/12] FK Akhmat vs Lokomotiv Moscow (Czech) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135083/index.m3u8?exp=1796470367514&sig=-Jxv37InEasuC-xJNYEorw",
+          "url": "https://film4k.pl/api/livetv/stream/135083/index.m3u8?exp=1796471283517&sig=sbY37nD0ou3LgNZsbwjz3j",
           "logo": "https://cdn.livetv-canada.club/a0b24398-6164-44eb-a4e5-48258b4a0cda.png",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4638,15 +4615,7 @@
         },
         {
           "name": "⚽ [23:45 05/12] FK Akhmat vs Lokomotiv Moscow (Russian 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135125/index.m3u8?exp=1796470367514&sig=pgyGFlFF9N-bbfCH4T-vaS",
-          "logo": "https://cdn.livetv-canada.club/a0b24398-6164-44eb-a4e5-48258b4a0cda.png",
-          "competition": "Premier League",
-          "group": "F4K Sport",
-          "match_key": "05/12_23:45_akhmat_lokomotivmoscow"
-        },
-        {
-          "name": "⚽ [23:45 05/12] FK Akhmat vs Lokomotiv Moscow (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135553/index.m3u8?exp=1796470367514&sig=uWvU01YYD96g27MzcUWT85",
+          "url": "https://film4k.pl/api/livetv/stream/135125/index.m3u8?exp=1796471283517&sig=5P1tv75r1yJsaCmh_ajGdj",
           "logo": "https://cdn.livetv-canada.club/a0b24398-6164-44eb-a4e5-48258b4a0cda.png",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4654,7 +4623,7 @@
         },
         {
           "name": "⚽ [00:00 06/12] Frosinone vs Inter (English) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134967/index.m3u8?exp=1796470367752&sig=GBs-RgsZDoagcCivWo6_r-",
+          "url": "https://film4k.pl/api/livetv/stream/134967/index.m3u8?exp=1796471283693&sig=uu_A3jM1QDpMs-WsTdUCWR",
           "logo": "https://cdn.livetv-canada.club/76f06425-723c-48bd-bc67-916f22b5a7a8.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -4662,7 +4631,7 @@
         },
         {
           "name": "⚽ [00:00 06/12] Frosinone vs Inter (Spanish) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134803/index.m3u8?exp=1796470367752&sig=5GdSvt6lfZ9C8oBDfaj5CM",
+          "url": "https://film4k.pl/api/livetv/stream/134803/index.m3u8?exp=1796471283693&sig=tE-a6P70DXV_VKVfOw_qiC",
           "logo": "https://cdn.livetv-canada.club/76f06425-723c-48bd-bc67-916f22b5a7a8.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -4670,7 +4639,7 @@
         },
         {
           "name": "⚽ [00:00 06/12] Frosinone vs Inter (Danish) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135011/index.m3u8?exp=1796470367752&sig=r6pAzZCqS5iTj7o1HNgWhH",
+          "url": "https://film4k.pl/api/livetv/stream/135011/index.m3u8?exp=1796471283693&sig=emqhso3_Vi78RnLNFMQk7F",
           "logo": "https://cdn.livetv-canada.club/76f06425-723c-48bd-bc67-916f22b5a7a8.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -4678,7 +4647,7 @@
         },
         {
           "name": "⚽ [00:00 06/12] Frosinone vs Inter (Czech) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135042/index.m3u8?exp=1796470367752&sig=LrleHFgC2iqdJjeUylN0ce",
+          "url": "https://film4k.pl/api/livetv/stream/135042/index.m3u8?exp=1796471283693&sig=4NB4TKqjU-ZpgRByH4Oc8f",
           "logo": "https://cdn.livetv-canada.club/76f06425-723c-48bd-bc67-916f22b5a7a8.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -4686,7 +4655,7 @@
         },
         {
           "name": "⚽ [00:00 06/12] Frosinone vs Inter (Romanian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135152/index.m3u8?exp=1796470367752&sig=K2BkIydUwVHrH809bR8_-8",
+          "url": "https://film4k.pl/api/livetv/stream/135152/index.m3u8?exp=1796471283693&sig=Ru6JHZArOYPMLgtIY2CprT",
           "logo": "https://cdn.livetv-canada.club/76f06425-723c-48bd-bc67-916f22b5a7a8.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -4694,7 +4663,7 @@
         },
         {
           "name": "⚽ [00:00 06/12] Frosinone vs Inter (Bulgarian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135173/index.m3u8?exp=1796470367752&sig=gW1upT_LIQ3iuPQqEFfQQ0",
+          "url": "https://film4k.pl/api/livetv/stream/135173/index.m3u8?exp=1796471283693&sig=h8wapM767UCGSTsNs2H81Z",
           "logo": "https://cdn.livetv-canada.club/76f06425-723c-48bd-bc67-916f22b5a7a8.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
@@ -4702,15 +4671,31 @@
         },
         {
           "name": "⚽ [00:00 06/12] Frosinone vs Inter (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135547/index.m3u8?exp=1796470367752&sig=zFJsMpuvtEikJ85-JGkoq6",
+          "url": "https://film4k.pl/api/livetv/stream/135547/index.m3u8?exp=1796471283693&sig=R7MhSxfIx7t7PUOazY-KkN",
           "logo": "https://cdn.livetv-canada.club/76f06425-723c-48bd-bc67-916f22b5a7a8.svg",
           "competition": "Serie A",
           "group": "F4K Sport",
           "match_key": "06/12_00:00_frosinone_intermilan"
         },
         {
+          "name": "⚽ [00:00 06/12] Ireland vs Poland (HD) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135284/index.m3u8?exp=1796471283794&sig=0sehI_9K6rlnmCJS0vv3I6",
+          "logo": "https://cdn.livetv-canada.club/ea5758b0-3057-4bfa-8408-47992c2ff63f.png",
+          "competition": "World Cup Qualification",
+          "group": "F4K Sport",
+          "match_key": "06/12_00:00_ireland_poland"
+        },
+        {
+          "name": "⚽ [00:00 06/12] FC Vaduz vs Young Boys (Serbian) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135536/index.m3u8?exp=1796471283931&sig=U6XdHTL6i6OK4fT7vjsBGg",
+          "logo": "https://cdn.livetv-canada.club/3725e4c3-b417-4582-90a3-8f58ccd957ec.png",
+          "competition": "Super League",
+          "group": "F4K Sport",
+          "match_key": "06/12_00:00_vaduz_youngboys"
+        },
+        {
           "name": "⚽ [00:00 06/12] Sparta Prague vs Mlada Boleslav (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135283/index.m3u8?exp=1796470368012&sig=EfTxwQmeGaAfsCqv_OIq7f",
+          "url": "https://film4k.pl/api/livetv/stream/135283/index.m3u8?exp=1796471284054&sig=xMw0jim14bB0HUmXCntFCZ",
           "logo": "https://cdn.livetv-canada.club/334a1fdf-6b6d-47b0-ac8e-b258a304cb28.png",
           "competition": "First League",
           "group": "F4K Sport",
@@ -4718,7 +4703,7 @@
         },
         {
           "name": "⚽ [00:15 06/12] Dover vs Leicester City (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135047/index.m3u8?exp=1796470368229&sig=NabBvoNsBZoXeNH-WMxlzW",
+          "url": "https://film4k.pl/api/livetv/stream/135047/index.m3u8?exp=1796471284108&sig=V-J-mSCWMBjdM7HXnp1T9J",
           "logo": "https://cdn.livetv-canada.club/cef71df4-132e-4534-af0f-b87ce7774cc9.png",
           "competition": "FA Cup",
           "group": "F4K Sport",
@@ -4726,15 +4711,7 @@
         },
         {
           "name": "⚽ [00:15 06/12] Dover vs Leicester City (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135274/index.m3u8?exp=1796470368229&sig=rYc62AuH_ugTw39w8LJhTa",
-          "logo": "https://cdn.livetv-canada.club/cef71df4-132e-4534-af0f-b87ce7774cc9.png",
-          "competition": "FA Cup",
-          "group": "F4K Sport",
-          "match_key": "06/12_00:15_dover_leicester"
-        },
-        {
-          "name": "⚽ [00:15 06/12] Dover vs Leicester City (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135329/index.m3u8?exp=1796470368229&sig=Ygig0UauCtId2OkOb6FYbe",
+          "url": "https://film4k.pl/api/livetv/stream/135274/index.m3u8?exp=1796471284108&sig=yjD6OZ95XHH_5KZB1sDMv_",
           "logo": "https://cdn.livetv-canada.club/cef71df4-132e-4534-af0f-b87ce7774cc9.png",
           "competition": "FA Cup",
           "group": "F4K Sport",
@@ -4750,7 +4727,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] St. Mirren vs Hearts (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135306/index.m3u8?exp=1796470368443&sig=LHhOiD7lo2S43qHO8-TmKE",
+          "url": "https://film4k.pl/api/livetv/stream/135306/index.m3u8?exp=1796471284361&sig=BvgSR6imaIoyWjkOMa5_IO",
           "logo": "https://cdn.livetv-canada.club/49df75d8-cb43-471f-89ff-fd59aad8726b.svg",
           "competition": "Premiership",
           "group": "F4K Sport",
@@ -4758,7 +4735,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] St. Mirren vs Hearts (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135314/index.m3u8?exp=1796470368443&sig=1wcrzYIhBwZcosf-c5aQaU",
+          "url": "https://film4k.pl/api/livetv/stream/135314/index.m3u8?exp=1796471284361&sig=sMP-JcNvhqZ6yaYj86mX2Z",
           "logo": "https://cdn.livetv-canada.club/49df75d8-cb43-471f-89ff-fd59aad8726b.svg",
           "competition": "Premiership",
           "group": "F4K Sport",
@@ -4766,7 +4743,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] St. Mirren vs Hearts (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135355/index.m3u8?exp=1796470368443&sig=Skj7oS7mnWJe4UGrhuiGXg",
+          "url": "https://film4k.pl/api/livetv/stream/135355/index.m3u8?exp=1796471284361&sig=gNJu-M-yAZ-oPTEJlW10tu",
           "logo": "https://cdn.livetv-canada.club/49df75d8-cb43-471f-89ff-fd59aad8726b.svg",
           "competition": "Premiership",
           "group": "F4K Sport",
@@ -4774,7 +4751,15 @@
         },
         {
           "name": "⚽ [00:30 06/12] St. Mirren vs Hearts (HD 4) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135550/index.m3u8?exp=1796470368443&sig=Je0iQIiwZNkZCAy9X7hSNf",
+          "url": "https://film4k.pl/api/livetv/stream/135517/index.m3u8?exp=1796471284361&sig=43NkF5osU14NGSTeMGoWZt",
+          "logo": "https://cdn.livetv-canada.club/49df75d8-cb43-471f-89ff-fd59aad8726b.svg",
+          "competition": "Premiership",
+          "group": "F4K Sport",
+          "match_key": "06/12_00:30_hearts_stmirren"
+        },
+        {
+          "name": "⚽ [00:30 06/12] St. Mirren vs Hearts (HD 5) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135550/index.m3u8?exp=1796471284361&sig=T_JgJ2-2lcwfP9iGUAyCLP",
           "logo": "https://cdn.livetv-canada.club/49df75d8-cb43-471f-89ff-fd59aad8726b.svg",
           "competition": "Premiership",
           "group": "F4K Sport",
@@ -4782,7 +4767,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Nottingham Forest vs Brighton & Hove Albion (English) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134620/index.m3u8?exp=1796470368578&sig=ZTk1xcqpYdCzWMuGHmCIZ6",
+          "url": "https://film4k.pl/api/livetv/stream/134620/index.m3u8?exp=1796471284393&sig=ag7mjFJpFJhaG_LfRgwxSN",
           "logo": "https://cdn.livetv-canada.club/ffe12da0-273c-4476-bd08-974f2b0e13d7.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4790,7 +4775,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Nottingham Forest vs Brighton & Hove Albion (Spanish) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134731/index.m3u8?exp=1796470368578&sig=Sil6xboqPq2NahqVkTQypD",
+          "url": "https://film4k.pl/api/livetv/stream/134731/index.m3u8?exp=1796471284393&sig=J2P-KB1pLoNSa_hEAxROdY",
           "logo": "https://cdn.livetv-canada.club/ffe12da0-273c-4476-bd08-974f2b0e13d7.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4798,7 +4783,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Nottingham Forest vs Brighton & Hove Albion (Georgian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135265/index.m3u8?exp=1796470368578&sig=0k55UrF5a4iPI7QB_Vesa2",
+          "url": "https://film4k.pl/api/livetv/stream/135265/index.m3u8?exp=1796471284393&sig=FV5jiEaT7t9CfGHIw7T84-",
           "logo": "https://cdn.livetv-canada.club/ffe12da0-273c-4476-bd08-974f2b0e13d7.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4806,15 +4791,23 @@
         },
         {
           "name": "⚽ [00:30 06/12] Nottingham Forest vs Brighton & Hove Albion (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135531/index.m3u8?exp=1796470368578&sig=ZMAXO3holTIabuuPtIdSc8",
+          "url": "https://film4k.pl/api/livetv/stream/135531/index.m3u8?exp=1796471284393&sig=3VSq2H5sqKstXv5Zv8vo1y",
           "logo": "https://cdn.livetv-canada.club/ffe12da0-273c-4476-bd08-974f2b0e13d7.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
           "match_key": "06/12_00:30_brighton_nottingham"
         },
         {
-          "name": "⚽ [00:30 06/12] Nottingham Forest vs Brighton & Hove Albion (HD) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135017/index.m3u8?exp=1796470368578&sig=uYeUbsMQg9WkeF7u_QF2dT",
+          "name": "⚽ [00:30 06/12] Nottingham Forest vs Brighton & Hove Albion (HD 1) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135017/index.m3u8?exp=1796471284393&sig=yuCjV3c0tAsu-4bhsliZOv",
+          "logo": "https://cdn.livetv-canada.club/ffe12da0-273c-4476-bd08-974f2b0e13d7.svg",
+          "competition": "Premier League",
+          "group": "F4K Sport",
+          "match_key": "06/12_00:30_brighton_nottingham"
+        },
+        {
+          "name": "⚽ [00:30 06/12] Nottingham Forest vs Brighton & Hove Albion (HD 2) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135060/index.m3u8?exp=1796471284393&sig=TN1Aqmb6uRTYUvEv1vnabV",
           "logo": "https://cdn.livetv-canada.club/ffe12da0-273c-4476-bd08-974f2b0e13d7.svg",
           "competition": "Premier League",
           "group": "F4K Sport",
@@ -4822,7 +4815,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] England vs Ukraine (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135050/index.m3u8?exp=1796470368548&sig=lrSS4MaTz4eg78kOPk00z8",
+          "url": "https://film4k.pl/api/livetv/stream/135050/index.m3u8?exp=1796471284269&sig=8y04-CsP1phRCaWxNk3hKC",
           "logo": "https://cdn.livetv-canada.club/64f24275-4cae-48cc-93c9-e4a3bed48873.svg",
           "competition": "World Cup Qualification",
           "group": "F4K Sport",
@@ -4830,7 +4823,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] England vs Ukraine (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135088/index.m3u8?exp=1796470368548&sig=VUkmFVYuCDqR4xVTTzoe4G",
+          "url": "https://film4k.pl/api/livetv/stream/135088/index.m3u8?exp=1796471284269&sig=iaASN3CxAjRMErZmcuraT6",
           "logo": "https://cdn.livetv-canada.club/64f24275-4cae-48cc-93c9-e4a3bed48873.svg",
           "competition": "World Cup Qualification",
           "group": "F4K Sport",
@@ -4838,7 +4831,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] England vs Ukraine (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135574/index.m3u8?exp=1796470368548&sig=ESoTUYFmZJn26CpoUPsvcX",
+          "url": "https://film4k.pl/api/livetv/stream/135574/index.m3u8?exp=1796471284269&sig=6N04gwaBYJtEGUvgduzqTx",
           "logo": "https://cdn.livetv-canada.club/64f24275-4cae-48cc-93c9-e4a3bed48873.svg",
           "competition": "World Cup Qualification",
           "group": "F4K Sport",
@@ -4846,7 +4839,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Villarreal vs Real Sociedad (Spanish) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134976/index.m3u8?exp=1796470368531&sig=OAbm5rNVtxHMI9COtjbHpp",
+          "url": "https://film4k.pl/api/livetv/stream/134976/index.m3u8?exp=1796471284454&sig=1gClnOVQ5bmqxMX9HodkuE",
           "logo": "https://cdn.livetv-canada.club/fa283bb8-f21e-4aa6-b5c1-6d49b66c5b1d.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -4854,7 +4847,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Villarreal vs Real Sociedad (Russian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135093/index.m3u8?exp=1796470368531&sig=cwBQIslCI8WZ7y0E5iwvWR",
+          "url": "https://film4k.pl/api/livetv/stream/135093/index.m3u8?exp=1796471284454&sig=Vu42fwrNWxcrDwZ-Nn87GW",
           "logo": "https://cdn.livetv-canada.club/fa283bb8-f21e-4aa6-b5c1-6d49b66c5b1d.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -4862,7 +4855,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Villarreal vs Real Sociedad (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135316/index.m3u8?exp=1796470368531&sig=F7-XUU6Xdkc-c0IUIuuK0G",
+          "url": "https://film4k.pl/api/livetv/stream/135316/index.m3u8?exp=1796471284454&sig=MeMlGDbUjBV17UkS7DvWmj",
           "logo": "https://cdn.livetv-canada.club/fa283bb8-f21e-4aa6-b5c1-6d49b66c5b1d.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -4870,7 +4863,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Villarreal vs Real Sociedad (Slovak) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135521/index.m3u8?exp=1796470368531&sig=hfg0y8wwSv7GHcjKjqd_3J",
+          "url": "https://film4k.pl/api/livetv/stream/135521/index.m3u8?exp=1796471284454&sig=Goi_7xs6lmPUo32bryzpl2",
           "logo": "https://cdn.livetv-canada.club/fa283bb8-f21e-4aa6-b5c1-6d49b66c5b1d.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -4878,7 +4871,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Villarreal vs Real Sociedad (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134735/index.m3u8?exp=1796470368531&sig=h_TsFOvi504h6oADpXXb7D",
+          "url": "https://film4k.pl/api/livetv/stream/134735/index.m3u8?exp=1796471284454&sig=xiNSMW92EKI9GIcr5V4tP9",
           "logo": "https://cdn.livetv-canada.club/fa283bb8-f21e-4aa6-b5c1-6d49b66c5b1d.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -4886,7 +4879,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Villarreal vs Real Sociedad (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134762/index.m3u8?exp=1796470368531&sig=OjIokRtk6cBvAYXyaWSSf3",
+          "url": "https://film4k.pl/api/livetv/stream/134762/index.m3u8?exp=1796471284454&sig=f6SfRryL3p7b7G3oMvKPF0",
           "logo": "https://cdn.livetv-canada.club/fa283bb8-f21e-4aa6-b5c1-6d49b66c5b1d.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -4894,7 +4887,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Villarreal vs Real Sociedad (HD 3) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134800/index.m3u8?exp=1796470368531&sig=laq1NKZHBDhOMOYNGZ3EEj",
+          "url": "https://film4k.pl/api/livetv/stream/134800/index.m3u8?exp=1796471284454&sig=tHsoszLEgiAIGMYhXV_Emy",
           "logo": "https://cdn.livetv-canada.club/fa283bb8-f21e-4aa6-b5c1-6d49b66c5b1d.svg",
           "competition": "Primera Division",
           "group": "F4K Sport",
@@ -4902,7 +4895,15 @@
         },
         {
           "name": "⚽ [00:30 06/12] Eintracht Frankfurt vs Werder Bremen (English) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135426/index.m3u8?exp=1796470368699&sig=iYFsq3RNLWCcjKLvnslzFc",
+          "url": "https://film4k.pl/api/livetv/stream/135426/index.m3u8?exp=1796471284660&sig=t_0InEcI8wRNSCa9BBEw3F",
+          "logo": "https://cdn.livetv-canada.club/f44c829b-a95e-4361-8a4e-dc41bcdbb63c.svg",
+          "competition": "Bundesliga",
+          "group": "F4K Sport",
+          "match_key": "06/12_00:30_bremen_frankfurt"
+        },
+        {
+          "name": "⚽ [00:30 06/12] Eintracht Frankfurt vs Werder Bremen (Czech) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135055/index.m3u8?exp=1796471284660&sig=6Vxpt183wIYxYjzK6Q-ZPV",
           "logo": "https://cdn.livetv-canada.club/f44c829b-a95e-4361-8a4e-dc41bcdbb63c.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4910,7 +4911,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Eintracht Frankfurt vs Werder Bremen (Ukrainian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135128/index.m3u8?exp=1796470368699&sig=Rp1z8OC97hse_Q6IC-GH7S",
+          "url": "https://film4k.pl/api/livetv/stream/135128/index.m3u8?exp=1796471284660&sig=R0TNw3f16GEcRuUodqaprD",
           "logo": "https://cdn.livetv-canada.club/f44c829b-a95e-4361-8a4e-dc41bcdbb63c.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4918,7 +4919,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Eintracht Frankfurt vs Werder Bremen (Serbian) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/135540/index.m3u8?exp=1796470368699&sig=z-wgtyb_sTpLH7-35AhuUK",
+          "url": "https://film4k.pl/api/livetv/stream/135540/index.m3u8?exp=1796471284660&sig=hHZFJpuzhWwvDJlBBInpqT",
           "logo": "https://cdn.livetv-canada.club/f44c829b-a95e-4361-8a4e-dc41bcdbb63c.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4926,7 +4927,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Eintracht Frankfurt vs Werder Bremen (HD 1) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134975/index.m3u8?exp=1796470368699&sig=oetP_SaJ30gQf2weWZCHL7",
+          "url": "https://film4k.pl/api/livetv/stream/134975/index.m3u8?exp=1796471284660&sig=EjEwzWh0_2YUIf3Jx0_fRO",
           "logo": "https://cdn.livetv-canada.club/f44c829b-a95e-4361-8a4e-dc41bcdbb63c.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4934,7 +4935,7 @@
         },
         {
           "name": "⚽ [00:30 06/12] Eintracht Frankfurt vs Werder Bremen (HD 2) - F4K Sport",
-          "url": "https://film4k.pl/api/livetv/stream/134983/index.m3u8?exp=1796470368699&sig=ePQy9oUMoNfZ7rx76ZnFsI",
+          "url": "https://film4k.pl/api/livetv/stream/134983/index.m3u8?exp=1796471284660&sig=jGY6k6prEm1-G42gLidhvb",
           "logo": "https://cdn.livetv-canada.club/f44c829b-a95e-4361-8a4e-dc41bcdbb63c.svg",
           "competition": "Bundesliga",
           "group": "F4K Sport",
@@ -4947,6 +4948,54 @@
           "competition": "Scottish Premiership",
           "group": "F4K Sport",
           "match_key": "06/12_00:30_hearts_stmirren"
+        },
+        {
+          "name": "⚽ [00:30 06/12] Andorra vs Oviedo (Laliga Hypermotion ES) - F4K Sport",
+          "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/324871/image",
+          "competition": "LaLiga 2",
+          "group": "F4K Sport",
+          "match_key": "06/12_00:30_andorra_oviedo"
+        },
+        {
+          "name": "⚽ [00:45 06/12] Sparta Rotterdam vs NEC Nijmegen (Dutch) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135244/index.m3u8?exp=1796471284870&sig=WvWGSidhERnAacMIbEdL1Q",
+          "logo": "https://cdn.livetv-canada.club/69575d33-6210-42b0-a5d6-e42b4b79f245.png",
+          "competition": "Eredivisie",
+          "group": "F4K Sport",
+          "match_key": "06/12_00:45_necnijmegen_sparta"
+        },
+        {
+          "name": "⚽ [01:00 06/12] Santa Clara vs FC Porto (HD 1) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/134980/index.m3u8?exp=1796471285015&sig=xUjiCgX05OSRQKcLA56rzP",
+          "logo": "https://cdn.livetv-canada.club/29e2b257-4d3e-4430-97f1-c591fa5ee480.png",
+          "competition": "Primeira Liga",
+          "group": "F4K Sport",
+          "match_key": "06/12_01:00_porto_santaclara"
+        },
+        {
+          "name": "⚽ [01:00 06/12] Santa Clara vs FC Porto (HD 2) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/134997/index.m3u8?exp=1796471285015&sig=JaiHhVDMXB4KFJS0rBH8p4",
+          "logo": "https://cdn.livetv-canada.club/29e2b257-4d3e-4430-97f1-c591fa5ee480.png",
+          "competition": "Primeira Liga",
+          "group": "F4K Sport",
+          "match_key": "06/12_01:00_porto_santaclara"
+        },
+        {
+          "name": "⚽ [01:00 06/12] Santa Clara vs FC Porto (HD 3) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135193/index.m3u8?exp=1796471285015&sig=NUeWabC6JrclvkYf3ZQQ7F",
+          "logo": "https://cdn.livetv-canada.club/29e2b257-4d3e-4430-97f1-c591fa5ee480.png",
+          "competition": "Primeira Liga",
+          "group": "F4K Sport",
+          "match_key": "06/12_01:00_porto_santaclara"
+        },
+        {
+          "name": "⚽ [01:00 06/12] Santa Clara vs FC Porto (HD 4) - F4K Sport",
+          "url": "https://film4k.pl/api/livetv/stream/135279/index.m3u8?exp=1796471285015&sig=ALz9nyRHhX3VCZSMWBxJKf",
+          "logo": "https://cdn.livetv-canada.club/29e2b257-4d3e-4430-97f1-c591fa5ee480.png",
+          "competition": "Primeira Liga",
+          "group": "F4K Sport",
+          "match_key": "06/12_01:00_porto_santaclara"
         }
       ]
     },
@@ -5422,31 +5471,31 @@
       "channels": [
         {
           "name": "⚽ [LIVE 05/12] Broadmeadow Magic vs South Melbourne (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796452330-0-0-7e3b7d7b04c539ab23f4f65b835d311b",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796453290-0-0-d0c1c9563c3945e486990b1b2b133126",
           "logo": "https://sta.vnres.co/file/common/20261204/6eb619e4d7fe0b9b6f4435ab1ebe3998.jpg",
           "competition": "AUS CH",
           "group": "🐿️ SocoLive",
           "match_key": "05/12_LIVE_broadmeadowmagic_southmelbourne"
         },
         {
-          "name": "⚽ [LIVE 05/12] Dallas Mavericks vs San Antonio Spurs (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796452074-0-0-38525df71530f8191e5b2111b25b44f7",
-          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "05/12_LIVE_dallasmavericks_tottenham"
-        },
-        {
           "name": "⚽ [LIVE 05/12] Goyang Sono vs Anyang JungKwanJang (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796452330-0-0-6315d868a466137c58d5577d010f9589",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796453290-0-0-70470cd5868ed0198fe12d997e9f6716",
           "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "KBL",
           "group": "🐿️ SocoLive",
           "match_key": "05/12_LIVE_anyangjungkwanjang_goyangsono"
         },
         {
+          "name": "⚽ [LIVE 05/12] Cairns Taipans vs South East Melbourne (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796453290-0-0-847c1d6703ca4f9384728077dbf1ee37",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "competition": "NBL",
+          "group": "🐿️ SocoLive",
+          "match_key": "05/12_LIVE_cairnstaipans_southeastmelbourne"
+        },
+        {
           "name": "⚽ [LIVE 05/12] Goyang Sono vs Anyang JungKwanJang (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796452330-0-0-2cbf6bca7999986223421b52e1719642",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796453290-0-0-64caa1e4434d22aed2a7cfca5c8c644e",
           "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
           "competition": "KBL",
           "group": "🐿️ SocoLive",
