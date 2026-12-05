@@ -1,385 +1,6 @@
 {
-  "updated_at": "2026-12-06 04:52:46",
+  "updated_at": "2026-12-06 05:07:49",
   "live_events": [
-    {
-      "key": "06/12_03:00_brentford_mancity",
-      "match_key": "06/12_03:00_brentford_mancity",
-      "c_home": "brentford",
-      "c_away": "mancity",
-      "homeTeam": "Brentford",
-      "awayTeam": "Manchester City",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-      "time": "03:00",
-      "date": "06/12",
-      "timestamp": 1796500800000,
-      "league": "EPL",
-      "leagueName": "EPL",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_epl",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [03:00 06/12] Brentford Vs Manchester City (BLV Gà Siêu Gáy) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
-          "home_logo": "https://img.cltvap.cc/football/team/f8798c222324463e80a40f1179a0e2b0.png",
-          "away_logo": "https://img.cltvap.cc/football/team/ec2c30faf28746e7b60788b56ae1b6e3.png",
-          "competition": "English Premier League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Manchester City (BLV Khô Cóc) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
-          "logo": "https://apiv3.apifootball.com/badges/3086_brentford.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/3086_brentford.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/80_manchester-city.jpg",
-          "competition": "Premier League",
-          "group": "🍵 Xôi Chè TV",
-          "ref": "https://xoiche.live/",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Man City (PEACOCK ENG FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3rvynvvk02/out/v1/01c0d2ffc18c4bd5ad75a111fcca9a94/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/50/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Man City (FUBO SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f7bv3vdrgu/out/v1/65981ddb85a7494ca4d49accea19fcdd/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/50/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Man City (SKY SPORT PL FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/50/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Man City (SKY SPORTS EPL) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS9lNWJhY2FjM2I4ZTczMDc5MWQ0Y2FiMjBhZTgxY2Q4Zi9pbmRleC5tM3U4P3M9RHh4MTNTM2RsT2phdmJSRnFSdFE2ZyZlPTIwNzUyODU2MzAmc2NoZW1lPSIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE0MS4wLjAuMCBTYWZhcmkvNTM3LjM2IEVkZy8xNDEuMC4wLjAifQ.m3u8?exp=1796529114530&sig=gDsIHLg6kFZWwsKndKmWWm",
-          "logo": "https://img.sofascore.com/api/v1/team/50/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Man City (SportzX TV+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE4OTcvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796529114530&sig=AwmpbQ9eKk6lgsYOYApXno",
-          "logo": "https://img.sofascore.com/api/v1/team/50/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Man City (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMDEtY24tYWxpLmtkcHRlcHcuY24vbGl2ZS8wNTQ2MDk1N190c2MubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796529114530&sig=Gnjm4lOspUaZUyVmTgYQFp",
-          "logo": "https://img.sofascore.com/api/v1/team/50/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Man City (SportzX LIVE) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ycnR5LXNvdW5kLmh1bmJpYWQuY24vcnJ0eS9oZC16aC0xLTQ1NTg2MDVfZ3F6bS5tM3U4P2F1dGhfa2V5PTE3OTY1MDM4ODAtMC0wLWExZDllYWJhM2Q2OWEyYTc4MDk0NjdkODJkOGYzYTQ4JnRva2VuPTYyYWZlYzQzNjJmYmY5ZDAmZGV2aWNlPTQmcGxhdGZvcm09cnJ0eSIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796529114530&sig=MUr5EFVa-60SqGP8vDKX10",
-          "logo": "https://img.sofascore.com/api/v1/team/50/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Man City (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvV1dXV0FBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796529114530&sig=VDut0XlSgVemCyh6l8a5GO",
-          "logo": "https://img.sofascore.com/api/v1/team/50/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Manchester City (BLV Chuối Nhỏ) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125551_69278a74.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125551_69278a74.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Manchester City (BLV Chuối Nhỏ) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125551_69278a74.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125551_69278a74.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Manchester City (BLV Chuối Nhỏ) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125551_69278a74.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125551_69278a74.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Manchester City (BLV HÀU NƯỚNG) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNzE6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnVxYXlxdGtmZDk4NTBmendwcGVrYmFhZA/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/brentford-236",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Manchester City (BLV NEM NƯỚNG) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNzE6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OndlZHB2eHpoNnE4am16cGJnazA2eGNrcA/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/brentford-236",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Manchester City (BLV TÔM CHIÊN) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNzE6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmJ0NHUyY3NocnNvcmZ3aTRvOHhscGRzdQ/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/brentford-236",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Manchester City (BLV NGƯỜI CAT) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/bre-mnc-prem/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/15c4a740-60d8-423f-ab58-02bee7fa4d0f",
-          "competition": "",
-          "group": "⚡ S8 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [LIVE 06/12] Brentford vs Manchester City (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=f0f2325e4ce8de5b1ab296a25783a41f&txTime=6b14dbae",
-          "logo": "https://sta.vnres.co/file/common/20261206/d14e6366b1576f7bcdb8f6b8101d2de8.png",
-          "competition": "ENG PR",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "06/12_03:00_brentford_mancity"
-        }
-      ],
-      "displayTitle": "🔴 [03:00 06/12] Brentford vs Manchester City",
-      "number": 1
-    },
-    {
-      "key": "06/12_03:00_barcelona_celtavigo",
-      "match_key": "06/12_03:00_barcelona_celtavigo",
-      "c_home": "barcelona",
-      "c_away": "celtavigo",
-      "homeTeam": "Barcelona",
-      "awayTeam": "Celta Vigo",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-      "awayLogo": "https://media.chuoichientv.net/media/uploads/20250623_125624_eb9360f5.png",
-      "time": "03:00",
-      "date": "06/12",
-      "timestamp": 1796500800000,
-      "league": "LALIGA",
-      "leagueName": "La Liga",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_laliga",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [03:00 06/12] Fc Barcelona Vs Rc Celta (BLV Gà Siêu Phệ + Gà Siêu Quỷ) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/126492.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/3f3a136c558e4aefa30f173ea58e8490.png",
-          "home_logo": "https://img.cltvap.cc/football/team/c88eb303b56b45b088944ed95dc3d443.png",
-          "away_logo": "https://img.cltvap.cc/football/team/4cae02e963f046f381c25a5d16039d0b.png",
-          "competition": "Spanish La Liga",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta Vigo (BLV Tam Mao) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/97_barcelona.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/97_barcelona.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/7290_celta-de-vigo.jpg",
-          "competition": "La Liga",
-          "group": "🍵 Xôi Chè TV",
-          "ref": "https://xoiche.live/",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta (DAZN Multi Commentary) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xgqkufxwxf/out/v1/1b2dbf7f19354f5195f7d2b7b9ecee8d/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta (beIN ENGLISH FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta (FANCODE FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta (CazeTV BR FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta (ESPN DEPORTES HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE4OTgvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796529114367&sig=CNOHcxotJ7BS4HhLkG5ipe",
-          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta (TAPMAD FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0NWQ4MjNkNTE1ZmM2MDBiMWUzZTk2ODNkZS8wMWExNDVkYzE1NzUxZWE1NDBhODFjMmI0MWI3NTQvbWFpbi5tM3U4In0.m3u8?exp=1796529114367&sig=2UTgKX_ozvKwbDRJwVduGW",
-          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMDEtY24tYWxpLmtkcHRlcHcuY24vbGl2ZS85Mjk3Nzc4Ml90c2MubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796529114367&sig=b6JkT5w41Byr_KkbAQc0MR",
-          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta (SportzX LIVE) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ycnR5LXNvdW5kLmh1bmJpYWQuY24vcnJ0eS9oZC16aC0xLTQ1NjU2NTZfZ3F6bS5tM3U4P2F1dGhfa2V5PTE3OTY1MDM4ODAtMC0wLTNhZjJkZjQwZDE4YzllN2JkZjM2ODVkOGZkMDRlMDUyJnRva2VuPWI5YTZhN2IxZTljN2M0ZWImZGV2aWNlPTQmcGxhdGZvcm09cnJ0eSIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796529114367&sig=dS4MBaLhQr2z4vC-H6EhsE",
-          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvV1dXV0EubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796529114367&sig=RvWJVtEb_vZvue14IDttIq",
-          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta Vigo (BLV Chuối Chao) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125624_eb9360f5.png",
-          "competition": "La Liga",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta Vigo (BLV Chuối Chao) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125624_eb9360f5.png",
-          "competition": "La Liga",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta Vigo (BLV Chuối Chao) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125624_eb9360f5.png",
-          "competition": "La Liga",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] FC Barcelona vs Celta Vigo (BLV Vịt Nướng) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MzI1OTk6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnZlZHV6d2cybmtmc3l1b2pqcGRrZ3VncA/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-barcelona-83",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] FC Barcelona vs RC Celta (BLV NGƯỜI RÂM) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/barce-celta-laliga/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/a0bd08e7-3728-4a86-a2f3-c65424cab394",
-          "competition": "",
-          "group": "⚡ S8 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [LIVE 06/12] FC Barcelona vs RC Celta (BLV CACAO) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-9912128_lhd.m3u8?txSecret=f38e8c4fd1e28fbfd00f0905ec25649d&txTime=6b14dbae",
-          "logo": "https://sta.vnres.co/file/common/20261205/39e12f6f6950cd3cc07bf1ac114e0b10.jpg",
-          "competition": "SPA D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        }
-      ],
-      "displayTitle": "🔴 [03:00 06/12] Barcelona vs Celta Vigo",
-      "number": 2
-    },
     {
       "key": "06/12_18:00_slna_thanhhoa",
       "match_key": "06/12_18:00_slna_thanhhoa",
@@ -411,7 +32,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 06/12] SLNA vs Thanh Hoa",
-      "number": 3
+      "number": 1
     },
     {
       "key": "06/12_18:00_cahn_ninhbinh",
@@ -455,7 +76,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 06/12] Phu Dong Ninh Binh vs CAHN",
-      "number": 4
+      "number": 2
     },
     {
       "key": "06/12_18:30_genoa_torino",
@@ -488,7 +109,7 @@
         }
       ],
       "displayTitle": "⚽ [18:30 06/12] Genoa vs Torino",
-      "number": 5
+      "number": 3
     },
     {
       "key": "06/12_19:15_haiphong_hanoi",
@@ -521,7 +142,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 06/12] Hanoi FC vs Hai Phong",
-      "number": 6
+      "number": 4
     },
     {
       "key": "06/12_20:00_elche_osasuna",
@@ -554,7 +175,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 06/12] Osasuna vs Elche",
-      "number": 7
+      "number": 5
     },
     {
       "key": "06/12_21:00_everton_fulham",
@@ -598,7 +219,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 06/12] Everton vs Fulham",
-      "number": 8
+      "number": 6
     },
     {
       "key": "06/12_21:00_newcastle_sunderland",
@@ -642,7 +263,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 06/12] Newcastle United vs Sunderland",
-      "number": 9
+      "number": 7
     },
     {
       "key": "06/12_21:00_atalanta_lazio",
@@ -686,7 +307,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 06/12] Lazio vs Atalanta",
-      "number": 10
+      "number": 8
     },
     {
       "key": "06/12_21:00_lyon_troyes",
@@ -719,7 +340,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 06/12] Troyes vs Lyon",
-      "number": 11
+      "number": 9
     },
     {
       "key": "06/12_21:30_dortmund_schalke04",
@@ -763,7 +384,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 06/12] Schalke vs Borussia Dortmund",
-      "number": 12
+      "number": 10
     },
     {
       "key": "06/12_22:15_bilbao_realmadrid",
@@ -818,7 +439,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 06/12] Athletic Bilbao vs Real Madrid",
-      "number": 13
+      "number": 11
     },
     {
       "key": "06/12_23:15_brest_rennais",
@@ -851,7 +472,7 @@
         }
       ],
       "displayTitle": "⚽ [23:15 06/12] Rennais vs Brest",
-      "number": 14
+      "number": 12
     },
     {
       "key": "06/12_23:30_arsenal_tottenham",
@@ -906,7 +527,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 06/12] Tottenham Hotspur vs Arsenal",
-      "number": 15
+      "number": 13
     },
     {
       "key": "06/12_23:30_stuttgart_sv07elversberg",
@@ -939,7 +560,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 06/12] Sv 07 Elversberg vs VfB Stuttgart",
-      "number": 16
+      "number": 14
     },
     {
       "key": "07/12_00:00_juventus_udinese",
@@ -972,7 +593,7 @@
         }
       ],
       "displayTitle": "⚽ [00:00 07/12] Juventus vs Udinese",
-      "number": 17
+      "number": 15
     },
     {
       "key": "07/12_00:30_getafe_valencia",
@@ -1016,7 +637,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 07/12] Getafe vs Valencia",
-      "number": 18
+      "number": 16
     },
     {
       "key": "07/12_02:45_acmilan_parma",
@@ -1060,7 +681,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 07/12] AC Milan vs Parma",
-      "number": 19
+      "number": 17
     },
     {
       "key": "07/12_02:45_marseille_ogcnice",
@@ -1104,7 +725,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 07/12] Marseille vs Nice",
-      "number": 20
+      "number": 18
     },
     {
       "key": "07/12_03:00_atleticomadrid_betis",
@@ -1137,7 +758,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 07/12] Atletico Madrid vs Real Betis",
-      "number": 21
+      "number": 19
     },
     {
       "key": "07/12_18:00_danang_viettel",
@@ -1170,7 +791,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 07/12] Da Nang vs The Cong Viettel",
-      "number": 22
+      "number": 20
     },
     {
       "key": "07/12_20:45_pakhtakor_tractor",
@@ -1203,7 +824,7 @@
         }
       ],
       "displayTitle": "⚽ [20:45 07/12] Pakhtakor vs Tractor Sc",
-      "number": 23
+      "number": 21
     },
     {
       "key": "07/12_23:00_alqadsiah_alshamalsportsclub",
@@ -1247,7 +868,7 @@
         }
       ],
       "displayTitle": "⚽ [23:00 07/12] Al Qadsiah vs Shamal",
-      "number": 24
+      "number": 22
     },
     {
       "key": "07/12_23:00_alittihad_alwasl",
@@ -1291,7 +912,7 @@
         }
       ],
       "displayTitle": "⚽ [23:00 07/12] Al Wasl vs Al Ittihad",
-      "number": 25
+      "number": 23
     },
     {
       "key": "08/12_01:15_esteghlalfc_neftchifargona",
@@ -1324,7 +945,7 @@
         }
       ],
       "displayTitle": "⚽ [01:15 08/12] Esteghlal F.c. vs Neftchi Fargona",
-      "number": 26
+      "number": 24
     }
   ],
   "source_groups": [
@@ -1338,18 +959,7 @@
           "home_logo": "https://img.cltvap.cc/football/team/c88eb303b56b45b088944ed95dc3d443.png",
           "away_logo": "https://img.cltvap.cc/football/team/4cae02e963f046f381c25a5d16039d0b.png",
           "competition": "Spanish La Liga",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford Vs Manchester City (BLV Gà Siêu Gáy) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
-          "home_logo": "https://img.cltvap.cc/football/team/f8798c222324463e80a40f1179a0e2b0.png",
-          "away_logo": "https://img.cltvap.cc/football/team/ec2c30faf28746e7b60788b56ae1b6e3.png",
-          "competition": "English Premier League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "06/12_03:00_brentford_mancity"
+          "group": "🐔 Gà Vàng / Tiếu Lâm"
         },
         {
           "name": "⚽ [07:00 06/12] Atletico Bucaramanga Vs Millonarios (BLV Gà Siêu Tốc) - Gà Vàng",
@@ -2047,26 +1657,6 @@
       "name": "🍵 Xôi Chè TV",
       "channels": [
         {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta Vigo (BLV Tam Mao) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/97_barcelona.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/97_barcelona.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/7290_celta-de-vigo.jpg",
-          "competition": "La Liga",
-          "group": "🍵 Xôi Chè TV",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Manchester City (BLV Khô Cóc) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
-          "logo": "https://apiv3.apifootball.com/badges/3086_brentford.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/3086_brentford.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/80_manchester-city.jpg",
-          "competition": "Premier League",
-          "group": "🍵 Xôi Chè TV",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
           "name": "⚽ [10:00 06/12] Cruz Azul vs Toluca (BLV Khô Cá) - Xôi Chè",
           "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
           "logo": "https://apiv3.apifootball.com/badges/301_cruz-azul.jpg",
@@ -2262,184 +1852,16 @@
       "name": "F4K Sport",
       "channels": [
         {
-          "name": "🏒 [02:00 06/12] Predators vs Blue Jackets (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE4ODUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796529114335&sig=MBTvpUNBgT0dRAdsJifhRS",
-          "logo": "https://img.sofascore.com/api/v1/team/3705/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
           "name": "🏆 [02:00 06/12] Notre Dame vs TCU (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE4ODgvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796529114219&sig=QlTDPX_BO_g4gqPtKKF7RH",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE4ODgvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796530017369&sig=s32k6htJMAcN4CucB-jXY1",
           "logo": "https://img.sofascore.com/api/v1/team/41198/image",
           "competition": "NCAA",
           "group": "F4K Sport",
           "sport": "OTHER_SPORT"
         },
         {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta (DAZN Multi Commentary) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xgqkufxwxf/out/v1/1b2dbf7f19354f5195f7d2b7b9ecee8d/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta (beIN ENGLISH FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta (FANCODE FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta (CazeTV BR FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta (ESPN DEPORTES HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE4OTgvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796529114367&sig=CNOHcxotJ7BS4HhLkG5ipe",
-          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta (TAPMAD FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0NWQ4MjNkNTE1ZmM2MDBiMWUzZTk2ODNkZS8wMWExNDVkYzE1NzUxZWE1NDBhODFjMmI0MWI3NTQvbWFpbi5tM3U4In0.m3u8?exp=1796529114367&sig=2UTgKX_ozvKwbDRJwVduGW",
-          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMDEtY24tYWxpLmtkcHRlcHcuY24vbGl2ZS85Mjk3Nzc4Ml90c2MubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796529114367&sig=b6JkT5w41Byr_KkbAQc0MR",
-          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta (SportzX LIVE) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ycnR5LXNvdW5kLmh1bmJpYWQuY24vcnJ0eS9oZC16aC0xLTQ1NjU2NTZfZ3F6bS5tM3U4P2F1dGhfa2V5PTE3OTY1MDM4ODAtMC0wLTNhZjJkZjQwZDE4YzllN2JkZjM2ODVkOGZkMDRlMDUyJnRva2VuPWI5YTZhN2IxZTljN2M0ZWImZGV2aWNlPTQmcGxhdGZvcm09cnJ0eSIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796529114367&sig=dS4MBaLhQr2z4vC-H6EhsE",
-          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Barcelona vs Celta (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvV1dXV0EubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796529114367&sig=RvWJVtEb_vZvue14IDttIq",
-          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Man City (PEACOCK ENG FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3rvynvvk02/out/v1/01c0d2ffc18c4bd5ad75a111fcca9a94/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/50/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Man City (FUBO SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f7bv3vdrgu/out/v1/65981ddb85a7494ca4d49accea19fcdd/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/50/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Man City (SKY SPORT PL FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/50/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Man City (SKY SPORTS EPL) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS9lNWJhY2FjM2I4ZTczMDc5MWQ0Y2FiMjBhZTgxY2Q4Zi9pbmRleC5tM3U4P3M9RHh4MTNTM2RsT2phdmJSRnFSdFE2ZyZlPTIwNzUyODU2MzAmc2NoZW1lPSIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE0MS4wLjAuMCBTYWZhcmkvNTM3LjM2IEVkZy8xNDEuMC4wLjAifQ.m3u8?exp=1796529114530&sig=gDsIHLg6kFZWwsKndKmWWm",
-          "logo": "https://img.sofascore.com/api/v1/team/50/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Man City (SportzX TV+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE4OTcvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796529114530&sig=AwmpbQ9eKk6lgsYOYApXno",
-          "logo": "https://img.sofascore.com/api/v1/team/50/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Man City (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMDEtY24tYWxpLmtkcHRlcHcuY24vbGl2ZS8wNTQ2MDk1N190c2MubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796529114530&sig=Gnjm4lOspUaZUyVmTgYQFp",
-          "logo": "https://img.sofascore.com/api/v1/team/50/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Man City (SportzX LIVE) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ycnR5LXNvdW5kLmh1bmJpYWQuY24vcnJ0eS9oZC16aC0xLTQ1NTg2MDVfZ3F6bS5tM3U4P2F1dGhfa2V5PTE3OTY1MDM4ODAtMC0wLWExZDllYWJhM2Q2OWEyYTc4MDk0NjdkODJkOGYzYTQ4JnRva2VuPTYyYWZlYzQzNjJmYmY5ZDAmZGV2aWNlPTQmcGxhdGZvcm09cnJ0eSIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796529114530&sig=MUr5EFVa-60SqGP8vDKX10",
-          "logo": "https://img.sofascore.com/api/v1/team/50/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Man City (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvV1dXV0FBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796529114530&sig=VDut0XlSgVemCyh6l8a5GO",
-          "logo": "https://img.sofascore.com/api/v1/team/50/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Barrow vs Kidderminster (TNT SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/97/image",
-          "competition": "FA Cup",
-          "group": "F4K Sport",
-          "match_key": "06/12_03:00_barrow_kidderminster"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Fortuna vs PEC Zwolle (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvR1JSUkFBUS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1796529114543&sig=Ep-4fsJoRLH-O4Hjf-OLGM",
-          "logo": "https://img.sofascore.com/api/v1/team/2957/image",
-          "competition": "Eredivisie",
-          "group": "F4K Sport",
-          "match_key": "06/12_03:00_fortuna_peczwolle"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Tenerife vs Eldense (Laliga Hypermotion ES) - F4K Sport",
-          "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2822/image",
-          "competition": "LaLiga 2",
-          "group": "F4K Sport",
-          "match_key": "06/12_03:00_eldense_tenerife"
-        },
-        {
           "name": "🏒 [03:00 06/12] Penguins vs Devils (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE4OTMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796529114624&sig=zoWi_l8rdTGFqzLSnUZ04l",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE4OTMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796530017410&sig=MHsEbUlJOLmKUaT19vdBI0",
           "logo": "https://img.sofascore.com/api/v1/team/3697/image",
           "competition": "NHL",
           "group": "F4K Sport",
@@ -2448,7 +1870,7 @@
         },
         {
           "name": "⚽ [03:30 06/12] Braga vs Arouca (SportzX TV+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvR1JSUkFBUVFRUUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796529114591&sig=Wll6ZrdjNzQlmwGBx3-l4J",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvR1JSUkFBUVFRUUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796530017444&sig=kCsw6IJSo692kJlBW--Rqw",
           "logo": "https://img.sofascore.com/api/v1/team/2999/image",
           "competition": "Liga Portugal",
           "group": "F4K Sport",
@@ -2465,7 +1887,7 @@
         },
         {
           "name": "🏒 [03:30 06/12] Flames vs Capitals (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE5MDEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796529114436&sig=ZsOS0k3XaOcDJaWnmQ1ITm",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE5MDEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796530017437&sig=kR16RPVmcAfOHsSJR3OoRb",
           "logo": "https://img.sofascore.com/api/v1/team/3679/image",
           "competition": "NHL",
           "group": "F4K Sport",
@@ -2474,7 +1896,7 @@
         },
         {
           "name": "🏆 [04:00 06/12] Georgia Bulldogs vs Texas (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE5MDQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796529114550&sig=j2jbkNV0RmHHiW4qXktJw0",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE5MDQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796530017379&sig=yqxNZu-h4r_H9q3qgFn3S-",
           "logo": "https://img.sofascore.com/api/v1/team/47358/image",
           "competition": "NCAA",
           "group": "F4K Sport",
@@ -2482,172 +1904,147 @@
           "match_key": "06/12_04:00_georgia_texas"
         },
         {
-          "name": "⚽ [02:45 06/12] Napoli vs Lecce (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9qdvceln9b/out/v1/c58f18c34a4c46409228db088f647067/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2714/image",
-          "competition": "Serie A 🇮🇹",
+          "name": "⚽ [03:00 06/12] Barcelona vs Celta (DAZN Multi Commentary) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xgqkufxwxf/out/v1/1b2dbf7f19354f5195f7d2b7b9ecee8d/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
+          "competition": "LaLiga 🇪🇸",
           "group": "F4K Sport"
         },
         {
-          "name": "⚽ [02:45 06/12] Napoli vs Lecce (PARAMOUNT+ FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d2iff4btni/out/v1/4db17019b5834c86a13daa2efe99de23/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2714/image",
-          "competition": "Serie A 🇮🇹",
+          "name": "⚽ [03:00 06/12] Barcelona vs Celta (beIN ENGLISH FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
+          "competition": "LaLiga 🇪🇸",
           "group": "F4K Sport"
         },
         {
-          "name": "⚽ [02:45 06/12] Napoli vs Lecce (FUBO SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mlecyzjzhg/out/v1/312cb5388cd94f7c9c257e86819368e0/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2714/image",
-          "competition": "Serie A 🇮🇹",
+          "name": "⚽ [03:00 06/12] Barcelona vs Celta (FANCODE FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
+          "competition": "LaLiga 🇪🇸",
           "group": "F4K Sport"
         },
         {
-          "name": "⚽ [02:45 06/12] Napoli vs Lecce (TNT SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2714/image",
-          "competition": "Serie A 🇮🇹",
+          "name": "⚽ [03:00 06/12] Barcelona vs Celta (CazeTV BR FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
+          "competition": "LaLiga 🇪🇸",
           "group": "F4K Sport"
         },
         {
-          "name": "⚽ [02:45 06/12] Napoli vs Lecce (beIN ENGLISH FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2714/image",
-          "competition": "Serie A 🇮🇹",
+          "name": "⚽ [03:00 06/12] Barcelona vs Celta (ESPN DEPORTES HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE4OTgvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796530017407&sig=aajEtYRgkqIVMec0yadTht",
+          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
+          "competition": "LaLiga 🇪🇸",
           "group": "F4K Sport"
         },
         {
-          "name": "⚽ [02:45 06/12] Napoli vs Lecce (PEACOCK ES FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c3oteb4t1b/out/v1/a60e8865e3cc42e3bda1c09a990a2bdb/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2714/image",
-          "competition": "Serie A 🇮🇹",
+          "name": "⚽ [03:00 06/12] Barcelona vs Celta (TAPMAD FHD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0NWQ4MjNkNTE1ZmM2MDBiMWUzZTk2ODNkZS8wMWExNDVkYzE1NzUxZWE1NDBhODFjMmI0MWI3NTQvbWFpbi5tM3U4In0.m3u8?exp=1796530017407&sig=ZAa4v5h7Iv0AKgWPJmIoh1",
+          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
+          "competition": "LaLiga 🇪🇸",
           "group": "F4K Sport"
         },
         {
-          "name": "⚽ [02:45 06/12] Napoli vs Lecce (SPORT 1 CZ FHD) - F4K Sport",
-          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2714/image",
-          "competition": "Serie A 🇮🇹",
+          "name": "⚽ [03:00 06/12] Barcelona vs Celta (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMDEtY24tYWxpLmtkcHRlcHcuY24vbGl2ZS85Mjk3Nzc4Ml90c2MubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796530017407&sig=6B4KyIG-6Kjs77MkA3ySNz",
+          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
+          "competition": "LaLiga 🇪🇸",
           "group": "F4K Sport"
         },
         {
-          "name": "⚽ [02:45 06/12] Napoli vs Lecce (SportzX TV+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE4OTIvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796529114796&sig=_IKt_oTHkSbyTWy7BBdX-o",
-          "logo": "https://img.sofascore.com/api/v1/team/2714/image",
-          "competition": "Serie A 🇮🇹",
+          "name": "⚽ [03:00 06/12] Barcelona vs Celta (SportzX LIVE) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ycnR5LXNvdW5kLmh1bmJpYWQuY24vcnJ0eS9oZC16aC0xLTQ1NjU2NTZfZ3F6bS5tM3U4P2F1dGhfa2V5PTE3OTY1MDM4ODAtMC0wLTNhZjJkZjQwZDE4YzllN2JkZjM2ODVkOGZkMDRlMDUyJnRva2VuPWI5YTZhN2IxZTljN2M0ZWImZGV2aWNlPTQmcGxhdGZvcm09cnJ0eSIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796530017407&sig=pj2pVTrw5i_CdCYyiZcEGd",
+          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
+          "competition": "LaLiga 🇪🇸",
           "group": "F4K Sport"
         },
         {
-          "name": "⚽ [02:45 06/12] Napoli vs Lecce (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvQUE0NDRBQUFRUVEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796529114796&sig=Onq7eMAZeFBsqEUkLxAqyn",
-          "logo": "https://img.sofascore.com/api/v1/team/2714/image",
-          "competition": "Serie A 🇮🇹",
+          "name": "⚽ [03:00 06/12] Barcelona vs Celta (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvV1dXV0EubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796530017407&sig=szo59oLb5YOeOmSQWL4m3O",
+          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
+          "competition": "LaLiga 🇪🇸",
           "group": "F4K Sport"
         },
         {
-          "name": "⚽ [02:45 06/12] Monaco vs Angers (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2cqmllz8rx/out/v1/3c5fb83d72144e7db617aad5a9d76443/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/1653/image",
-          "competition": "Ligue 1 🇫🇷",
+          "name": "⚽ [03:00 06/12] Brentford vs Man City (PEACOCK ENG FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3rvynvvk02/out/v1/01c0d2ffc18c4bd5ad75a111fcca9a94/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/50/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport"
         },
         {
-          "name": "⚽ [02:45 06/12] Monaco vs Angers (beIN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/1653/image",
-          "competition": "Ligue 1 🇫🇷",
+          "name": "⚽ [03:00 06/12] Brentford vs Man City (FUBO SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f7bv3vdrgu/out/v1/65981ddb85a7494ca4d49accea19fcdd/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/50/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport"
         },
         {
-          "name": "⚽ [02:45 06/12] Monaco vs Angers (beIN Espanol FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/1653/image",
-          "competition": "Ligue 1 🇫🇷",
+          "name": "⚽ [03:00 06/12] Brentford vs Man City (SKY SPORT PL FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/50/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport"
         },
         {
-          "name": "⚽ [02:45 06/12] Monaco vs Angers (CAZE TV FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/vzeco5ty0v/out/v1/44c6b8f31a2544e3b2a9bb41ed5e241e/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/1653/image",
-          "competition": "Ligue 1 🇫🇷",
+          "name": "⚽ [03:00 06/12] Brentford vs Man City (SKY SPORTS EPL) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS9lNWJhY2FjM2I4ZTczMDc5MWQ0Y2FiMjBhZTgxY2Q4Zi9pbmRleC5tM3U4P3M9RHh4MTNTM2RsT2phdmJSRnFSdFE2ZyZlPTIwNzUyODU2MzAmc2NoZW1lPSIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE0MS4wLjAuMCBTYWZhcmkvNTM3LjM2IEVkZy8xNDEuMC4wLjAifQ.m3u8?exp=1796530017368&sig=3Ks7cbsaadl-CjvrXepsnU",
+          "logo": "https://img.sofascore.com/api/v1/team/50/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport"
         },
         {
-          "name": "⚽ [02:45 06/12] Monaco vs Angers (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvQUE0NDRBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796529114814&sig=jt2QVcs-MYOBK0QoVDbWVy",
-          "logo": "https://img.sofascore.com/api/v1/team/1653/image",
-          "competition": "Ligue 1 🇫🇷",
+          "name": "⚽ [03:00 06/12] Brentford vs Man City (SportzX TV+ HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE4OTcvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796530017368&sig=BHIslf-ths-66j3L-xQ7ql",
+          "logo": "https://img.sofascore.com/api/v1/team/50/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport"
         },
         {
-          "name": "⚽ [02:45 06/12] Paris vs Le Mans (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bg5xk7hwsz/out/v1/d8538d222e1e4731b347073bc5d964ff/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/6070/image",
-          "competition": "Ligue 1 🇫🇷",
+          "name": "⚽ [03:00 06/12] Brentford vs Man City (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMDEtY24tYWxpLmtkcHRlcHcuY24vbGl2ZS8wNTQ2MDk1N190c2MubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796530017368&sig=U9v3r-WLg9V4pPlcW8vGbQ",
+          "logo": "https://img.sofascore.com/api/v1/team/50/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport"
         },
         {
-          "name": "⚽ [02:45 06/12] Paris vs Le Mans (beIN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xnypecepsc/out/v1/0cb42f7039694b3199d1cd2cba7a5ddb/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/6070/image",
-          "competition": "Ligue 1 🇫🇷",
+          "name": "⚽ [03:00 06/12] Brentford vs Man City (SportzX LIVE) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ycnR5LXNvdW5kLmh1bmJpYWQuY24vcnJ0eS9oZC16aC0xLTQ1NTg2MDVfZ3F6bS5tM3U4P2F1dGhfa2V5PTE3OTY1MDM4ODAtMC0wLWExZDllYWJhM2Q2OWEyYTc4MDk0NjdkODJkOGYzYTQ4JnRva2VuPTYyYWZlYzQzNjJmYmY5ZDAmZGV2aWNlPTQmcGxhdGZvcm09cnJ0eSIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796530017368&sig=P8NcXkYYkKs-cR2dG0Rxs3",
+          "logo": "https://img.sofascore.com/api/v1/team/50/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport"
         },
         {
-          "name": "⚽ [02:45 06/12] Paris vs Le Mans (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvQUE0NDRBQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1796529114912&sig=Xrt8eczFhuwKFaAMU-3ypA",
-          "logo": "https://img.sofascore.com/api/v1/team/6070/image",
-          "competition": "Ligue 1 🇫🇷",
+          "name": "⚽ [03:00 06/12] Brentford vs Man City (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvV1dXV0FBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796530017368&sig=irweT-JOIGvlbdUetqLjdP",
+          "logo": "https://img.sofascore.com/api/v1/team/50/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport"
         },
         {
-          "name": "⚽ [02:45 06/12] Lens vs Le Havre (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c01kahdu2z/out/v1/c410858258a94b4f965bfa67e449f831/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/1648/image",
-          "competition": "Ligue 1 🇫🇷",
-          "group": "F4K Sport"
+          "name": "⚽ [03:00 06/12] Barrow vs Kidderminster (TNT SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/97/image",
+          "competition": "FA Cup",
+          "group": "F4K Sport",
+          "match_key": "06/12_03:00_barrow_kidderminster"
         },
         {
-          "name": "⚽ [02:45 06/12] Lens vs Le Havre (beIN SPORTS XTRA) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS8wNTU1MGU0NDFiMDlhZWVjNTNlNjBkZTY2YjZjNDdiZi9pbmRleC5tM3U4P3M9WEE0WmVxNGh5R0lMNVJvSVhWOHRaUSZlPTIwOTY0ODU3ODYmc2NoZW1lPWh0dHBzIiwidWEiOiJNb3ppbGxhIn0.m3u8?exp=1796529114909&sig=8f2Plb0N4CoETgOIDbqtET",
-          "logo": "https://img.sofascore.com/api/v1/team/1648/image",
-          "competition": "Ligue 1 🇫🇷",
-          "group": "F4K Sport"
+          "name": "⚽ [03:00 06/12] Fortuna vs PEC Zwolle (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvR1JSUkFBUS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1796530017425&sig=nZKtBpV25zOsBW75WJzYx9",
+          "logo": "https://img.sofascore.com/api/v1/team/2957/image",
+          "competition": "Eredivisie",
+          "group": "F4K Sport",
+          "match_key": "06/12_03:00_fortuna_peczwolle"
         },
         {
-          "name": "⚽ [02:45 06/12] Lens vs Le Havre (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvQUE0NDQubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796529114909&sig=dSI_NajjMdJT-Szu0ZpsgI",
-          "logo": "https://img.sofascore.com/api/v1/team/1648/image",
-          "competition": "Ligue 1 🇫🇷",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [02:45 06/12] Strasbourg vs Lorient (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mgpenbaejr/out/v1/ea4fb77611cc445f8ba29dbfb26d5477/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/1659/image",
-          "competition": "Ligue 1 🇫🇷",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [02:45 06/12] Strasbourg vs Lorient (beIN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7zamkc8bhn/out/v1/1e839937685d4413bae144dfd4b6b5f9/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/1659/image",
-          "competition": "Ligue 1 🇫🇷",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [02:45 06/12] Strasbourg vs Lorient (beIN XTRA FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtkswns2yn/out/v1/9c348c1bc962495a9420f01ac0964a86/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/1659/image",
-          "competition": "Ligue 1 🇫🇷",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [02:45 06/12] Strasbourg vs Lorient (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvQUE0NDRBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796529114996&sig=7_b9GqGhJHgwOgQtz8ZNKz",
-          "logo": "https://img.sofascore.com/api/v1/team/1659/image",
-          "competition": "Ligue 1 🇫🇷",
-          "group": "F4K Sport"
+          "name": "⚽ [03:00 06/12] Tenerife vs Eldense (Laliga Hypermotion ES) - F4K Sport",
+          "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2822/image",
+          "competition": "LaLiga 2",
+          "group": "F4K Sport",
+          "match_key": "06/12_03:00_eldense_tenerife"
         },
         {
           "name": "⚽ [10:00 06/12] Cruz Azul vs Toluca (CANAL5 FHD) - F4K Sport",
@@ -2664,6 +2061,14 @@
           "competition": "Liga MX",
           "group": "F4K Sport",
           "match_key": "06/12_10:00_cruzazul_toluca"
+        },
+        {
+          "name": "🏒 [02:00 06/12] Predators vs Blue Jackets (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE4ODUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796530018119&sig=hfAnG7Gg_fTwMNvT1Wh8FO",
+          "logo": "https://img.sofascore.com/api/v1/team/3705/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY"
         },
         {
           "name": "🏒 [07:00 06/12] Rangers vs Avalanche (PREMIER SPORTS FHD) - F4K Sport",
@@ -2712,7 +2117,7 @@
         },
         {
           "name": "🏈 [00:55 07/12] NFL vs REDZONE (SportzX NFL REDZONE) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjEzOTMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796529115644&sig=sxX8ZeQCeSNKngmPQMCEcZ",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjEzOTMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796530018589&sig=0sJj3pFkyy-o8abArvuC9K",
           "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
           "competition": "NFL",
           "group": "F4K Sport",
@@ -2721,7 +2126,7 @@
         },
         {
           "name": "🏈 [00:55 07/12] NFL vs REDZONE (SERVER 1 HD [USA]) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjEzOTQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796529115644&sig=evNZnhH4IK718L53aBBNQX",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjEzOTQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796530018589&sig=Q4uMUiL5OYiXdzPNH_3t_j",
           "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
           "competition": "NFL",
           "group": "F4K Sport",
@@ -2730,7 +2135,7 @@
         },
         {
           "name": "🏈 [00:55 07/12] NFL vs REDZONE (SERVER 2 HD [USA]) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjEzOTYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796529115644&sig=j-pNnzsnmxdqKpG2nLxPbq",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjEzOTYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796530018589&sig=BQNlZFQ7Wv_18ohkuMNzBJ",
           "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
           "competition": "NFL",
           "group": "F4K Sport",
@@ -2739,7 +2144,7 @@
         },
         {
           "name": "🏈 [00:55 07/12] NFL vs REDZONE (SERVER 3 HD [USA]) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjEzOTcvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796529115644&sig=-o1eHUYuC90gNa6-ADvN8E",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjEzOTcvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796530018589&sig=97aW1VSMQJHR7aj2R-Xyv-",
           "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
           "competition": "NFL",
           "group": "F4K Sport",
@@ -2748,7 +2153,7 @@
         },
         {
           "name": "🏈 [00:55 07/12] NFL vs REDZONE (NFL NETWORK HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNTQ5MjMvbG9hZC1wbGF5bGlzdCIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796529115644&sig=bIvPRZdRWUA_5u7dlihBqm",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNTQ5MjMvbG9hZC1wbGF5bGlzdCIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796530018589&sig=dYkRVbVX-btY0UsAV_jBAc",
           "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
           "competition": "NFL",
           "group": "F4K Sport",
@@ -2757,7 +2162,7 @@
         },
         {
           "name": "🏈 [00:55 07/12] NFL vs REDZONE (LOW SERVER) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvaG1tbUFBQUFBQUEubTN1OCIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyJ9.m3u8?exp=1796529115644&sig=zO678jp6kRhJUEGjy_1dJW",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvaG1tbUFBQUFBQUEubTN1OCIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyJ9.m3u8?exp=1796530018589&sig=T_dKCW-qn-oU3CaYynqUIL",
           "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
           "competition": "NFL",
           "group": "F4K Sport",
@@ -2770,44 +2175,13 @@
       "name": "🍌 Chuối Chiên TV",
       "channels": [
         {
-          "name": "⚽ [03:00 06/12] Brentford vs Manchester City (BLV Chuối Nhỏ) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125551_69278a74.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125551_69278a74.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Manchester City (BLV Chuối Nhỏ) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125551_69278a74.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125551_69278a74.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [03:00 06/12] Brentford vs Manchester City (BLV Chuối Nhỏ) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125551_69278a74.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125551_69278a74.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
           "name": "⚽ [03:00 06/12] Barcelona vs Celta Vigo (BLV Chuối Chao) [FHD] - Chuối Chiên",
           "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
           "logo": "https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png",
           "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png",
           "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125624_eb9360f5.png",
           "competition": "La Liga",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
+          "group": "🍌 Chuối Chiên TV"
         },
         {
           "name": "⚽ [03:00 06/12] Barcelona vs Celta Vigo (BLV Chuối Chao) [HD1] - Chuối Chiên",
@@ -2816,8 +2190,7 @@
           "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png",
           "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125624_eb9360f5.png",
           "competition": "La Liga",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
+          "group": "🍌 Chuối Chiên TV"
         },
         {
           "name": "⚽ [03:00 06/12] Barcelona vs Celta Vigo (BLV Chuối Chao) [HD2] - Chuối Chiên",
@@ -2826,8 +2199,7 @@
           "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png",
           "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125624_eb9360f5.png",
           "competition": "La Liga",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
+          "group": "🍌 Chuối Chiên TV"
         },
         {
           "name": "⚽ [06:30 06/12] Jamaica W vs Canada W (BLV Trốc Tru) [FHD] - Chuối Chiên",
@@ -2998,32 +2370,28 @@
           "url": "https://cdnhls.xbdbotv.live/live/MTk3MzI1OTk6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnZlZHV6d2cybmtmc3l1b2pqcGRrZ3VncA/index.m3u8",
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-barcelona-83",
           "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
+          "group": "⚡ Bia Ôm TV"
         },
         {
           "name": "⚽ [03:00 06/12] Brentford vs Manchester City (BLV HÀU NƯỚNG) [hls] - Bia Ôm TV",
           "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNzE6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnVxYXlxdGtmZDk4NTBmendwcGVrYmFhZA/index.m3u8",
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/brentford-236",
           "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "match_key": "06/12_03:00_brentford_mancity"
+          "group": "⚡ Bia Ôm TV"
         },
         {
           "name": "⚽ [03:00 06/12] Brentford vs Manchester City (BLV NEM NƯỚNG) [hls] - Bia Ôm TV",
           "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNzE6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OndlZHB2eHpoNnE4am16cGJnazA2eGNrcA/index.m3u8",
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/brentford-236",
           "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "match_key": "06/12_03:00_brentford_mancity"
+          "group": "⚡ Bia Ôm TV"
         },
         {
           "name": "⚽ [03:00 06/12] Brentford vs Manchester City (BLV TÔM CHIÊN) [hls] - Bia Ôm TV",
           "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNzE6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmJ0NHUyY3NocnNvcmZ3aTRvOHhscGRzdQ/index.m3u8",
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/brentford-236",
           "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "match_key": "06/12_03:00_brentford_mancity"
+          "group": "⚡ Bia Ôm TV"
         }
       ]
     },
@@ -3063,16 +2431,14 @@
           "url": "https://hls.lauthaitv.cc/live/bre-mnc-prem/index.m3u8",
           "logo": "https://s8tvkc.top/wp-json/s8-image/15c4a740-60d8-423f-ab58-02bee7fa4d0f",
           "competition": "",
-          "group": "⚡ S8 TV",
-          "match_key": "06/12_03:00_brentford_mancity"
+          "group": "⚡ S8 TV"
         },
         {
           "name": "⚽ [03:00 06/12] FC Barcelona vs RC Celta (BLV NGƯỜI RÂM) [hls] - S8 TV",
           "url": "https://hls.lauthaitv.cc/live/barce-celta-laliga/index.m3u8",
           "logo": "https://s8tvkc.top/wp-json/s8-image/a0bd08e7-3728-4a86-a2f3-c65424cab394",
           "competition": "",
-          "group": "⚡ S8 TV",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
+          "group": "⚡ S8 TV"
         },
         {
           "name": "⚽ [04:00 06/12] Deportivo Cali vs America de Cali (BLV NGƯỜI CÁO) [hls] - S8 TV",
@@ -3128,27 +2494,6 @@
           "logo": "https://media.chuoichientv.net/media/uploads/20250623_125601_1ca3923a.png",
           "competition": "",
           "group": "⚡ Chuối Chiên TV"
-        }
-      ]
-    },
-    {
-      "name": "🐿️ SocoLive",
-      "channels": [
-        {
-          "name": "⚽ [LIVE 06/12] Brentford vs Manchester City (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=f0f2325e4ce8de5b1ab296a25783a41f&txTime=6b14dbae",
-          "logo": "https://sta.vnres.co/file/common/20261206/d14e6366b1576f7bcdb8f6b8101d2de8.png",
-          "competition": "ENG PR",
-          "group": "🐿️ SocoLive",
-          "match_key": "06/12_03:00_brentford_mancity"
-        },
-        {
-          "name": "⚽ [LIVE 06/12] FC Barcelona vs RC Celta (BLV CACAO) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-9912128_lhd.m3u8?txSecret=f38e8c4fd1e28fbfd00f0905ec25649d&txTime=6b14dbae",
-          "logo": "https://sta.vnres.co/file/common/20261205/39e12f6f6950cd3cc07bf1ac114e0b10.jpg",
-          "competition": "SPA D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "06/12_03:00_barcelona_celtavigo"
         }
       ]
     }
@@ -3226,9 +2571,9 @@
       "home_score": "1",
       "away_score": "1",
       "league": "EPL",
-      "state": "in",
-      "is_completed": false,
-      "detail": "90'+4'",
+      "state": "post",
+      "is_completed": true,
+      "detail": "FT",
       "date": "2026-12-05T20:00Z"
     },
     {
@@ -3268,11 +2613,11 @@
       "home_team": "Barcelona",
       "away_team": "Celta Vigo",
       "home_score": "4",
-      "away_score": "0",
+      "away_score": "1",
       "league": "LALIGA",
-      "state": "in",
-      "is_completed": false,
-      "detail": "85'",
+      "state": "post",
+      "is_completed": true,
+      "detail": "FT",
       "date": "2026-12-05T20:00Z"
     },
     {
