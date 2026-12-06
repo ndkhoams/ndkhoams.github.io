@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 02:29:16",
+  "updated_at": "2026-12-07 02:44:28",
   "live_events": [
     {
       "key": "07/12_02:45_acmilan_parma",
@@ -16,7 +16,7 @@
       "league": "SERIE_A",
       "leagueName": "Serie A",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_seriea",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -42,6 +42,33 @@
           "match_key": "07/12_02:45_acmilan_parma"
         },
         {
+          "name": "⚽ [02:45 07/12] Milan vs Parma (DAZN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tovfcesysk/out/v1/1e7e3ef955454375915779ec58efb576/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2692/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "07/12_02:45_acmilan_parma"
+        },
+        {
+          "name": "⚽ [02:45 07/12] Milan vs Parma (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zi0zgzscgv/out/v1/94b5b2ac45fb45c386b57e0b0564a132/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2692/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "07/12_02:45_acmilan_parma"
+        },
+        {
+          "name": "⚽ [02:45 07/12] Milan vs Parma (FUBO SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/olcm1rgap9/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2692/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "07/12_02:45_acmilan_parma"
+        },
+        {
           "name": "⚽ [02:45 07/12] Milan vs Parma (TNT SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2692/image",
@@ -60,8 +87,26 @@
           "match_key": "07/12_02:45_acmilan_parma"
         },
         {
-          "name": "⚽ [02:45 07/12] Milan vs Parma (SPORT 1 CZ) - F4K Sport",
+          "name": "⚽ [02:45 07/12] Milan vs Parma (SPORT 1 CZ FHD) - F4K Sport",
           "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2692/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "07/12_02:45_acmilan_parma"
+        },
+        {
+          "name": "⚽ [02:45 07/12] Milan vs Parma (SportzX TV+ HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIwMTQvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796608800000&sig=FOGD0HMHEBBHUFZetQxaTc",
+          "logo": "https://img.sofascore.com/api/v1/team/2692/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "07/12_02:45_acmilan_parma"
+        },
+        {
+          "name": "⚽ [02:45 07/12] Milan vs Parma (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvRzU1NTUubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796608800000&sig=ZuZT39O-lbBrQ5jQO2jy1w",
           "logo": "https://img.sofascore.com/api/v1/team/2692/image",
           "competition": "Serie A 🇮🇹",
           "group": "F4K Sport",
@@ -139,8 +184,8 @@
         },
         {
           "name": "⚽ [LIVE 07/12] AC Milan vs Parma (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796588890-0-0-d202940508466d267f651f8bc00b6d49",
-          "logo": "https://sta.vnres.co/file/common/20261204/6eb619e4d7fe0b9b6f4435ab1ebe3998.jpg",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796589790-0-0-d2bdf854dd84b1e4c03c9353d3a1e08b",
+          "logo": "https://sta.vnres.co/file/common/20261207/cd548226c90fc38efbc9467b8236f93f.jpg",
           "competition": "ITA D1",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
@@ -148,7 +193,7 @@
         },
         {
           "name": "⚽ [LIVE 07/12] AC Milan vs Parma (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=aa05ff7e038caa9a5f9645d3bcce1514&txTime=6b160baa",
+          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=20472bba456543dd601e45724cbb09ab&txTime=6b160f2e",
           "logo": "https://sta.vnres.co/file/common/20261207/2e73b5a38ce1164dc6aca09e784fed99.png",
           "competition": "ITA D1",
           "group": "🐿️ SocoLive",
@@ -156,7 +201,7 @@
           "match_key": "07/12_02:45_acmilan_parma"
         }
       ],
-      "displayTitle": "⚽ [02:45 07/12] AC Milan vs Parma",
+      "displayTitle": "🔴 [02:45 07/12] AC Milan vs Parma",
       "number": 1
     },
     {
@@ -174,7 +219,7 @@
       "league": "LIGUE1",
       "leagueName": "Ligue 1",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ligue1",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -200,6 +245,15 @@
           "match_key": "07/12_02:45_marseille_ogcnice"
         },
         {
+          "name": "⚽ [02:45 07/12] Marseille vs Nice (DAZN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gmumgt81gy/out/v1/3396a16c0a1a415ab369287a88770d14/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/1641/image",
+          "competition": "Ligue 1 🇫🇷",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "07/12_02:45_marseille_ogcnice"
+        },
+        {
           "name": "⚽ [02:45 07/12] Marseille vs Nice (LIGUE1+ FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/1641/image",
@@ -210,7 +264,7 @@
         },
         {
           "name": "⚽ [02:45 07/12] Marseille vs Nice (beIN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/1641/image",
           "competition": "Ligue 1 🇫🇷",
           "group": "F4K Sport",
@@ -218,8 +272,8 @@
           "match_key": "07/12_02:45_marseille_ogcnice"
         },
         {
-          "name": "⚽ [02:45 07/12] Marseille vs Nice (beIN ESPNAOL FHD) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd",
+          "name": "⚽ [02:45 07/12] Marseille vs Nice (beIN Espanol FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/1641/image",
           "competition": "Ligue 1 🇫🇷",
           "group": "F4K Sport",
@@ -227,8 +281,8 @@
           "match_key": "07/12_02:45_marseille_ogcnice"
         },
         {
-          "name": "⚽ [02:45 07/12] Marseille vs Nice (beIN SPORTS 3 FHD) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
+          "name": "⚽ [02:45 07/12] Marseille vs Nice (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvRzU1NTVBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796608800000&sig=ayFv6WS47Q7eIsjdjiBXyB",
           "logo": "https://img.sofascore.com/api/v1/team/1641/image",
           "competition": "Ligue 1 🇫🇷",
           "group": "F4K Sport",
@@ -278,7 +332,7 @@
           "match_key": "07/12_02:45_marseille_ogcnice"
         }
       ],
-      "displayTitle": "⚽ [02:45 07/12] Marseille vs Ogc Nice",
+      "displayTitle": "🔴 [02:45 07/12] Marseille vs Ogc Nice",
       "number": 2
     },
     {
@@ -419,7 +473,7 @@
         },
         {
           "name": "⚽ [LIVE 07/12] Atletico Madrid vs Real Betis (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1796588890-0-0-e2ae6bb1ae6f4c6ce08a7b0c00fc6caf",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1796589790-0-0-d17d139a804cd2718c1009d496bc1af2",
           "logo": "https://sta.vnres.co/file/common/20261205/39e12f6f6950cd3cc07bf1ac114e0b10.jpg",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
@@ -1248,43 +1302,14 @@
       "name": "🐔 Gà Vàng / Tiếu Lâm",
       "channels": [
         {
-          "name": "⚽ [00:30 07/12] Getafe Vs Valencia Cf (BLV Gà Siêu Bệu) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/289650.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "name": "⚽ [03:00 07/12] Atletico Madrid Vs Real Betis (BLV Gà Siêu Ngố) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/3f3a136c558e4aefa30f173ea58e8490.png",
-          "home_logo": "https://img.cltvap.cc/football/team/46f7af864f494251bb2f5e916d22048a.png",
-          "away_logo": "https://img.cltvap.cc/football/team/6beb8cab3280430894cab3befb314724.png",
+          "home_logo": "https://img.cltvap.cc/football/team/10cc5b7340144b8eb8238166e64bd62f.png",
+          "away_logo": "https://img.cltvap.cc/football/team/79d543e6fcea4e8083e30af82380a747.png",
           "competition": "Spanish La Liga",
-          "group": "🐔 Gà Vàng / Tiếu Lâm"
-        },
-        {
-          "name": "⚽ [00:30 07/12] Ad Ceuta Vs Albacete Balompie Sad (BLV Gà Siêu Nhí) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/301263.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/e8d38514cbb040848b373ab571a0f11c.png",
-          "home_logo": "https://img.cltvap.cc/football/team/cb76c8ffac95e7e5429aca574aab5deb.png",
-          "away_logo": "https://img.cltvap.cc/football/team/a2f731e9147f64082f22b9a561425308.png",
-          "competition": "Spanish Segunda Division",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "07/12_00:30_adceuta_albacetebalompiesad"
-        },
-        {
-          "name": "⚽ [01:00 07/12] Estoril Vs Vitoria Guimaraes (BLV Gà Siêu Kiêu) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/741294.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/944fcefc160f78322ddcc68ec995040e.png",
-          "home_logo": "https://img.cltvap.cc/football/team/faeceacffbf35e28b7e71a5f90b6efdc.png",
-          "away_logo": "https://img.cltvap.cc/football/team/ad97b71fe0d8df0e60f7c534fee24132.png",
-          "competition": "Portuguese Primeria Liga",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "07/12_01:00_estoril_vitoriaguimaraes"
-        },
-        {
-          "name": "⚽ [01:15 07/12] Ham Kam Vs Sandefjord (BLV Gà Siêu Péo) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/303098.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/3846a13443fce5ec322369d88f642df7.png",
-          "home_logo": "https://img.cltvap.cc/football/team/81110e41d76520ea2e0cef9e4e529463.png",
-          "away_logo": "https://img.cltvap.cc/football/team/6277e37ca37add055bcf859d528147c8.png",
-          "competition": "Norwegian Eliteserien",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "07/12_01:15_hamkam_sandefjord"
+          "match_key": "07/12_03:00_atleticomadrid_betis"
         },
         {
           "name": "⚽ [02:45 07/12] Ac Milan Vs Parma (BLV Gà Siêu Mõm) - Gà Vàng",
@@ -1307,14 +1332,24 @@
           "match_key": "07/12_02:45_marseille_ogcnice"
         },
         {
-          "name": "⚽ [03:00 07/12] Atletico Madrid Vs Real Betis (BLV Gà Siêu Ngố) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/3f3a136c558e4aefa30f173ea58e8490.png",
-          "home_logo": "https://img.cltvap.cc/football/team/10cc5b7340144b8eb8238166e64bd62f.png",
-          "away_logo": "https://img.cltvap.cc/football/team/79d543e6fcea4e8083e30af82380a747.png",
-          "competition": "Spanish La Liga",
+          "name": "⚽ [01:00 07/12] Estoril Vs Vitoria Guimaraes (BLV Gà Siêu Kiêu) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/741294.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/944fcefc160f78322ddcc68ec995040e.png",
+          "home_logo": "https://img.cltvap.cc/football/team/faeceacffbf35e28b7e71a5f90b6efdc.png",
+          "away_logo": "https://img.cltvap.cc/football/team/ad97b71fe0d8df0e60f7c534fee24132.png",
+          "competition": "Portuguese Primeria Liga",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "07/12_03:00_atleticomadrid_betis"
+          "match_key": "07/12_01:00_estoril_vitoriaguimaraes"
+        },
+        {
+          "name": "⚽ [01:15 07/12] Ham Kam Vs Sandefjord (BLV Gà Siêu Péo) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/303098.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/3846a13443fce5ec322369d88f642df7.png",
+          "home_logo": "https://img.cltvap.cc/football/team/81110e41d76520ea2e0cef9e4e529463.png",
+          "away_logo": "https://img.cltvap.cc/football/team/6277e37ca37add055bcf859d528147c8.png",
+          "competition": "Norwegian Eliteserien",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "07/12_01:15_hamkam_sandefjord"
         },
         {
           "name": "⚽ [05:00 07/12] River Plate Vs Ca Independiente (BLV Gà Siêu Tốc) - Gà Vàng",
@@ -2111,87 +2146,6 @@
           "sport": "OTHER_SPORT"
         },
         {
-          "name": "⚽ [00:30 07/12] Getafe vs Valencia (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/39domrgqek/out/v1/f507c63a74b74f048e9fe40368ca7b08/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2859/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [00:30 07/12] Getafe vs Valencia (PREMIER SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2859/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [00:30 07/12] Getafe vs Valencia (beIN ENGLISH FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2859/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [00:30 07/12] Getafe vs Valencia (ESPN DEPORTES FHD) - F4K Sport",
-          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2859/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [00:30 07/12] Getafe vs Valencia (D SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2859/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [00:30 07/12] Getafe vs Valencia (ESPN DEPORTES HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE5OTIvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796608800000&sig=I4yF9EfcMGYN1zMgDkJ-xN",
-          "logo": "https://img.sofascore.com/api/v1/team/2859/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [00:30 07/12] Getafe vs Valencia (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvQUNDQ0MubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796608800000&sig=Y6Mi4YBwXuZXN12N85M2Zp",
-          "logo": "https://img.sofascore.com/api/v1/team/2859/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [00:30 07/12] Parkway vs Barnet (TNT SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/80011/image",
-          "competition": "FA Cup",
-          "group": "F4K Sport",
-          "match_key": "07/12_00:30_barnet_parkway"
-        },
-        {
-          "name": "⚽ [00:30 07/12] Parkway vs Barnet (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvSlRUVFFRUVFBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796608800000&sig=oMkKzY2dHU09OTMIP9Ehu2",
-          "logo": "https://img.sofascore.com/api/v1/team/80011/image",
-          "competition": "FA Cup",
-          "group": "F4K Sport",
-          "match_key": "07/12_00:30_barnet_parkway"
-        },
-        {
-          "name": "⚽ [00:30 07/12] Ceuta vs Albacete (SportzX TV+ HD) - F4K Sport",
-          "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2869/image",
-          "competition": "LaLiga 2",
-          "group": "F4K Sport",
-          "match_key": "07/12_00:30_adceuta_albacetebalompiesad"
-        },
-        {
-          "name": "⚽ [00:30 07/12] Sporting vs Granada (Laliga Hypermotion ES) - F4K Sport",
-          "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2852/image",
-          "competition": "LaLiga 2",
-          "group": "F4K Sport",
-          "match_key": "07/12_00:30_granada_sportingcp"
-        },
-        {
           "name": "🏈 [00:55 07/12] NFL vs REDZONE (RedZone - Week 13) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zmdl7z4cz4/out/v1/e8f00c1766b34ae8ba4aa4154807ad1b/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
@@ -2273,6 +2227,15 @@
           "match_key": "07/12_00:55_nfl_redzone"
         },
         {
+          "name": "🏈 [01:00 07/12] Titans vs Commanders (FOX NFL (Multi-Audio)) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sx7cshwc1x/out/v1/73710124b8bf4281b75b07f050508eee/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4431/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "07/12_01:00_commanders_titans"
+        },
+        {
           "name": "🏈 [01:00 07/12] Titans vs Commanders (NFL GAMEPASS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsx9yjmrvw/out/v1/4cccf92120be414f90476ffca22c7d7c/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/4431/image",
@@ -2324,6 +2287,15 @@
           "competition": "Liga Portugal",
           "group": "F4K Sport",
           "match_key": "07/12_01:00_estoril_vitoriaguimaraes"
+        },
+        {
+          "name": "🏈 [01:00 07/12] Falcons vs Lions (SportzX Ultra) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9mbhdzayln/out/v1/3980b306dd4c4670aaf2decbc286a990/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4393/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "07/12_01:00_falcons_lions"
         },
         {
           "name": "🏈 [01:00 07/12] Falcons vs Lions (NFL GAMEPASS FHD) - F4K Sport",
@@ -2380,6 +2352,15 @@
           "match_key": "07/12_01:00_falcons_lions"
         },
         {
+          "name": "🏈 [01:00 07/12] Bears vs Jaguars (SportzX Cam) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nhbjcxyv6o/out/v1/3665691ceac148859784f1e6e7b83594/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4391/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "07/12_01:00_bears_jaguars"
+        },
+        {
           "name": "🏈 [01:00 07/12] Bears vs Jaguars (NFL GAMEPASS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qehyxznwka/out/v1/266322d18f61449d8b9f330af580c83c/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/4391/image",
@@ -2425,6 +2406,15 @@
           "match_key": "07/12_01:00_bears_jaguars"
         },
         {
+          "name": "🏈 [01:00 07/12] Browns vs Bengals (SportzX Ultra) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fx2ccnycv6/out/v1/9dafa3b97ca34b0999de56615d935694/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4417/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "07/12_01:00_bengals_browns"
+        },
+        {
           "name": "🏈 [01:00 07/12] Browns vs Bengals (NFL GAMEPASS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/aibqyzv41w/out/v1/943174c2f7ab43eb8aece0ffecc86661/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/4417/image",
@@ -2468,6 +2458,15 @@
           "group": "F4K Sport",
           "sport": "NFL",
           "match_key": "07/12_01:00_bengals_browns"
+        },
+        {
+          "name": "🏈 [01:00 07/12] Saints vs Packers (SportzX Ultra) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2ysa7kpbui/out/v1/7a1740946e70494f86a85b782d425278/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4425/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "07/12_01:00_packers_saints"
         },
         {
           "name": "🏈 [01:00 07/12] Saints vs Packers (NFL GAMEPASS FHD) - F4K Sport",
@@ -2524,6 +2523,15 @@
           "match_key": "07/12_01:00_packers_saints"
         },
         {
+          "name": "🏈 [01:00 07/12] Giants vs 49ers (SportzX Ultra) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ej1pjigs1t/out/v1/b1a9eeacaecd42709ea1c854f1c273ed/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4426/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "07/12_01:00_49ers_giants"
+        },
+        {
           "name": "🏈 [01:00 07/12] Giants vs 49ers (NFL GAMEPASS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gscbhhhoo0/out/v1/34fe8a34d5494ab5b10742d5132e5282/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/4426/image",
@@ -2567,6 +2575,15 @@
           "group": "F4K Sport",
           "sport": "NFL",
           "match_key": "07/12_01:00_49ers_giants"
+        },
+        {
+          "name": "🏈 [01:00 07/12] Buccaneers vs Chargers (SportzX Ultra) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avughmbv72/out/v1/bb33708174974523af5effc4cf0d2751/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4388/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "07/12_01:00_buccaneers_chargers"
         },
         {
           "name": "🏈 [01:00 07/12] Buccaneers vs Chargers (NFL GAMEPASS FHD) - F4K Sport",
@@ -2681,6 +2698,95 @@
           "match_key": "07/12_02:00_saintlouis_semissourist"
         },
         {
+          "name": "⚽ [00:30 07/12] Getafe vs Valencia (DAZN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/39domrgqek/out/v1/f507c63a74b74f048e9fe40368ca7b08/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2859/image",
+          "competition": "LaLiga 🇪🇸",
+          "group": "F4K Sport"
+        },
+        {
+          "name": "⚽ [00:30 07/12] Getafe vs Valencia (PREMIER SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2859/image",
+          "competition": "LaLiga 🇪🇸",
+          "group": "F4K Sport"
+        },
+        {
+          "name": "⚽ [00:30 07/12] Getafe vs Valencia (beIN ENGLISH FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2859/image",
+          "competition": "LaLiga 🇪🇸",
+          "group": "F4K Sport"
+        },
+        {
+          "name": "⚽ [00:30 07/12] Getafe vs Valencia (ESPN DEPORTES FHD) - F4K Sport",
+          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2859/image",
+          "competition": "LaLiga 🇪🇸",
+          "group": "F4K Sport"
+        },
+        {
+          "name": "⚽ [00:30 07/12] Getafe vs Valencia (D SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2859/image",
+          "competition": "LaLiga 🇪🇸",
+          "group": "F4K Sport"
+        },
+        {
+          "name": "⚽ [00:30 07/12] Getafe vs Valencia (ESPN DEPORTES HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjE5OTIvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796608800000&sig=I4yF9EfcMGYN1zMgDkJ-xN",
+          "logo": "https://img.sofascore.com/api/v1/team/2859/image",
+          "competition": "LaLiga 🇪🇸",
+          "group": "F4K Sport"
+        },
+        {
+          "name": "⚽ [00:30 07/12] Getafe vs Valencia (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvQUNDQ0MubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796608800000&sig=Y6Mi4YBwXuZXN12N85M2Zp",
+          "logo": "https://img.sofascore.com/api/v1/team/2859/image",
+          "competition": "LaLiga 🇪🇸",
+          "group": "F4K Sport"
+        },
+        {
+          "name": "⚽ [00:30 07/12] Parkway vs Barnet (TNT SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/80011/image",
+          "competition": "FA Cup",
+          "group": "F4K Sport",
+          "match_key": "07/12_00:30_barnet_parkway"
+        },
+        {
+          "name": "⚽ [00:30 07/12] Parkway vs Barnet (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvSlRUVFFRUVFBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796608800000&sig=oMkKzY2dHU09OTMIP9Ehu2",
+          "logo": "https://img.sofascore.com/api/v1/team/80011/image",
+          "competition": "FA Cup",
+          "group": "F4K Sport",
+          "match_key": "07/12_00:30_barnet_parkway"
+        },
+        {
+          "name": "⚽ [00:30 07/12] Ceuta vs Albacete (SportzX TV+ HD) - F4K Sport",
+          "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2869/image",
+          "competition": "LaLiga 2",
+          "group": "F4K Sport",
+          "match_key": "07/12_00:30_albacete_ceuta"
+        },
+        {
+          "name": "⚽ [00:30 07/12] Sporting vs Granada (Laliga Hypermotion ES) - F4K Sport",
+          "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2852/image",
+          "competition": "LaLiga 2",
+          "group": "F4K Sport",
+          "match_key": "07/12_00:30_granada_sportingcp"
+        },
+        {
+          "name": "⚽ [02:45 07/12] Marseille vs Nice (DAZN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gmumgt81gy/out/v1/3396a16c0a1a415ab369287a88770d14/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/1641/image",
+          "competition": "Ligue 1 🇫🇷",
+          "group": "F4K Sport",
+          "match_key": "07/12_02:45_marseille_ogcnice"
+        },
+        {
           "name": "⚽ [02:45 07/12] Marseille vs Nice (LIGUE1+ FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/1641/image",
@@ -2690,27 +2796,51 @@
         },
         {
           "name": "⚽ [02:45 07/12] Marseille vs Nice (beIN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/1641/image",
           "competition": "Ligue 1 🇫🇷",
           "group": "F4K Sport",
           "match_key": "07/12_02:45_marseille_ogcnice"
         },
         {
-          "name": "⚽ [02:45 07/12] Marseille vs Nice (beIN ESPNAOL FHD) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd",
+          "name": "⚽ [02:45 07/12] Marseille vs Nice (beIN Espanol FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/1641/image",
           "competition": "Ligue 1 🇫🇷",
           "group": "F4K Sport",
           "match_key": "07/12_02:45_marseille_ogcnice"
         },
         {
-          "name": "⚽ [02:45 07/12] Marseille vs Nice (beIN SPORTS 3 FHD) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
+          "name": "⚽ [02:45 07/12] Marseille vs Nice (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvRzU1NTVBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796608800000&sig=ayFv6WS47Q7eIsjdjiBXyB",
           "logo": "https://img.sofascore.com/api/v1/team/1641/image",
           "competition": "Ligue 1 🇫🇷",
           "group": "F4K Sport",
           "match_key": "07/12_02:45_marseille_ogcnice"
+        },
+        {
+          "name": "⚽ [02:45 07/12] Milan vs Parma (DAZN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tovfcesysk/out/v1/1e7e3ef955454375915779ec58efb576/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2692/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "match_key": "07/12_02:45_acmilan_parma"
+        },
+        {
+          "name": "⚽ [02:45 07/12] Milan vs Parma (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zi0zgzscgv/out/v1/94b5b2ac45fb45c386b57e0b0564a132/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2692/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "match_key": "07/12_02:45_acmilan_parma"
+        },
+        {
+          "name": "⚽ [02:45 07/12] Milan vs Parma (FUBO SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/olcm1rgap9/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2692/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "match_key": "07/12_02:45_acmilan_parma"
         },
         {
           "name": "⚽ [02:45 07/12] Milan vs Parma (TNT SPORTS FHD) - F4K Sport",
@@ -2729,8 +2859,24 @@
           "match_key": "07/12_02:45_acmilan_parma"
         },
         {
-          "name": "⚽ [02:45 07/12] Milan vs Parma (SPORT 1 CZ) - F4K Sport",
+          "name": "⚽ [02:45 07/12] Milan vs Parma (SPORT 1 CZ FHD) - F4K Sport",
           "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2692/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "match_key": "07/12_02:45_acmilan_parma"
+        },
+        {
+          "name": "⚽ [02:45 07/12] Milan vs Parma (SportzX TV+ HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIwMTQvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796608800000&sig=FOGD0HMHEBBHUFZetQxaTc",
+          "logo": "https://img.sofascore.com/api/v1/team/2692/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "match_key": "07/12_02:45_acmilan_parma"
+        },
+        {
+          "name": "⚽ [02:45 07/12] Milan vs Parma (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvRzU1NTUubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796608800000&sig=ZuZT39O-lbBrQ5jQO2jy1w",
           "logo": "https://img.sofascore.com/api/v1/team/2692/image",
           "competition": "Serie A 🇮🇹",
           "group": "F4K Sport",
@@ -3177,33 +3323,6 @@
       "name": "🍌 Chuối Chiên TV",
       "channels": [
         {
-          "name": "⚽ [00:30 07/12] Getafe vs Valencia (BLV Chuối Sấy) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125626_e2044734.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125626_e2044734.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_0b0e0e74.png",
-          "competition": "La Liga",
-          "group": "🍌 Chuối Chiên TV"
-        },
-        {
-          "name": "⚽ [00:30 07/12] Getafe vs Valencia (BLV Chuối Sấy) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125626_e2044734.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125626_e2044734.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_0b0e0e74.png",
-          "competition": "La Liga",
-          "group": "🍌 Chuối Chiên TV"
-        },
-        {
-          "name": "⚽ [00:30 07/12] Getafe vs Valencia (BLV Chuối Sấy) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125626_e2044734.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125626_e2044734.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_0b0e0e74.png",
-          "competition": "La Liga",
-          "group": "🍌 Chuối Chiên TV"
-        },
-        {
           "name": "⚽ [02:45 07/12] AC Milan vs Parma (BLV Chuối Nhỏ) [FHD] - Chuối Chiên",
           "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
           "logo": "https://media.chuoichientv.net/media/uploads/20250623_125600_dcceb506.png",
@@ -3294,64 +3413,64 @@
           "match_key": "07/12_03:00_atleticomadrid_betis"
         },
         {
-          "name": "⚽ [04:00 07/12] Rosario Central vs Boca Juniors (BLV Chuối Tây) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_132718_da1faed8.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_132718_da1faed8.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_131432_a5a02afb.png",
-          "competition": "VĐQG Argentina",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "07/12_04:00_bocajuniors_rosariocentral"
-        },
-        {
-          "name": "⚽ [04:00 07/12] Rosario Central vs Boca Juniors (BLV Chuối Tây) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_132718_da1faed8.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_132718_da1faed8.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_131432_a5a02afb.png",
-          "competition": "VĐQG Argentina",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "07/12_04:00_bocajuniors_rosariocentral"
-        },
-        {
-          "name": "⚽ [04:00 07/12] Rosario Central vs Boca Juniors (BLV Chuối Tây) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_132718_da1faed8.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_132718_da1faed8.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_131432_a5a02afb.png",
-          "competition": "VĐQG Argentina",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "07/12_04:00_bocajuniors_rosariocentral"
-        },
-        {
-          "name": "⚽ [04:00 07/12] Once Caldas vs Santa Fe (BLV Chuối Kem) [FHD] - Chuối Chiên",
+          "name": "⚽ [06:30 07/12] Once Caldas vs Santa Fe (BLV Chuối Kem) [FHD] - Chuối Chiên",
           "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
           "logo": "https://media.chuoichientv.net/media/uploads/20250623_133535_9251abf9.png",
           "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133535_9251abf9.png",
           "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133536_ca511a27.png",
           "competition": "VĐQG Colombia",
           "group": "🍌 Chuối Chiên TV",
-          "match_key": "07/12_04:00_oncecaldas_santafe"
+          "match_key": "07/12_06:30_oncecaldas_santafe"
         },
         {
-          "name": "⚽ [04:00 07/12] Once Caldas vs Santa Fe (BLV Chuối Kem) [HD1] - Chuối Chiên",
+          "name": "⚽ [06:30 07/12] Once Caldas vs Santa Fe (BLV Chuối Kem) [HD1] - Chuối Chiên",
           "url": "https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8|Referer=https://live.chuoichien.tv/",
           "logo": "https://media.chuoichientv.net/media/uploads/20250623_133535_9251abf9.png",
           "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133535_9251abf9.png",
           "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133536_ca511a27.png",
           "competition": "VĐQG Colombia",
           "group": "🍌 Chuối Chiên TV",
-          "match_key": "07/12_04:00_oncecaldas_santafe"
+          "match_key": "07/12_06:30_oncecaldas_santafe"
         },
         {
-          "name": "⚽ [04:00 07/12] Once Caldas vs Santa Fe (BLV Chuối Kem) [HD2] - Chuối Chiên",
+          "name": "⚽ [06:30 07/12] Once Caldas vs Santa Fe (BLV Chuối Kem) [HD2] - Chuối Chiên",
           "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
           "logo": "https://media.chuoichientv.net/media/uploads/20250623_133535_9251abf9.png",
           "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133535_9251abf9.png",
           "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133536_ca511a27.png",
           "competition": "VĐQG Colombia",
           "group": "🍌 Chuối Chiên TV",
-          "match_key": "07/12_04:00_oncecaldas_santafe"
+          "match_key": "07/12_06:30_oncecaldas_santafe"
+        },
+        {
+          "name": "⚽ [08:00 07/12] Rosario Central vs Boca Juniors (BLV Chuối Sấy) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_132718_da1faed8.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_132718_da1faed8.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_131432_a5a02afb.png",
+          "competition": "VĐQG Argentina",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "07/12_08:00_bocajuniors_rosariocentral"
+        },
+        {
+          "name": "⚽ [08:00 07/12] Rosario Central vs Boca Juniors (BLV Chuối Sấy) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_132718_da1faed8.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_132718_da1faed8.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_131432_a5a02afb.png",
+          "competition": "VĐQG Argentina",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "07/12_08:00_bocajuniors_rosariocentral"
+        },
+        {
+          "name": "⚽ [08:00 07/12] Rosario Central vs Boca Juniors (BLV Chuối Sấy) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_132718_da1faed8.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_132718_da1faed8.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_131432_a5a02afb.png",
+          "competition": "VĐQG Argentina",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "07/12_08:00_bocajuniors_rosariocentral"
         },
         {
           "name": "⚽ [09:00 07/12] Guadalajara Chivas vs Monterrey (BLV Chuối Chao) [FHD] - Chuối Chiên",
@@ -3573,7 +3692,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 07/12] Atletico Madrid vs Real Betis (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1796588890-0-0-e2ae6bb1ae6f4c6ce08a7b0c00fc6caf",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1796589790-0-0-d17d139a804cd2718c1009d496bc1af2",
           "logo": "https://sta.vnres.co/file/common/20261205/39e12f6f6950cd3cc07bf1ac114e0b10.jpg",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
@@ -3581,26 +3700,19 @@
         },
         {
           "name": "⚽ [LIVE 07/12] AC Milan vs Parma (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796588890-0-0-d202940508466d267f651f8bc00b6d49",
-          "logo": "https://sta.vnres.co/file/common/20261204/6eb619e4d7fe0b9b6f4435ab1ebe3998.jpg",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796589790-0-0-d2bdf854dd84b1e4c03c9353d3a1e08b",
+          "logo": "https://sta.vnres.co/file/common/20261207/cd548226c90fc38efbc9467b8236f93f.jpg",
           "competition": "ITA D1",
           "group": "🐿️ SocoLive",
           "match_key": "07/12_02:45_acmilan_parma"
         },
         {
           "name": "⚽ [LIVE 07/12] AC Milan vs Parma (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=aa05ff7e038caa9a5f9645d3bcce1514&txTime=6b160baa",
+          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=20472bba456543dd601e45724cbb09ab&txTime=6b160f2e",
           "logo": "https://sta.vnres.co/file/common/20261207/2e73b5a38ce1164dc6aca09e784fed99.png",
           "competition": "ITA D1",
           "group": "🐿️ SocoLive",
           "match_key": "07/12_02:45_acmilan_parma"
-        },
-        {
-          "name": "⚽ [LIVE 07/12] Getafe vs Valencia CF (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1796588890-0-0-3878bab68e139694220622b116e5e99a",
-          "logo": "https://sta.vnres.co/file/common/20261206/8759d3ad39703ae9d7c3b78668a8efd0.jpg",
-          "competition": "SPA D1",
-          "group": "🐿️ SocoLive"
         }
       ]
     }
