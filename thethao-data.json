@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 20:23:04",
+  "updated_at": "2026-12-07 20:38:12",
   "live_events": [
     {
       "key": "07/12_20:45_pakhtakor_tractor",
@@ -16,7 +16,7 @@
       "league": "AFC_CL",
       "leagueName": "AFC Champions League",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -75,7 +75,7 @@
           "match_key": "07/12_20:45_pakhtakor_tractor"
         }
       ],
-      "displayTitle": "⚽ [20:45 07/12] Pakhtakor vs Tractor Sazi",
+      "displayTitle": "🔴 [20:45 07/12] Pakhtakor vs Tractor Sazi",
       "number": 1
     },
     {
@@ -589,7 +589,7 @@
       "homeTeam": "Sevilla",
       "awayTeam": "Malaga",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-      "awayLogo": "https://img.cltvap.cc/football/team/57c2f658f8e348b985018c6d65c8caa0.png",
+      "awayLogo": "https://apiv3.apifootball.com/badges/7267_malaga.jpg",
       "time": "03:00",
       "date": "08/12",
       "timestamp": 1796673600000,
@@ -608,6 +608,17 @@
           "competition": "Spanish La Liga",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "08/12_03:00_malaga_sevilla"
+        },
+        {
+          "name": "⚽ [03:00 08/12] Sevilla vs Malaga (BLV Khô Cay) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/89_sevilla.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/89_sevilla.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/7267_malaga.jpg",
+          "competition": "La Liga",
+          "group": "🍵 Xôi Chè TV",
+          "ref": "https://xoiche.live/",
           "match_key": "08/12_03:00_malaga_sevilla"
         },
         {
@@ -1168,16 +1179,6 @@
           "match_key": "07/12_20:00_chanmari_nagaland"
         },
         {
-          "name": "⚽ [20:00 07/12] Gokulam Kerala Fc Vs Real Kashmir Fc (BLV Gà Siêu Gáy) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/fd3a8019ad4593e751abe7c1fbaab83a.png",
-          "home_logo": "https://img.cltvap.cc/football/team/de93947f56982669438acc9e0dfe8e76.png",
-          "away_logo": "https://img.cltvap.cc/football/team/fe10a186341a15e4a76d83cdd434a1b5.png",
-          "competition": "Indian League Division 1",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "07/12_20:00_gokulamkerala_realkashmir"
-        },
-        {
           "name": "⚽ [20:40 07/12] Abha Vs Al Kholood (BLV Gà Siêu Quỷ) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/304565.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/9115e93d22380b87e231573b0a796f27.png",
@@ -1663,15 +1664,6 @@
       "name": "🍵 Xôi Chè TV",
       "channels": [
         {
-          "name": "⚽ [18:00 07/12] Da Nang vs Viettel (BLV Khô Cay) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/8056_a-nng.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/8056_a-nng.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/409_th-cong-viettel.jpg",
-          "competition": "V.League 1",
-          "group": "🍵 Xôi Chè TV"
-        },
-        {
           "name": "⚽ [20:00 07/12] Japan U17 vs France U17 (BLV Khô Cóc) - Xôi Chè",
           "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
           "logo": "https://apiv3.apifootball.com/badges/29914_japan-u17.jpg",
@@ -1692,16 +1684,6 @@
           "match_key": "07/12_20:45_pakhtakor_tractor"
         },
         {
-          "name": "⚽ [20:40 07/12] Abha vs Al Kholood (Nguồn 1) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/6332_abha.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/6332_abha.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/18893_al-kholood.jpg",
-          "competition": "Saudi League",
-          "group": "🍵 Xôi Chè TV",
-          "match_key": "07/12_20:40_abha_alkholood"
-        },
-        {
           "name": "⚽ [21:00 07/12] Italy U17 vs Brazil U17 (BLV Khô Cay) - Xôi Chè",
           "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
           "logo": "https://apiv3.apifootball.com/badges/8919_italy-u17.jpg",
@@ -1710,6 +1692,16 @@
           "competition": "FIFA U17 World Cup",
           "group": "🍵 Xôi Chè TV",
           "match_key": "07/12_21:00_brazil_youth_italy_youth"
+        },
+        {
+          "name": "⚽ [20:40 07/12] Abha vs Al Kholood (Nguồn 1) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/6332_abha.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/6332_abha.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/18893_al-kholood.jpg",
+          "competition": "Saudi League",
+          "group": "🍵 Xôi Chè TV",
+          "match_key": "07/12_20:40_abha_alkholood"
         },
         {
           "name": "⚽ [22:00 07/12] Mali U17 vs Senegal U17 (BLV Khô Mật) - Xôi Chè",
@@ -1790,6 +1782,16 @@
           "competition": "Serie A",
           "group": "🍵 Xôi Chè TV",
           "match_key": "08/12_02:45_cagliari_fiorentina"
+        },
+        {
+          "name": "⚽ [03:00 08/12] Sevilla vs Malaga (BLV Khô Cay) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/89_sevilla.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/89_sevilla.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/7267_malaga.jpg",
+          "competition": "La Liga",
+          "group": "🍵 Xôi Chè TV",
+          "match_key": "08/12_03:00_malaga_sevilla"
         }
       ]
     },
@@ -1919,6 +1921,14 @@
           "match_key": "07/12_20:00_france_youth_japan_youth"
         },
         {
+          "name": "⚽ [20:00 07/12] Japan U17 vs France U17 (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMzk3OS56dW5kcml4bWVkaWFwaXBlbGluZS5jb20vbGl2ZS9jaGFubmVsMi5tM3U4IiwiciI6Imh0dHBzOi8veGx6LmRvbWFpbmtxdC5jYy8ifQ.m3u8?exp=1796673600000&sig=VF5id8G5hG65hV3cy7hgtA",
+          "logo": "https://img.sofascore.com/api/v1/team/22618/image",
+          "competition": "U17 World Championship",
+          "group": "F4K Sport",
+          "match_key": "07/12_20:00_france_youth_japan_youth"
+        },
+        {
           "name": "⚽ [20:00 07/12] Japan U17 vs France U17 (LOW QUALITY) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvUVFRUS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1796673600000&sig=yBy9RApqBxl2XhcvGJp1pt",
           "logo": "https://img.sofascore.com/api/v1/team/22618/image",
@@ -1929,6 +1939,14 @@
         {
           "name": "⚽ [20:40 07/12] Abha vs Al-Kholood (SportzX Live) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvc2QtMS00NTk5NjIxLm0zdTg_dHhTZWNyZXQ9ZDkzNTA5YThmN2E1MmFhZjE2ZDUzNzlmN2QyNjdkYzgmdHhUaW1lPTZCMTZDNDE3IiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1796673600000&sig=_nRl6WnqLzdUm9BSS95ZyN",
+          "logo": "https://img.sofascore.com/api/v1/team/168090/image",
+          "competition": "Pro League 🇸🇦",
+          "group": "F4K Sport",
+          "match_key": "07/12_20:40_abha_alkholood"
+        },
+        {
+          "name": "⚽ [20:40 07/12] Abha vs Al-Kholood (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMzk3OS56dW5kcml4bWVkaWFwaXBlbGluZS5jb20vbGl2ZS9jaGFubmVsMTgubTN1OCIsInIiOiJodHRwczovL3hsei5kb21haW5rcXQuY2MvIn0.m3u8?exp=1796673600000&sig=45O19u5OqCbPRfdeoX-z-z",
           "logo": "https://img.sofascore.com/api/v1/team/168090/image",
           "competition": "Pro League 🇸🇦",
           "group": "F4K Sport",
@@ -1991,6 +2009,14 @@
           "match_key": "07/12_22:00_maliu17_youth_senegal_youth"
         },
         {
+          "name": "⚽ [22:00 07/12] Mali U17 vs Senegal U17 (FOX SOCCER+ HD) - F4K Sport",
+          "url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/203876/image",
+          "competition": "U17 World Championship",
+          "group": "F4K Sport",
+          "match_key": "07/12_22:00_maliu17_youth_senegal_youth"
+        },
+        {
           "name": "⚽ [22:15 07/12] Burgos vs Cádiz (Laliga Hypermotion ES) - F4K Sport",
           "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2854/image",
@@ -2001,6 +2027,14 @@
         {
           "name": "⚽ [23:00 07/12] Spain U17 vs Argentina U17 (TSN SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/22479/image",
+          "competition": "U17 World Championship",
+          "group": "F4K Sport",
+          "match_key": "07/12_23:00_argentina_youth_spain_youth"
+        },
+        {
+          "name": "⚽ [23:00 07/12] Spain U17 vs Argentina U17 (FOX SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/22479/image",
           "competition": "U17 World Championship",
           "group": "F4K Sport",
@@ -2546,16 +2580,16 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "⚽ [LIVE 07/12] Beijing Royal Fighters vs Sichuan (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1796653330-0-0-9566b363e977854d0ac074c0d79d23e7",
-          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
-          "competition": "CBA",
+          "name": "⚽ [LIVE 07/12] Italy U17 vs Brazil U17 (BLV CACAO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1796654230-0-0-95d241dcdc8ff18ffe91748a42803f68",
+          "logo": "https://sta.vnres.co/file/common/20261205/39e12f6f6950cd3cc07bf1ac114e0b10.jpg",
+          "competition": "WCU17",
           "group": "🐿️ SocoLive",
-          "match_key": "07/12_LIVE_beijingroyalfighters_sichuan"
+          "match_key": "07/12_21:00_brazil_youth_italy_youth"
         },
         {
           "name": "⚽ [LIVE 07/12] Abha vs Al Kholood (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796653330-0-0-e64a631a4ca0ed927d623bbc9d36fad2",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796654230-0-0-d5367347eca11ee1f6ef1f74d2ee7da7",
           "logo": "https://sta.vnres.co/file/common/20261207/39459c704709d41faec9c31dd90c26c0.jpg",
           "competition": "KSA PR",
           "group": "🐿️ SocoLive",
