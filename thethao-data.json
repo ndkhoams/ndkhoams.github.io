@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 17:37:34",
+  "updated_at": "2026-12-07 17:49:47",
   "live_events": [
     {
       "key": "07/12_18:00_danang_viettel",
@@ -16,7 +16,7 @@
       "league": "VLEAGUE",
       "leagueName": "V-League 1",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_vleague",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -75,7 +75,7 @@
           "match_key": "07/12_18:00_danang_viettel"
         }
       ],
-      "displayTitle": "⚽ [18:00 07/12] Da Nang vs The Cong Viettel",
+      "displayTitle": "🔴 [18:00 07/12] Da Nang vs The Cong Viettel",
       "number": 1
     },
     {
@@ -1173,24 +1173,14 @@
       "name": "🐔 Gà Vàng / Tiếu Lâm",
       "channels": [
         {
-          "name": "⚽ [15:30 07/12] Persiku Kudus Vs Sumsel United (BLV Gà Siêu Bệu) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/289650.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/06565a2672fc1f85be8c44da526c3820.png",
-          "home_logo": "https://img.cltvap.cc/football/team/ad10831b954a4bb4563dee1ecc91e1bb.png",
-          "away_logo": "https://img.cltvap.cc/football/team/5272a437f88484ca47cecce5fb3b8c02.png",
-          "competition": "Indonesian Championship",
+          "name": "⚽ [17:30 07/12] Araz Nakhchivan Vs Qarabag (BLV Gà Siêu Péo) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/303098.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/fef1f81febbe012e11f987726f8fef15.png",
+          "home_logo": "https://img.cltvap.cc/football/team/ddc0609d051d17d0b686abce8ae49a15.png",
+          "away_logo": "https://img.cltvap.cc/football/team/7f7d00906d511bcf48f9a600580ff953.png",
+          "competition": "Azerbaijan Premier League",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "07/12_15:30_persikukudus_sumselunited"
-        },
-        {
-          "name": "⚽ [15:30 07/12] Rans Nusantara Fc Vs Barito Putera (BLV Gà Siêu Son) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/306290.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/06565a2672fc1f85be8c44da526c3820.png",
-          "home_logo": "https://img.cltvap.cc/football/team/2eb5db8b5b2ae29e26ad2b4fc567a43d.png",
-          "away_logo": "https://img.cltvap.cc/football/team/631d7950b866054f174c8d7389418f3b.png",
-          "competition": "Indonesian Championship",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "07/12_15:30_baritoputera_ransnusantara"
+          "match_key": "07/12_17:30_araznakhchivan_qarabag"
         },
         {
           "name": "⚽ [16:00 07/12] Dagon Star United Vs Chinland Fc (BLV Gà Siêu Nhí) - Gà Vàng",
@@ -1201,16 +1191,6 @@
           "competition": "Myanmar Professional League",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "07/12_16:00_chinland_dagonstarunited"
-        },
-        {
-          "name": "⚽ [17:30 07/12] Araz Nakhchivan Vs Qarabag (BLV Gà Siêu Péo) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/303098.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/fef1f81febbe012e11f987726f8fef15.png",
-          "home_logo": "https://img.cltvap.cc/football/team/ddc0609d051d17d0b686abce8ae49a15.png",
-          "away_logo": "https://img.cltvap.cc/football/team/7f7d00906d511bcf48f9a600580ff953.png",
-          "competition": "Azerbaijan Premier League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "07/12_17:30_araznakhchivan_qarabag"
         },
         {
           "name": "⚽ [18:00 07/12] Shb Da Nang Vs The Cong Viettel (BLV Gà Siêu Ngố) - Gà Vàng",
@@ -1883,22 +1863,6 @@
       "name": "F4K Sport",
       "channels": [
         {
-          "name": "🏆 [10:15 07/12] CAN vs UAE (ICC TV FHD) - F4K Sport",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796641510~acl=*%2Fchannel(vcg-01-ch-hd-07)%2F*~id=96bc7139-3edd-47ca-8f83-cfabcae165c5~data=hdntl,QjtJTg%3D%3D~hmac=41f1309d596126c867a744dffb0554745c9e869125f4b5120d1fabb338814686/manifest.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/189195/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [10:15 07/12] KUW vs JSY (ICC TV FHD) - F4K Sport",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796641621~acl=*%2Fchannel(vcg-01-ch-hd-06)%2F*~id=96bc7139-3edd-47ca-8f83-cfabcae165c5~data=hdntl,QjtJTg%3D%3D~hmac=040ff838749a418103703a01337a4875c5ec0b65fd3e1f682ae2e60616b4a3e2/manifest.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187773/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
           "name": "🏆 [11:00 07/12] PAK-U19 vs ENG-U19 (PTV SPORTS HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3B0di1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1796662800000&sig=u7FJL2K5hAslZhgtQtX0D8",
           "logo": "https://img.sofascore.com/api/v1/team/213104/image",
@@ -2041,6 +2005,22 @@
           "competition": "Scottish Premiership",
           "group": "F4K Sport",
           "match_key": "08/12_03:00_hibernian_rangers"
+        },
+        {
+          "name": "🏆 [10:15 07/12] CAN vs UAE (ICC TV FHD) - F4K Sport",
+          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796641510~acl=*%2Fchannel(vcg-01-ch-hd-07)%2F*~id=96bc7139-3edd-47ca-8f83-cfabcae165c5~data=hdntl,QjtJTg%3D%3D~hmac=41f1309d596126c867a744dffb0554745c9e869125f4b5120d1fabb338814686/manifest.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/189195/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT"
+        },
+        {
+          "name": "🏆 [10:15 07/12] KUW vs JSY (ICC TV FHD) - F4K Sport",
+          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796641621~acl=*%2Fchannel(vcg-01-ch-hd-06)%2F*~id=96bc7139-3edd-47ca-8f83-cfabcae165c5~data=hdntl,QjtJTg%3D%3D~hmac=040ff838749a418103703a01337a4875c5ec0b65fd3e1f682ae2e60616b4a3e2/manifest.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/187773/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [18:30 07/12] SA vs BAN (WILLOW FHD) - F4K Sport",
@@ -2534,16 +2514,8 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "⚽ [LIVE 07/12] Persiku Kudus vs Sumsel United (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796643370-0-0-a9e51c015958db3c60c790d5c8560488",
-          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
-          "competition": "IDN D2",
-          "group": "🐿️ SocoLive",
-          "match_key": "07/12_15:30_persikukudus_sumselunited"
-        },
-        {
           "name": "⚽ [LIVE 07/12] LG Sakers vs Seoul Knights (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796643370-0-0-9f69e9c1b567f216d33d2fa8075ca5ff",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796644090-0-0-dc5f47e47c6b2e2bdd0b2e18bb792f94",
           "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "KBL",
           "group": "🐿️ SocoLive",
@@ -2551,7 +2523,7 @@
         },
         {
           "name": "⚽ [LIVE 07/12] LG Sakers vs Seoul Knights (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796643370-0-0-89c8ca433c2caec57a10f5de9036b10c",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796644090-0-0-56dd88262cec398f2abbc5188fecbc14",
           "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
           "competition": "KBL",
           "group": "🐿️ SocoLive",
@@ -2559,7 +2531,7 @@
         },
         {
           "name": "⚽ [LIVE 07/12] KB Stars W vs Woori WON W (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796643370-0-0-6c1eb710514c065acbd1e29d33a01bdd",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796644090-0-0-a5472788e1591a71093b6f510643215b",
           "logo": "https://sta.vnres.co/file/common/20261206/a678c629e9edaa512d00e57029917151.jpg",
           "competition": "WKBL",
           "group": "🐿️ SocoLive",
