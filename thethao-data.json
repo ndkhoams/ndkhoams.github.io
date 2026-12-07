@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 04:02:56",
+  "updated_at": "2026-12-08 04:18:22",
   "live_events": [
     {
       "key": "08/12_03:00_malaga_sevilla",
@@ -220,7 +220,7 @@
         },
         {
           "name": "⚽ [LIVE 08/12] Sevilla FC vs Malaga (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1796680930-0-0-6b563531c41dafb4a198d81c164a6dd6",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1796681830-0-0-b0e13612fe0cdafa89cc4cc937dee7e3",
           "logo": "https://sta.vnres.co/file/common/20261208/fa7d0d6afe8683851fac8aff574b2f6a.jpg",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
@@ -751,39 +751,6 @@
       "number": 10
     },
     {
-      "key": "09/12_03:00_aekathens_galatasaray",
-      "match_key": "09/12_03:00_aekathens_galatasaray",
-      "c_home": "aekathens",
-      "c_away": "galatasaray",
-      "homeTeam": "Aek Athens",
-      "awayTeam": "Galatasaray",
-      "homeLogo": "https://img.cltvap.cc/football/team/12dcc69bef67aa2a93107e940ee89144.png",
-      "awayLogo": "https://img.cltvap.cc/football/team/00276be302a64fa38a7856a6318826ec.png",
-      "time": "03:00",
-      "date": "09/12",
-      "timestamp": 1796760000000,
-      "league": "UCL",
-      "leagueName": "Champions League",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
-      "isOngoing": false,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [03:00 09/12] Aek Athens Vs Galatasaray (BLV Gà Ô Long) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/432017.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/631756c938574d2095e62448ec2e741b.png",
-          "home_logo": "https://img.cltvap.cc/football/team/12dcc69bef67aa2a93107e940ee89144.png",
-          "away_logo": "https://img.cltvap.cc/football/team/00276be302a64fa38a7856a6318826ec.png",
-          "competition": "UEFA Champions League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "09/12_03:00_aekathens_galatasaray"
-        }
-      ],
-      "displayTitle": "⚽ [03:00 09/12] Aek Athens vs Galatasaray",
-      "number": 11
-    },
-    {
       "key": "09/12_03:00_roma_sportingcp",
       "match_key": "09/12_03:00_roma_sportingcp",
       "c_home": "roma",
@@ -825,7 +792,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 09/12] AS Roma vs Sporting CP",
-      "number": 12
+      "number": 11
     },
     {
       "key": "09/12_03:00_astonvilla_psg",
@@ -869,7 +836,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 09/12] Aston Villa vs Paris Saint-Germain",
-      "number": 13
+      "number": 12
     },
     {
       "key": "09/12_03:00_bayern_slavia",
@@ -879,7 +846,7 @@
       "homeTeam": "Bayern Munich",
       "awayTeam": "Slavia Prague",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-      "awayLogo": "https://apiv3.apifootball.com/badges/104_slavia-praha.jpg",
+      "awayLogo": "https://media.api-sports.io/football/teams/7933.png",
       "time": "03:00",
       "date": "09/12",
       "timestamp": 1796760000000,
@@ -910,10 +877,43 @@
           "group": "🍵 Xôi Chè TV",
           "ref": "https://xoiche.live/",
           "match_key": "09/12_03:00_bayern_slavia"
+        },
+        {
+          "name": "⚽ [22:00 08/12] Bayern München U19 vs Slavia Praha U19 (BLV Chuối Lửa) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134127_909d7704.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134127_909d7704.png",
+          "away_logo": "https://media.api-sports.io/football/teams/7933.png",
+          "competition": "UEFA Youth League",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "09/12_03:00_bayern_slavia"
+        },
+        {
+          "name": "⚽ [22:00 08/12] Bayern München U19 vs Slavia Praha U19 (BLV Chuối Lửa) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134127_909d7704.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134127_909d7704.png",
+          "away_logo": "https://media.api-sports.io/football/teams/7933.png",
+          "competition": "UEFA Youth League",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "09/12_03:00_bayern_slavia"
+        },
+        {
+          "name": "⚽ [22:00 08/12] Bayern München U19 vs Slavia Praha U19 (BLV Chuối Lửa) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134127_909d7704.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134127_909d7704.png",
+          "away_logo": "https://media.api-sports.io/football/teams/7933.png",
+          "competition": "UEFA Youth League",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "09/12_03:00_bayern_slavia"
         }
       ],
       "displayTitle": "⚽ [03:00 09/12] Bayern Munich vs Slavia Prague",
-      "number": 14
+      "number": 13
     },
     {
       "key": "09/12_03:00_brugge_napoli",
@@ -923,7 +923,7 @@
       "homeTeam": "Napoli",
       "awayTeam": "Club Brugge",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-      "awayLogo": "https://img.cltvap.cc/football/team/2e9f652d28ec91e0b66c0b714bff8d78.png",
+      "awayLogo": "https://media.chuoichientv.net/media/uploads/20250623_134408_a84a0354.png",
       "time": "03:00",
       "date": "09/12",
       "timestamp": 1796760000000,
@@ -945,6 +945,39 @@
           "match_key": "09/12_03:00_brugge_napoli"
         },
         {
+          "name": "⚽ [20:00 08/12] Napoli U19 vs Club Brugge U19 (BLV Chuối Già) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_143938_c0677750.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_143938_c0677750.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_134408_a84a0354.png",
+          "competition": "UEFA Youth League",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "09/12_03:00_brugge_napoli"
+        },
+        {
+          "name": "⚽ [20:00 08/12] Napoli U19 vs Club Brugge U19 (BLV Chuối Già) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_143938_c0677750.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_143938_c0677750.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_134408_a84a0354.png",
+          "competition": "UEFA Youth League",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "09/12_03:00_brugge_napoli"
+        },
+        {
+          "name": "⚽ [20:00 08/12] Napoli U19 vs Club Brugge U19 (BLV Chuối Già) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_143938_c0677750.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_143938_c0677750.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_134408_a84a0354.png",
+          "competition": "UEFA Youth League",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "09/12_03:00_brugge_napoli"
+        },
+        {
           "name": "⚽ [20:00 08/12] Napoli Youth vs Club Brugge U19 (BLV LÝ LÈO) [geo] - Phá Làng TV",
           "url": "https://pull.digitalcdn.net/live/37b3ab0896414d168753ed1d1abc37b0/index.m3u8",
           "logo": "https://imgts.sportpulseapiz.com/football/team/23xmvkhowdeqg8n/image/small",
@@ -955,7 +988,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 09/12] Napoli vs Club Brugge",
-      "number": 15
+      "number": 14
     },
     {
       "key": "09/12_21:15_alnasrdubai_alriffa",
@@ -988,7 +1021,7 @@
         }
       ],
       "displayTitle": "⚽ [21:15 09/12] Al Riffa vs Al Nasr Dubai",
-      "number": 16
+      "number": 15
     },
     {
       "key": "09/12_22:30_neom_shabhadramawt",
@@ -1021,7 +1054,7 @@
         }
       ],
       "displayTitle": "⚽ [22:30 09/12] Shab Hadramawt vs Neom Sc",
-      "number": 17
+      "number": 16
     },
     {
       "key": "10/12_02:00_bilbao_rayovallecano",
@@ -1054,7 +1087,7 @@
         }
       ],
       "displayTitle": "⚽ [02:00 10/12] Rayo Vallecano vs Athletic Bilbao",
-      "number": 18
+      "number": 17
     },
     {
       "key": "10/12_03:00_lille_stuttgart",
@@ -1087,7 +1120,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 10/12] VfB Stuttgart vs Lille",
-      "number": 19
+      "number": 18
     },
     {
       "key": "11/12_03:00_realsociedad_torreense",
@@ -1120,7 +1153,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 11/12] Real Sociedad vs Torreense",
-      "number": 20
+      "number": 19
     }
   ],
   "source_groups": [
@@ -2132,30 +2165,6 @@
           "match_key": "08/12_03:15_alverca_moreirense"
         },
         {
-          "name": "🏒 [01:00 08/12] Islanders vs Avalanche (SKY SPORTS MIX) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/3703/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
-          "name": "🏒 [01:00 08/12] Islanders vs Avalanche (SKY TOP EVENT) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/3703/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
-          "name": "🏒 [01:00 08/12] Islanders vs Avalanche (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIwNzkvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796702400000&sig=ajzKicMqD_GsDE50Ix8rpm",
-          "logo": "https://img.sofascore.com/api/v1/team/3703/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
           "name": "🏒 [07:00 08/12] Rangers vs Devils (PREMIER SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/3701/image",
@@ -2300,6 +2309,216 @@
           "competition": "La Liga",
           "group": "🍌 Chuối Chiên TV",
           "match_key": "08/12_03:00_malaga_sevilla"
+        },
+        {
+          "name": "⚽ [15:30 08/12] PSM Makassar vs Persik Kediri (BLV Chuối Chao) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134616_ffeccce1.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134616_ffeccce1.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_134620_da259809.png",
+          "competition": "VĐQG Indonesia",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "08/12_15:30_persikkediri_psmmakassar"
+        },
+        {
+          "name": "⚽ [15:30 08/12] PSM Makassar vs Persik Kediri (BLV Chuối Chao) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134616_ffeccce1.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134616_ffeccce1.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_134620_da259809.png",
+          "competition": "VĐQG Indonesia",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "08/12_15:30_persikkediri_psmmakassar"
+        },
+        {
+          "name": "⚽ [15:30 08/12] PSM Makassar vs Persik Kediri (BLV Chuối Chao) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134616_ffeccce1.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134616_ffeccce1.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_134620_da259809.png",
+          "competition": "VĐQG Indonesia",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "08/12_15:30_persikkediri_psmmakassar"
+        },
+        {
+          "name": "⚽ [17:00 08/12] Burapha United vs Rasi Salai United (BLV Chuối Kem) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.api-sports.io/football/teams/26998.png",
+          "home_logo": "https://media.api-sports.io/football/teams/26998.png",
+          "away_logo": "https://media.api-sports.io/football/teams/15282.png",
+          "competition": "League Cup",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "08/12_17:00_buraphaunited_rasisalaiunited"
+        },
+        {
+          "name": "⚽ [17:00 08/12] Burapha United vs Rasi Salai United (BLV Chuối Kem) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.api-sports.io/football/teams/26998.png",
+          "home_logo": "https://media.api-sports.io/football/teams/26998.png",
+          "away_logo": "https://media.api-sports.io/football/teams/15282.png",
+          "competition": "League Cup",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "08/12_17:00_buraphaunited_rasisalaiunited"
+        },
+        {
+          "name": "⚽ [17:00 08/12] Burapha United vs Rasi Salai United (BLV Chuối Kem) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.api-sports.io/football/teams/26998.png",
+          "home_logo": "https://media.api-sports.io/football/teams/26998.png",
+          "away_logo": "https://media.api-sports.io/football/teams/15282.png",
+          "competition": "League Cup",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "08/12_17:00_buraphaunited_rasisalaiunited"
+        },
+        {
+          "name": "⚽ [18:00 08/12] AEK Athens U19 vs Galatasaray U19 (BLV Chuối Lá) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.api-sports.io/football/teams/7944.png",
+          "home_logo": "https://media.api-sports.io/football/teams/7944.png",
+          "away_logo": "https://media.api-sports.io/football/teams/7900.png",
+          "competition": "UEFA Youth League",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "09/12_03:00_aekathens_galatasaray"
+        },
+        {
+          "name": "⚽ [18:00 08/12] AEK Athens U19 vs Galatasaray U19 (BLV Chuối Lá) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.api-sports.io/football/teams/7944.png",
+          "home_logo": "https://media.api-sports.io/football/teams/7944.png",
+          "away_logo": "https://media.api-sports.io/football/teams/7900.png",
+          "competition": "UEFA Youth League",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "09/12_03:00_aekathens_galatasaray"
+        },
+        {
+          "name": "⚽ [18:00 08/12] AEK Athens U19 vs Galatasaray U19 (BLV Chuối Lá) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.api-sports.io/football/teams/7944.png",
+          "home_logo": "https://media.api-sports.io/football/teams/7944.png",
+          "away_logo": "https://media.api-sports.io/football/teams/7900.png",
+          "competition": "UEFA Youth League",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "09/12_03:00_aekathens_galatasaray"
+        },
+        {
+          "name": "⚽ [18:00 08/12] Barcelona U19 vs Manchester City U19 (BLV Chuối Nhỏ) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134407_0863f8f9.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134407_0863f8f9.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_134414_459543d1.png",
+          "competition": "UEFA Youth League",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "09/12_03:00_barcelonau19_youth_mancity_youth"
+        },
+        {
+          "name": "⚽ [18:00 08/12] Barcelona U19 vs Manchester City U19 (BLV Chuối Nhỏ) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134407_0863f8f9.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134407_0863f8f9.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_134414_459543d1.png",
+          "competition": "UEFA Youth League",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "09/12_03:00_barcelonau19_youth_mancity_youth"
+        },
+        {
+          "name": "⚽ [18:00 08/12] Barcelona U19 vs Manchester City U19 (BLV Chuối Nhỏ) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134407_0863f8f9.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134407_0863f8f9.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_134414_459543d1.png",
+          "competition": "UEFA Youth League",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "09/12_03:00_barcelonau19_youth_mancity_youth"
+        },
+        {
+          "name": "⚽ [20:00 08/12] Napoli U19 vs Club Brugge U19 (BLV Chuối Già) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_143938_c0677750.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_143938_c0677750.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_134408_a84a0354.png",
+          "competition": "UEFA Youth League",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "09/12_03:00_brugge_napoli"
+        },
+        {
+          "name": "⚽ [20:00 08/12] Napoli U19 vs Club Brugge U19 (BLV Chuối Già) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_143938_c0677750.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_143938_c0677750.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_134408_a84a0354.png",
+          "competition": "UEFA Youth League",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "09/12_03:00_brugge_napoli"
+        },
+        {
+          "name": "⚽ [20:00 08/12] Napoli U19 vs Club Brugge U19 (BLV Chuối Già) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_143938_c0677750.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_143938_c0677750.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_134408_a84a0354.png",
+          "competition": "UEFA Youth League",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "09/12_03:00_brugge_napoli"
+        },
+        {
+          "name": "⚽ [22:00 08/12] El Geish vs Wadi Degla (BLV Chuối Tây) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_130125_26b2bc27.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130125_26b2bc27.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_141659_628c1ec3.png",
+          "competition": "Ngoại Hạng Ai Cập",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "08/12_22:00_elgeish_wadidegla"
+        },
+        {
+          "name": "⚽ [22:00 08/12] El Geish vs Wadi Degla (BLV Chuối Tây) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_130125_26b2bc27.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130125_26b2bc27.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_141659_628c1ec3.png",
+          "competition": "Ngoại Hạng Ai Cập",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "08/12_22:00_elgeish_wadidegla"
+        },
+        {
+          "name": "⚽ [22:00 08/12] El Geish vs Wadi Degla (BLV Chuối Tây) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_130125_26b2bc27.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130125_26b2bc27.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_141659_628c1ec3.png",
+          "competition": "Ngoại Hạng Ai Cập",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "08/12_22:00_elgeish_wadidegla"
+        },
+        {
+          "name": "⚽ [22:00 08/12] Bayern München U19 vs Slavia Praha U19 (BLV Chuối Lửa) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134127_909d7704.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134127_909d7704.png",
+          "away_logo": "https://media.api-sports.io/football/teams/7933.png",
+          "competition": "UEFA Youth League",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "09/12_03:00_bayern_slavia"
+        },
+        {
+          "name": "⚽ [22:00 08/12] Bayern München U19 vs Slavia Praha U19 (BLV Chuối Lửa) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134127_909d7704.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134127_909d7704.png",
+          "away_logo": "https://media.api-sports.io/football/teams/7933.png",
+          "competition": "UEFA Youth League",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "09/12_03:00_bayern_slavia"
+        },
+        {
+          "name": "⚽ [22:00 08/12] Bayern München U19 vs Slavia Praha U19 (BLV Chuối Lửa) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134127_909d7704.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134127_909d7704.png",
+          "away_logo": "https://media.api-sports.io/football/teams/7933.png",
+          "competition": "UEFA Youth League",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "09/12_03:00_bayern_slavia"
         }
       ]
     },
@@ -2645,7 +2864,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 08/12] Sevilla FC vs Malaga (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1796680930-0-0-6b563531c41dafb4a198d81c164a6dd6",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1796681830-0-0-b0e13612fe0cdafa89cc4cc937dee7e3",
           "logo": "https://sta.vnres.co/file/common/20261208/fa7d0d6afe8683851fac8aff574b2f6a.jpg",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
@@ -2653,7 +2872,7 @@
         },
         {
           "name": "⚽ [LIVE 08/12] Alverca vs Moreirense (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1796680930-0-0-9802437c4c58a8d30072a8dc1fe53229",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1796681830-0-0-78f07814208f12c73c4edcdb5db4a391",
           "logo": "https://sta.vnres.co/file/common/20261208/89ca3a29b4f40d32850cae6c7777179a.jpg",
           "competition": "POR D1",
           "group": "🐿️ SocoLive",
@@ -2699,12 +2918,12 @@
     {
       "home_team": "Sevilla",
       "away_team": "Málaga",
-      "home_score": "2",
+      "home_score": "3",
       "away_score": "1",
       "league": "LALIGA",
       "state": "in",
       "is_completed": false,
-      "detail": "HT",
+      "detail": "56'",
       "date": "2026-12-07T20:00Z"
     },
     {
@@ -2726,7 +2945,7 @@
       "league": "SERIE_A",
       "state": "in",
       "is_completed": false,
-      "detail": "53'",
+      "detail": "69'",
       "date": "2026-12-07T19:45Z"
     },
     {
