@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09 06:22:50",
+  "updated_at": "2026-12-09 06:38:05",
   "live_events": [
     {
-      "key": "09/12_07:00_atlantahawks_bostonceltics24htv",
-      "match_key": "09/12_07:00_atlantahawks_bostonceltics24htv",
-      "c_home": "atlantahawks",
-      "c_away": "bostonceltics24htv",
+      "key": "09/12_07:00_celtics_hawks",
+      "match_key": "09/12_07:00_celtics_hawks",
+      "c_home": "hawks",
+      "c_away": "celtics",
       "homeTeam": "Atlanta Hawks",
-      "awayTeam": "Boston Celtics 24h Tv",
+      "awayTeam": "Boston Celtics",
       "homeLogo": "",
       "awayLogo": "",
       "time": "07:00",
@@ -20,16 +20,62 @@
       "isCompleted": false,
       "sources": [
         {
+          "name": "🏀 [07:00 09/12] Hawks vs Celtics (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIxNjYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796796000000&sig=iFdJKmZwrjgN2Uk4DooqK1",
+          "logo": "https://img.sofascore.com/api/v1/team/3423/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "09/12_07:00_celtics_hawks"
+        },
+        {
           "name": "🏀 [07:00 09/12] Atlanta Hawks vs Boston Celtics (BLV Titan) [hls] - Gà Vàng 24h TV",
           "url": "https://playback.livetl002.com/live/69d37c3a4da3e15776b6db56.m3u8",
           "logo": "https://static.sportsfeed.pro/basketball/team/4e67b14905a05af9e1bd04406bf8690f.png",
           "competition": "",
           "group": "⚡ Gà Vàng 24h TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "09/12_07:00_atlantahawks_bostonceltics24htv"
+          "match_key": "09/12_07:00_celtics_hawks"
+        },
+        {
+          "name": "⚽ [LIVE 09/12] Atlanta Hawks vs Boston Celtics (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796776630-0-0-ebf5ff9da88d4206c3fca6435f472d1a",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "09/12_07:00_celtics_hawks"
+        },
+        {
+          "name": "⚽ [LIVE 09/12] Atlanta Hawks vs Boston Celtics (BLV HUNTER) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796776630-0-0-f519b703805f537a28a615719c8a82ce",
+          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "09/12_07:00_celtics_hawks"
+        },
+        {
+          "name": "⚽ [LIVE 09/12] Atlanta Hawks vs Boston Celtics (BLV HENRY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796776630-0-0-f367c7b3858750bc6264a9c69811ec04",
+          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "09/12_07:00_celtics_hawks"
+        },
+        {
+          "name": "⚽ [LIVE 09/12] Atlanta Hawks vs Boston Celtics (BLV ZERO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796776630-0-0-814900d4627c79b92c275c6a633ecee3",
+          "logo": "https://sta.vnres.co/file/common/20261206/a678c629e9edaa512d00e57029917151.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "09/12_07:00_celtics_hawks"
         }
       ],
-      "displayTitle": "🏀 [07:00 09/12] Atlanta Hawks vs Boston Celtics 24h Tv",
+      "displayTitle": "🏀 [07:00 09/12] Atlanta Hawks vs Boston Celtics",
       "number": 1
     },
     {
@@ -1385,6 +1431,42 @@
           "match_key": "09/12_06:30_alabama_houston"
         },
         {
+          "name": "🏆 [07:00 09/12] UConn vs Mississippi Valley (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIxNDkvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796796000000&sig=I1M-qq8Xr5wu8vH68cx0ql",
+          "logo": "https://img.sofascore.com/api/v1/team/34598/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "09/12_07:00_mississippivalley_uconn"
+        },
+        {
+          "name": "🏀 [07:00 09/12] Hawks vs Celtics (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIxNjYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796796000000&sig=iFdJKmZwrjgN2Uk4DooqK1",
+          "logo": "https://img.sofascore.com/api/v1/team/3423/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "09/12_07:00_celtics_hawks"
+        },
+        {
+          "name": "🏆 [07:00 09/12] UAB vs Belmont (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIxNTUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796796000000&sig=PXWNxtJLd-lgwhmm3wxp5t",
+          "logo": "https://img.sofascore.com/api/v1/team/49848/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "09/12_07:00_belmont_uab"
+        },
+        {
+          "name": "🏆 [07:00 09/12] Virginia vs Bethune-Cookman (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIxNjIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796796000000&sig=1ySyFUjN3QUd2JhSkU4f1T",
+          "logo": "https://img.sofascore.com/api/v1/team/66378/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "09/12_07:00_bethunecookman_virginia"
+        },
+        {
           "name": "🏀 [07:00 09/12] Hurricanes vs Rangers (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIxNTYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796796000000&sig=CtAhVA7-JDAKemJxsbSgmQ",
           "logo": "https://img.sofascore.com/api/v1/team/3680/image",
@@ -1396,6 +1478,15 @@
         {
           "name": "🏀 [07:00 09/12] Panthers vs Bruins (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIxNTIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796796000000&sig=oR1k-KDAz80Kq9xoRe3HS9",
+          "logo": "https://img.sofascore.com/api/v1/team/3687/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "BASKETBALL",
+          "match_key": "09/12_07:00_bruins_panthers"
+        },
+        {
+          "name": "🏀 [07:00 09/12] Panthers vs Bruins (SERVER 2 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIxNjgvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796796000000&sig=pchw4lASxxAowAOC-K1BSX",
           "logo": "https://img.sofascore.com/api/v1/team/3687/image",
           "competition": "NHL",
           "group": "F4K Sport",
@@ -1419,6 +1510,24 @@
           "group": "F4K Sport",
           "sport": "HOCKEY",
           "match_key": "09/12_07:00_ducks_senators"
+        },
+        {
+          "name": "🏒 [07:00 09/12] Senators vs Ducks (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIxNjMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796796000000&sig=oGBKHcYx9Z77z05ah5UN_z",
+          "logo": "https://img.sofascore.com/api/v1/team/3700/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "09/12_07:00_ducks_senators"
+        },
+        {
+          "name": "🏒 [07:00 09/12] Jets vs Flyers (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIxNTMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796796000000&sig=zjX-S7BHZeMhjeE2Y0NMWB",
+          "logo": "https://img.sofascore.com/api/v1/team/3676/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "09/12_07:00_flyers_jets"
         },
         {
           "name": "🏒 [08:00 09/12] Wild vs Oilers (PREMIERE SPORTS FHD) - F4K Sport",
@@ -2262,7 +2371,44 @@
           "logo": "https://static.sportsfeed.pro/basketball/team/4e67b14905a05af9e1bd04406bf8690f.png",
           "competition": "",
           "group": "⚡ Gà Vàng 24h TV",
-          "match_key": "09/12_07:00_atlantahawks_bostonceltics24htv"
+          "match_key": "09/12_07:00_celtics_hawks"
+        }
+      ]
+    },
+    {
+      "name": "🐿️ SocoLive",
+      "channels": [
+        {
+          "name": "⚽ [LIVE 09/12] Atlanta Hawks vs Boston Celtics (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796776630-0-0-ebf5ff9da88d4206c3fca6435f472d1a",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "09/12_07:00_celtics_hawks"
+        },
+        {
+          "name": "⚽ [LIVE 09/12] Atlanta Hawks vs Boston Celtics (BLV HUNTER) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796776630-0-0-f519b703805f537a28a615719c8a82ce",
+          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "09/12_07:00_celtics_hawks"
+        },
+        {
+          "name": "⚽ [LIVE 09/12] Atlanta Hawks vs Boston Celtics (BLV HENRY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796776630-0-0-f367c7b3858750bc6264a9c69811ec04",
+          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "09/12_07:00_celtics_hawks"
+        },
+        {
+          "name": "⚽ [LIVE 09/12] Atlanta Hawks vs Boston Celtics (BLV ZERO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796776630-0-0-814900d4627c79b92c275c6a633ecee3",
+          "logo": "https://sta.vnres.co/file/common/20261206/a678c629e9edaa512d00e57029917151.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "09/12_07:00_celtics_hawks"
         }
       ]
     }
