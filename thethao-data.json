@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 05:06:06",
+  "updated_at": "2026-12-09 05:21:12",
   "live_events": [
     {
       "key": "09/12_07:00_atlantahawks_bostonceltics24htv",
@@ -381,7 +381,7 @@
       "homeTeam": "Liverpool",
       "awayTeam": "Porto",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-      "awayLogo": "https://img.cltvap.cc/football/team/83aa826e3c45d5047a8c917fb0b41a5e.png",
+      "awayLogo": "https://apiv3.apifootball.com/badges/81_porto.jpg",
       "time": "03:00",
       "date": "10/12",
       "timestamp": 1796846400000,
@@ -400,6 +400,17 @@
           "competition": "UEFA Champions League",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "10/12_03:00_liverpool_porto"
+        },
+        {
+          "name": "⚽ [03:00 10/12] Liverpool vs FC Porto (Khầy Lương Khô) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/84_liverpool.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/84_liverpool.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/81_porto.jpg",
+          "competition": "UEFA Champions League",
+          "group": "🍵 Xôi Chè TV",
+          "ref": "https://xoiche.live/",
           "match_key": "10/12_03:00_liverpool_porto"
         }
       ],
@@ -517,6 +528,39 @@
       "number": 14
     },
     {
+      "key": "11/12_00:45_celtavigo_marseille",
+      "match_key": "11/12_00:45_celtavigo_marseille",
+      "c_home": "marseille",
+      "c_away": "celtavigo",
+      "homeTeam": "Marseille",
+      "awayTeam": "Celta Vigo",
+      "homeLogo": "https://apiv3.apifootball.com/badges/83_olympique-marseille.jpg",
+      "awayLogo": "https://apiv3.apifootball.com/badges/7290_celta-de-vigo.jpg",
+      "time": "00:45",
+      "date": "11/12",
+      "timestamp": 1796924700000,
+      "league": "UEL",
+      "leagueName": "Europa League",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_nav_sports",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [00:45 11/12] Marseille vs Celta Vigo (Khầy Lương Khô) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/83_olympique-marseille.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/83_olympique-marseille.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/7290_celta-de-vigo.jpg",
+          "competition": "UEFA Europa League",
+          "group": "🍵 Xôi Chè TV",
+          "ref": "https://xoiche.live/",
+          "match_key": "11/12_00:45_celtavigo_marseille"
+        }
+      ],
+      "displayTitle": "⚽ [00:45 11/12] Marseille vs Celta Vigo",
+      "number": 15
+    },
+    {
       "key": "11/12_03:00_realsociedad_torreense",
       "match_key": "11/12_03:00_realsociedad_torreense",
       "c_home": "realsociedad",
@@ -547,22 +591,13 @@
         }
       ],
       "displayTitle": "⚽ [03:00 11/12] Real Sociedad vs Torreense",
-      "number": 15
+      "number": 16
     }
   ],
   "source_groups": [
     {
       "name": "🐔 Gà Vàng / Tiếu Lâm",
       "channels": [
-        {
-          "name": "⚽ [03:00 09/12] Manchester United Vs Rb Leipzig (BLV Gà Siêu Phệ + Gà Siêu Quỷ) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/126492.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/631756c938574d2095e62448ec2e741b.png",
-          "home_logo": "https://img.cltvap.cc/football/team/85f3bc66effc4225b0efb602bb5e85e3.png",
-          "away_logo": "https://img.cltvap.cc/football/team/3a07a5889e62447bb427fbb7ae023619.png",
-          "competition": "UEFA Champions League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm"
-        },
         {
           "name": "⚽ [08:15 09/12] America De Cali Vs Atletico Bucaramanga (BLV Gà Siêu Tồ) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
@@ -1269,6 +1304,16 @@
           "match_key": "10/12_03:00_dortmund_intermilan"
         },
         {
+          "name": "⚽ [03:00 10/12] Liverpool vs FC Porto (Khầy Lương Khô) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/84_liverpool.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/84_liverpool.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/81_porto.jpg",
+          "competition": "UEFA Champions League",
+          "group": "🍵 Xôi Chè TV",
+          "match_key": "10/12_03:00_liverpool_porto"
+        },
+        {
           "name": "⚽ [03:00 10/12] Stuttgart vs Lille (BLV Xôi Gấc) - Xôi Chè",
           "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
           "logo": "https://apiv3.apifootball.com/badges/3933_stuttgart.jpg",
@@ -1287,6 +1332,16 @@
           "competition": "ASEAN Club Championship",
           "group": "🍵 Xôi Chè TV",
           "match_key": "10/12_19:00_johordt_shanutd"
+        },
+        {
+          "name": "⚽ [20:30 10/12] Spain U17 vs Senegal U17 (Khầy Lương Khô) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/23131_spain-u17.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/23131_spain-u17.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/8913_senegal-u17.jpg",
+          "competition": "FIFA U17 World Cup",
+          "group": "🍵 Xôi Chè TV",
+          "match_key": "10/12_20:00_senegal_youth_spain_youth"
         }
       ]
     },
@@ -1879,131 +1934,62 @@
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvc2QtMS00NTYzNzMyLm0zdTg_dHhTZWNyZXQ9NTE5N2Q1Mjg5ZmRjYjI3YWIwNjA4YWZkZmE4NDc2NTMmdHhUaW1lPTZCMTg3MTY4IiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1796792400000&sig=qQ2mm38k_Ip3TGOnNwQ0Bg",
           "logo": "https://img.sofascore.com/api/v1/team/9/image",
           "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "09/12_03:00_birmingham_watford"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 09/12] Birmingham vs Watford (LOW QUALITY) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvR1VVVVVBQUFRUVFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796792400000&sig=AO0chc7oPE3FAfnZobuho6",
           "logo": "https://img.sofascore.com/api/v1/team/9/image",
           "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "09/12_03:00_birmingham_watford"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 09/12] West Ham vs Middlesbrough (DAZN SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pqtsspr457/out/v1/84d54201452a422293d471f2a44b6800/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/37/image",
           "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "09/12_03:00_middlesbrough_westham"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 09/12] West Ham vs Middlesbrough (beIN ENGLISH FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/37/image",
           "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "09/12_03:00_middlesbrough_westham"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 09/12] West Ham vs Middlesbrough (LOW QUALITY) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvR1VVVVVBQUFRUVFBQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1796792400000&sig=7bJXroUI3YNKrvHKABMCm-",
           "logo": "https://img.sofascore.com/api/v1/team/37/image",
           "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "group": "F4K Sport"
+        },
+        {
+          "name": "🏆 [05:30 09/12] WI-W vs PAK-W (TNT SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/213120/image",
+          "competition": "Cricket",
           "group": "F4K Sport",
-          "match_key": "09/12_03:00_middlesbrough_westham"
+          "sport": "OTHER_SPORT",
+          "match_key": "09/12_05:30_pakw_wiw"
         },
         {
-          "name": "⚽ [02:45 09/12] Blackburn vs Norwich (SportzX Live) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvaGQtZW4tMS00NTYzNzMzLm0zdTg_dHhTZWNyZXQ9ZDJmYmY2MzY3NGEwM2M1YjUxZTU5NGU5ZmQyODE2OTEmdHhUaW1lPTZCMTg3MEMzIiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1796792400000&sig=Jlcs2Y15_MuvSomlgjNCD-",
-          "logo": "https://img.sofascore.com/api/v1/team/46/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport"
+          "name": "🏆 [05:30 09/12] WI-W vs PAK-W (WILLOW FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/213120/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "09/12_05:30_pakw_wiw"
         },
         {
-          "name": "⚽ [02:45 09/12] Blackburn vs Norwich (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvR1VVVVUubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796792400000&sig=GLNz8taun-NFAcOum6YYwy",
-          "logo": "https://img.sofascore.com/api/v1/team/46/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [02:45 09/12] Millwall vs Sheffield Utd (SportzX Live) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvaGQtZW4tMS00NTYzNzM0Lm0zdTg_dHhTZWNyZXQ9ZDA0MTVhMTRjODAyNzJkM2ZhZTU2MTVhYjI1ZDI4YTImdHhUaW1lPTZCMTg3MEZDIiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1796792400000&sig=Ze4HQ332D0QHySqKwhib6F",
-          "logo": "https://img.sofascore.com/api/v1/team/25/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [02:45 09/12] Millwall vs Sheffield Utd (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvR1VVVVVBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796792400000&sig=zXyjxnRvXL9C9aagIcD620",
-          "logo": "https://img.sofascore.com/api/v1/team/25/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [02:45 09/12] QPR vs Wolves (PARAMOUNT+ FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kdvhgyemr1/out/v1/548eaa93412d4d30ab94f01198522020/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/1/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [02:45 09/12] QPR vs Wolves (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvR1VVVVVBQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1796792400000&sig=pE6WTV7UnMDjhUQiZIrRJT",
-          "logo": "https://img.sofascore.com/api/v1/team/1/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [02:45 09/12] Swansea vs Bolton (SportzX Live) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvaGQtZW4tMS00NTYzNzM3Lm0zdTg_dHhTZWNyZXQ9NjgxZDc3NzczNjkxYmI0MmU3MTU2OTU5Yzc0YWIxODkmdHhUaW1lPTZCMTg3MTE1IiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1796792400000&sig=4NTqkMJ_VrhxKFHgJ0lwEU",
-          "logo": "https://img.sofascore.com/api/v1/team/74/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [02:45 09/12] Swansea vs Bolton (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvR1VVVVVBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796792400000&sig=-ScGQBpCz-uEh3jbP_uNj9",
-          "logo": "https://img.sofascore.com/api/v1/team/74/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [02:45 09/12] West Brom vs Cardiff (SportzX Live) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvaGQtZW4tMS00NTYzNzM4Lm0zdTg_dHhTZWNyZXQ9ZDFlMWRiNDI3Y2Y2MmYwMGI4NDBhYzI0YmYyOTUzMWYmdHhUaW1lPTZCMTg3MTM5IiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1796792400000&sig=XBgZFjE07dTPNhHEMFcrZV",
-          "logo": "https://img.sofascore.com/api/v1/team/8/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [02:45 09/12] West Brom vs Cardiff (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvR1VVVVVBQUFRLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796792400000&sig=Ph1_oTtaX79bJ8FiE5pZ82",
-          "logo": "https://img.sofascore.com/api/v1/team/8/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [02:45 09/12] Wrexham vs Charlton (PARAMOUNT+ FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2rankxslmq/out/v1/1085efb6842242c6b8d788506e729f5a/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/64/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [02:45 09/12] Wrexham vs Charlton (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMS5xdWlja3Njb3JlYm9hcmR6LmNvbS9saXZlL2NoYW5uZWwzL3BsYXlsaXN0Lm0zdTg_d3NTZWNyZXQ9YmZjMDFkNzU5NDdhMWE1ZjdjNDYyYjQ3Mjc0MmFmNmImd3NBQlNUaW1lPTE3OTY3OTcxNTAiLCJyIjoiaHR0cHM6Ly9zb2NvLmRvbWFpbmtxdC5jYy8ifQ.m3u8?exp=1796792400000&sig=Zslcz9z-3lZumvJtPLS61Z",
-          "logo": "https://img.sofascore.com/api/v1/team/64/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [02:45 09/12] Wrexham vs Charlton (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvR1VVVVVBQUFRUS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1796792400000&sig=BstRJ_3u8OWZjEjlJxvMmS",
-          "logo": "https://img.sofascore.com/api/v1/team/64/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport"
+          "name": "🏆 [05:30 09/12] WI-W vs PAK-W (SKY CRICKET FHD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS83YzEzYTUxNTc2YjlmZjI2MDFmMDhmNWQ1N2RkNTE2OS9pbmRleC5tM3U4P3M9dWlYRVMyZVB0N3hUcFFuYkp4bjdEZyZlPTIwNzQ2ODQ0NzQmc2NoZW1lPWh0dHBzIiwidWEiOiJNb3ppbGxhIn0.m3u8?exp=1796792400000&sig=bluM7nntTddyaAHVx9U91F",
+          "logo": "https://img.sofascore.com/api/v1/team/213120/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "09/12_05:30_pakw_wiw"
         },
         {
           "name": "🏒 [07:00 09/12] Senators vs Ducks (TSN SPORTS FHD) - F4K Sport",
@@ -2173,33 +2159,6 @@
       "name": "🍌 Chuối Chiên TV",
       "channels": [
         {
-          "name": "⚽ [03:00 09/12] AEK Athens FC vs Galatasaray (BLV Chuối Sấy) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_130221_faa28d21.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130221_faa28d21.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125652_ed875292.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV"
-        },
-        {
-          "name": "⚽ [03:00 09/12] AEK Athens FC vs Galatasaray (BLV Chuối Sấy) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_130221_faa28d21.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130221_faa28d21.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125652_ed875292.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV"
-        },
-        {
-          "name": "⚽ [03:00 09/12] AEK Athens FC vs Galatasaray (BLV Chuối Sấy) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_130221_faa28d21.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130221_faa28d21.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125652_ed875292.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV"
-        },
-        {
           "name": "⚽ [06:00 09/12] Universitario vs Alianza Lima (BLV Trốc Tru) [FHD] - Chuối Chiên",
           "url": "https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
           "logo": "https://media.chuoichientv.net/media/uploads/20250623_133858_b768c483.png",
@@ -2228,6 +2187,36 @@
           "competition": "VĐQG Peru",
           "group": "🍌 Chuối Chiên TV",
           "match_key": "09/12_06:00_alianzalima_universitario"
+        },
+        {
+          "name": "⚽ [08:15 09/12] Millonarios vs Deportivo Cali (BLV Chuối Sấy) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_133531_9d48bb0f.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133531_9d48bb0f.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133532_3aea03a4.png",
+          "competition": "VĐQG Colombia",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "09/12_08:15_deportivo_millonarios"
+        },
+        {
+          "name": "⚽ [08:15 09/12] Millonarios vs Deportivo Cali (BLV Chuối Sấy) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_133531_9d48bb0f.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133531_9d48bb0f.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133532_3aea03a4.png",
+          "competition": "VĐQG Colombia",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "09/12_08:15_deportivo_millonarios"
+        },
+        {
+          "name": "⚽ [08:15 09/12] Millonarios vs Deportivo Cali (BLV Chuối Sấy) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_133531_9d48bb0f.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133531_9d48bb0f.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133532_3aea03a4.png",
+          "competition": "VĐQG Colombia",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "09/12_08:15_deportivo_millonarios"
         },
         {
           "name": "⚽ [10:00 09/12] INAC Kobe Leonessa W vs Albirex Niigata W (BLV Chuối Kem) [FHD] - Chuối Chiên",
@@ -2720,8 +2709,7 @@
           "url": "https://pull.digitalcdn.net/live/cfc33106dd6e4ac1a4d6a388bad4b34e/index.m3u8",
           "logo": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phel7m2wd/image/small",
           "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "match_key": "09/12_03:00_roma_scp"
+          "group": "⚡ Phá Làng TV"
         },
         {
           "name": "⚽ [15:30 09/12] Arema vs Java United F.C. (BLV LÝ LÈO) [geo] - Phá Làng TV",
@@ -2771,16 +2759,14 @@
           "url": "https://live05.wecile.app/live/19919577.m3u8",
           "logo": "https://img.cltvap.cc/football/team/d71ebda5c7fbca9093a1c2978c46f619.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "09/12_03:00_middlesbrough_westham"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [03:00 09/12] West Ham United vs CLB Middlesbrough (BLV POCARI) [hls 2] - Cola TV",
           "url": "https://live05.yefpwmc.app/live/19919577_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/d71ebda5c7fbca9093a1c2978c46f619.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "09/12_03:00_middlesbrough_westham"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [06:00 09/12] U. de Deportes vs Alianza Lima (BLV ROCKSTAR) [hls] - Cola TV",
