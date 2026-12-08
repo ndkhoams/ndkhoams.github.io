@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 20:41:26",
+  "updated_at": "2026-12-08 20:56:22",
   "live_events": [
     {
       "key": "08/12_21:00_alettifaq_kazma",
@@ -16,7 +16,7 @@
       "league": "UCL",
       "leagueName": "Champions League",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -58,7 +58,7 @@
           "match_key": "08/12_21:00_alettifaq_kazma"
         }
       ],
-      "displayTitle": "⚽ [21:00 08/12] Kazma Sc vs Al Ettifaq",
+      "displayTitle": "🔴 [21:00 08/12] Kazma Sc vs Al Ettifaq",
       "number": 1
     },
     {
@@ -457,15 +457,6 @@
           "match_key": "09/12_00:45_sabah_villarreal"
         },
         {
-          "name": "⚽ [00:45 09/12] Villarreal vs Sabah (TNT SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2819/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "09/12_00:45_sabah_villarreal"
-        },
-        {
           "name": "⚽ [00:45 09/12] Villarreal vs Sabah FA (BLV Chuối Chao) [FHD] - Chuối Chiên",
           "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
           "logo": "https://media.chuoichientv.net/media/uploads/20250623_125623_b5012a41.png",
@@ -830,15 +821,6 @@
           "match_key": "09/12_03:00_astonvilla_psg"
         },
         {
-          "name": "⚽ [03:00 09/12] Aston Villa vs PSG (TNT SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/40/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "09/12_03:00_astonvilla_psg"
-        },
-        {
           "name": "⚽ [03:00 09/12] Aston Villa vs Paris Saint-Germain (BLV Lẩu Ếch) [hls] - Bia Ôm TV",
           "url": "https://cdnhls.xbdbotv.live/live/MTk4NzI2MjU6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnI4Z2d0c2hyOTczdWxpcWp6Y2JrYWV6aw/index.m3u8",
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/aston-villa-15",
@@ -1041,15 +1023,6 @@
           "competition": "UEFA Champions League",
           "group": "🍵 Xôi Chè TV",
           "ref": "https://xoiche.live/",
-          "match_key": "09/12_03:00_bayern_slavia"
-        },
-        {
-          "name": "⚽ [03:00 09/12] Bayern vs Slavia Praha (TNT SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2672/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
           "match_key": "09/12_03:00_bayern_slavia"
         },
         {
@@ -1791,16 +1764,6 @@
       "name": "🐔 Gà Vàng / Tiếu Lâm",
       "channels": [
         {
-          "name": "⚽ [19:00 08/12] Isenmulang Kalteng Vs Persatuan Sepakbola Indonesia Jakarta (BLV Gà Siêu Kiêu) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/741294.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/b1e228ad69b6a2c235047e0a13ceb391.png",
-          "home_logo": "https://img.cltvap.cc/football/team/f73c1ea9dfcd122654135c3c80d2d2be.png",
-          "away_logo": "https://img.cltvap.cc/football/team/10db29eabad13994d9729d8983f8d21a.png",
-          "competition": "Indonesian Super League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "08/12_19:00_indonesia_isenmulangkalteng"
-        },
-        {
           "name": "⚽ [19:00 08/12] Madura United Vs Bali United (BLV Gà Siêu Ngố) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/b1e228ad69b6a2c235047e0a13ceb391.png",
@@ -2536,220 +2499,6 @@
       ]
     },
     {
-      "name": "F4K Sport",
-      "channels": [
-        {
-          "name": "⚽ [21:00 08/12] Man. United U19 vs Leipzig U19 (MU TV HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9mYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbS82Mzc0MDU0NjcxMTEyL2V1LXdlc3QtMS82MDU4MDA0MjAzMDAxL2V5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNKOS5leUpvYjNOMElqb2lZWHBsTW5wNUxtVm5jbVZ6Y3k1NU9ETjFaV0lpTENKaFkyTnZkVzUwWDJsa0lqb2lOakExT0RBd05ESXdNekF3TVNJc0ltVm9iaUk2SW1aaGMzUnNlUzVzYVhabExtSnlhV2RvZEdOdmRtVXVZMjl0SWl3aWFYTnpJam9pWW14cGRtVXRjR3hoZVdKaFkyc3RjMjkxY21ObExXRndhU0lzSW5OMVlpSTZJbkJoZEdodFlYQjBiMnRsYmlJc0ltRjFaQ0k2V3lJMk1EVTRNREEwTWpBek1EQXhJbDBzSW1wMGFTSTZJall6TnpRd05UUTJOekV4TVRJaWZRLjNGbXVUbmEzREFtWTd4bGhLNWZrNkxNcm9zcnRyUjVWc1UyUU9nWU81eTQvcGxheWxpc3QtaGxzLm0zdTgifQ.m3u8?exp=1796760000000&sig=dBr5R6Camoj9wXGNlLx5sg",
-          "logo": "https://img.sofascore.com/api/v1/team/120848/image",
-          "competition": "UEFA Youth",
-          "group": "F4K Sport",
-          "match_key": "08/12_21:00_leipzig_youth_manunitedu19_youth"
-        },
-        {
-          "name": "⚽ [21:00 08/12] Man. United U19 vs Leipzig U19 (MU TV FHD) - F4K Sport",
-          "url": "https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-dash.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/120848/image",
-          "competition": "UEFA Youth",
-          "group": "F4K Sport",
-          "match_key": "08/12_21:00_leipzig_youth_manunitedu19_youth"
-        },
-        {
-          "name": "⚽ [00:45 09/12] Villarreal vs Sabah (TNT SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2819/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "09/12_00:45_sabah_villarreal"
-        },
-        {
-          "name": "⚽ [03:00 09/12] Man Utd vs Leipzig (TNT SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/35/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "09/12_03:00_leipzig_youth_manutd_youth"
-        },
-        {
-          "name": "⚽ [03:00 09/12] Aston Villa vs PSG (TNT SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/40/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "09/12_03:00_astonvilla_psg"
-        },
-        {
-          "name": "⚽ [03:00 09/12] Bayern vs Slavia Praha (TNT SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2672/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "09/12_03:00_bayern_slavia"
-        },
-        {
-          "name": "⚽ [03:00 09/12] West Ham vs Middlesbrough (beIN ENGLISH FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/37/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "09/12_03:00_middlesbrough_westham"
-        },
-        {
-          "name": "🏆 [18:30 08/12] Benevento vs Padova (Serie BKT IT FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dkcndo0k4x/out/v1/b51df00ca8d64090a53703fdf8d6056e/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2759/image",
-          "competition": "Serie B",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "08/12_18:30_benevento_padova"
-        },
-        {
-          "name": "🏆 [18:30 08/12] Benevento vs Padova (FOX SOCCER PLUS HD) - F4K Sport",
-          "url": "https://hoast-plm.shop/playztv/links.php?id=foxsoccer.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2759/image",
-          "competition": "Serie B",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "08/12_18:30_benevento_padova"
-        },
-        {
-          "name": "🏆 [18:30 08/12] Benevento vs Padova (SD STREAM) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvR1RHVEdUQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzEyOC4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796760000000&sig=v0BY7RLNpv9pDA4kCe0Br5",
-          "logo": "https://img.sofascore.com/api/v1/team/2759/image",
-          "competition": "Serie B",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "08/12_18:30_benevento_padova"
-        },
-        {
-          "name": "🏆 [21:00 08/12] L.R. Vicenza vs Mantova (FOX SOCCER+ HD) - F4K Sport",
-          "url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2722/image",
-          "competition": "Serie B",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "08/12_21:00_mantova_vicenza"
-        },
-        {
-          "name": "🏆 [09:20 09/12] AUS vs NZ (WILLOW - FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/goovrrv9l7/out/v1/f6d1ec0d4f9a4e348b031ffeaaf76346/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "09/12_09:20_aus_nz"
-        },
-        {
-          "name": "🏆 [09:20 09/12] AUS vs NZ (WILLOW - AdFree) - F4K Sport",
-          "url": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/wzxw75qj64/out/v1/fea87485f9914869adb6a6e6ccf40469/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "09/12_09:20_aus_nz"
-        },
-        {
-          "name": "🏆 [09:20 09/12] AUS vs NZ (TNT SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "09/12_09:20_aus_nz"
-        },
-        {
-          "name": "🏆 [09:20 09/12] AUS vs NZ (AUSTRALIA TV - FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ob3N0LTY0LTIzNS0yNTAtOTkuY29udGVudGZhYnJpYy5pby9xbGlicy9pbGliQkZWVm5aRDJIc3lXMVJtaTVhdE1qZGRxMk5RL3EvaHFfXzJNSlEzb0pBbjhkdWtESlRkVXJ5ZXlkdUpBOVhWd3lpbzdxZ0tvd2NzNXVoMk1uZmlFZ0RtUFQ0NGd3aGk4c2czQkZTS0ZYcmtkOVYvcmVwL3BsYXlvdXQvZGVmYXVsdC9obHMtYWVzMTI4L3BsYXlsaXN0Lm0zdTg_YXV0aG9yaXphdGlvbj1hY3NzamM5R3FLUWhENHpncVBpY3FWWXdzd1lhQUJhQ0IzandQQVZ2a0x4MUVMMzJGMktQOERGZXFuNDRNcW5NUmh5YjNwNldwcWV1c2plaWNxOHhOekNUUGNKN0JMMVFuTXNvcUJNZEJRUTJSZjVwcWlLSHl6UkpYSDdZcUdBdHdYNXhVbnd3a1JYSHpSbkg1WEdQUHQ3NTRoNGpEbnM4bXVYczROSjhqTmU3THJ0YktzamJ5cVpyRDRLQlhaRGRXOGJkNXNuYWFrTG9qRFRzVGROOGJTRnRSbXB0dUxmanhjWm5tNk1lV3Rzb29TaGVjSFNXTjlnVEVmZnRtOUVwbVNab0tnOW5kS1VSZDNud2U1ZVM2QXZTSmZFTDZBeVFRaTlFY1NURW9BWXBmV0ZQOHp0NFZGOXlMZDdDclVvTXlSdk5SamVDVWdZVGh0QmROakp1TUhLaEs2Nlkzc0FTdUFZZnhOQzFkTDdlbm11azhwYldoSjVacXZHamhjbnM0OE5mUHFLNDg1ckNTaVF5Rk15UkZKYW9HQUJuSkp6U1lKblNaeXM0RjFwNGh2YlF3RjJTTW9oNWFSUUo5cmNORjZSNEhTcnIxcVZqZXNqRm9HdmNTVjNyZVhZV2FvMUo4OXlKMmhzWmt2czZuUWNDRHJTVnlFakhjNHpzWTRNRERzUFlhQjd0UEZ4VkdaWm1tb2pmdTE1NnIxcGM4c2pQYjJ5bmExb01DZXhSb3F5THh3V2Q4aXl0SjNqeUJHcmd4cnh0ejU4TnJEVmFCV0ppazJhJnNpZD1GOTEyQjFEQUI5MTkifQ.m3u8?exp=1796760000000&sig=ytE2ea56sGcvL7q8SVel5X",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "09/12_09:20_aus_nz"
-        },
-        {
-          "name": "🏆 [09:20 09/12] AUS vs NZ (FANCODE FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "09/12_09:20_aus_nz"
-        },
-        {
-          "name": "🏆 [09:20 09/12] AUS vs NZ (EUROSPORT FHD) - F4K Sport",
-          "url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "09/12_09:20_aus_nz"
-        },
-        {
-          "name": "🏆 [09:20 09/12] AUS vs NZ (WILLOW - ALT) - F4K Sport",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/goovrrv9l7/out/v1/f6d1ec0d4f9a4e348b031ffeaaf76346/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "09/12_09:20_aus_nz"
-        },
-        {
-          "name": "🏆 [09:20 09/12] AUS vs NZ (TAPMAD FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YWJiY2ZmMzFlYTU0MGE4MWMyYjQxYjc2MC8wMWExNGFiYzA2NDIxNTY3ZWU5MzFlMTA5ZmE1NzcvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8ifQ.m3u8?exp=1796760000000&sig=WB-WMtyFm3fn2mMcXQuU2q",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "09/12_09:20_aus_nz"
-        },
-        {
-          "name": "🏆 [09:20 09/12] AUS vs NZ (TEN SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3Rlbi1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1796760000000&sig=wiU6vis4aTzTFB1G5gCxox",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "09/12_09:20_aus_nz"
-        },
-        {
-          "name": "🏆 [09:20 09/12] AUS vs NZ (FANCODE SD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/eayjamsonn/out/v1/6c25cddab58043a6ace0ac64d97983f0/cenc-sd.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "09/12_09:20_aus_nz"
-        },
-        {
-          "name": "🏆 [09:20 09/12] AUS vs NZ (TAPMAD HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zZXJpZUFsZWFndWUuYWthbWFpemVkLm5ldC9obHMvbGl2ZS8yMTA3MTA3L0ExQDI1ODUzLXRhcG1hZC9tYXN0ZXIubTN1OCIsInIiOiJodHRwczovL3RhcG1hZC5jb20vIn0.m3u8?exp=1796760000000&sig=lx_Ks-rV8PwiOmUkvaLO2R",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "09/12_09:20_aus_nz"
-        },
-        {
-          "name": "🏆 [09:20 09/12] AUS vs NZ (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvdmlpaVoubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796760000000&sig=UV8bNy5zv1iTSw-yUv5-wW",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "09/12_09:20_aus_nz"
-        },
-        {
-          "name": "🏆 [09:20 09/12] AUS vs NZ (FANCODE [IND]) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9pbi1tYy12b2QuZmFuY29kZS5jb20vbXVtYmFpLzQyNTA2NDdfZW5nbGlzaF9obHNfYzQ3YmI4NDBjNDI1MzkwXzF0YS1kaV9oMjY0L2luZGV4Lm0zdTgiLCJ1YSI6IlJlYWN0TmF0aXZlVmlkZW8vOS4xMS4xIChMaW51eDtBbmRyb2lkIDEzKSBBbmRyb2lkWE1lZGlhMy8xLjYuMSIsInIiOiJodHRwczovL2ZhbmNvZGUuY29tLyJ9.m3u8?exp=1796760000000&sig=McAlwJiA4dzfITrH4kRxEs",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "09/12_09:20_aus_nz"
-        }
-      ]
-    },
-    {
       "name": "🍌 Chuối Chiên TV",
       "channels": [
         {
@@ -3143,8 +2892,7 @@
           "url": "https://live2.zktsva.app/live/796315.m3u8",
           "logo": "https://img.cltvap.cc/football/team/32ea0f2d506ec8181164b8563387f7f0.png",
           "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "08/12_18:30_benevento_padova"
+          "group": "⚡ Gà Vàng 33 TV"
         },
         {
           "name": "⚽ [19:00 08/12] Isenmulang Kalteng vs Persatuan Sepakbola Indonesia Jakarta (BLV Gà Siêu Kiêu) [hls] - Gà Vàng 33 TV",
@@ -3260,32 +3008,28 @@
           "url": "https://live05.wecile.app/live/87379114.m3u8",
           "logo": "https://img.cltvap.cc/football/team/32ea0f2d506ec8181164b8563387f7f0.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "08/12_18:30_benevento_padova"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [18:30 08/12] CLB Benevento vs Calcio Padova (BLV Cozy) [hls 2] - Cola TV",
           "url": "https://live05.yefpwmc.app/live/87379114_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/32ea0f2d506ec8181164b8563387f7f0.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "08/12_18:30_benevento_padova"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "🏀 [18:35 08/12] Shandong Hi-Speed vs Zhejiang East Sunshine Medicine (BLV TARZAAN) [hls] - Cola TV",
           "url": "https://live05.wecile.app/live/56998120.m3u8",
           "logo": "https://img.cltvap.cc/basketball/team/fd94971d5354c254a48249ad402cfb92.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "08/12_18:35_shandonghispeed_zhejiangeastsunshinemedicine"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "🏀 [18:35 08/12] Shandong Hi-Speed vs Zhejiang East Sunshine Medicine (BLV TARZAAN) [hls 2] - Cola TV",
           "url": "https://live05.yefpwmc.app/live/56998120_tsc.m3u8",
           "logo": "https://img.cltvap.cc/basketball/team/fd94971d5354c254a48249ad402cfb92.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "08/12_18:35_shandonghispeed_zhejiangeastsunshinemedicine"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [19:00 08/12] Adhyaksa FC Banten vs Persija Jakarta (BLV WARRIOR) [hls] - Cola TV",
@@ -3649,8 +3393,7 @@
           "url": "https://tntlrahk96liv.vcdn.cloud/1796618168_hd/1796618168_hd@720p.m3u8",
           "logo": "https://cdn.keobongvip.digital/images/basketball-teams/5e5e6dd519553b0782b6ad7cda315e98.png",
           "competition": "",
-          "group": "⚡ Giờ Vàng TV",
-          "match_key": "08/12_18:35_shandonghispeedkirin_zhejianglions"
+          "group": "⚡ Giờ Vàng TV"
         },
         {
           "name": "🏐 [20:00 08/12] NEC Red Rockets Nữ vs Eczacibasi Nữ (BLV Sún) [hls] - Giờ Vàng TV",
@@ -3669,8 +3412,7 @@
           "url": "https://playback.livetl002.com/live/6ad310e0f72fb30b98548582.m3u8",
           "logo": "https://static.sportsfeed.pro/basketball/team/fd94971d5354c254a48249ad402cfb92.png",
           "competition": "",
-          "group": "⚡ Gà Vàng 24h TV",
-          "match_key": "08/12_18:35_shandonghispeedkirin_zhejiangguangshalions24htv"
+          "group": "⚡ Gà Vàng 24h TV"
         },
         {
           "name": "⚽ [03:00 09/12] Bayern Munich vs Slavia Praha (BLV Lữ Bố.Vip) [hls] - Gà Vàng 24h TV",
@@ -4328,7 +4070,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 08/12] Manchester United U19 vs RB Leipzig U19 (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796740810-0-0-f05e736e43d58c2dfd5d93d2412b9e12",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796741710-0-0-9f87a2048ce07ba21e9f8b11547bd006",
           "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "UEFA YL",
           "group": "🐿️ SocoLive",
@@ -4336,7 +4078,7 @@
         },
         {
           "name": "⚽ [LIVE 08/12] Al-Jabalain vs Al-Jandal (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796740810-0-0-83910cfe7c46ddde5bd7525782110881",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796741710-0-0-3366742099592386eaae830bebdb89df",
           "logo": "https://sta.vnres.co/file/common/20261208/b9a94f8847ea7cf4232549bc2f04fa0d.jpg",
           "competition": "KSA D1",
           "group": "🐿️ SocoLive",
