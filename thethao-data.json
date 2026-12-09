@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 00:17:27",
+  "updated_at": "2026-12-10 00:32:26",
   "live_events": [
     {
       "key": "09/12_22:30_neom_shabhadramawt",
@@ -49,7 +49,7 @@
       "league": "UCL",
       "leagueName": "Champions League",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -95,6 +95,24 @@
         {
           "name": "⚽ [00:45 10/12] Real Betis vs Como (CBS SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2816/image",
+          "competition": "UCL",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "10/12_00:45_betis_como"
+        },
+        {
+          "name": "⚽ [00:45 10/12] Real Betis vs Como (TAPMAD - FHD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0NWQ4MjNkNTE1ZmM2MDBiMWUzZTk2ODNkZS8wMWExNDVkYzE1NzUxZWE1NDBhODFjMmI0MWI3NTQvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8iLCJvIjoiaHR0cHM6Ly90YXBtYWQuY29tIn0.m3u8?exp=1796860800000&sig=UcP6FJ9Wy2Wdr2Q81-k_2t",
+          "logo": "https://img.sofascore.com/api/v1/team/2816/image",
+          "competition": "UCL",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "10/12_00:45_betis_como"
+        },
+        {
+          "name": "⚽ [00:45 10/12] Real Betis vs Como (PARAMOUNT+ HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIxOTYvbG9hZC1wbGF5bGlzdCIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0L3xvcmlnaW49aHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldHx1c2VyLWFnZW50PU1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNDMuMC4wLjAgU2FmYXJpLzUzNy4zNiJ9.m3u8?exp=1796860800000&sig=7LQeu1YyEePKrxp5ZkGzku",
           "logo": "https://img.sofascore.com/api/v1/team/2816/image",
           "competition": "UCL",
           "group": "F4K Sport",
@@ -198,7 +216,7 @@
           "match_key": "10/12_00:45_betis_como"
         }
       ],
-      "displayTitle": "⚽ [00:45 10/12] Real Betis vs Como",
+      "displayTitle": "🔴 [00:45 10/12] Real Betis vs Como",
       "number": 2
     },
     {
@@ -216,7 +234,7 @@
       "league": "UCL",
       "leagueName": "Champions League",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -329,7 +347,7 @@
           "match_key": "10/12_00:45_shakhtardonetsk_slovanbratislava"
         }
       ],
-      "displayTitle": "⚽ [00:45 10/12] Slovan Bratislava vs Shakhtar Donetsk",
+      "displayTitle": "🔴 [00:45 10/12] Slovan Bratislava vs Shakhtar Donetsk",
       "number": 3
     },
     {
@@ -2607,6 +2625,16 @@
       "name": "🍵 Xôi Chè TV",
       "channels": [
         {
+          "name": "⚽ [00:45 10/12] Betis vs Como (BLV Khô Cá) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/7261_real-betis.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/7261_real-betis.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/8239_como.jpg",
+          "competition": "UEFA Champions League",
+          "group": "🍵 Xôi Chè TV",
+          "match_key": "10/12_00:45_betis_como"
+        },
+        {
           "name": "⚽ [00:45 10/12] Slovan Bratislava vs Shakhtar Donetsk (BLV Tam Mao) - Xôi Chè",
           "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
           "logo": "https://apiv3.apifootball.com/badges/6565_slovan-bratislava.jpg",
@@ -2624,16 +2652,6 @@
           "away_logo": "https://apiv3.apifootball.com/badges/7258_athletic-club.jpg",
           "competition": "La Liga",
           "group": "🍵 Xôi Chè TV"
-        },
-        {
-          "name": "⚽ [00:45 10/12] Betis vs Como (BLV Khô Cá) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/7261_real-betis.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/7261_real-betis.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/8239_como.jpg",
-          "competition": "UEFA Champions League",
-          "group": "🍵 Xôi Chè TV",
-          "match_key": "10/12_00:45_betis_como"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV Khô Cóc) - Xôi Chè",
@@ -2847,6 +2865,22 @@
         {
           "name": "⚽ [00:45 10/12] Real Betis vs Como (CBS SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2816/image",
+          "competition": "UCL",
+          "group": "F4K Sport",
+          "match_key": "10/12_00:45_betis_como"
+        },
+        {
+          "name": "⚽ [00:45 10/12] Real Betis vs Como (TAPMAD - FHD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0NWQ4MjNkNTE1ZmM2MDBiMWUzZTk2ODNkZS8wMWExNDVkYzE1NzUxZWE1NDBhODFjMmI0MWI3NTQvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8iLCJvIjoiaHR0cHM6Ly90YXBtYWQuY29tIn0.m3u8?exp=1796860800000&sig=UcP6FJ9Wy2Wdr2Q81-k_2t",
+          "logo": "https://img.sofascore.com/api/v1/team/2816/image",
+          "competition": "UCL",
+          "group": "F4K Sport",
+          "match_key": "10/12_00:45_betis_como"
+        },
+        {
+          "name": "⚽ [00:45 10/12] Real Betis vs Como (PARAMOUNT+ HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIxOTYvbG9hZC1wbGF5bGlzdCIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0L3xvcmlnaW49aHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldHx1c2VyLWFnZW50PU1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNDMuMC4wLjAgU2FmYXJpLzUzNy4zNiJ9.m3u8?exp=1796860800000&sig=7LQeu1YyEePKrxp5ZkGzku",
           "logo": "https://img.sofascore.com/api/v1/team/2816/image",
           "competition": "UCL",
           "group": "F4K Sport",
@@ -3836,7 +3870,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 10/12] Al Khaldiya vs Al Kuwait SC (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1796840170-0-0-97905282c9b8d47501f403d6dd4fd06b",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1796841070-0-0-d8241fb139b6aa79cf41e12c34b7ca58",
           "logo": "https://sta.vnres.co/file/common/20261208/89ca3a29b4f40d32850cae6c7777179a.jpg",
           "competition": "ACL2",
           "group": "🐿️ SocoLive",
@@ -3844,7 +3878,7 @@
         },
         {
           "name": "⚽ [LIVE 10/12] Al Wahda(UAE) vs Nasaf Qarshi (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796840170-0-0-60f8aff5fe39d17edfdbd8d6c4eb1ab3",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796841070-0-0-80ca7b1c6ae7603528638c86f67602bd",
           "logo": "https://sta.vnres.co/file/common/20261209/76126c480190c287854ec57f7c77391d.jpg",
           "competition": "ACL2",
           "group": "🐿️ SocoLive",
