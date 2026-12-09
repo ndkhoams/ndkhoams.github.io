@@ -1,1387 +1,6 @@
 {
-  "updated_at": "2026-12-10 04:51:28",
+  "updated_at": "2026-12-10 05:06:26",
   "live_events": [
-    {
-      "key": "10/12_03:00_arsenal_realmadrid",
-      "match_key": "10/12_03:00_arsenal_realmadrid",
-      "c_home": "arsenal",
-      "c_away": "realmadrid",
-      "homeTeam": "Arsenal",
-      "awayTeam": "Real Madrid",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-      "time": "03:00",
-      "date": "10/12",
-      "timestamp": 1796846400000,
-      "league": "UCL",
-      "leagueName": "Champions League",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [03:00 10/12] Arsenal Vs Real Madrid (BLV Gà Siêu Phệ + Gà Siêu Quỷ) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/126492.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/631756c938574d2095e62448ec2e741b.png",
-          "home_logo": "https://img.cltvap.cc/football/team/10ea668ae8bd495eba6759f5cbf51898.png",
-          "away_logo": "https://img.cltvap.cc/football/team/5d83fbd4a22c445080c53e8ab832a889.png",
-          "competition": "UEFA Champions League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV Khô Cóc) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
-          "logo": "https://apiv3.apifootball.com/badges/141_arsenal-fc.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/141_arsenal-fc.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/76_real-madrid.jpg",
-          "competition": "UEFA Champions League",
-          "group": "🍵 Xôi Chè TV",
-          "ref": "https://xoiche.live/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/u04aantmue/out/v1/4f5764fbdc004314b7f69229c45a30e5/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/42/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (PARAMOUNT+ FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n3cbcf8iey/out/v1/637591506c354904a9b6143a0bc5f143/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/42/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (SonyLiv PPV - FHD) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/lvkzckmsr0/out/v1/7a034f7fd6fb493f9610afe705d45ebf/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/42/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (TNT SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/42/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (SportzX ARABIC) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly8xMWlwdHYuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vYmVpbjEvNzIwcC9tYW5pZmVzdC5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTY7IEEwMDEgQnVpbGQvQlAyQS4yNTA2MDUuMDMxLkEzOyB3dikgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgVmVyc2lvbi80LjAgQ2hyb21lLzE1OC4wLjgxMjcuOTIgTW9iaWxlIFNhZmFyaS81MzcuMzYifQ.m3u8?exp=1796875200000&sig=fwXTFNgIFThKlKSxi8tTUD",
-          "logo": "https://img.sofascore.com/api/v1/team/42/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (PARAMOUNT+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIyMDEvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796875200000&sig=_H0Hc6DCqwZJ4j5c90Qu8c",
-          "logo": "https://img.sofascore.com/api/v1/team/42/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (TNT SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIyMDAvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796875200000&sig=QgaMASi-9iD78eA0rrFN-l",
-          "logo": "https://img.sofascore.com/api/v1/team/42/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (ARABIC LIVE HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly95Lmtra29vb3JhMS5jb20vY2RuL2xpdmUzL21hc3Rlci5tM3U4In0.m3u8?exp=1796875200000&sig=iR04pVlbDEK-dv3-S6SUE-",
-          "logo": "https://img.sofascore.com/api/v1/team/42/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (DAZN SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIxOTkvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796875200000&sig=PNIA7SNosfkJnERGBpM_dA",
-          "logo": "https://img.sofascore.com/api/v1/team/42/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (TAPMAD - FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0NTZmMTI0ZDE1ZmM2MDBiMWUzZTk2ODNkNy8wMWExNDU5OTBlYmExNWZjNjBlOTFlMTc4NmIwNTQvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8iLCJvIjoiaHR0cHM6Ly90YXBtYWQuY29tIn0.m3u8?exp=1796875200000&sig=tFTRM_IjtU9oiCCZNeBDAS",
-          "logo": "https://img.sofascore.com/api/v1/team/42/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (beIN ARABIC HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jcDExLmFkYWJtZWRpYS5jb20vaGxzMi9iZWluMS5tM3U4In0.m3u8?exp=1796875200000&sig=SPb4P0JDiElpbmTf_9iyYl",
-          "logo": "https://img.sofascore.com/api/v1/team/42/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (beIN ARABIC SD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly81YmxvZ3NpbW8ubGlua3BjLm5ldC9teS8xMTEvaW5kZXgubTN1OCIsInIiOiJodHRwczovLzQ0NDQ0NGJsb2dzc2ltby5ibG9nc3BvdC5jb20vIn0.m3u8?exp=1796875200000&sig=szgWlME0WolWBK70dJh2fX",
-          "logo": "https://img.sofascore.com/api/v1/team/42/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (SportzX Live) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvc2QtMS00NjI4MzU5Lm0zdTg_dHhTZWNyZXQ9YjBiYmFjNDI4MDI5MWUzMmFmZjg0YjJiZDNlZGQ3MDkmdHhUaW1lPTZCMTlDNTgyIiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1796875200000&sig=TZZp7Bl2b6XJcTxjcSbfBW",
-          "logo": "https://img.sofascore.com/api/v1/team/42/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9oZGw0Lmh6emRrai5jbi9saXZlLzY0NTUxMjcxLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796875200000&sig=ImsYxw-NClMIzpBwPyHUWi",
-          "logo": "https://img.sofascore.com/api/v1/team/42/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41MC9obHMvU1pTWlNaQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796875200000&sig=KqP5_xs3wksg7iXcjJa6LX",
-          "logo": "https://img.sofascore.com/api/v1/team/42/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (SonyLiv (ENG)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjEyMDMwNi9Gb290bGl2ZTA5MTIvRU5HL3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTY4ODgwNjR-YWNsPS8qfmlkPTU0NDMzNDIxMDIyMTE5MzY5MTYzMjc1NDMxMTg2MzA2fmhtYWM9YjdlYmNjZTMwOTJiMDg5OWM0Mzk3MzMyMjdmMmE3MDgzM2QzNWRiMjViNjQ1NmM1MzhkOTQ4YTA2Mjc2NjczZCIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796875200000&sig=MY30WlTcFg6jNalKuHJIKk",
-          "logo": "https://img.sofascore.com/api/v1/team/42/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (SonyLiv (HIN)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjEyMDMwMS9Gb290bGl2ZTA5MTIvSElOL3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTY4ODgwNjR-YWNsPS8qfmlkPTU0NDMzNDIxMDIyMTE5MzY5MTYzMjc1NDMxMTg2MzA2fmhtYWM9YjdlYmNjZTMwOTJiMDg5OWM0Mzk3MzMyMjdmMmE3MDgzM2QzNWRiMjViNjQ1NmM1MzhkOTQ4YTA2Mjc2NjczZCIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796875200000&sig=0-bgCw2nc75oul0G4uUFTI",
-          "logo": "https://img.sofascore.com/api/v1/team/42/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (SonyLiv (TAM)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjEyMDMwMy9Gb290bGl2ZTA5MTIvVEFNL3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTY4ODgwNjR-YWNsPS8qfmlkPTU0NDMzNDIxMDIyMTE5MzY5MTYzMjc1NDMxMTg2MzA2fmhtYWM9YjdlYmNjZTMwOTJiMDg5OWM0Mzk3MzMyMjdmMmE3MDgzM2QzNWRiMjViNjQ1NmM1MzhkOTQ4YTA2Mjc2NjczZCIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796875200000&sig=pyabhWtMVV2a5btZzBB3Uq",
-          "logo": "https://img.sofascore.com/api/v1/team/42/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (SonyLiv (TEL)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjEyMDMwNy9Gb290bGl2ZTA5MTIvVEVML3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTY4ODgwNjR-YWNsPS8qfmlkPTU0NDMzNDIxMDIyMTE5MzY5MTYzMjc1NDMxMTg2MzA2fmhtYWM9YjdlYmNjZTMwOTJiMDg5OWM0Mzk3MzMyMjdmMmE3MDgzM2QzNWRiMjViNjQ1NmM1MzhkOTQ4YTA2Mjc2NjczZCIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796875200000&sig=-Q9158Qx1Me6KG1CJp4LYG",
-          "logo": "https://img.sofascore.com/api/v1/team/42/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (SonyLiv (KAN)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjEyMDMwNC9Gb290bGl2ZTA5MTIvS0FOL3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTY4ODgwNjR-YWNsPS8qfmlkPTU0NDMzNDIxMDIyMTE5MzY5MTYzMjc1NDMxMTg2MzA2fmhtYWM9YjdlYmNjZTMwOTJiMDg5OWM0Mzk3MzMyMjdmMmE3MDgzM2QzNWRiMjViNjQ1NmM1MzhkOTQ4YTA2Mjc2NjczZCIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796875200000&sig=hAEB5OvsjHUl_MA1TmPvtC",
-          "logo": "https://img.sofascore.com/api/v1/team/42/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV Chuối Già) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125625_9a1b10da.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV Chuối Già) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125625_9a1b10da.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV Chuối Già) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125625_9a1b10da.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [20:00 09/12] Arsenal U19 vs Real Madrid U19 (BLV Trốc Tru) [FHD] [hls] - Chuối Chiên TV",
-          "url": "https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134431_10ca77e6.png",
-          "competition": "",
-          "group": "⚡ Chuối Chiên TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [20:00 09/12] Arsenal U19 vs Real Madrid U19 (BLV Nếp Cẩm) [hls] - Sao Kê TV",
-          "url": "https://wtyi0525.edgemaxcdn.org/live/x4-hd-1111/playlist.m3u8",
-          "logo": "https://static.flashscore.com/res/image/data/nTA3yg96-0KPo4rhR.png",
-          "competition": "",
-          "group": "⚡ Sao Kê TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [20:00 09/12] Arsenal U19 vs Real Madrid U19 (BLV Nguyễn Ánh) - Vua Sân Cỏ TV",
-          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-11.m3u8",
-          "logo": "https://global-cdn.cdnx.tech/football/team/361260e39f38a6fdd23d64eec1530ba1.png",
-          "competition": "",
-          "group": "⚡ Vua Sân Cỏ TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [20:00 09/12] Arsenal U19 vs Real Madrid U19 (BLV FANTA) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/16226575.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/361260e39f38a6fdd23d64eec1530ba1.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [20:00 09/12] Arsenal U19 vs Real Madrid U19 (BLV FANTA) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/16226575_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/361260e39f38a6fdd23d64eec1530ba1.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV Chuối Già) [FHD] [hls] - Chuối Chiên TV",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png",
-          "competition": "",
-          "group": "⚡ Chuối Chiên TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV Vịt Nướng) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk4NzI1OTE6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmM3aWNkZ204eG44M3VoeGtud3I3aGJrYg/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/arsenal-19",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV Lẩu Ếch) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk4NzI1OTE6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmJvb3BoZG9yczR5aTVlemRuM2dmOWMxbA/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/arsenal-19",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV SAPPHIRE) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk4NzI1OTE6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmlxZHpraWVvY2VjMGx0bjJzMHNocDkyZg/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/arsenal-19",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV NGƯỜI RÂM) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/ars-real-c1/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/cc8720ad-bed8-4a4a-b194-d167c37e18ac",
-          "competition": "",
-          "group": "⚡ S8 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV Gà Siêu Phệ + Gà Siêu Quỷ) [hls] - Gà Vàng 33 TV",
-          "url": "https://live2.zktsva.app/live/126492.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/10ea668ae8bd495eba6759f5cbf51898.png",
-          "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV Ricky) [hls] - Sao Kê TV",
-          "url": "https://wtyi0525.edgemaxcdn.org/live/x83-hd-1111/playlist.m3u8",
-          "logo": "https://static.flashscore.com/res/image/data/0n1ffK6k-vcNAdtF9.png",
-          "competition": "",
-          "group": "⚡ Sao Kê TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV Ngô Quyền) - Vua Sân Cỏ TV",
-          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-10.m3u8",
-          "logo": "https://global-cdn.cdnx.tech/football/team/d6f5debc456da1119256ab66462ab510.png",
-          "competition": "",
-          "group": "⚡ Vua Sân Cỏ TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid CF (BLV SODA) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/02456966.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/d6f5debc456da1119256ab66462ab510.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid CF (BLV SODA) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/02456966_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/d6f5debc456da1119256ab66462ab510.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV LÝ LÀNG LÁ) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/1f85325d66794a3bbac9c377cbe3386e/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small",
-          "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV LÝ LA LÀNG) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/f5d81a56c554493c83b850484aa39ae7/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small",
-          "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        }
-      ],
-      "displayTitle": "🔴 [03:00 10/12] Arsenal vs Real Madrid",
-      "number": 1
-    },
-    {
-      "key": "10/12_03:00_liverpool_porto",
-      "match_key": "10/12_03:00_liverpool_porto",
-      "c_home": "liverpool",
-      "c_away": "porto",
-      "homeTeam": "Liverpool",
-      "awayTeam": "Porto",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-      "awayLogo": "https://media.chuoichientv.net/media/uploads/20250623_125615_3ace82b6.png",
-      "time": "03:00",
-      "date": "10/12",
-      "timestamp": 1796846400000,
-      "league": "UCL",
-      "leagueName": "Champions League",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [03:00 10/12] Liverpool Vs Fc Porto (BLV Gà Siêu Gáy) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/631756c938574d2095e62448ec2e741b.png",
-          "home_logo": "https://img.cltvap.cc/football/team/b3df4496e857030cbd50532969bad9a6.png",
-          "away_logo": "https://img.cltvap.cc/football/team/83aa826e3c45d5047a8c917fb0b41a5e.png",
-          "competition": "UEFA Champions League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs FC Porto (Khầy Lương Khô) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/84_liverpool.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/84_liverpool.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/81_porto.jpg",
-          "competition": "UEFA Champions League",
-          "group": "🍵 Xôi Chè TV",
-          "ref": "https://xoiche.live/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs Porto (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c8qexdbvby/out/v1/259f6f74390645ba8c395fc7eea303bd/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs Porto (PARAMOUNT+ FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ycpmhwq0g5/out/v1/1650d7fb9ceb4e53ad807820ffc422ba/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs Porto (SonyLiv PPV - FHD) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wtqsdgaio0/out/v1/613d47614b4f45e69d95f86bf079d93d/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs Porto (TNT SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs Porto (TWO SPORTS FHD) - F4K Sport",
-          "url": "https://d3r8pf1u64jsoc.cloudfront.net/out/v1/376321a2e3cc434baf3805af05a9aaac/index.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs Porto (DAZN DE FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a41ulnf0yb/out/v1/1eaded952d2a4bfebe135a2e30202c26/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs Porto (TAPMAD - FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YTRjZDkzNjE1ZmM2MDBiMWUzZTk2ODNlOC8wMWExNGE1NzYxNTQxNTY3ZWU5MzFlMTA5ZmE1NzYvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8iLCJvIjoiaHR0cHM6Ly90YXBtYWQuY29tIn0.m3u8?exp=1796875200000&sig=8b-0pHQ_gPXvLHgyLl-4bn",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs Porto (PARAMOUNT+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIyMDMvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796875200000&sig=fVEpg3xvMbK0w96KIUU3iy",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs Porto (TNT SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIyMDQvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796875200000&sig=3hhDPgp-g_fUSkck8wTIFS",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs Porto (SportzX Live) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvaGQtZW4tMS00NjI4NDUzLm0zdTg_dHhTZWNyZXQ9NmE0NGJjMjc1YmFiMDQ3N2VhYjIwOWE0ZDFjNWQ4YzMmdHhUaW1lPTZCMTlDODJGIiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1796875200000&sig=TrFfWgDCxiVzop5n26TMHQ",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs Porto (SonyLiv (Asia)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255bXRtbmV3LWFrYW1haXplZC5wYWdlcy5kZXYvaGxzL2xpdmUvMjEyMDI5OS9Gb290bGl2ZTA5MTIvRU5HL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxNTguMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xNTguMCIsInIiOiJodHRwczovL3d3dy5zb255bGl2LmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuc29ueWxpdi5jb20ifQ.m3u8?exp=1796875200000&sig=9OAaA0uUvHaHuQqJZBJh9F",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs Porto (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9oZGw0Lmh6emRrai5jbi9saXZlLzI0NDgxMjAwLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796875200000&sig=pEsRHkoOSttNslf-Eh8ZnQ",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs Porto (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvU1pTWlNaQUFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796875200000&sig=2jccSFhFD8lr9dowlsOeS_",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs FC Porto (BLV Chuối Lửa) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125615_3ace82b6.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs FC Porto (BLV Chuối Lửa) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125615_3ace82b6.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs FC Porto (BLV Chuối Lửa) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125615_3ace82b6.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [22:00 09/12] 🟡 Liverpool U19 vs Porto U19 (BLV Chuối Sấy) [FHD] [hls] - Chuối Chiên TV",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134413_fb7df29e.png",
-          "competition": "",
-          "group": "⚡ Chuối Chiên TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [22:00 09/12] Liverpool U19 vs Fc Porto U19 (BLV NGƯỜI SÓI) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/liv-porto-uefayouth/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/706fafa3-d0a1-48a8-b005-1de8a8aae0a4",
-          "competition": "",
-          "group": "⚡ S8 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [22:00 09/12] 🟡 Liverpool U19 vs FC Porto U19 (BLV Gà Siêu Tồ) [hls] - Gà Vàng 33 TV",
-          "url": "https://live2.zktsva.app/live/796315.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/3e944ec9bfba71dbb16dea25da6ca94a.png",
-          "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [22:00 09/12] 🟡 Liverpool U19 vs FC Porto U19 (BLV Long Ruồi) [hls] - Sao Kê TV",
-          "url": "https://wtyi0525.edgemaxcdn.org/live/x1-hd-1111/playlist.m3u8",
-          "logo": "https://static.flashscore.com/res/image/data/6yPR7WU0-ChhrAth3.png",
-          "competition": "",
-          "group": "⚡ Sao Kê TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [22:00 09/12] 🟡 Liverpool U19 vs FC Porto U19 (BLV Triệu Hằng) - Vua Sân Cỏ TV",
-          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-20.m3u8",
-          "logo": "https://global-cdn.cdnx.tech/football/team/739d0996bb928d288e8cd91ff93832bb.png",
-          "competition": "",
-          "group": "⚡ Vua Sân Cỏ TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [22:00 09/12] Liverpool U19 vs FC Porto U19 (BLV MONSTER) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/75915087.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/739d0996bb928d288e8cd91ff93832bb.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [22:00 09/12] Liverpool U19 vs FC Porto U19 (BLV MONSTER) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/75915087_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/739d0996bb928d288e8cd91ff93832bb.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [22:00 09/12] Liverpool U19 vs FC Porto U19 (BLV LÝ LẠNH LÙNG) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/4a46f93b5afc4a4e938bed624e335277/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/x7lm7pho54xm2wd/image/small",
-          "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs FC Porto (BLV Chuối Lửa) [FHD] [hls] - Chuối Chiên TV",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "competition": "",
-          "group": "⚡ Chuối Chiên TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs Porto (BLV SAPPORO) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk4NzI2MjE6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnN2dHRpdTBjcXkwdjk4MGNnY3JxenFzNA/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/liverpool-8",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs FC Porto (BLV NGƯỜI CAT) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/liv-porto-c1/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/706fafa3-d0a1-48a8-b005-1de8a8aae0a4",
-          "competition": "",
-          "group": "⚡ S8 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs FC Porto (BLV Bút Chì) [hls] - Sao Kê TV",
-          "url": "https://wtyi0525.edgemaxcdn.org/live/x22-hd-1111/playlist.m3u8",
-          "logo": "https://static.flashscore.com/res/image/data/nBClzyne-KCp4zq5F.png",
-          "competition": "",
-          "group": "⚡ Sao Kê TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs FC Porto (BLV Lê Lợi) - Vua Sân Cỏ TV",
-          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-6.m3u8",
-          "logo": "https://global-cdn.cdnx.tech/football/team/1cb3d08adac0e2dc1c4f10429d055bfe.png",
-          "competition": "",
-          "group": "⚡ Vua Sân Cỏ TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs FC Porto (BLV LÝ LẦY LỘI) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/a2443ae478b2478abc1dd0877b04a849/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small",
-          "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_liverpool_porto"
-        }
-      ],
-      "displayTitle": "🔴 [03:00 10/12] Liverpool vs Porto",
-      "number": 2
-    },
-    {
-      "key": "10/12_03:00_atleticomadrid_psv",
-      "match_key": "10/12_03:00_atleticomadrid_psv",
-      "c_home": "psv",
-      "c_away": "atleticomadrid",
-      "homeTeam": "PSV Eindhoven",
-      "awayTeam": "Atletico Madrid",
-      "homeLogo": "https://media.chuoichientv.net/media/uploads/20250623_125609_589be2c0.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-      "time": "03:00",
-      "date": "10/12",
-      "timestamp": 1796846400000,
-      "league": "UCL",
-      "leagueName": "Champions League",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [03:00 10/12] Psv Eindhoven Vs Atletico Madrid (BLV Gà Siêu Ngố) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/631756c938574d2095e62448ec2e741b.png",
-          "home_logo": "https://img.cltvap.cc/football/team/161a341db6e5466e93700c31403bcdc3.png",
-          "away_logo": "https://img.cltvap.cc/football/team/10cc5b7340144b8eb8238166e64bd62f.png",
-          "competition": "UEFA Champions League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
-        },
-        {
-          "name": "⚽ [03:00 10/12] PSV vs Atl. Madrid (BLV Tam Mao) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/150_psv.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/150_psv.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/73_atletico-de-madrid.jpg",
-          "competition": "UEFA Champions League",
-          "group": "🍵 Xôi Chè TV",
-          "ref": "https://xoiche.live/",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
-        },
-        {
-          "name": "⚽ [03:00 10/12] PSV vs Atlético Madrid (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xwbdfg2tmf/out/v1/6a821c8e363545cab3cdaa2623119756/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2952/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
-        },
-        {
-          "name": "⚽ [03:00 10/12] PSV vs Atlético Madrid (PARAMOUNT+ FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c6j080zsmf/out/v1/628ec6d3a0a045d28ffc410e0f36a970/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2952/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
-        },
-        {
-          "name": "⚽ [03:00 10/12] PSV vs Atlético Madrid (PRIME VIDEO FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tnle6ybwcr/out/v1/83babec7f5b048328cad335722e38584/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2952/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
-        },
-        {
-          "name": "⚽ [03:00 10/12] PSV vs Atlético Madrid (DAZN DE FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zn4i1ucvz6/out/v1/9c1bfec911754ffe9317e3014b9c2f29/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2952/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
-        },
-        {
-          "name": "⚽ [03:00 10/12] PSV vs Atlético Madrid (SonyLiv (Asia)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255bXRtbmV3LWFrYW1haXplZC5wYWdlcy5kZXYvaGxzL2xpdmUvMjAzNzE0Mi9Gb290bGl2ZTA5MTIvRU5HL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxNTguMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xNTguMCIsInIiOiJodHRwczovL3d3dy5zb255bGl2LmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuc29ueWxpdi5jb20ifQ.m3u8?exp=1796875200000&sig=SoUC8h2NfBX3oezc3a-sm4",
-          "logo": "https://img.sofascore.com/api/v1/team/2952/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
-        },
-        {
-          "name": "⚽ [03:00 10/12] PSV vs Atlético Madrid (SportzX TV+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9oZGw0Lmh6emRrai5jbi9saXZlLzYxNjY5MDYzLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796875200000&sig=wvzn0AOvmnmp1bUtdNdYt7",
-          "logo": "https://img.sofascore.com/api/v1/team/2952/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
-        },
-        {
-          "name": "⚽ [03:00 10/12] PSV vs Atlético Madrid (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvU1pTWlNaQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1796875200000&sig=rz4-rX-WNZx_jpuQc_MP69",
-          "logo": "https://img.sofascore.com/api/v1/team/2952/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
-        },
-        {
-          "name": "⚽ [03:00 10/12] PSV Eindhoven vs Atletico Madrid (BLV Chuối Chao) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125609_589be2c0.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125609_589be2c0.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_72c24d7d.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
-        },
-        {
-          "name": "⚽ [03:00 10/12] PSV Eindhoven vs Atletico Madrid (BLV Chuối Chao) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125609_589be2c0.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125609_589be2c0.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_72c24d7d.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
-        },
-        {
-          "name": "⚽ [03:00 10/12] PSV Eindhoven vs Atletico Madrid (BLV Chuối Chao) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125609_589be2c0.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125609_589be2c0.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_72c24d7d.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
-        },
-        {
-          "name": "⚽ [03:00 10/12] PSV Eindhoven vs Atlético Madrid (BLV HÀU NƯỚNG) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk4NzM3NDM6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnczNm00dGxhNmwwdnNvaTYxd2lteGdkbA/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/psv-682",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
-        },
-        {
-          "name": "⚽ [03:00 10/12] PSV Eindhoven vs Atletico Madrid (BLV NGƯỜI NHỆN) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/psv-atm-c1/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/4ccf68ec-af09-41ba-a41a-e0718aa11d28",
-          "competition": "",
-          "group": "⚡ S8 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
-        },
-        {
-          "name": "⚽ [03:00 10/12] PSV Eindhoven vs Atl. Madrid (BLV LÃM LÀNG) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/ed06041eadea41e289e80194f08a1e28/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/p3glrw7h5klqdyj/image/small",
-          "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
-        }
-      ],
-      "displayTitle": "🔴 [03:00 10/12] PSV Eindhoven vs Atletico Madrid",
-      "number": 3
-    },
-    {
-      "key": "10/12_03:00_dortmund_intermilan",
-      "match_key": "10/12_03:00_dortmund_intermilan",
-      "c_home": "dortmund",
-      "c_away": "intermilan",
-      "homeTeam": "Borussia Dortmund",
-      "awayTeam": "Inter Milan",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-      "time": "03:00",
-      "date": "10/12",
-      "timestamp": 1796846400000,
-      "league": "UCL",
-      "leagueName": "Champions League",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [03:00 10/12] Borussia Dortmund Vs Inter Milan (BLV Gà Ô Long) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/432017.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/631756c938574d2095e62448ec2e741b.png",
-          "home_logo": "https://img.cltvap.cc/football/team/7bdb9eee769c433798a9be5a4fc32792.png",
-          "away_logo": "https://img.cltvap.cc/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png",
-          "competition": "UEFA Champions League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Dortmund vs Inter (BLV Khô Mật) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/92_borussia-dortmund.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/92_borussia-dortmund.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/79_internazionale.jpg",
-          "competition": "UEFA Champions League",
-          "group": "🍵 Xôi Chè TV",
-          "ref": "https://xoiche.live/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Dortmund vs Inter (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8sle6uci1v/out/v1/fba42dc9d6f64f46b86fe888e4062db8/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2673/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Dortmund vs Inter (PARAMOUNT+ FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ypdn2nfa/out/v1/0eb3478adebd44799a63bfbcd308579a/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2673/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Dortmund vs Inter (DAZN DE FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y38rguiswu/out/v1/c2abaec2f8584a539f9aea71ddc6c333/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2673/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Dortmund vs Inter (CBS SPORTS FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9vdHRlLmNhY2hlLmFpdi1jZG4ubmV0L2lhZC1uaXRyby9saXZlL2NsaWVudHMvZGFzaC9lbmMvNXF6OHdtZG9tZS9vdXQvdjEvYjkzMjNlODUzZGNlNDI3ZWFjMjE0Yjc3YmQ0OGEyMDQvY2VuYy5tcGQiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTAuMC4wLjAgU2FmYXJpLzUzNy4zNiBFZGcvMTUwLjAuMC4wIiwibyI6Imh0dHBzOi8vYW1hem9uLmNvbSJ9.mpd?exp=1796875200000&sig=lC22bK-3Pko1BLHm--fZ_F",
-          "logo": "https://img.sofascore.com/api/v1/team/2673/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Dortmund vs Inter (PARAMOUNT+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIyMDcvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796875200000&sig=y1sZKiINKxB3TN60yJYG34",
-          "logo": "https://img.sofascore.com/api/v1/team/2673/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Dortmund vs Inter (SonyLiv (Asia)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255bXRtbmV3LWFrYW1haXplZC5wYWdlcy5kZXYvaGxzL2xpdmUvMjA5NDU5MC9Gb290bGl2ZTA5MTIvRU5HL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxNTguMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xNTguMCIsInIiOiJodHRwczovL3d3dy5zb255bGl2LmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuc29ueWxpdi5jb20ifQ.m3u8?exp=1796875200000&sig=2CSclyQpShBj5bNHjIyH-_",
-          "logo": "https://img.sofascore.com/api/v1/team/2673/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Dortmund vs Inter (SportzX TV+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9oZGw0Lmh6emRrai5jbi9saXZlLzczMjIyMTg5Lm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796875200000&sig=rrszlPk7U9uk50KRoZ1Eca",
-          "logo": "https://img.sofascore.com/api/v1/team/2673/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Dortmund vs Inter (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvU1pTWlNaLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796875200000&sig=1lKSKWEMUAO0nxEHcpCrld",
-          "logo": "https://img.sofascore.com/api/v1/team/2673/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Borussia Dortmund vs Inter (BLV Trốc Tru) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125555_332e69fe.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125555_332e69fe.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125605_14c915ad.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Borussia Dortmund vs Inter (BLV Trốc Tru) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125555_332e69fe.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125555_332e69fe.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125605_14c915ad.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Borussia Dortmund vs Inter (BLV Trốc Tru) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125555_332e69fe.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125555_332e69fe.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125605_14c915ad.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [19:55 09/12] Borussia Dortmund U19 vs Inter Milan U19 (BLV Gà Siêu Péo) [hls] - Gà Vàng 33 TV",
-          "url": "https://live2.zktsva.app/live/303098.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/980ad82b46334225a3d68bc6834e3cf7.png",
-          "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [19:55 09/12] Borussia Dortmund U19 vs Inter Milan U19 (BLV Trần Cảnh) - Vua Sân Cỏ TV",
-          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-18.m3u8",
-          "logo": "https://global-cdn.cdnx.tech/football/team/1c99cfa824629a2c1039a7a61c41ef56.png",
-          "competition": "",
-          "group": "⚡ Vua Sân Cỏ TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [19:55 09/12] Dortmund U19 vs Inter Milan Youth (BLV  KHÔNG ĐỘ) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/41943555.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/1c99cfa824629a2c1039a7a61c41ef56.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [19:55 09/12] Dortmund U19 vs Inter Milan Youth (BLV  KHÔNG ĐỘ) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/41943555_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/1c99cfa824629a2c1039a7a61c41ef56.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Borussia Dortmund vs Inter Milan (BLV NEM NƯỚNG) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk4NzI2NDQ6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnEyZ2JkZ2diOXlyMWp3anVzdWV5ZHU2cw/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/borussia-dortmund-68",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Borussia Dortmund vs Inter Milan (BLV ASAHI) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk4NzI2NDQ6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Onc4aWx5d2N6bzRuOXJ3MXMxcmFxNjBwOQ/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/borussia-dortmund-68",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Borussia Dortmund vs Inter Milan (BLV TÔM CHIÊN) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk4NzI2NDQ6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnMyc2Zwc2p6MGt0b2xuajFoNDJmMTJ2bg/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/borussia-dortmund-68",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Borussia Dortmund vs Inter Milan (BLV NGƯỜI CÁO) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/dort-inter-c1/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/e365f441-728b-4f10-8fbd-0aeba66d4542",
-          "competition": "",
-          "group": "⚡ S8 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Dortmund vs Inter (BLV LÝ LONG) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/11852f8cef7e4ed2997c1918b269c161/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghe4nq82w/image/small",
-          "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [LIVE 10/12] Borussia Dortmund vs Inter Milan (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1796856610-0-0-8fbc76e85535b7b5fe18422c0c77c660",
-          "logo": "https://sta.vnres.co/file/common/20261208/89ca3a29b4f40d32850cae6c7777179a.jpg",
-          "competition": "UEFA CL",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        }
-      ],
-      "displayTitle": "🔴 [03:00 10/12] Borussia Dortmund vs Inter Milan",
-      "number": 4
-    },
-    {
-      "key": "10/12_03:00_losclille_stuttgart",
-      "match_key": "10/12_03:00_losclille_stuttgart",
-      "c_home": "stuttgart",
-      "c_away": "losclille",
-      "homeTeam": "VfB Stuttgart",
-      "awayTeam": "Lille",
-      "homeLogo": "https://apiv3.apifootball.com/badges/3933_stuttgart.jpg",
-      "awayLogo": "https://apiv3.apifootball.com/badges/160_lille.jpg",
-      "time": "03:00",
-      "date": "10/12",
-      "timestamp": 1796846400000,
-      "league": "UCL",
-      "leagueName": "Champions League",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [03:00 10/12] Vfb Stuttgart Vs Losc Lille (BLV Gà Siêu Nhí) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/301263.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/631756c938574d2095e62448ec2e741b.png",
-          "home_logo": "https://img.cltvap.cc/football/team/58d10af2e12e4ed18ee9de02c0c4235e.png",
-          "away_logo": "https://img.cltvap.cc/football/team/88276c7b79264337a84f3996acb57233.png",
-          "competition": "UEFA Champions League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "10/12_03:00_losclille_stuttgart"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Stuttgart vs Lille (BLV Xôi Gấc) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/3933_stuttgart.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/3933_stuttgart.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/160_lille.jpg",
-          "competition": "UEFA Champions League",
-          "group": "🍵 Xôi Chè TV",
-          "ref": "https://xoiche.live/",
-          "match_key": "10/12_03:00_losclille_stuttgart"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Stuttgart vs Lille (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/enfo6nkr2e/out/v1/2cb9400c0abe4066bf38c91514fd9daa/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2677/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_losclille_stuttgart"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Stuttgart vs Lille (PARAMOUNT+ FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0dvy5mep4p/out/v1/dba0c440efb7440ca6ba4c424c8b7d31/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2677/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_losclille_stuttgart"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Stuttgart vs Lille (DAZN DE FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yq36xyfnif/out/v1/17b8211ba88b42e5811af71d511e0bfb/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2677/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_losclille_stuttgart"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Stuttgart vs Lille (SonyLiv (Asia)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255bXRtbmV3LWFrYW1haXplZC5wYWdlcy5kZXYvaGxzL2xpdmUvMjAzNzE0My9Gb290bGl2ZTA5MTIvRU5HL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxNTguMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xNTguMCIsInIiOiJodHRwczovL3d3dy5zb255bGl2LmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuc29ueWxpdi5jb20ifQ.m3u8?exp=1796875200000&sig=CW8CSxrWqchecEGWAlBL_b",
-          "logo": "https://img.sofascore.com/api/v1/team/2677/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_losclille_stuttgart"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Stuttgart vs Lille (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMva2lraWtpYWFhLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796875200000&sig=RlOFcABhdLq0B73202_fQu",
-          "logo": "https://img.sofascore.com/api/v1/team/2677/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_losclille_stuttgart"
-        }
-      ],
-      "displayTitle": "🔴 [03:00 10/12] VfB Stuttgart vs Lille",
-      "number": 5
-    },
-    {
-      "key": "10/12_03:00_fenerbahce_lasklinz",
-      "match_key": "10/12_03:00_fenerbahce_lasklinz",
-      "c_home": "lasklinz",
-      "c_away": "fenerbahce",
-      "homeTeam": "Lask Linz",
-      "awayTeam": "Fenerbahce",
-      "homeLogo": "https://img.cltvap.cc/football/team/5d33f831f779428858138d28c9dd4480.png",
-      "awayLogo": "https://img.cltvap.cc/football/team/dff00f1fd4a7dd2feac000b462416867.png",
-      "time": "03:00",
-      "date": "10/12",
-      "timestamp": 1796846400000,
-      "league": "UCL",
-      "leagueName": "Champions League",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [03:00 10/12] Lask Linz Vs Fenerbahce (BLV Gà Siêu Tồ) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/631756c938574d2095e62448ec2e741b.png",
-          "home_logo": "https://img.cltvap.cc/football/team/5d33f831f779428858138d28c9dd4480.png",
-          "away_logo": "https://img.cltvap.cc/football/team/dff00f1fd4a7dd2feac000b462416867.png",
-          "competition": "UEFA Champions League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "10/12_03:00_fenerbahce_lasklinz"
-        },
-        {
-          "name": "⚽ [03:00 10/12] LASK vs Fenerbahçe (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9mfxmdpco8/out/v1/48d5dd66c35940c5b03d5c39c3b4d11a/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2058/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_fenerbahce_lasklinz"
-        },
-        {
-          "name": "⚽ [03:00 10/12] LASK vs Fenerbahçe (PARAMOUNT+ FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nvcqp7qhy9/out/v1/709f7f03757d4aafb30a771e4ae5884e/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2058/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_fenerbahce_lasklinz"
-        },
-        {
-          "name": "⚽ [03:00 10/12] LASK vs Fenerbahçe (PRIME VIDEO FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kdovbvkryx/out/v1/b83be8e4f0e04af1bf6890ad79d9a6ab/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2058/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_fenerbahce_lasklinz"
-        },
-        {
-          "name": "⚽ [03:00 10/12] LASK vs Fenerbahçe (DAZN DE FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/da2zctrxqh/out/v1/a61913634c80436e84952fa78ad4ee68/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2058/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_fenerbahce_lasklinz"
-        },
-        {
-          "name": "⚽ [03:00 10/12] LASK vs Fenerbahçe (SonyLiv (Asia)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255bXRtbmV3LWFrYW1haXplZC5wYWdlcy5kZXYvaGxzL2xpdmUvMjEwNTA4MC9Gb290bGl2ZTA5MTIvRU5HL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxNTguMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xNTguMCIsInIiOiJodHRwczovL3d3dy5zb255bGl2LmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuc29ueWxpdi5jb20ifQ.m3u8?exp=1796875200000&sig=HPRg3V_k9sfT0-hL4n-IMK",
-          "logo": "https://img.sofascore.com/api/v1/team/2058/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_fenerbahce_lasklinz"
-        },
-        {
-          "name": "⚽ [03:00 10/12] LASK vs Fenerbahçe (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMva2lraWtpYS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1796875200000&sig=Vca_57a28w1la_natnTB9V",
-          "logo": "https://img.sofascore.com/api/v1/team/2058/image",
-          "competition": "UCL",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "10/12_03:00_fenerbahce_lasklinz"
-        },
-        {
-          "name": "⚽ [03:00 10/12] LASK Linz vs Fenerbahce (BLV Nguyễn Huệ) - Vua Sân Cỏ TV",
-          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-16.m3u8",
-          "logo": "https://global-cdn.cdnx.tech/football/team/5d33f831f779428858138d28c9dd4480.png",
-          "competition": "",
-          "group": "⚡ Vua Sân Cỏ TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_fenerbahce_lasklinz"
-        },
-        {
-          "name": "⚽ [LIVE 10/12] LASK Linz vs Fenerbahce (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796856610-0-0-ace3c4a0f3c5f681f60accc980ba7df1",
-          "logo": "https://sta.vnres.co/file/common/20261209/76126c480190c287854ec57f7c77391d.jpg",
-          "competition": "UEFA CL",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "10/12_03:00_fenerbahce_lasklinz"
-        }
-      ],
-      "displayTitle": "🔴 [03:00 10/12] Lask Linz vs Fenerbahce",
-      "number": 6
-    },
-    {
-      "key": "10/12_03:00_bodoglimt_lens",
-      "match_key": "10/12_03:00_bodoglimt_lens",
-      "c_home": "lens",
-      "c_away": "bodoglimt",
-      "homeTeam": "Lens",
-      "awayTeam": "Bodo Glimt",
-      "homeLogo": "https://img.cltvap.cc/football/team/3a5b0e69dab94560a31b0d2ff025eab9.png",
-      "awayLogo": "https://img.cltvap.cc/football/team/a5d30c2b77c64d21bd369c2e91c14c49.png",
-      "time": "03:00",
-      "date": "10/12",
-      "timestamp": 1796846400000,
-      "league": "UCL",
-      "leagueName": "Champions League",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [03:00 10/12] Rc Lens Vs Fk Bodoglimt (BLV Gà Siêu Mõm) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/300523.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/631756c938574d2095e62448ec2e741b.png",
-          "home_logo": "https://img.cltvap.cc/football/team/3a5b0e69dab94560a31b0d2ff025eab9.png",
-          "away_logo": "https://img.cltvap.cc/football/team/a5d30c2b77c64d21bd369c2e91c14c49.png",
-          "competition": "UEFA Champions League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "10/12_03:00_bodoglimt_lens"
-        },
-        {
-          "name": "⚽ [03:00 10/12] RC Lens vs Bodo Glimt (BLV WARRIOR) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/97885009.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/b8c5038ebb0e21b09a72008b7cb6219f.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_bodoglimt_lens"
-        },
-        {
-          "name": "⚽ [03:00 10/12] RC Lens vs Bodo Glimt (BLV WARRIOR) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/97885009_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/b8c5038ebb0e21b09a72008b7cb6219f.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "10/12_03:00_bodoglimt_lens"
-        }
-      ],
-      "displayTitle": "🔴 [03:00 10/12] Lens vs Bodo Glimt",
-      "number": 7
-    },
     {
       "key": "10/12_22:30_csuniversitateacraiova_kairatalmaty",
       "match_key": "10/12_22:30_csuniversitateacraiova_kairatalmaty",
@@ -1413,7 +32,7 @@
         }
       ],
       "displayTitle": "⚽ [22:30 10/12] Kairat Almaty vs Cs Universitatea Craiova",
-      "number": 8
+      "number": 1
     },
     {
       "key": "11/12_00:45_freiburg_panathinaikos",
@@ -1457,7 +76,7 @@
         }
       ],
       "displayTitle": "⚽ [00:45 11/12] Freiburg vs Panathinaikos",
-      "number": 9
+      "number": 2
     },
     {
       "key": "11/12_00:45_atalanta_riga",
@@ -1490,7 +109,7 @@
         }
       ],
       "displayTitle": "⚽ [00:45 11/12] Riga vs Atalanta",
-      "number": 10
+      "number": 3
     },
     {
       "key": "11/12_00:45_anderlecht_tsghoffenheim",
@@ -1523,7 +142,7 @@
         }
       ],
       "displayTitle": "⚽ [00:45 11/12] Anderlecht vs Tsg Hoffenheim",
-      "number": 11
+      "number": 4
     },
     {
       "key": "11/12_00:45_armenia_necnijmegen",
@@ -1556,7 +175,7 @@
         }
       ],
       "displayTitle": "⚽ [00:45 11/12] Armenia vs Nec Nijmegen",
-      "number": 12
+      "number": 5
     },
     {
       "key": "11/12_00:45_azalkmaar_sturmgraz",
@@ -1589,7 +208,7 @@
         }
       ],
       "displayTitle": "⚽ [00:45 11/12] Az Alkmaar vs Sturm Graz",
-      "number": 13
+      "number": 6
     },
     {
       "key": "11/12_00:45_nkpublikumcelje_olympiacospiraeus",
@@ -1622,7 +241,7 @@
         }
       ],
       "displayTitle": "⚽ [00:45 11/12] Nk Publikum Celje vs Olympiacos Piraeus",
-      "number": 14
+      "number": 7
     },
     {
       "key": "11/12_00:45_hapoelbeersheva_juventus",
@@ -1655,7 +274,7 @@
         }
       ],
       "displayTitle": "⚽ [00:45 11/12] Hapoel Beer Sheva vs Juventus",
-      "number": 15
+      "number": 8
     },
     {
       "key": "11/12_00:45_crystalpalace_jagielloniabialystok",
@@ -1699,7 +318,7 @@
         }
       ],
       "displayTitle": "⚽ [00:45 11/12] Jagiellonia vs Crystal Palace",
-      "number": 16
+      "number": 9
     },
     {
       "key": "11/12_00:45_celtavigo_marseille",
@@ -1743,7 +362,7 @@
         }
       ],
       "displayTitle": "⚽ [00:45 11/12] Marseille vs Celta Vigo",
-      "number": 17
+      "number": 10
     },
     {
       "key": "11/12_00:45_dinamozagreb_rennais",
@@ -1776,7 +395,7 @@
         }
       ],
       "displayTitle": "⚽ [00:45 11/12] Rennais vs Dinamo Zagreb",
-      "number": 18
+      "number": 11
     },
     {
       "key": "11/12_00:45_hbeersheva_juventus",
@@ -1809,7 +428,7 @@
         }
       ],
       "displayTitle": "⚽ [00:45 11/12] H. Beer Sheva vs Juventus",
-      "number": 19
+      "number": 12
     },
     {
       "key": "11/12_00:45_dinzagreb_rennes",
@@ -1842,7 +461,7 @@
         }
       ],
       "displayTitle": "⚽ [00:45 11/12] Rennes vs Din. Zagreb",
-      "number": 20
+      "number": 13
     },
     {
       "key": "11/12_03:00_brighton_monaco",
@@ -1875,7 +494,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 11/12] Brighton vs Monaco",
-      "number": 21
+      "number": 14
     },
     {
       "key": "11/12_03:00_kaagent_thun",
@@ -1908,7 +527,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 11/12] Thun vs Kaa Gent",
-      "number": 22
+      "number": 15
     },
     {
       "key": "11/12_03:00_acmilan_sunderland",
@@ -1952,7 +571,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 11/12] AC Milan vs Sunderland",
-      "number": 23
+      "number": 16
     },
     {
       "key": "11/12_03:00_besiktasjk_leverkusen",
@@ -1996,7 +615,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 11/12] Bayer Leverkusen vs Besiktas",
-      "number": 24
+      "number": 17
     },
     {
       "key": "11/12_03:00_benfica_oficrete",
@@ -2029,7 +648,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 11/12] Benfica vs Ofi Crete",
-      "number": 25
+      "number": 18
     },
     {
       "key": "11/12_03:00_bournemouth_viktoriaplze",
@@ -2062,7 +681,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 11/12] Bournemouth vs Viktoria Plze",
-      "number": 26
+      "number": 19
     },
     {
       "key": "11/12_03:00_levskisofia_lillestrom",
@@ -2095,7 +714,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 11/12] Levski Sofia vs Lillestrom",
-      "number": 27
+      "number": 20
     },
     {
       "key": "11/12_03:00_lyon_unionsaintgilloise",
@@ -2128,7 +747,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 11/12] Lyon vs Union Saint Gilloise",
-      "number": 28
+      "number": 21
     },
     {
       "key": "11/12_03:00_realsociedad_scutorreense",
@@ -2172,7 +791,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 11/12] Real Sociedad vs Torreense",
-      "number": 29
+      "number": 22
     },
     {
       "key": "11/12_18:00_namdinh_slna",
@@ -2205,7 +824,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 11/12] Nam Dinh vs SLNA",
-      "number": 30
+      "number": 23
     },
     {
       "key": "11/12_19:15_hanoi_viettel",
@@ -2249,7 +868,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 11/12] The Cong Viettel vs Hanoi FC",
-      "number": 31
+      "number": 24
     }
   ],
   "source_groups": [
@@ -2263,8 +882,7 @@
           "home_logo": "https://img.cltvap.cc/football/team/10ea668ae8bd495eba6759f5cbf51898.png",
           "away_logo": "https://img.cltvap.cc/football/team/5d83fbd4a22c445080c53e8ab832a889.png",
           "competition": "UEFA Champions League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "🐔 Gà Vàng / Tiếu Lâm"
         },
         {
           "name": "⚽ [03:00 10/12] Liverpool Vs Fc Porto (BLV Gà Siêu Gáy) - Gà Vàng",
@@ -2273,8 +891,7 @@
           "home_logo": "https://img.cltvap.cc/football/team/b3df4496e857030cbd50532969bad9a6.png",
           "away_logo": "https://img.cltvap.cc/football/team/83aa826e3c45d5047a8c917fb0b41a5e.png",
           "competition": "UEFA Champions League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "10/12_03:00_liverpool_porto"
+          "group": "🐔 Gà Vàng / Tiếu Lâm"
         },
         {
           "name": "⚽ [03:00 10/12] Psv Eindhoven Vs Atletico Madrid (BLV Gà Siêu Ngố) - Gà Vàng",
@@ -2283,8 +900,7 @@
           "home_logo": "https://img.cltvap.cc/football/team/161a341db6e5466e93700c31403bcdc3.png",
           "away_logo": "https://img.cltvap.cc/football/team/10cc5b7340144b8eb8238166e64bd62f.png",
           "competition": "UEFA Champions League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
+          "group": "🐔 Gà Vàng / Tiếu Lâm"
         },
         {
           "name": "⚽ [03:00 10/12] Borussia Dortmund Vs Inter Milan (BLV Gà Ô Long) - Gà Vàng",
@@ -2293,8 +909,7 @@
           "home_logo": "https://img.cltvap.cc/football/team/7bdb9eee769c433798a9be5a4fc32792.png",
           "away_logo": "https://img.cltvap.cc/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png",
           "competition": "UEFA Champions League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "10/12_03:00_dortmund_intermilan"
+          "group": "🐔 Gà Vàng / Tiếu Lâm"
         },
         {
           "name": "⚽ [03:00 10/12] Vfb Stuttgart Vs Losc Lille (BLV Gà Siêu Nhí) - Gà Vàng",
@@ -2303,28 +918,7 @@
           "home_logo": "https://img.cltvap.cc/football/team/58d10af2e12e4ed18ee9de02c0c4235e.png",
           "away_logo": "https://img.cltvap.cc/football/team/88276c7b79264337a84f3996acb57233.png",
           "competition": "UEFA Champions League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "10/12_03:00_losclille_stuttgart"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Lask Linz Vs Fenerbahce (BLV Gà Siêu Tồ) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/631756c938574d2095e62448ec2e741b.png",
-          "home_logo": "https://img.cltvap.cc/football/team/5d33f831f779428858138d28c9dd4480.png",
-          "away_logo": "https://img.cltvap.cc/football/team/dff00f1fd4a7dd2feac000b462416867.png",
-          "competition": "UEFA Champions League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "10/12_03:00_fenerbahce_lasklinz"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Rc Lens Vs Fk Bodoglimt (BLV Gà Siêu Mõm) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/300523.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/631756c938574d2095e62448ec2e741b.png",
-          "home_logo": "https://img.cltvap.cc/football/team/3a5b0e69dab94560a31b0d2ff025eab9.png",
-          "away_logo": "https://img.cltvap.cc/football/team/a5d30c2b77c64d21bd369c2e91c14c49.png",
-          "competition": "UEFA Champions League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "10/12_03:00_bodoglimt_lens"
+          "group": "🐔 Gà Vàng / Tiếu Lâm"
         },
         {
           "name": "⚽ [06:00 10/12] Peru Vs Panama (BLV Gà Siêu Tồ) - Gà Vàng",
@@ -2882,56 +1476,6 @@
       "name": "🍵 Xôi Chè TV",
       "channels": [
         {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV Khô Cóc) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
-          "logo": "https://apiv3.apifootball.com/badges/141_arsenal-fc.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/141_arsenal-fc.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/76_real-madrid.jpg",
-          "competition": "UEFA Champions League",
-          "group": "🍵 Xôi Chè TV",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Dortmund vs Inter (BLV Khô Mật) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/92_borussia-dortmund.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/92_borussia-dortmund.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/79_internazionale.jpg",
-          "competition": "UEFA Champions League",
-          "group": "🍵 Xôi Chè TV",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs FC Porto (Khầy Lương Khô) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/84_liverpool.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/84_liverpool.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/81_porto.jpg",
-          "competition": "UEFA Champions League",
-          "group": "🍵 Xôi Chè TV",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] PSV vs Atl. Madrid (BLV Tam Mao) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/150_psv.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/150_psv.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/73_atletico-de-madrid.jpg",
-          "competition": "UEFA Champions League",
-          "group": "🍵 Xôi Chè TV",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Stuttgart vs Lille (BLV Xôi Gấc) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/3933_stuttgart.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/3933_stuttgart.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/160_lille.jpg",
-          "competition": "UEFA Champions League",
-          "group": "🍵 Xôi Chè TV",
-          "match_key": "10/12_03:00_losclille_stuttgart"
-        },
-        {
           "name": "⚽ [18:30 10/12] Lion City vs Persib Bandung (BLV Khô Cay) - Xôi Chè",
           "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
           "logo": "https://apiv3.apifootball.com/badges/468_lion-city-sailors-fc.jpg",
@@ -3107,484 +1651,417 @@
       "name": "F4K Sport",
       "channels": [
         {
-          "name": "🏆 [02:00 10/12] Weber vs Washington St. (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIxOTgvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796875200000&sig=a6RzumaWi9d2FWLZR3mYKj",
-          "logo": "https://img.sofascore.com/api/v1/team/86658/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (DAZN SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/u04aantmue/out/v1/4f5764fbdc004314b7f69229c45a30e5/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/42/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (PARAMOUNT+ FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n3cbcf8iey/out/v1/637591506c354904a9b6143a0bc5f143/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/42/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (SonyLiv PPV - FHD) - F4K Sport",
           "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/lvkzckmsr0/out/v1/7a034f7fd6fb493f9610afe705d45ebf/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/42/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (TNT SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/42/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (SportzX ARABIC) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly8xMWlwdHYuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vYmVpbjEvNzIwcC9tYW5pZmVzdC5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTY7IEEwMDEgQnVpbGQvQlAyQS4yNTA2MDUuMDMxLkEzOyB3dikgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgVmVyc2lvbi80LjAgQ2hyb21lLzE1OC4wLjgxMjcuOTIgTW9iaWxlIFNhZmFyaS81MzcuMzYifQ.m3u8?exp=1796875200000&sig=fwXTFNgIFThKlKSxi8tTUD",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly8xMWlwdHYuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vYmVpbjEvNzIwcC9tYW5pZmVzdC5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTY7IEEwMDEgQnVpbGQvQlAyQS4yNTA2MDUuMDMxLkEzOyB3dikgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgVmVyc2lvbi80LjAgQ2hyb21lLzE1OC4wLjgxMjcuOTIgTW9iaWxlIFNhZmFyaS81MzcuMzYifQ.m3u8?exp=1796878800000&sig=kHV_XoFqmHYvmJXOa8MqtJ",
           "logo": "https://img.sofascore.com/api/v1/team/42/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (PARAMOUNT+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIyMDEvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796875200000&sig=_H0Hc6DCqwZJ4j5c90Qu8c",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIyMDEvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796878800000&sig=Wno7_0eFY08kXkDgkopp30",
           "logo": "https://img.sofascore.com/api/v1/team/42/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (TNT SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIyMDAvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796875200000&sig=QgaMASi-9iD78eA0rrFN-l",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIyMDAvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796878800000&sig=PO2tHUQq0jklNOd7sJd8pl",
           "logo": "https://img.sofascore.com/api/v1/team/42/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (ARABIC LIVE HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly95Lmtra29vb3JhMS5jb20vY2RuL2xpdmUzL21hc3Rlci5tM3U4In0.m3u8?exp=1796875200000&sig=iR04pVlbDEK-dv3-S6SUE-",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly95Lmtra29vb3JhMS5jb20vY2RuL2xpdmUzL21hc3Rlci5tM3U4In0.m3u8?exp=1796878800000&sig=ruAT98ghDzKZYlg4LV4weI",
           "logo": "https://img.sofascore.com/api/v1/team/42/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (DAZN SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIxOTkvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796875200000&sig=PNIA7SNosfkJnERGBpM_dA",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIxOTkvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796878800000&sig=7D5AOQfI1oaIZbHymAqgMt",
           "logo": "https://img.sofascore.com/api/v1/team/42/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (TAPMAD - FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0NTZmMTI0ZDE1ZmM2MDBiMWUzZTk2ODNkNy8wMWExNDU5OTBlYmExNWZjNjBlOTFlMTc4NmIwNTQvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8iLCJvIjoiaHR0cHM6Ly90YXBtYWQuY29tIn0.m3u8?exp=1796875200000&sig=tFTRM_IjtU9oiCCZNeBDAS",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0NTZmMTI0ZDE1ZmM2MDBiMWUzZTk2ODNkNy8wMWExNDU5OTBlYmExNWZjNjBlOTFlMTc4NmIwNTQvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8iLCJvIjoiaHR0cHM6Ly90YXBtYWQuY29tIn0.m3u8?exp=1796878800000&sig=fjnL1-FET0GI-KR5cw1iMR",
           "logo": "https://img.sofascore.com/api/v1/team/42/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (beIN ARABIC HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jcDExLmFkYWJtZWRpYS5jb20vaGxzMi9iZWluMS5tM3U4In0.m3u8?exp=1796875200000&sig=SPb4P0JDiElpbmTf_9iyYl",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jcDExLmFkYWJtZWRpYS5jb20vaGxzMi9iZWluMS5tM3U4In0.m3u8?exp=1796878800000&sig=fDixTjY6slapF44lL7eTJ3",
           "logo": "https://img.sofascore.com/api/v1/team/42/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (beIN ARABIC SD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly81YmxvZ3NpbW8ubGlua3BjLm5ldC9teS8xMTEvaW5kZXgubTN1OCIsInIiOiJodHRwczovLzQ0NDQ0NGJsb2dzc2ltby5ibG9nc3BvdC5jb20vIn0.m3u8?exp=1796875200000&sig=szgWlME0WolWBK70dJh2fX",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly81YmxvZ3NpbW8ubGlua3BjLm5ldC9teS8xMTEvaW5kZXgubTN1OCIsInIiOiJodHRwczovLzQ0NDQ0NGJsb2dzc2ltby5ibG9nc3BvdC5jb20vIn0.m3u8?exp=1796878800000&sig=moXfKOfCxGGMaCSBz_BeVT",
           "logo": "https://img.sofascore.com/api/v1/team/42/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (SportzX Live) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvc2QtMS00NjI4MzU5Lm0zdTg_dHhTZWNyZXQ9YjBiYmFjNDI4MDI5MWUzMmFmZjg0YjJiZDNlZGQ3MDkmdHhUaW1lPTZCMTlDNTgyIiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1796875200000&sig=TZZp7Bl2b6XJcTxjcSbfBW",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvc2QtMS00NjI4MzU5Lm0zdTg_dHhTZWNyZXQ9YjBiYmFjNDI4MDI5MWUzMmFmZjg0YjJiZDNlZGQ3MDkmdHhUaW1lPTZCMTlDNTgyIiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1796878800000&sig=I15FZiaF9XaLv_p3k3JIGY",
           "logo": "https://img.sofascore.com/api/v1/team/42/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9oZGw0Lmh6emRrai5jbi9saXZlLzY0NTUxMjcxLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796875200000&sig=ImsYxw-NClMIzpBwPyHUWi",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9oZGw0Lmh6emRrai5jbi9saXZlLzY0NTUxMjcxLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796878800000&sig=mhQyCECLpDewp4j8H6FZjM",
           "logo": "https://img.sofascore.com/api/v1/team/42/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41MC9obHMvU1pTWlNaQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796875200000&sig=KqP5_xs3wksg7iXcjJa6LX",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41MC9obHMvU1pTWlNaQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796878800000&sig=-ni1tAs5KW6u1GIRQ_ajpP",
           "logo": "https://img.sofascore.com/api/v1/team/42/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (SonyLiv (ENG)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjEyMDMwNi9Gb290bGl2ZTA5MTIvRU5HL3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTY4ODgwNjR-YWNsPS8qfmlkPTU0NDMzNDIxMDIyMTE5MzY5MTYzMjc1NDMxMTg2MzA2fmhtYWM9YjdlYmNjZTMwOTJiMDg5OWM0Mzk3MzMyMjdmMmE3MDgzM2QzNWRiMjViNjQ1NmM1MzhkOTQ4YTA2Mjc2NjczZCIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796875200000&sig=MY30WlTcFg6jNalKuHJIKk",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjEyMDMwNi9Gb290bGl2ZTA5MTIvRU5HL3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTY4ODgwNjR-YWNsPS8qfmlkPTU0NDMzNDIxMDIyMTE5MzY5MTYzMjc1NDMxMTg2MzA2fmhtYWM9YjdlYmNjZTMwOTJiMDg5OWM0Mzk3MzMyMjdmMmE3MDgzM2QzNWRiMjViNjQ1NmM1MzhkOTQ4YTA2Mjc2NjczZCIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796878800000&sig=3JBAIg0HAr_wReX3CDnqeR",
           "logo": "https://img.sofascore.com/api/v1/team/42/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (SonyLiv (HIN)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjEyMDMwMS9Gb290bGl2ZTA5MTIvSElOL3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTY4ODgwNjR-YWNsPS8qfmlkPTU0NDMzNDIxMDIyMTE5MzY5MTYzMjc1NDMxMTg2MzA2fmhtYWM9YjdlYmNjZTMwOTJiMDg5OWM0Mzk3MzMyMjdmMmE3MDgzM2QzNWRiMjViNjQ1NmM1MzhkOTQ4YTA2Mjc2NjczZCIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796875200000&sig=0-bgCw2nc75oul0G4uUFTI",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjEyMDMwMS9Gb290bGl2ZTA5MTIvSElOL3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTY4ODgwNjR-YWNsPS8qfmlkPTU0NDMzNDIxMDIyMTE5MzY5MTYzMjc1NDMxMTg2MzA2fmhtYWM9YjdlYmNjZTMwOTJiMDg5OWM0Mzk3MzMyMjdmMmE3MDgzM2QzNWRiMjViNjQ1NmM1MzhkOTQ4YTA2Mjc2NjczZCIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796878800000&sig=TSbiZbp9Ay8N0ecg7F9H0o",
           "logo": "https://img.sofascore.com/api/v1/team/42/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (SonyLiv (TAM)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjEyMDMwMy9Gb290bGl2ZTA5MTIvVEFNL3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTY4ODgwNjR-YWNsPS8qfmlkPTU0NDMzNDIxMDIyMTE5MzY5MTYzMjc1NDMxMTg2MzA2fmhtYWM9YjdlYmNjZTMwOTJiMDg5OWM0Mzk3MzMyMjdmMmE3MDgzM2QzNWRiMjViNjQ1NmM1MzhkOTQ4YTA2Mjc2NjczZCIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796875200000&sig=pyabhWtMVV2a5btZzBB3Uq",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjEyMDMwMy9Gb290bGl2ZTA5MTIvVEFNL3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTY4ODgwNjR-YWNsPS8qfmlkPTU0NDMzNDIxMDIyMTE5MzY5MTYzMjc1NDMxMTg2MzA2fmhtYWM9YjdlYmNjZTMwOTJiMDg5OWM0Mzk3MzMyMjdmMmE3MDgzM2QzNWRiMjViNjQ1NmM1MzhkOTQ4YTA2Mjc2NjczZCIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796878800000&sig=JlAIxTXrFSS82Yz2XEDDul",
           "logo": "https://img.sofascore.com/api/v1/team/42/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (SonyLiv (TEL)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjEyMDMwNy9Gb290bGl2ZTA5MTIvVEVML3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTY4ODgwNjR-YWNsPS8qfmlkPTU0NDMzNDIxMDIyMTE5MzY5MTYzMjc1NDMxMTg2MzA2fmhtYWM9YjdlYmNjZTMwOTJiMDg5OWM0Mzk3MzMyMjdmMmE3MDgzM2QzNWRiMjViNjQ1NmM1MzhkOTQ4YTA2Mjc2NjczZCIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796875200000&sig=-Q9158Qx1Me6KG1CJp4LYG",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjEyMDMwNy9Gb290bGl2ZTA5MTIvVEVML3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTY4ODgwNjR-YWNsPS8qfmlkPTU0NDMzNDIxMDIyMTE5MzY5MTYzMjc1NDMxMTg2MzA2fmhtYWM9YjdlYmNjZTMwOTJiMDg5OWM0Mzk3MzMyMjdmMmE3MDgzM2QzNWRiMjViNjQ1NmM1MzhkOTQ4YTA2Mjc2NjczZCIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796878800000&sig=jTdEj-XKK4uGG9eJpIIkMI",
           "logo": "https://img.sofascore.com/api/v1/team/42/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (SonyLiv (KAN)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjEyMDMwNC9Gb290bGl2ZTA5MTIvS0FOL3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTY4ODgwNjR-YWNsPS8qfmlkPTU0NDMzNDIxMDIyMTE5MzY5MTYzMjc1NDMxMTg2MzA2fmhtYWM9YjdlYmNjZTMwOTJiMDg5OWM0Mzk3MzMyMjdmMmE3MDgzM2QzNWRiMjViNjQ1NmM1MzhkOTQ4YTA2Mjc2NjczZCIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796875200000&sig=hAEB5OvsjHUl_MA1TmPvtC",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255ZXZlbnRzZ2xvYmFsLmFrYW1haXplZC5uZXQvaGxzL2xpdmUvMjEyMDMwNC9Gb290bGl2ZTA5MTIvS0FOL3N0ZF9scmgtODAwMzAwMDEwLm0zdTg_aGRuZWE9ZXhwPTE3OTY4ODgwNjR-YWNsPS8qfmlkPTU0NDMzNDIxMDIyMTE5MzY5MTYzMjc1NDMxMTg2MzA2fmhtYWM9YjdlYmNjZTMwOTJiMDg5OWM0Mzk3MzMyMjdmMmE3MDgzM2QzNWRiMjViNjQ1NmM1MzhkOTQ4YTA2Mjc2NjczZCIsInVhIjoiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBzZGtfZ3Bob25lX3g4Nl82NCBCdWlsZC9URTFBLjIyMDkyMi4wMzMpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMDMuMC41MDYwLjcxIE1vYmlsZSBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1796878800000&sig=f2ufATEweFQ6a1ydgviIh9",
           "logo": "https://img.sofascore.com/api/v1/team/42/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Dortmund vs Inter (DAZN SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8sle6uci1v/out/v1/fba42dc9d6f64f46b86fe888e4062db8/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2673/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_dortmund_intermilan"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Dortmund vs Inter (PARAMOUNT+ FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ypdn2nfa/out/v1/0eb3478adebd44799a63bfbcd308579a/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2673/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_dortmund_intermilan"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Dortmund vs Inter (DAZN DE FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y38rguiswu/out/v1/c2abaec2f8584a539f9aea71ddc6c333/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2673/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_dortmund_intermilan"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Dortmund vs Inter (CBS SPORTS FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9vdHRlLmNhY2hlLmFpdi1jZG4ubmV0L2lhZC1uaXRyby9saXZlL2NsaWVudHMvZGFzaC9lbmMvNXF6OHdtZG9tZS9vdXQvdjEvYjkzMjNlODUzZGNlNDI3ZWFjMjE0Yjc3YmQ0OGEyMDQvY2VuYy5tcGQiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTAuMC4wLjAgU2FmYXJpLzUzNy4zNiBFZGcvMTUwLjAuMC4wIiwibyI6Imh0dHBzOi8vYW1hem9uLmNvbSJ9.mpd?exp=1796875200000&sig=lC22bK-3Pko1BLHm--fZ_F",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9vdHRlLmNhY2hlLmFpdi1jZG4ubmV0L2lhZC1uaXRyby9saXZlL2NsaWVudHMvZGFzaC9lbmMvNXF6OHdtZG9tZS9vdXQvdjEvYjkzMjNlODUzZGNlNDI3ZWFjMjE0Yjc3YmQ0OGEyMDQvY2VuYy5tcGQiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTAuMC4wLjAgU2FmYXJpLzUzNy4zNiBFZGcvMTUwLjAuMC4wIiwibyI6Imh0dHBzOi8vYW1hem9uLmNvbSJ9.mpd?exp=1796878800000&sig=eymZIA_HyJhjkayB_FcNG6",
           "logo": "https://img.sofascore.com/api/v1/team/2673/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_dortmund_intermilan"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Dortmund vs Inter (PARAMOUNT+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIyMDcvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796875200000&sig=y1sZKiINKxB3TN60yJYG34",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIyMDcvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796878800000&sig=0KGnzyZKAP1865x1L7lsOh",
           "logo": "https://img.sofascore.com/api/v1/team/2673/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_dortmund_intermilan"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Dortmund vs Inter (SonyLiv (Asia)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255bXRtbmV3LWFrYW1haXplZC5wYWdlcy5kZXYvaGxzL2xpdmUvMjA5NDU5MC9Gb290bGl2ZTA5MTIvRU5HL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxNTguMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xNTguMCIsInIiOiJodHRwczovL3d3dy5zb255bGl2LmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuc29ueWxpdi5jb20ifQ.m3u8?exp=1796875200000&sig=2CSclyQpShBj5bNHjIyH-_",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255bXRtbmV3LWFrYW1haXplZC5wYWdlcy5kZXYvaGxzL2xpdmUvMjA5NDU5MC9Gb290bGl2ZTA5MTIvRU5HL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxNTguMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xNTguMCIsInIiOiJodHRwczovL3d3dy5zb255bGl2LmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuc29ueWxpdi5jb20ifQ.m3u8?exp=1796878800000&sig=PD__48D-vJ8wlzfSJdo8ce",
           "logo": "https://img.sofascore.com/api/v1/team/2673/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_dortmund_intermilan"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Dortmund vs Inter (SportzX TV+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9oZGw0Lmh6emRrai5jbi9saXZlLzczMjIyMTg5Lm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796875200000&sig=rrszlPk7U9uk50KRoZ1Eca",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9oZGw0Lmh6emRrai5jbi9saXZlLzczMjIyMTg5Lm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796878800000&sig=i4iFK5jOYnIjQZaQ1Wot6n",
           "logo": "https://img.sofascore.com/api/v1/team/2673/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_dortmund_intermilan"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Dortmund vs Inter (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvU1pTWlNaLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796875200000&sig=1lKSKWEMUAO0nxEHcpCrld",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvU1pTWlNaLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796878800000&sig=JAzMsB0sE6XS5qHgCFG816",
           "logo": "https://img.sofascore.com/api/v1/team/2673/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_dortmund_intermilan"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Liverpool vs Porto (DAZN SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c8qexdbvby/out/v1/259f6f74390645ba8c395fc7eea303bd/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/44/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_liverpool_porto"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Liverpool vs Porto (PARAMOUNT+ FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ycpmhwq0g5/out/v1/1650d7fb9ceb4e53ad807820ffc422ba/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/44/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_liverpool_porto"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Liverpool vs Porto (SonyLiv PPV - FHD) - F4K Sport",
           "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wtqsdgaio0/out/v1/613d47614b4f45e69d95f86bf079d93d/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/44/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_liverpool_porto"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Liverpool vs Porto (TNT SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/44/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_liverpool_porto"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Liverpool vs Porto (TWO SPORTS FHD) - F4K Sport",
           "url": "https://d3r8pf1u64jsoc.cloudfront.net/out/v1/376321a2e3cc434baf3805af05a9aaac/index.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/44/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_liverpool_porto"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Liverpool vs Porto (DAZN DE FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a41ulnf0yb/out/v1/1eaded952d2a4bfebe135a2e30202c26/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/44/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_liverpool_porto"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Liverpool vs Porto (TAPMAD - FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YTRjZDkzNjE1ZmM2MDBiMWUzZTk2ODNlOC8wMWExNGE1NzYxNTQxNTY3ZWU5MzFlMTA5ZmE1NzYvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8iLCJvIjoiaHR0cHM6Ly90YXBtYWQuY29tIn0.m3u8?exp=1796875200000&sig=8b-0pHQ_gPXvLHgyLl-4bn",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YTRjZDkzNjE1ZmM2MDBiMWUzZTk2ODNlOC8wMWExNGE1NzYxNTQxNTY3ZWU5MzFlMTA5ZmE1NzYvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8iLCJvIjoiaHR0cHM6Ly90YXBtYWQuY29tIn0.m3u8?exp=1796878800000&sig=9_i4STe1xGwt-bsierSYw8",
           "logo": "https://img.sofascore.com/api/v1/team/44/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_liverpool_porto"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Liverpool vs Porto (PARAMOUNT+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIyMDMvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796875200000&sig=fVEpg3xvMbK0w96KIUU3iy",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIyMDMvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796878800000&sig=I-yRSwUwNj_DwI9kHASL-S",
           "logo": "https://img.sofascore.com/api/v1/team/44/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_liverpool_porto"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Liverpool vs Porto (TNT SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIyMDQvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796875200000&sig=3hhDPgp-g_fUSkck8wTIFS",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIyMDQvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1796878800000&sig=jIaLLS_QdcT89fdO6FP15E",
           "logo": "https://img.sofascore.com/api/v1/team/44/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_liverpool_porto"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Liverpool vs Porto (SportzX Live) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvaGQtZW4tMS00NjI4NDUzLm0zdTg_dHhTZWNyZXQ9NmE0NGJjMjc1YmFiMDQ3N2VhYjIwOWE0ZDFjNWQ4YzMmdHhUaW1lPTZCMTlDODJGIiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1796875200000&sig=TrFfWgDCxiVzop5n26TMHQ",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvaGQtZW4tMS00NjI4NDUzLm0zdTg_dHhTZWNyZXQ9NmE0NGJjMjc1YmFiMDQ3N2VhYjIwOWE0ZDFjNWQ4YzMmdHhUaW1lPTZCMTlDODJGIiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1796878800000&sig=6COkGpQIQOWaZshvaukWn2",
           "logo": "https://img.sofascore.com/api/v1/team/44/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_liverpool_porto"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Liverpool vs Porto (SonyLiv (Asia)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255bXRtbmV3LWFrYW1haXplZC5wYWdlcy5kZXYvaGxzL2xpdmUvMjEyMDI5OS9Gb290bGl2ZTA5MTIvRU5HL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxNTguMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xNTguMCIsInIiOiJodHRwczovL3d3dy5zb255bGl2LmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuc29ueWxpdi5jb20ifQ.m3u8?exp=1796875200000&sig=9OAaA0uUvHaHuQqJZBJh9F",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255bXRtbmV3LWFrYW1haXplZC5wYWdlcy5kZXYvaGxzL2xpdmUvMjEyMDI5OS9Gb290bGl2ZTA5MTIvRU5HL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxNTguMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xNTguMCIsInIiOiJodHRwczovL3d3dy5zb255bGl2LmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuc29ueWxpdi5jb20ifQ.m3u8?exp=1796878800000&sig=R6NF8AI83sEDvG3IrAiKUt",
           "logo": "https://img.sofascore.com/api/v1/team/44/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_liverpool_porto"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Liverpool vs Porto (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9oZGw0Lmh6emRrai5jbi9saXZlLzI0NDgxMjAwLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796875200000&sig=pEsRHkoOSttNslf-Eh8ZnQ",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9oZGw0Lmh6emRrai5jbi9saXZlLzI0NDgxMjAwLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796878800000&sig=VDMq6dQw9YCSMRv6xeH1of",
           "logo": "https://img.sofascore.com/api/v1/team/44/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_liverpool_porto"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Liverpool vs Porto (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvU1pTWlNaQUFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796875200000&sig=2jccSFhFD8lr9dowlsOeS_",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvU1pTWlNaQUFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796878800000&sig=HBWEQGhH_4j1wLKpC9cb2Q",
           "logo": "https://img.sofascore.com/api/v1/team/44/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_liverpool_porto"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] PSV vs Atlético Madrid (DAZN SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xwbdfg2tmf/out/v1/6a821c8e363545cab3cdaa2623119756/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2952/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] PSV vs Atlético Madrid (PARAMOUNT+ FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c6j080zsmf/out/v1/628ec6d3a0a045d28ffc410e0f36a970/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2952/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] PSV vs Atlético Madrid (PRIME VIDEO FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tnle6ybwcr/out/v1/83babec7f5b048328cad335722e38584/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2952/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] PSV vs Atlético Madrid (DAZN DE FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zn4i1ucvz6/out/v1/9c1bfec911754ffe9317e3014b9c2f29/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2952/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] PSV vs Atlético Madrid (SonyLiv (Asia)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255bXRtbmV3LWFrYW1haXplZC5wYWdlcy5kZXYvaGxzL2xpdmUvMjAzNzE0Mi9Gb290bGl2ZTA5MTIvRU5HL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxNTguMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xNTguMCIsInIiOiJodHRwczovL3d3dy5zb255bGl2LmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuc29ueWxpdi5jb20ifQ.m3u8?exp=1796875200000&sig=SoUC8h2NfBX3oezc3a-sm4",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255bXRtbmV3LWFrYW1haXplZC5wYWdlcy5kZXYvaGxzL2xpdmUvMjAzNzE0Mi9Gb290bGl2ZTA5MTIvRU5HL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxNTguMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xNTguMCIsInIiOiJodHRwczovL3d3dy5zb255bGl2LmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuc29ueWxpdi5jb20ifQ.m3u8?exp=1796878800000&sig=jKwynxNiOXYNPrzkXCuhk5",
           "logo": "https://img.sofascore.com/api/v1/team/2952/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] PSV vs Atlético Madrid (SportzX TV+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9oZGw0Lmh6emRrai5jbi9saXZlLzYxNjY5MDYzLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796875200000&sig=wvzn0AOvmnmp1bUtdNdYt7",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9oZGw0Lmh6emRrai5jbi9saXZlLzYxNjY5MDYzLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796878800000&sig=I9ixA2pzDUOUTBKnfa5Q4O",
           "logo": "https://img.sofascore.com/api/v1/team/2952/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] PSV vs Atlético Madrid (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvU1pTWlNaQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1796875200000&sig=rz4-rX-WNZx_jpuQc_MP69",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvU1pTWlNaQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1796878800000&sig=oluihk4CyS4olNUVVUfV-4",
           "logo": "https://img.sofascore.com/api/v1/team/2952/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Stuttgart vs Lille (DAZN SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/enfo6nkr2e/out/v1/2cb9400c0abe4066bf38c91514fd9daa/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2677/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_losclille_stuttgart"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Stuttgart vs Lille (PARAMOUNT+ FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0dvy5mep4p/out/v1/dba0c440efb7440ca6ba4c424c8b7d31/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2677/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_losclille_stuttgart"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Stuttgart vs Lille (DAZN DE FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yq36xyfnif/out/v1/17b8211ba88b42e5811af71d511e0bfb/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2677/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_losclille_stuttgart"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Stuttgart vs Lille (SonyLiv (Asia)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255bXRtbmV3LWFrYW1haXplZC5wYWdlcy5kZXYvaGxzL2xpdmUvMjAzNzE0My9Gb290bGl2ZTA5MTIvRU5HL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxNTguMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xNTguMCIsInIiOiJodHRwczovL3d3dy5zb255bGl2LmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuc29ueWxpdi5jb20ifQ.m3u8?exp=1796875200000&sig=CW8CSxrWqchecEGWAlBL_b",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255bXRtbmV3LWFrYW1haXplZC5wYWdlcy5kZXYvaGxzL2xpdmUvMjAzNzE0My9Gb290bGl2ZTA5MTIvRU5HL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxNTguMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xNTguMCIsInIiOiJodHRwczovL3d3dy5zb255bGl2LmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuc29ueWxpdi5jb20ifQ.m3u8?exp=1796878800000&sig=Xa84E_y9WaMRQKORvfajsq",
           "logo": "https://img.sofascore.com/api/v1/team/2677/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_losclille_stuttgart"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Stuttgart vs Lille (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMva2lraWtpYWFhLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796875200000&sig=RlOFcABhdLq0B73202_fQu",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMva2lraWtpYWFhLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796878800000&sig=cl4gnQkGGHGkhKTLeDLaNB",
           "logo": "https://img.sofascore.com/api/v1/team/2677/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_losclille_stuttgart"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] LASK vs Fenerbahçe (DAZN SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9mfxmdpco8/out/v1/48d5dd66c35940c5b03d5c39c3b4d11a/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2058/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_fenerbahce_lasklinz"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] LASK vs Fenerbahçe (PARAMOUNT+ FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nvcqp7qhy9/out/v1/709f7f03757d4aafb30a771e4ae5884e/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2058/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_fenerbahce_lasklinz"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] LASK vs Fenerbahçe (PRIME VIDEO FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kdovbvkryx/out/v1/b83be8e4f0e04af1bf6890ad79d9a6ab/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2058/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_fenerbahce_lasklinz"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] LASK vs Fenerbahçe (DAZN DE FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/da2zctrxqh/out/v1/a61913634c80436e84952fa78ad4ee68/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2058/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_fenerbahce_lasklinz"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] LASK vs Fenerbahçe (SonyLiv (Asia)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255bXRtbmV3LWFrYW1haXplZC5wYWdlcy5kZXYvaGxzL2xpdmUvMjEwNTA4MC9Gb290bGl2ZTA5MTIvRU5HL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxNTguMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xNTguMCIsInIiOiJodHRwczovL3d3dy5zb255bGl2LmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuc29ueWxpdi5jb20ifQ.m3u8?exp=1796875200000&sig=HPRg3V_k9sfT0-hL4n-IMK",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255bXRtbmV3LWFrYW1haXplZC5wYWdlcy5kZXYvaGxzL2xpdmUvMjEwNTA4MC9Gb290bGl2ZTA5MTIvRU5HL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxNTguMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xNTguMCIsInIiOiJodHRwczovL3d3dy5zb255bGl2LmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuc29ueWxpdi5jb20ifQ.m3u8?exp=1796878800000&sig=ZRJrn4SZv8NLMrB6BKA2tu",
           "logo": "https://img.sofascore.com/api/v1/team/2058/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_fenerbahce_lasklinz"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] LASK vs Fenerbahçe (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMva2lraWtpYS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1796875200000&sig=Vca_57a28w1la_natnTB9V",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMva2lraWtpYS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1796878800000&sig=C6WDjoD1VBnepwq71TapaU",
           "logo": "https://img.sofascore.com/api/v1/team/2058/image",
           "competition": "UCL",
-          "group": "F4K Sport",
-          "match_key": "10/12_03:00_fenerbahce_lasklinz"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 10/12] Lens vs Bodø/Glimt (DAZN SPORTS FHD) - F4K Sport",
@@ -3620,7 +2097,7 @@
         },
         {
           "name": "⚽ [03:00 10/12] Lens vs Bodø/Glimt (SonyLiv (Asia)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255bXRtbmV3LWFrYW1haXplZC5wYWdlcy5kZXYvaGxzL2xpdmUvMjEyMDMwMC9Gb290bGl2ZTA5MTIvRU5HL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxNTguMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xNTguMCIsInIiOiJodHRwczovL3d3dy5zb255bGl2LmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuc29ueWxpdi5jb20ifQ.m3u8?exp=1796875200000&sig=4S9fVQxpKCBVHTloL-grYp",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9zb255bXRtbmV3LWFrYW1haXplZC5wYWdlcy5kZXYvaGxzL2xpdmUvMjEyMDMwMC9Gb290bGl2ZTA5MTIvRU5HL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxNTguMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xNTguMCIsInIiOiJodHRwczovL3d3dy5zb255bGl2LmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuc29ueWxpdi5jb20ifQ.m3u8?exp=1796878800000&sig=yomD1kkKE67hhJALiFG0Ut",
           "logo": "https://img.sofascore.com/api/v1/team/1648/image",
           "competition": "UCL",
           "group": "F4K Sport",
@@ -3628,7 +2105,7 @@
         },
         {
           "name": "⚽ [03:00 10/12] Lens vs Bodø/Glimt (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMva2lraWtpYWEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796875200000&sig=cxXy5beELDlMSQgi-OjNCY",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMva2lraWtpYWEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796878800000&sig=qy7s6-myBR1QlZFnQXwrex",
           "logo": "https://img.sofascore.com/api/v1/team/1648/image",
           "competition": "UCL",
           "group": "F4K Sport",
@@ -3652,7 +2129,7 @@
         },
         {
           "name": "⚽ [03:00 10/12] Southampton vs Burnley (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMzk3OS56dW5kcml4bWVkaWFwaXBlbGluZS5jb20vbGl2ZS9jaGFubmVsMTcubTN1OCIsInIiOiJodHRwczovL3hsei5kb21haW5rcXQuY2MvIn0.m3u8?exp=1796875200000&sig=gaVeprR3bdn919N5vAykJr",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMzk3OS56dW5kcml4bWVkaWFwaXBlbGluZS5jb20vbGl2ZS9jaGFubmVsMTcubTN1OCIsInIiOiJodHRwczovL3hsei5kb21haW5rcXQuY2MvIn0.m3u8?exp=1796878800000&sig=rE-66kdA25Bp5l7aIG1z6r",
           "logo": "https://img.sofascore.com/api/v1/team/45/image",
           "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
@@ -3660,7 +2137,7 @@
         },
         {
           "name": "⚽ [03:00 10/12] Southampton vs Burnley (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvSkNDQ1FRUS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1796875200000&sig=q3de3jMCps2AXkEx7CsbvX",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvSkNDQ1FRUS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1796878800000&sig=cUgDT797LN8XH1pMxf55HF",
           "logo": "https://img.sofascore.com/api/v1/team/45/image",
           "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
@@ -3668,7 +2145,7 @@
         },
         {
           "name": "⚽ [03:00 10/12] Castellón vs Eibar (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvSkNDQ1FRUVEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796875200000&sig=fG-iE7PLkS6KG1YPNW1X2P",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvSkNDQ1FRUVEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796878800000&sig=piGKPgk7FyS6Do7ufh1L8C",
           "logo": "https://img.sofascore.com/api/v1/team/5067/image",
           "competition": "LaLiga 2",
           "group": "F4K Sport",
@@ -3676,7 +2153,7 @@
         },
         {
           "name": "⚽ [03:00 10/12] Andorra vs Mallorca (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvSkNDQ1FRLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796875200000&sig=bftHo05LbseB_4_S2QDiEL",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvSkNDQ1FRLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796878800000&sig=i_-mVk2vxPKcabMWO73eNd",
           "logo": "https://img.sofascore.com/api/v1/team/324871/image",
           "competition": "LaLiga 2",
           "group": "F4K Sport",
@@ -3684,59 +2161,19 @@
         },
         {
           "name": "⚽ [03:00 10/12] Granada vs Tenerife (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvWkVGWkVGRVpGLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796875200000&sig=voljjyseIglzqjqNvyW9pb",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvWkVGWkVGRVpGLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1796878800000&sig=9yqLxTGUNJBfv-eZGsLtti",
           "logo": "https://img.sofascore.com/api/v1/team/33779/image",
           "competition": "LaLiga 2",
           "group": "F4K Sport",
           "match_key": "10/12_03:00_granada_tenerife"
         },
         {
-          "name": "⚽ [02:45 10/12] Derby vs Bristol City (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMzk3OS56dW5kcml4bWVkaWFwaXBlbGluZS5jb20vbGl2ZS9jaGFubmVsOC5tM3U4IiwiciI6Imh0dHBzOi8veGx6LmRvbWFpbmtxdC5jYy8ifQ.m3u8?exp=1796875200000&sig=eFoCtbSMOtV2kFnQztrxRQ",
-          "logo": "https://img.sofascore.com/api/v1/team/27/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "name": "🏆 [02:00 10/12] Weber vs Washington St. (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIxOTgvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796878800000&sig=qygKNwbs4-HnEZtfei1qO8",
+          "logo": "https://img.sofascore.com/api/v1/team/86658/image",
+          "competition": "NCAA",
           "group": "F4K Sport",
-          "match_key": "10/12_02:45_bristolcity_derby"
-        },
-        {
-          "name": "⚽ [02:45 10/12] Derby vs Bristol City (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvSlVVVVFBQUFBUS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1796875200000&sig=5mBNA1WWBx9Wy6qurtf3Q2",
-          "logo": "https://img.sofascore.com/api/v1/team/27/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "10/12_02:45_bristolcity_derby"
-        },
-        {
-          "name": "⚽ [02:45 10/12] Lincoln vs Stoke (PARAMOUNT+ FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jkss0q4obj/out/v1/61cc70d6d7c84f348d30800110ebe8b1/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/92/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "10/12_02:45_lincoln_stoke"
-        },
-        {
-          "name": "⚽ [02:45 10/12] Lincoln vs Stoke (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvSkNDQy5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1796875200000&sig=O3P6kh_CCQjF4hOBgQrTax",
-          "logo": "https://img.sofascore.com/api/v1/team/92/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "10/12_02:45_lincoln_stoke"
-        },
-        {
-          "name": "⚽ [02:45 10/12] Preston vs Portsmouth (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMzk3OS56dW5kcml4bWVkaWFwaXBlbGluZS5jb20vbGl2ZS9jaGFubmVsMjUubTN1OCIsInIiOiJodHRwczovL3hsei5kb21haW5rcXQuY2MvIn0.m3u8?exp=1796875200000&sig=5ocO_kQ60roAwGdL2cy6D6",
-          "logo": "https://img.sofascore.com/api/v1/team/21/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "10/12_02:45_portsmouth_preston"
-        },
-        {
-          "name": "⚽ [02:45 10/12] Preston vs Portsmouth (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvSkNDQ1EubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796875200000&sig=5ZT2QYb4mBu530x4CU6LJm",
-          "logo": "https://img.sofascore.com/api/v1/team/21/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "10/12_02:45_portsmouth_preston"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏒 [07:00 10/12] Devils vs Red Wings (PREMIERE SPORTS FHD) - F4K Sport",
@@ -3776,7 +2213,7 @@
         },
         {
           "name": "🏒 [07:30 10/12] Stars vs Maple Leafs (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIxNTMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796875200000&sig=Kw9urumrKxsJzTc4iY-Efa",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIxNTMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796878800000&sig=mWM_kSx_mol2SoAZnRgobu",
           "logo": "https://img.sofascore.com/api/v1/team/3684/image",
           "competition": "NHL",
           "group": "F4K Sport",
@@ -3830,7 +2267,7 @@
         },
         {
           "name": "🏆 [09:20 10/12] AUS vs NZ (TEN SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3Rlbi1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1796875200000&sig=z6XIUqz1Jj7b7d1DZTibNN",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3Rlbi1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1796878800000&sig=QwzIzZoatii0v2YaiySra8",
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -3839,7 +2276,7 @@
         },
         {
           "name": "🏆 [09:20 10/12] AUS vs NZ (TAPMAD FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YWI4YWY4OTE1ZmM2MDBiMWUzZTk2ODNmMC8wMWExNGFiOTUzZGQxZWE1NDBhODFjMmI0MWI3NWYvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8ifQ.m3u8?exp=1796875200000&sig=zsACgEFnzt-Fk7virIpMHe",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YWI4YWY4OTE1ZmM2MDBiMWUzZTk2ODNmMC8wMWExNGFiOTUzZGQxZWE1NDBhODFjMmI0MWI3NWYvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8ifQ.m3u8?exp=1796878800000&sig=2TiRY7_bTcc0GMMJAHfOWc",
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -3857,7 +2294,7 @@
         },
         {
           "name": "🏆 [09:20 10/12] AUS vs NZ (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvQTMzM1EubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796875200000&sig=NcJWTNB42Dg-rkiJLnAGkz",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvQTMzM1EubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1796878800000&sig=7f16soPf0ZmdOzcaMLMuS5",
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -3884,7 +2321,7 @@
         },
         {
           "name": "🏆 [15:00 10/12] SA-W vs IND-W (SKY CRICKET FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS83YzEzYTUxNTc2YjlmZjI2MDFmMDhmNWQ1N2RkNTE2OS9pbmRleC5tM3U4P3M9dWlYRVMyZVB0N3hUcFFuYkp4bjdEZyZlPTIwNzQ2ODQ0NzQmc2NoZW1lPWh0dHBzIiwidWEiOiJNb3ppbGxhIn0.m3u8?exp=1796875200000&sig=knWAN55ry7e61Afzw4A5Bd",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS83YzEzYTUxNTc2YjlmZjI2MDFmMDhmNWQ1N2RkNTE2OS9pbmRleC5tM3U4P3M9dWlYRVMyZVB0N3hUcFFuYkp4bjdEZyZlPTIwNzQ2ODQ0NzQmc2NoZW1lPWh0dHBzIiwidWEiOiJNb3ppbGxhIn0.m3u8?exp=1796878800000&sig=pmZvqXVW75CZ75-etbZsDt",
           "logo": "https://img.sofascore.com/api/v1/team/213118/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -3902,7 +2339,7 @@
         },
         {
           "name": "🏆 [15:00 10/12] SA-W vs IND-W (A SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L2Etc3BvcnRzL21hc3Rlci5tM3U4In0.m3u8?exp=1796875200000&sig=k8sBeHNpbOCjPB7EtAP3a5",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L2Etc3BvcnRzL21hc3Rlci5tM3U4In0.m3u8?exp=1796878800000&sig=bYdcHWvtsQ87woGZnTJCW6",
           "logo": "https://img.sofascore.com/api/v1/team/213118/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -3911,7 +2348,7 @@
         },
         {
           "name": "🏆 [15:00 10/12] SA-W vs IND-W (HOTSTAR (IND)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZldHYuaG90c3Rhci5jb20vbXAxL2dlYy1pbmRpYS0xNTQwMDY1NzgyL2ZjZTk1ODA5OWNhODRmYzNiOTgwZTY1MWE0YTY2OGE4L2luZGV4Lm1wZCIsInIiOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuaG90c3Rhci5jb20iLCJjIjoiaGRudGw9ZXhwPTE3OTY4ODg4NjR-YWNsPSUyZip-aWQ9NGQzYjdkZTA4OGVlYWVjMjIwN2JiZDk5M2M0NGRkOWF-ZGF0YT1oZG50bH5obWFjPWUzZTE1ODBiMDg3YzE1M2ZlZTZhNDcwNzc4MWQwOWMwNWI0MzBhNjdiZDlmZWNjY2Y4YmExZDYyNWQwNDAwZjgifQ.mpd?exp=1796875200000&sig=cH-wIHu25TzHGb66qD3rEw",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZldHYuaG90c3Rhci5jb20vbXAxL2dlYy1pbmRpYS0xNTQwMDY1NzgyL2ZjZTk1ODA5OWNhODRmYzNiOTgwZTY1MWE0YTY2OGE4L2luZGV4Lm1wZCIsInIiOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuaG90c3Rhci5jb20iLCJjIjoiaGRudGw9ZXhwPTE3OTY4ODg4NjR-YWNsPSUyZip-aWQ9NGQzYjdkZTA4OGVlYWVjMjIwN2JiZDk5M2M0NGRkOWF-ZGF0YT1oZG50bH5obWFjPWUzZTE1ODBiMDg3YzE1M2ZlZTZhNDcwNzc4MWQwOWMwNWI0MzBhNjdiZDlmZWNjY2Y4YmExZDYyNWQwNDAwZjgifQ.mpd?exp=1796878800000&sig=Fidk44880zoa1xEoQale0R",
           "logo": "https://img.sofascore.com/api/v1/team/213118/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -3924,124 +2361,34 @@
       "name": "🍌 Chuối Chiên TV",
       "channels": [
         {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV Chuối Già) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125625_9a1b10da.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV Chuối Già) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125625_9a1b10da.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV Chuối Già) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125625_9a1b10da.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Borussia Dortmund vs Inter (BLV Trốc Tru) [FHD] - Chuối Chiên",
+          "name": "⚽ [06:00 10/12] Peru vs Panama (BLV Trốc Tru) [FHD] - Chuối Chiên",
           "url": "https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125555_332e69fe.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125555_332e69fe.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125605_14c915ad.png",
-          "competition": "UEFA Champions League",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_132808_ddacb0aa.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_132808_ddacb0aa.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_132737_07ec8953.png",
+          "competition": "Giao Hữu Quốc Tế",
           "group": "🍌 Chuối Chiên TV",
-          "match_key": "10/12_03:00_dortmund_intermilan"
+          "match_key": "10/12_06:00_panama_peru"
         },
         {
-          "name": "⚽ [03:00 10/12] Borussia Dortmund vs Inter (BLV Trốc Tru) [HD1] - Chuối Chiên",
+          "name": "⚽ [06:00 10/12] Peru vs Panama (BLV Trốc Tru) [HD1] - Chuối Chiên",
           "url": "https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125555_332e69fe.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125555_332e69fe.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125605_14c915ad.png",
-          "competition": "UEFA Champions League",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_132808_ddacb0aa.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_132808_ddacb0aa.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_132737_07ec8953.png",
+          "competition": "Giao Hữu Quốc Tế",
           "group": "🍌 Chuối Chiên TV",
-          "match_key": "10/12_03:00_dortmund_intermilan"
+          "match_key": "10/12_06:00_panama_peru"
         },
         {
-          "name": "⚽ [03:00 10/12] Borussia Dortmund vs Inter (BLV Trốc Tru) [HD2] - Chuối Chiên",
+          "name": "⚽ [06:00 10/12] Peru vs Panama (BLV Trốc Tru) [HD2] - Chuối Chiên",
           "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125555_332e69fe.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125555_332e69fe.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125605_14c915ad.png",
-          "competition": "UEFA Champions League",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_132808_ddacb0aa.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_132808_ddacb0aa.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_132737_07ec8953.png",
+          "competition": "Giao Hữu Quốc Tế",
           "group": "🍌 Chuối Chiên TV",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs FC Porto (BLV Chuối Lửa) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125615_3ace82b6.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs FC Porto (BLV Chuối Lửa) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125615_3ace82b6.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] Liverpool vs FC Porto (BLV Chuối Lửa) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125615_3ace82b6.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "10/12_03:00_liverpool_porto"
-        },
-        {
-          "name": "⚽ [03:00 10/12] PSV Eindhoven vs Atletico Madrid (BLV Chuối Chao) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125609_589be2c0.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125609_589be2c0.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_72c24d7d.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
-        },
-        {
-          "name": "⚽ [03:00 10/12] PSV Eindhoven vs Atletico Madrid (BLV Chuối Chao) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125609_589be2c0.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125609_589be2c0.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_72c24d7d.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
-        },
-        {
-          "name": "⚽ [03:00 10/12] PSV Eindhoven vs Atletico Madrid (BLV Chuối Chao) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125609_589be2c0.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125609_589be2c0.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_72c24d7d.png",
-          "competition": "UEFA Champions League",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
+          "match_key": "10/12_06:00_panama_peru"
         },
         {
           "name": "⚽ [07:30 10/12] Atletico Nacional vs Once Caldas (BLV Chuối Sấy) [FHD] - Chuối Chiên",
@@ -4129,16 +2476,14 @@
           "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8",
           "logo": "https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png",
           "competition": "",
-          "group": "⚡ Chuối Chiên TV",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "⚡ Chuối Chiên TV"
         },
         {
           "name": "⚽ [03:00 10/12] Liverpool vs FC Porto (BLV Chuối Lửa) [FHD] [hls] - Chuối Chiên TV",
           "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8",
           "logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
           "competition": "",
-          "group": "⚡ Chuối Chiên TV",
-          "match_key": "10/12_03:00_liverpool_porto"
+          "group": "⚡ Chuối Chiên TV"
         },
         {
           "name": "⚽ [09:05 10/12] Guadalajara Chivas vs Monterrey (BLV Chuối Kem) [FHD] [hls] - Chuối Chiên TV",
@@ -4186,64 +2531,56 @@
           "url": "https://cdnhls.xbdbotv.live/live/MTk4NzM3NDM6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnczNm00dGxhNmwwdnNvaTYxd2lteGdkbA/index.m3u8",
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/psv-682",
           "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
+          "group": "⚡ Bia Ôm TV"
         },
         {
           "name": "⚽ [03:00 10/12] Liverpool vs Porto (BLV SAPPORO) [hls] - Bia Ôm TV",
           "url": "https://cdnhls.xbdbotv.live/live/MTk4NzI2MjE6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnN2dHRpdTBjcXkwdjk4MGNnY3JxenFzNA/index.m3u8",
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/liverpool-8",
           "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "match_key": "10/12_03:00_liverpool_porto"
+          "group": "⚡ Bia Ôm TV"
         },
         {
           "name": "⚽ [03:00 10/12] Borussia Dortmund vs Inter Milan (BLV NEM NƯỚNG) [hls] - Bia Ôm TV",
           "url": "https://cdnhls.xbdbotv.live/live/MTk4NzI2NDQ6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnEyZ2JkZ2diOXlyMWp3anVzdWV5ZHU2cw/index.m3u8",
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/borussia-dortmund-68",
           "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "match_key": "10/12_03:00_dortmund_intermilan"
+          "group": "⚡ Bia Ôm TV"
         },
         {
           "name": "⚽ [03:00 10/12] Borussia Dortmund vs Inter Milan (BLV ASAHI) [hls] - Bia Ôm TV",
           "url": "https://cdnhls.xbdbotv.live/live/MTk4NzI2NDQ6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Onc4aWx5d2N6bzRuOXJ3MXMxcmFxNjBwOQ/index.m3u8",
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/borussia-dortmund-68",
           "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "match_key": "10/12_03:00_dortmund_intermilan"
+          "group": "⚡ Bia Ôm TV"
         },
         {
           "name": "⚽ [03:00 10/12] Borussia Dortmund vs Inter Milan (BLV TÔM CHIÊN) [hls] - Bia Ôm TV",
           "url": "https://cdnhls.xbdbotv.live/live/MTk4NzI2NDQ6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnMyc2Zwc2p6MGt0b2xuajFoNDJmMTJ2bg/index.m3u8",
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/borussia-dortmund-68",
           "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "match_key": "10/12_03:00_dortmund_intermilan"
+          "group": "⚡ Bia Ôm TV"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV Vịt Nướng) [hls] - Bia Ôm TV",
           "url": "https://cdnhls.xbdbotv.live/live/MTk4NzI1OTE6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmM3aWNkZ204eG44M3VoeGtud3I3aGJrYg/index.m3u8",
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/arsenal-19",
           "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "⚡ Bia Ôm TV"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV Lẩu Ếch) [hls] - Bia Ôm TV",
           "url": "https://cdnhls.xbdbotv.live/live/MTk4NzI1OTE6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmJvb3BoZG9yczR5aTVlemRuM2dmOWMxbA/index.m3u8",
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/arsenal-19",
           "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "⚡ Bia Ôm TV"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV SAPPHIRE) [hls] - Bia Ôm TV",
           "url": "https://cdnhls.xbdbotv.live/live/MTk4NzI1OTE6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmlxZHpraWVvY2VjMGx0bjJzMHNocDkyZg/index.m3u8",
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/arsenal-19",
           "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "⚡ Bia Ôm TV"
         }
       ]
     },
@@ -4269,32 +2606,28 @@
           "url": "https://hls.lauthaitv.cc/live/liv-porto-c1/index.m3u8",
           "logo": "https://s8tvkc.top/wp-json/s8-image/706fafa3-d0a1-48a8-b005-1de8a8aae0a4",
           "competition": "",
-          "group": "⚡ S8 TV",
-          "match_key": "10/12_03:00_liverpool_porto"
+          "group": "⚡ S8 TV"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV NGƯỜI RÂM) [hls] - S8 TV",
           "url": "https://hls.lauthaitv.cc/live/ars-real-c1/index.m3u8",
           "logo": "https://s8tvkc.top/wp-json/s8-image/cc8720ad-bed8-4a4a-b194-d167c37e18ac",
           "competition": "",
-          "group": "⚡ S8 TV",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "⚡ S8 TV"
         },
         {
           "name": "⚽ [03:00 10/12] Borussia Dortmund vs Inter Milan (BLV NGƯỜI CÁO) [hls] - S8 TV",
           "url": "https://hls.lauthaitv.cc/live/dort-inter-c1/index.m3u8",
           "logo": "https://s8tvkc.top/wp-json/s8-image/e365f441-728b-4f10-8fbd-0aeba66d4542",
           "competition": "",
-          "group": "⚡ S8 TV",
-          "match_key": "10/12_03:00_dortmund_intermilan"
+          "group": "⚡ S8 TV"
         },
         {
           "name": "⚽ [03:00 10/12] PSV Eindhoven vs Atletico Madrid (BLV NGƯỜI NHỆN) [hls] - S8 TV",
           "url": "https://hls.lauthaitv.cc/live/psv-atm-c1/index.m3u8",
           "logo": "https://s8tvkc.top/wp-json/s8-image/4ccf68ec-af09-41ba-a41a-e0718aa11d28",
           "competition": "",
-          "group": "⚡ S8 TV",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
+          "group": "⚡ S8 TV"
         },
         {
           "name": "⚽ [07:30 10/12] Atletico Nacional Medellin vs Deportiva Once Caldas (BLV NGƯỜI SÓI) [hls] - S8 TV",
@@ -4328,8 +2661,7 @@
           "url": "https://live2.zktsva.app/live/126492.m3u8",
           "logo": "https://img.cltvap.cc/football/team/10ea668ae8bd495eba6759f5cbf51898.png",
           "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "⚡ Gà Vàng 33 TV"
         }
       ]
     },
@@ -4355,16 +2687,14 @@
           "url": "https://wtyi0525.edgemaxcdn.org/live/x83-hd-1111/playlist.m3u8",
           "logo": "https://static.flashscore.com/res/image/data/0n1ffK6k-vcNAdtF9.png",
           "competition": "",
-          "group": "⚡ Sao Kê TV",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "⚡ Sao Kê TV"
         },
         {
           "name": "⚽ [03:00 10/12] Liverpool vs FC Porto (BLV Bút Chì) [hls] - Sao Kê TV",
           "url": "https://wtyi0525.edgemaxcdn.org/live/x22-hd-1111/playlist.m3u8",
           "logo": "https://static.flashscore.com/res/image/data/nBClzyne-KCp4zq5F.png",
           "competition": "",
-          "group": "⚡ Sao Kê TV",
-          "match_key": "10/12_03:00_liverpool_porto"
+          "group": "⚡ Sao Kê TV"
         }
       ]
     },
@@ -4390,24 +2720,21 @@
           "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-10.m3u8",
           "logo": "https://global-cdn.cdnx.tech/football/team/d6f5debc456da1119256ab66462ab510.png",
           "competition": "",
-          "group": "⚡ Vua Sân Cỏ TV",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "⚡ Vua Sân Cỏ TV"
         },
         {
           "name": "⚽ [03:00 10/12] LASK Linz vs Fenerbahce (BLV Nguyễn Huệ) - Vua Sân Cỏ TV",
           "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-16.m3u8",
           "logo": "https://global-cdn.cdnx.tech/football/team/5d33f831f779428858138d28c9dd4480.png",
           "competition": "",
-          "group": "⚡ Vua Sân Cỏ TV",
-          "match_key": "10/12_03:00_fenerbahce_lasklinz"
+          "group": "⚡ Vua Sân Cỏ TV"
         },
         {
           "name": "⚽ [03:00 10/12] Liverpool vs FC Porto (BLV Lê Lợi) - Vua Sân Cỏ TV",
           "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-6.m3u8",
           "logo": "https://global-cdn.cdnx.tech/football/team/1cb3d08adac0e2dc1c4f10429d055bfe.png",
           "competition": "",
-          "group": "⚡ Vua Sân Cỏ TV",
-          "match_key": "10/12_03:00_liverpool_porto"
+          "group": "⚡ Vua Sân Cỏ TV"
         }
       ]
     },
@@ -4440,40 +2767,35 @@
           "url": "https://pull.digitalcdn.net/live/1f85325d66794a3bbac9c377cbe3386e/index.m3u8",
           "logo": "https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small",
           "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "⚡ Phá Làng TV"
         },
         {
           "name": "⚽ [03:00 10/12] PSV Eindhoven vs Atl. Madrid (BLV LÃM LÀNG) [geo] - Phá Làng TV",
           "url": "https://pull.digitalcdn.net/live/ed06041eadea41e289e80194f08a1e28/index.m3u8",
           "logo": "https://imgts.sportpulseapiz.com/football/team/p3glrw7h5klqdyj/image/small",
           "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "match_key": "10/12_03:00_atleticomadrid_psv"
+          "group": "⚡ Phá Làng TV"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid (BLV LÝ LA LÀNG) [geo] - Phá Làng TV",
           "url": "https://pull.digitalcdn.net/live/f5d81a56c554493c83b850484aa39ae7/index.m3u8",
           "logo": "https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small",
           "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "⚡ Phá Làng TV"
         },
         {
           "name": "⚽ [03:00 10/12] Dortmund vs Inter (BLV LÝ LONG) [geo] - Phá Làng TV",
           "url": "https://pull.digitalcdn.net/live/11852f8cef7e4ed2997c1918b269c161/index.m3u8",
           "logo": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghe4nq82w/image/small",
           "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "match_key": "10/12_03:00_dortmund_intermilan"
+          "group": "⚡ Phá Làng TV"
         },
         {
           "name": "⚽ [03:00 10/12] Liverpool vs FC Porto (BLV LÝ LẦY LỘI) [geo] - Phá Làng TV",
           "url": "https://pull.digitalcdn.net/live/a2443ae478b2478abc1dd0877b04a849/index.m3u8",
           "logo": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small",
           "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "match_key": "10/12_03:00_liverpool_porto"
+          "group": "⚡ Phá Làng TV"
         },
         {
           "name": "🏐 [14:00 10/12] Hà Nội vs Tây Ninh (BLV LÃM LÀNG) [geo] - Phá Làng TV",
@@ -4539,32 +2861,28 @@
           "url": "https://live05.wecile.app/live/02456966.m3u8",
           "logo": "https://img.cltvap.cc/football/team/d6f5debc456da1119256ab66462ab510.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [03:00 10/12] Arsenal vs Real Madrid CF (BLV SODA) [hls 2] - Cola TV",
           "url": "https://live05.yefpwmc.app/live/02456966_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/d6f5debc456da1119256ab66462ab510.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "10/12_03:00_arsenal_realmadrid"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [03:00 10/12] RC Lens vs Bodo Glimt (BLV WARRIOR) [hls] - Cola TV",
           "url": "https://live05.wecile.app/live/97885009.m3u8",
           "logo": "https://img.cltvap.cc/football/team/b8c5038ebb0e21b09a72008b7cb6219f.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "10/12_03:00_bodoglimt_lens"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [03:00 10/12] RC Lens vs Bodo Glimt (BLV WARRIOR) [hls 2] - Cola TV",
           "url": "https://live05.yefpwmc.app/live/97885009_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/b8c5038ebb0e21b09a72008b7cb6219f.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "10/12_03:00_bodoglimt_lens"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [07:30 10/12] Atletico Nacional vs CLB Once Caldas (BLV TEPPY) [hls] - Cola TV",
@@ -4652,20 +2970,12 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "⚽ [LIVE 10/12] Borussia Dortmund vs Inter Milan (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1796856610-0-0-8fbc76e85535b7b5fe18422c0c77c660",
-          "logo": "https://sta.vnres.co/file/common/20261208/89ca3a29b4f40d32850cae6c7777179a.jpg",
-          "competition": "UEFA CL",
+          "name": "⚽ [LIVE 10/12] Cearense vs Pato (BLV HENRY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796857510-0-0-b72c8621ca6f435ef0f2ae23ffd899e3",
+          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
+          "competition": "NBB",
           "group": "🐿️ SocoLive",
-          "match_key": "10/12_03:00_dortmund_intermilan"
-        },
-        {
-          "name": "⚽ [LIVE 10/12] LASK Linz vs Fenerbahce (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796856610-0-0-ace3c4a0f3c5f681f60accc980ba7df1",
-          "logo": "https://sta.vnres.co/file/common/20261209/76126c480190c287854ec57f7c77391d.jpg",
-          "competition": "UEFA CL",
-          "group": "🐿️ SocoLive",
-          "match_key": "10/12_03:00_fenerbahce_lasklinz"
+          "match_key": "10/12_LIVE_cearense_pato"
         }
       ]
     }
@@ -4787,20 +3097,20 @@
       "home_score": "2",
       "away_score": "4",
       "league": "UCL",
-      "state": "in",
-      "is_completed": false,
-      "detail": "90'",
+      "state": "post",
+      "is_completed": true,
+      "detail": "FT",
       "date": "2026-12-09T20:00Z"
     },
     {
       "home_team": "Borussia Dortmund",
       "away_team": "Internazionale",
-      "home_score": "1",
+      "home_score": "2",
       "away_score": "1",
       "league": "UCL",
-      "state": "in",
-      "is_completed": false,
-      "detail": "89'",
+      "state": "post",
+      "is_completed": true,
+      "detail": "FT",
       "date": "2026-12-09T20:00Z"
     },
     {
@@ -4809,9 +3119,9 @@
       "home_score": "2",
       "away_score": "2",
       "league": "UCL",
-      "state": "in",
-      "is_completed": false,
-      "detail": "90'+3'",
+      "state": "post",
+      "is_completed": true,
+      "detail": "FT",
       "date": "2026-12-09T20:00Z"
     },
     {
@@ -4820,9 +3130,9 @@
       "home_score": "4",
       "away_score": "0",
       "league": "UCL",
-      "state": "in",
-      "is_completed": false,
-      "detail": "90'+2'",
+      "state": "post",
+      "is_completed": true,
+      "detail": "FT",
       "date": "2026-12-09T20:00Z"
     },
     {
@@ -4831,9 +3141,9 @@
       "home_score": "1",
       "away_score": "2",
       "league": "UCL",
-      "state": "in",
-      "is_completed": false,
-      "detail": "90'+2'",
+      "state": "post",
+      "is_completed": true,
+      "detail": "FT",
       "date": "2026-12-09T20:00Z"
     },
     {
@@ -4842,9 +3152,9 @@
       "home_score": "1",
       "away_score": "1",
       "league": "UCL",
-      "state": "in",
-      "is_completed": false,
-      "detail": "90'+1'",
+      "state": "post",
+      "is_completed": true,
+      "detail": "FT",
       "date": "2026-12-09T20:00Z"
     },
     {
@@ -4853,9 +3163,9 @@
       "home_score": "0",
       "away_score": "1",
       "league": "UCL",
-      "state": "in",
-      "is_completed": false,
-      "detail": "90'+5'",
+      "state": "post",
+      "is_completed": true,
+      "detail": "FT",
       "date": "2026-12-09T20:00Z"
     },
     {
