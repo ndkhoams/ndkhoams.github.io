@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 06:38:22",
+  "updated_at": "2026-12-10 06:53:49",
   "live_events": [
     {
       "key": "10/12_22:30_csuniversitateacraiova_kairatalmaty",
@@ -1688,6 +1688,15 @@
         },
         {
           "name": "🏒 [07:30 10/12] Stars vs Maple Leafs (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIyNDMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796882400000&sig=wldFSK0YHdCQQZsra6lmqY",
+          "logo": "https://img.sofascore.com/api/v1/team/3684/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "10/12_07:30_mapleleafs_stars"
+        },
+        {
+          "name": "🏒 [07:30 10/12] Stars vs Maple Leafs (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIxNTMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796882400000&sig=d2p5_nzdPrBBYeX_sneivq",
           "logo": "https://img.sofascore.com/api/v1/team/3684/image",
           "competition": "NHL",
@@ -2445,8 +2454,40 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
+          "name": "⚽ [LIVE 10/12] Botafogo vs Bauru (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796863990-0-0-35b746aa905ce24d7c07103abddebdce",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "competition": "NBB",
+          "group": "🐿️ SocoLive",
+          "match_key": "10/12_LIVE_bauru_botafogo"
+        },
+        {
+          "name": "⚽ [LIVE 10/12] Cearense vs Pato (BLV HENRY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796863990-0-0-c3499ae0e443c7f99b88ad9bae56c525",
+          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
+          "competition": "NBB",
+          "group": "🐿️ SocoLive",
+          "match_key": "10/12_LIVE_cearense_pato"
+        },
+        {
+          "name": "⚽ [LIVE 10/12] Independiente de Oliva vs Argentino (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796863990-0-0-0dbe196e9626ec17f9377c9db820256d",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "competition": "ARG BL",
+          "group": "🐿️ SocoLive",
+          "match_key": "10/12_LIVE_argentino_independientedeoliva"
+        },
+        {
+          "name": "⚽ [LIVE 10/12] Independiente de Oliva vs Argentino (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1796863990-0-0-63a6fcea6d711011fedf840dea35324f",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "ARG BL",
+          "group": "🐿️ SocoLive",
+          "match_key": "10/12_LIVE_argentino_independientedeoliva"
+        },
+        {
           "name": "⚽ [LIVE 10/12] Botafogo vs Bauru (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796863030-0-0-85d3294b1c73e6dc65c6a42cb01ebea3",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796863990-0-0-0dae93a4d0dd5bd6c86a9148e53047f8",
           "logo": "https://sta.vnres.co/file/common/20261206/a678c629e9edaa512d00e57029917151.jpg",
           "competition": "NBB",
           "group": "🐿️ SocoLive",
@@ -2454,43 +2495,11 @@
         },
         {
           "name": "⚽ [LIVE 10/12] Independiente Santa Fe vs Dep.Independiente Medellin (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1796863030-0-0-e94e912f20004cfa4c1c3e4310043ec2",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1796863990-0-0-c89b05078524f720662919cd0393f37d",
           "logo": "https://sta.vnres.co/file/common/20261208/89ca3a29b4f40d32850cae6c7777179a.jpg",
           "competition": "COL D1",
           "group": "🐿️ SocoLive",
           "match_key": "10/12_LIVE_depindependientemedellin_independientesantafe"
-        },
-        {
-          "name": "⚽ [LIVE 10/12] Independiente de Oliva vs Argentino (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1796863030-0-0-02da7522a36387881a50734e8f1cef89",
-          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
-          "competition": "ARG BL",
-          "group": "🐿️ SocoLive",
-          "match_key": "10/12_LIVE_argentino_independientedeoliva"
-        },
-        {
-          "name": "⚽ [LIVE 10/12] Botafogo vs Bauru (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796863030-0-0-33c5f49f7b3f9785260cad5da2c8077a",
-          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
-          "competition": "NBB",
-          "group": "🐿️ SocoLive",
-          "match_key": "10/12_LIVE_bauru_botafogo"
-        },
-        {
-          "name": "⚽ [LIVE 10/12] Independiente de Oliva vs Argentino (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796863030-0-0-778259a473cff527ac85124962fabc97",
-          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
-          "competition": "ARG BL",
-          "group": "🐿️ SocoLive",
-          "match_key": "10/12_LIVE_argentino_independientedeoliva"
-        },
-        {
-          "name": "⚽ [LIVE 10/12] Cearense vs Pato (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796863030-0-0-95472b35796a845dc561e8f39730fd9a",
-          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
-          "competition": "NBB",
-          "group": "🐿️ SocoLive",
-          "match_key": "10/12_LIVE_cearense_pato"
         }
       ]
     }
