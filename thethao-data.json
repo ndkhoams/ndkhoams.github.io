@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 08:41:26",
+  "updated_at": "2026-12-10 08:56:41",
   "live_events": [
     {
       "key": "10/12_22:30_csuniversitateacraiova_kairatalmaty",
@@ -1675,8 +1675,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/86666/image",
           "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "10/12_06:30_michigan_rutgers"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [07:00 10/12] East Carolina vs Coastal Carolina (SERVER 1 HD) - F4K Sport",
@@ -1861,6 +1860,15 @@
         {
           "name": "🏒 [09:30 10/12] Kings vs Sharks (PREMIER SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3688/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "10/12_09:30_kings_sharks"
+        },
+        {
+          "name": "🏒 [09:30 10/12] Kings vs Sharks (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIyNjIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1796889600000&sig=eUhxKA5yj2PS5YyLGIAoAi",
           "logo": "https://img.sofascore.com/api/v1/team/3688/image",
           "competition": "NHL",
           "group": "F4K Sport",
@@ -2707,24 +2715,24 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "⚽ [LIVE 10/12] LD Alajuelense vs Deportivo Saprissa (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796870410-0-0-4f0e96f66d1ba70a774d88ee16cba90a",
-          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
-          "competition": "CRC D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "10/12_09:00_deportivo_ldalajuelense"
-        },
-        {
           "name": "⚽ [LIVE 10/12] Independiente Santa Fe vs Dep.Independiente Medellin (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1796870410-0-0-a8d0dd4bbc485ada896395bdaa4f00fe",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1796871370-0-0-96c6c8ad5d8a91282b3d6b6d095d0bee",
           "logo": "https://sta.vnres.co/file/common/20261208/89ca3a29b4f40d32850cae6c7777179a.jpg",
           "competition": "COL D1",
           "group": "🐿️ SocoLive",
           "match_key": "10/12_LIVE_depindependientemedellin_independientesantafe"
         },
         {
+          "name": "⚽ [LIVE 10/12] LD Alajuelense vs Deportivo Saprissa (BLV TẠ BIÊN GIỚI) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796871370-0-0-c887233513cdd5ddf3344f5aa8e4efae",
+          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
+          "competition": "CRC D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "10/12_09:00_deportivo_ldalajuelense"
+        },
+        {
           "name": "⚽ [LIVE 10/12] Regatas vs Atenas (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796870410-0-0-0bd2efdd7bd5228c9bfef39dd86d7538",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796871370-0-0-b02d9ddef2a38977310e9dc79f93d9b8",
           "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "ARG BL",
           "group": "🐿️ SocoLive",
@@ -2732,7 +2740,7 @@
         },
         {
           "name": "⚽ [LIVE 10/12] Regatas vs Atenas (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796870410-0-0-9e5b8dd21a9127d9e8292a0647570406",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796871370-0-0-90937afd97c8e7748140299c0a0b8eae",
           "logo": "https://sta.vnres.co/file/common/20261206/a678c629e9edaa512d00e57029917151.jpg",
           "competition": "ARG BL",
           "group": "🐿️ SocoLive",
