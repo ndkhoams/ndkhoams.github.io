@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 17:30:44",
+  "updated_at": "2026-12-11 17:46:25",
   "live_events": [
     {
       "key": "11/12_18:00_namdinh_slna",
@@ -16,7 +16,7 @@
       "league": "VLEAGUE",
       "leagueName": "V-League 1",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_vleague",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -109,7 +109,7 @@
           "match_key": "11/12_18:00_namdinh_slna"
         }
       ],
-      "displayTitle": "⚽ [18:00 11/12] Nam Dinh vs SLNA",
+      "displayTitle": "🔴 [18:00 11/12] Nam Dinh vs SLNA",
       "number": 1
     },
     {
@@ -425,8 +425,8 @@
       "c_away": "toulouse",
       "homeTeam": "Auxerre",
       "awayTeam": "Toulouse",
-      "homeLogo": "https://apiv3.apifootball.com/badges/3797_auxerre.jpg",
-      "awayLogo": "https://apiv3.apifootball.com/badges/3794_toulouse.jpg",
+      "homeLogo": "https://img.cltvap.cc/football/team/233e10e0db704cb893078bb280ec0c61.png",
+      "awayLogo": "https://img.cltvap.cc/football/team/ffedc80007e84cc7a80f4e483952bcea.png",
       "time": "02:45",
       "date": "12/12",
       "timestamp": 1797018300000,
@@ -445,17 +445,6 @@
           "competition": "French Ligue 1",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "12/12_02:45_auxerre_toulouse"
-        },
-        {
-          "name": "⚽ [02:45 12/12] Auxerre vs Toulouse (BLV Khô Cay) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/3797_auxerre.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/3797_auxerre.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/3794_toulouse.jpg",
-          "competition": "Ligue 1",
-          "group": "🍵 Xôi Chè TV",
-          "ref": "https://xoiche.live/",
           "match_key": "12/12_02:45_auxerre_toulouse"
         },
         {
@@ -659,8 +648,8 @@
       "c_away": "alaves",
       "homeTeam": "Levante",
       "awayTeam": "Alaves",
-      "homeLogo": "https://img.cltvap.cc/football/team/2728d4cb86a245d6835a6d2fdbbd3baa.png",
-      "awayLogo": "https://img.cltvap.cc/football/team/4014cd779b8949c5ab21908ea3dcda31.png",
+      "homeLogo": "https://apiv3.apifootball.com/badges/7259_levante.jpg",
+      "awayLogo": "https://apiv3.apifootball.com/badges/7275_alaves.jpg",
       "time": "20:00",
       "date": "12/12",
       "timestamp": 1797080400000,
@@ -679,6 +668,17 @@
           "competition": "Spanish La Liga",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "12/12_20:00_alaves_levante"
+        },
+        {
+          "name": "⚽ [20:00 12/12] Levante vs Alaves (BLV Khô Cay) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/7259_levante.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/7259_levante.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/7275_alaves.jpg",
+          "competition": "La Liga",
+          "group": "🍵 Xôi Chè TV",
+          "ref": "https://xoiche.live/",
           "match_key": "12/12_20:00_alaves_levante"
         }
       ],
@@ -1000,8 +1000,8 @@
       "c_away": "rayovallecano",
       "homeTeam": "Villarreal",
       "awayTeam": "Rayo Vallecano",
-      "homeLogo": "https://img.cltvap.cc/football/team/c23f7906c95f439eafebb8575c30e7e3.png",
-      "awayLogo": "https://img.cltvap.cc/football/team/4ab33f89575c48eca7f3026fcc782b93.png",
+      "homeLogo": "https://apiv3.apifootball.com/badges/162_villarreal.jpg",
+      "awayLogo": "https://apiv3.apifootball.com/badges/7264_rayo-vallecano.jpg",
       "time": "22:15",
       "date": "12/12",
       "timestamp": 1797088500000,
@@ -1020,6 +1020,17 @@
           "competition": "Spanish La Liga",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "12/12_22:15_rayovallecano_villarreal"
+        },
+        {
+          "name": "⚽ [22:15 12/12] Villarreal vs Rayo Vallecano (BLV Khô Cay) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/162_villarreal.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/162_villarreal.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/7264_rayo-vallecano.jpg",
+          "competition": "La Liga",
+          "group": "🍵 Xôi Chè TV",
+          "ref": "https://xoiche.live/",
           "match_key": "12/12_22:15_rayovallecano_villarreal"
         }
       ],
@@ -1923,16 +1934,6 @@
       "name": "🐔 Gà Vàng / Tiếu Lâm",
       "channels": [
         {
-          "name": "⚽ [15:40 11/12] Adelaide United Vs Macarthur Fc (BLV Gà Ô Long) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/432017.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/a84499fb6fbf42729271d6b70d22492d.png",
-          "home_logo": "https://img.cltvap.cc/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png",
-          "away_logo": "https://img.cltvap.cc/football/team/cfa3dbe7828b0928285c243375cbae24.png",
-          "competition": "Australia A-League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "11/12_15:40_adelaideunited_macarthur"
-        },
-        {
           "name": "⚽ [15:45 11/12] Preston Lions Vs South Melbourne (BLV Gà Siêu Kiêu) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/741294.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/24c4935c711f8829dafcea8715df5702.png",
@@ -2498,16 +2499,6 @@
       "name": "🍵 Xôi Chè TV",
       "channels": [
         {
-          "name": "⚽ [15:40 11/12] Adelaide United vs Macarthur FC (BLV Khô Cay) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/1052_adelaide-united-fc.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/1052_adelaide-united-fc.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/1053_macarthur-fc.jpg",
-          "competition": "A-League Men",
-          "group": "🍵 Xôi Chè TV",
-          "match_key": "11/12_15:40_adelaideunited_macarthur"
-        },
-        {
           "name": "⚽ [17:45 11/12] Perth Glory vs Melbourne City (BLV Tam Mao) - Xôi Chè",
           "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
           "logo": "https://apiv3.apifootball.com/badges/382_perth-glory.jpg",
@@ -2568,16 +2559,6 @@
           "match_key": "12/12_02:45_frosinone_udinese"
         },
         {
-          "name": "⚽ [02:45 12/12] Auxerre vs Toulouse (BLV Khô Cay) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/3797_auxerre.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/3797_auxerre.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/3794_toulouse.jpg",
-          "competition": "Ligue 1",
-          "group": "🍵 Xôi Chè TV",
-          "match_key": "12/12_02:45_auxerre_toulouse"
-        },
-        {
           "name": "⚽ [03:00 12/12] Elche vs Sevilla (BLV Xôi Gấc) - Xôi Chè",
           "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
           "logo": "https://apiv3.apifootball.com/badges/7274_elche.jpg",
@@ -2608,6 +2589,16 @@
           "match_key": "12/12_18:00_bacninh_haiphong"
         },
         {
+          "name": "⚽ [20:00 12/12] Levante vs Alaves (BLV Khô Cay) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/7259_levante.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/7259_levante.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/7275_alaves.jpg",
+          "competition": "La Liga",
+          "group": "🍵 Xôi Chè TV",
+          "match_key": "12/12_20:00_alaves_levante"
+        },
+        {
           "name": "⚽ [21:30 12/12] FC Koln vs RB Leipzig (BLV Khô Mật) - Xôi Chè",
           "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
           "logo": "https://apiv3.apifootball.com/badges/3932_koln.jpg",
@@ -2626,76 +2617,22 @@
           "competition": "Premier League",
           "group": "🍵 Xôi Chè TV",
           "match_key": "12/12_22:00_brentford_fulham"
+        },
+        {
+          "name": "⚽ [22:15 12/12] Villarreal vs Rayo Vallecano (BLV Khô Cay) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/162_villarreal.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/162_villarreal.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/7264_rayo-vallecano.jpg",
+          "competition": "La Liga",
+          "group": "🍵 Xôi Chè TV",
+          "match_key": "12/12_22:15_rayovallecano_villarreal"
         }
       ]
     },
     {
       "name": "F4K Sport",
       "channels": [
-        {
-          "name": "🏆 [09:20 11/12] AUS vs NZ (WILLOW FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oetrttj7fb/out/v1/242fdaaa5e0446f8aef44a7c7d9bf040/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [09:20 11/12] AUS vs NZ (TNT SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [09:20 11/12] AUS vs NZ (FANCODE FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [09:20 11/12] AUS vs NZ (WILLOW ALT) - F4K Sport",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/oetrttj7fb/out/v1/242fdaaa5e0446f8aef44a7c7d9bf040/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [09:20 11/12] AUS vs NZ (TAPMAD FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YWI4YWY4OTE1ZmM2MDBiMWUzZTk2ODNmMC8wMWExNGFiOTUzZGQxZWE1NDBhODFjMmI0MWI3NWYvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8ifQ.m3u8?exp=1797008400000&sig=OOt6f6NQdtRalsN0EZO1Ws",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [09:20 11/12] AUS vs NZ (TEN SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3Rlbi1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1797008400000&sig=k6WoomjTdcdiZlcbdBVzkk",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [09:20 11/12] AUS vs NZ (PTV SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3B0di1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1797008400000&sig=n6pLDMpIqSyHjVKesitn4u",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [09:20 11/12] AUS vs NZ (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvQTMzM1EubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797008400000&sig=EjsfHK22a21o9aK91iNwPe",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
         {
           "name": "🏆 [15:00 11/12] SA-W vs IND-W (WILLOW FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jnmgttal8c/out/v1/383f2b89d5424087837e414d78248e75/cenc.mpd",
@@ -2737,6 +2674,22 @@
           "sport": "OTHER_SPORT"
         },
         {
+          "name": "⚽ [17:45 11/12] Perth Glory vs Melbourne City (TNT SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2945/image",
+          "competition": "A-League Men",
+          "group": "F4K Sport",
+          "match_key": "11/12_17:45_melbournecity_perthglory"
+        },
+        {
+          "name": "⚽ [17:45 11/12] Perth Glory vs Melbourne City (SportDigital Fussball) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2945/image",
+          "competition": "A-League Men",
+          "group": "F4K Sport",
+          "match_key": "11/12_17:45_melbournecity_perthglory"
+        },
+        {
           "name": "⚽ [15:40 11/12] Adelaide United vs Macarthur (TNT SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2946/image",
@@ -2753,56 +2706,50 @@
           "match_key": "11/12_15:40_adelaideunited_macarthur"
         },
         {
-          "name": "⚽ [17:45 11/12] Perth Glory vs Melbourne City (TNT SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2945/image",
-          "competition": "A-League Men",
+          "name": "⚽ [18:40 11/12] Al-Qadsiah vs Al-Fateh (FOX DEPORTES) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/56027/image",
+          "competition": "Pro League 🇸🇦",
           "group": "F4K Sport",
-          "match_key": "11/12_17:45_melbournecity_perthglory"
+          "match_key": "11/12_18:40_alfateh_alqadsiah"
         },
         {
-          "name": "⚽ [17:45 11/12] Perth Glory vs Melbourne City (SportDigital Fussball) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2945/image",
-          "competition": "A-League Men",
+          "name": "⚽ [21:50 11/12] Al-Kholood vs Al-Hilal (FOX SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/269199/image",
+          "competition": "Pro League 🇸🇦",
           "group": "F4K Sport",
-          "match_key": "11/12_17:45_melbournecity_perthglory"
+          "match_key": "11/12_21:50_alhilal_alkholood"
+        },
+        {
+          "name": "⚽ [21:50 11/12] Al-Kholood vs Al-Hilal (FOX DEPORTES) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/269199/image",
+          "competition": "Pro League 🇸🇦",
+          "group": "F4K Sport",
+          "match_key": "11/12_21:50_alhilal_alkholood"
+        },
+        {
+          "name": "⚽ [21:50 11/12] Al-Kholood vs Al-Hilal (SportDigital Fussball) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/269199/image",
+          "competition": "Pro League 🇸🇦",
+          "group": "F4K Sport",
+          "match_key": "11/12_21:50_alhilal_alkholood"
+        },
+        {
+          "name": "⚽ [00:30 12/12] Al-Ittihad vs Al-Ahli (FOX SOCCER+ HD) - F4K Sport",
+          "url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/34315/image",
+          "competition": "Pro League 🇸🇦",
+          "group": "F4K Sport",
+          "match_key": "12/12_00:30_alahli_alittihad"
         }
       ]
     },
     {
       "name": "🍌 Chuối Chiên TV",
       "channels": [
-        {
-          "name": "⚽ [15:40 11/12] Adelaide United vs Macarthur (BLV Chuối Sấy) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_130442_7beb7455.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130442_7beb7455.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130443_17f12eea.png",
-          "competition": "A-League",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "11/12_15:40_adelaideunited_macarthur"
-        },
-        {
-          "name": "⚽ [15:40 11/12] Adelaide United vs Macarthur (BLV Chuối Sấy) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_130442_7beb7455.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130442_7beb7455.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130443_17f12eea.png",
-          "competition": "A-League",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "11/12_15:40_adelaideunited_macarthur"
-        },
-        {
-          "name": "⚽ [15:40 11/12] Adelaide United vs Macarthur (BLV Chuối Sấy) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_130442_7beb7455.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130442_7beb7455.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130443_17f12eea.png",
-          "competition": "A-League",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "11/12_15:40_adelaideunited_macarthur"
-        },
         {
           "name": "⚽ [17:45 11/12] Perth Glory vs Melbourne City (BLV Chuối Chao) [FHD] - Chuối Chiên",
           "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
@@ -2982,6 +2929,36 @@
           "competition": "Iraqi League",
           "group": "🍌 Chuối Chiên TV",
           "match_key": "11/12_23:30_alkarma_altalaba"
+        },
+        {
+          "name": "⚽ [00:30 12/12] Al-Ittihad FC vs Al-Ahli Jeddah (BLV Chuối Sấy) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134004_7d88a6fc.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134004_7d88a6fc.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133413_e6842fb5.png",
+          "competition": "Saudi Pro League",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "12/12_00:30_alahli_alittihad"
+        },
+        {
+          "name": "⚽ [00:30 12/12] Al-Ittihad FC vs Al-Ahli Jeddah (BLV Chuối Sấy) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134004_7d88a6fc.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134004_7d88a6fc.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133413_e6842fb5.png",
+          "competition": "Saudi Pro League",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "12/12_00:30_alahli_alittihad"
+        },
+        {
+          "name": "⚽ [00:30 12/12] Al-Ittihad FC vs Al-Ahli Jeddah (BLV Chuối Sấy) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134004_7d88a6fc.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134004_7d88a6fc.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133413_e6842fb5.png",
+          "competition": "Saudi Pro League",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "12/12_00:30_alahli_alittihad"
         },
         {
           "name": "⚽ [02:45 12/12] Udinese vs Frosinone (BLV Trốc Tru) [FHD] - Chuối Chiên",
@@ -3877,33 +3854,25 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "⚽ [LIVE 11/12] Adelaide United vs Macarthur FC (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796988550-0-0-9cf258414258a68d318c7912ebf0913b",
-          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
-          "competition": "AUS D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "11/12_15:40_adelaideunited_macarthur"
-        },
-        {
           "name": "⚽ [LIVE 11/12] Seoul Knights vs KCC Egis (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1796988550-0-0-834e1cac01bcad2bec9762111439373d",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1796989510-0-0-2bea923abf0830d5c53857166909baa4",
           "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
           "competition": "KBL",
           "group": "🐿️ SocoLive",
           "match_key": "11/12_LIVE_kccegis_seoulknights"
         },
         {
-          "name": "⚽ [LIVE 11/12] Samsung Blue Minx W vs KB Stars W (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796988550-0-0-0c3f90aed422c81692b8e12a5dd63ee8",
-          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "name": "⚽ [LIVE 11/12] Samsung Blue Minx W vs KB Stars W (BLV ZERO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796989510-0-0-589d30ea002bc183d6a8e94e30995e6f",
+          "logo": "https://sta.vnres.co/file/common/20261206/a678c629e9edaa512d00e57029917151.jpg",
           "competition": "WKBL",
           "group": "🐿️ SocoLive",
           "match_key": "11/12_LIVE_kbstarsw_samsungblueminxw"
         },
         {
-          "name": "⚽ [LIVE 11/12] Samsung Blue Minx W vs KB Stars W (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796988550-0-0-440ef4ce0b9a083aa3292530ff38c3d1",
-          "logo": "https://sta.vnres.co/file/common/20261206/a678c629e9edaa512d00e57029917151.jpg",
+          "name": "⚽ [LIVE 11/12] Samsung Blue Minx W vs KB Stars W (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796989510-0-0-8860ef41a2e069b042385f83730c51de",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "WKBL",
           "group": "🐿️ SocoLive",
           "match_key": "11/12_LIVE_kbstarsw_samsungblueminxw"
