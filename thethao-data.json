@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 02:09:47",
+  "updated_at": "2026-12-12 02:25:26",
   "live_events": [
     {
       "key": "12/12_02:30_hamburgersv_schalke04",
@@ -16,7 +16,7 @@
       "league": "BUNDESLIGA",
       "leagueName": "Bundesliga",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_bundesliga",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -111,8 +111,57 @@
           "match_key": "12/12_02:30_hamburgersv_schalke04"
         }
       ],
-      "displayTitle": "⚽ [02:30 12/12] Hamburger Sv vs Schalke 04",
+      "displayTitle": "🔴 [02:30 12/12] Hamburger Sv vs Schalke 04",
       "number": 1
+    },
+    {
+      "key": "12/12_02:30_hsv_schalke",
+      "match_key": "12/12_02:30_hsv_schalke",
+      "c_home": "hsv",
+      "c_away": "schalke",
+      "homeTeam": "Hsv",
+      "awayTeam": "Schalke",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "02:30",
+      "date": "12/12",
+      "timestamp": 1797017400000,
+      "league": "BUNDESLIGA",
+      "leagueName": "Bundesliga",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_bundesliga",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [02:30 12/12] HSV vs Schalke (SporTV BR FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8bxprkgzed/out/v1/22c13b0bcdd4466caaf494f84eebdf4b/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2676/image",
+          "competition": "Bundesliga 🇩🇪",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "12/12_02:30_hsv_schalke"
+        },
+        {
+          "name": "⚽ [02:30 12/12] HSV vs Schalke (SKY TOP EVENT FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2676/image",
+          "competition": "Bundesliga 🇩🇪",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "12/12_02:30_hsv_schalke"
+        },
+        {
+          "name": "⚽ [02:30 12/12] HSV vs Schalke (SKY BUNDESLIGA FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1/eea6111c001f40d09881242cf50a4dd8/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2676/image",
+          "competition": "Bundesliga 🇩🇪",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "12/12_02:30_hsv_schalke"
+        }
+      ],
+      "displayTitle": "🔴 [02:30 12/12] Hsv vs Schalke",
+      "number": 2
     },
     {
       "key": "12/12_02:45_frosinone_udinese",
@@ -252,7 +301,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 12/12] Udinese vs Frosinone",
-      "number": 2
+      "number": 3
     },
     {
       "key": "12/12_02:45_auxerre_toulouse",
@@ -332,7 +381,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 12/12] Auxerre vs Toulouse",
-      "number": 3
+      "number": 4
     },
     {
       "key": "12/12_03:00_elche_sevilla",
@@ -427,7 +476,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 12/12] Elche vs Sevilla",
-      "number": 4
+      "number": 5
     },
     {
       "key": "12/12_08:00_nba_celtics_nba_spurs",
@@ -467,7 +516,7 @@
         }
       ],
       "displayTitle": "🏀 [08:00 12/12] Boston Celtics vs San Antonio Spurs",
-      "number": 5
+      "number": 6
     },
     {
       "key": "12/12_18:00_dongnai_ninhbinh",
@@ -500,7 +549,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 12/12] Dong Nai vs Ninh Binh",
-      "number": 6
+      "number": 7
     },
     {
       "key": "12/12_18:00_danang_hatinh",
@@ -542,7 +591,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 12/12] Ha Tinh vs Da Nang",
-      "number": 7
+      "number": 8
     },
     {
       "key": "12/12_18:00_bacninh_haiphong",
@@ -595,7 +644,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 12/12] Hai Phong vs Tdtt Bac Ninh",
-      "number": 8
+      "number": 9
     },
     {
       "key": "12/12_20:00_alaves_levante",
@@ -648,7 +697,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 12/12] Levante vs Alaves",
-      "number": 9
+      "number": 10
     },
     {
       "key": "12/12_21:00_cagliari_venezia",
@@ -690,7 +739,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 12/12] Cagliari vs Venezia",
-      "number": 10
+      "number": 11
     },
     {
       "key": "12/12_21:30_augsburg_dortmund",
@@ -743,7 +792,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 12/12] Borussia Dortmund vs Augsburg",
-      "number": 11
+      "number": 12
     },
     {
       "key": "12/12_21:30_stuttgart_unionberlin",
@@ -776,7 +825,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 12/12] VfB Stuttgart vs Union Berlin",
-      "number": 12
+      "number": 13
     },
     {
       "key": "12/12_21:30_kln_leipzig",
@@ -809,7 +858,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 12/12] Kln vs RB Leipzig",
-      "number": 13
+      "number": 14
     },
     {
       "key": "12/12_21:30_paderborn07_sv07elversberg",
@@ -842,7 +891,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 12/12] Sc Paderborn 07 vs Sv 07 Elversberg",
-      "number": 14
+      "number": 15
     },
     {
       "key": "12/12_21:30_koln_leipzig",
@@ -875,7 +924,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 12/12] FC Koln vs RB Leipzig",
-      "number": 15
+      "number": 16
     },
     {
       "key": "12/12_22:00_brentford_fulham",
@@ -919,7 +968,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 12/12] Fulham vs Brentford",
-      "number": 16
+      "number": 17
     },
     {
       "key": "12/12_22:00_ipswich_newcastle",
@@ -963,7 +1012,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 12/12] Ipswich Town vs Newcastle United",
-      "number": 17
+      "number": 18
     },
     {
       "key": "12/12_22:00_leeds_liverpool",
@@ -996,7 +1045,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 12/12] Liverpool vs Leeds United",
-      "number": 18
+      "number": 19
     },
     {
       "key": "12/12_22:15_rayovallecano_villarreal",
@@ -1040,7 +1089,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 12/12] Villarreal vs Rayo Vallecano",
-      "number": 19
+      "number": 20
     },
     {
       "key": "12/12_23:15_paris_psg",
@@ -1073,7 +1122,7 @@
         }
       ],
       "displayTitle": "⚽ [23:15 12/12] Paris Saint-Germain vs Paris",
-      "number": 20
+      "number": 21
     },
     {
       "key": "13/12_00:00_lecce_sassuolo",
@@ -1106,7 +1155,7 @@
         }
       ],
       "displayTitle": "⚽ [00:00 13/12] Lecce vs Sassuolo",
-      "number": 21
+      "number": 22
     },
     {
       "key": "13/12_00:30_chelsea_mancity",
@@ -1161,7 +1210,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 13/12] Manchester City vs Chelsea",
-      "number": 22
+      "number": 23
     },
     {
       "key": "13/12_00:30_barcelona_malaga",
@@ -1194,7 +1243,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 13/12] Malaga vs Barcelona",
-      "number": 23
+      "number": 24
     },
     {
       "key": "13/12_00:30_frankfurt_monchengladbach",
@@ -1227,7 +1276,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 13/12] Borussia Monchengladbach vs Eintracht Frankfurt",
-      "number": 24
+      "number": 25
     },
     {
       "key": "13/12_02:45_bologna_como",
@@ -1260,7 +1309,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 13/12] Como vs Bologna",
-      "number": 25
+      "number": 26
     },
     {
       "key": "13/12_02:45_angerssco_strasbourg",
@@ -1293,7 +1342,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 13/12] Angers Sco vs Strasbourg",
-      "number": 26
+      "number": 27
     },
     {
       "key": "13/12_02:45_brest_troyes",
@@ -1326,7 +1375,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 13/12] Brest vs Troyes",
-      "number": 27
+      "number": 28
     },
     {
       "key": "13/12_02:45_bilbao_lemans",
@@ -1359,7 +1408,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 13/12] Athletic Bilbao vs Le Mans",
-      "number": 28
+      "number": 29
     },
     {
       "key": "13/12_03:00_betis_santander",
@@ -1392,7 +1441,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 13/12] Real Betis vs Racing Santander",
-      "number": 29
+      "number": 30
     },
     {
       "key": "13/12_17:00_thanhhoa_tphcm",
@@ -1436,7 +1485,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 13/12] Thanh Hoa vs TP Ho Chi Minh",
-      "number": 30
+      "number": 31
     },
     {
       "key": "13/12_18:30_lazio_roma",
@@ -1469,7 +1518,7 @@
         }
       ],
       "displayTitle": "⚽ [18:30 13/12] Lazio vs AS Roma",
-      "number": 31
+      "number": 32
     },
     {
       "key": "13/12_19:15_cahn_england",
@@ -1502,7 +1551,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 13/12] CAHN vs England",
-      "number": 32
+      "number": 33
     },
     {
       "key": "13/12_20:00_atleticomadrid_valencia",
@@ -1535,7 +1584,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 13/12] Atletico Madrid vs Valencia",
-      "number": 33
+      "number": 34
     },
     {
       "key": "13/12_21:00_arsenal_bournemouth",
@@ -1568,7 +1617,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 13/12] Arsenal vs Bournemouth",
-      "number": 34
+      "number": 35
     },
     {
       "key": "13/12_21:00_brighton_everton",
@@ -1612,7 +1661,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 13/12] Brighton vs Everton",
-      "number": 35
+      "number": 36
     },
     {
       "key": "13/12_21:00_nottingham_sunderland",
@@ -1645,7 +1694,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 13/12] Sunderland vs Nottingham Forest",
-      "number": 36
+      "number": 37
     },
     {
       "key": "13/12_21:00_intermilan_torino",
@@ -1678,7 +1727,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 13/12] Inter Milan vs Torino",
-      "number": 37
+      "number": 38
     },
     {
       "key": "13/12_21:00_lorient_losclille",
@@ -1711,7 +1760,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 13/12] Lorient vs Losc Lille",
-      "number": 38
+      "number": 39
     },
     {
       "key": "13/12_21:30_1fsvmainz05_freiburg",
@@ -1755,7 +1804,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 13/12] Mainz vs Freiburg",
-      "number": 39
+      "number": 40
     },
     {
       "key": "13/12_22:15_bilbao_deportivo",
@@ -1788,7 +1837,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 13/12] Deportivo La Coruna vs Athletic Bilbao",
-      "number": 40
+      "number": 41
     },
     {
       "key": "13/12_23:15_monaco_rennais",
@@ -1821,7 +1870,7 @@
         }
       ],
       "displayTitle": "⚽ [23:15 13/12] Rennais vs Monaco",
-      "number": 41
+      "number": 42
     },
     {
       "key": "13/12_23:30_astonvilla_coventrycity",
@@ -1865,7 +1914,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 13/12] Coventry vs Aston Villa",
-      "number": 42
+      "number": 43
     },
     {
       "key": "13/12_23:30_bayern_tsghoffenheim",
@@ -1898,7 +1947,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 13/12] Tsg Hoffenheim vs Bayern Munich",
-      "number": 43
+      "number": 44
     },
     {
       "key": "14/12_00:30_getafe_realsociedad",
@@ -1931,7 +1980,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 14/12] Real Sociedad vs Getafe",
-      "number": 44
+      "number": 45
     },
     {
       "key": "14/12_02:00_crystalpalace_manutd",
@@ -1964,7 +2013,7 @@
         }
       ],
       "displayTitle": "⚽ [02:00 14/12] Crystal Palace vs Manchester United",
-      "number": 45
+      "number": 46
     }
   ],
   "source_groups": [
@@ -2777,16 +2826,6 @@
           "match_key": "12/12_02:30_hamburgersv_schalke04"
         },
         {
-          "name": "⚽ [02:45 12/12] Udinese vs Frosinone (BLV Khô Mật) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/4984_udinese.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/4984_udinese.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/5000_frosinone.jpg",
-          "competition": "Serie A",
-          "group": "🍵 Xôi Chè TV",
-          "match_key": "12/12_02:45_frosinone_udinese"
-        },
-        {
           "name": "⚽ [02:45 12/12] Auxerre vs Toulouse (BLV Khô Cay) - Xôi Chè",
           "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
           "logo": "https://apiv3.apifootball.com/badges/3797_auxerre.jpg",
@@ -2795,6 +2834,16 @@
           "competition": "Ligue 1",
           "group": "🍵 Xôi Chè TV",
           "match_key": "12/12_02:45_auxerre_toulouse"
+        },
+        {
+          "name": "⚽ [02:45 12/12] Udinese vs Frosinone (BLV Khô Mật) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/4984_udinese.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/4984_udinese.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/5000_frosinone.jpg",
+          "competition": "Serie A",
+          "group": "🍵 Xôi Chè TV",
+          "match_key": "12/12_02:45_frosinone_udinese"
         },
         {
           "name": "⚽ [03:00 12/12] Elche vs Sevilla (BLV Xôi Gấc) - Xôi Chè",
@@ -3094,15 +3143,6 @@
           "match_key": "12/12_00:30_alahli_alittihad"
         },
         {
-          "name": "🏆 [02:00 12/12] Tottenham vs Charlton (SKY SPORTS MIX) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS9hODk4M2YyZGU0N2RiODMwZjZhNjk3N2NiNzFhMTNkZi9pbmRleC5tM3U4P3M9dmJqbll3ZTQxdmZfWXVlNXdjU1dfdyZlPTIwOTcwMTQ3OTYmc2NoZW1lPWh0dHBzIiwidWEiOiJNb3ppbGxhIn0.m3u8?exp=1797040800000&sig=9l6UVPW0wnoS9i7m7EsY14",
-          "logo": "https://img.sofascore.com/api/v1/team/273547/image",
-          "competition": "Womens SL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "12/12_02:00_charlton_tottenham"
-        },
-        {
           "name": "🏆 [02:00 12/12] Tottenham vs Charlton (LOW QUALITY) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvU1JSUkFBQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797040800000&sig=gW06jmWceXdng0ipP9J5zC",
           "logo": "https://img.sofascore.com/api/v1/team/273547/image",
@@ -3122,7 +3162,7 @@
         },
         {
           "name": "🏆 [02:00 12/12] Everton vs Arsenal (SKY SPORTS PL) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS9lNWJhY2FjM2I4ZTczMDc5MWQ0Y2FiMjBhZTgxY2Q4Zi9pbmRleC5tM3U4P3M9ZVhzRHE5UlhYTHFVUWthbWFIRXJlQSZlPTIwNzU3NDkwNTYmc2NoZW1lPWh0dHBzIn0.m3u8?exp=1797040800000&sig=eInlfP8vAigmAGT2x4peR3",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS9lNWJhY2FjM2I4ZTczMDc5MWQ0Y2FiMjBhZTgxY2Q4Zi9pbmRleC5tM3U4P3M9ZVhzRHE5UlhYTHFVUWthbWFIRXJlQSZlPTIwNzU3NDkwNTYmc2NoZW1lPWh0dHBzIiwidWEiOiJNb3ppbGxhIn0.m3u8?exp=1797040800000&sig=ZP9SYwKbu4bOCriOKzsj32",
           "logo": "https://img.sofascore.com/api/v1/team/36704/image",
           "competition": "Womens SL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
@@ -3139,20 +3179,55 @@
           "match_key": "12/12_02:00_arsenal_everton"
         },
         {
-          "name": "⚽ [00:00 12/12] Çorum vs Amedspor (beIN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/77629/image",
-          "competition": "Super Lig",
+          "name": "🏀 [02:15 12/12] Panathinaikos vs Olympiacos (Yahoo Sports FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3508/image",
+          "competition": "Euroleague",
           "group": "F4K Sport",
-          "match_key": "12/12_00:00_amedspor_corum"
+          "sport": "BASKETBALL",
+          "match_key": "12/12_02:15_olympiacos_panathinaikos"
         },
         {
-          "name": "⚽ [00:00 12/12] Çorum vs Amedspor (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvUUlJSVFRLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797040800000&sig=hdGJBWGZUt6V-tmG6pkraz",
-          "logo": "https://img.sofascore.com/api/v1/team/77629/image",
-          "competition": "Super Lig",
+          "name": "🏀 [02:15 12/12] Panathinaikos vs Olympiacos (SportzX Live) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvc2QtMi0zOTI2ODI0Lm0zdTg_dHhTZWNyZXQ9MjYxMGE5ZmRlZmJlNGY4Yjc3NjZmOTFhOGU5MzdlYTEmdHhUaW1lPTZCMUM1ODg0IiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1797040800000&sig=EcXd3GGsPlPs4FXwpLi-LK",
+          "logo": "https://img.sofascore.com/api/v1/team/3508/image",
+          "competition": "Euroleague",
           "group": "F4K Sport",
-          "match_key": "12/12_00:00_amedspor_corum"
+          "sport": "BASKETBALL",
+          "match_key": "12/12_02:15_olympiacos_panathinaikos"
+        },
+        {
+          "name": "🏀 [02:15 12/12] Panathinaikos vs Olympiacos (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvRjY2NlFRLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797040800000&sig=7OFwaXtc71fYMxyYKg296X",
+          "logo": "https://img.sofascore.com/api/v1/team/3508/image",
+          "competition": "Euroleague",
+          "group": "F4K Sport",
+          "sport": "BASKETBALL",
+          "match_key": "12/12_02:15_olympiacos_panathinaikos"
+        },
+        {
+          "name": "⚽ [02:30 12/12] HSV vs Schalke (SporTV BR FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8bxprkgzed/out/v1/22c13b0bcdd4466caaf494f84eebdf4b/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2676/image",
+          "competition": "Bundesliga 🇩🇪",
+          "group": "F4K Sport",
+          "match_key": "12/12_02:30_hsv_schalke"
+        },
+        {
+          "name": "⚽ [02:30 12/12] HSV vs Schalke (SKY TOP EVENT FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2676/image",
+          "competition": "Bundesliga 🇩🇪",
+          "group": "F4K Sport",
+          "match_key": "12/12_02:30_hsv_schalke"
+        },
+        {
+          "name": "⚽ [02:30 12/12] HSV vs Schalke (SKY BUNDESLIGA FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1/eea6111c001f40d09881242cf50a4dd8/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2676/image",
+          "competition": "Bundesliga 🇩🇪",
+          "group": "F4K Sport",
+          "match_key": "12/12_02:30_hsv_schalke"
         },
         {
           "name": "⚽ [02:30 12/12] Almería vs Albacete (Laliga Hypermotion ES) - F4K Sport",
@@ -3209,24 +3284,6 @@
           "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
           "match_key": "12/12_03:00_boltonwanderers_wrexham"
-        },
-        {
-          "name": "🏀 [02:15 12/12] Panathinaikos vs Olympiacos (SportzX Live) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvc2QtMi0zOTI2ODI0Lm0zdTg_dHhTZWNyZXQ9MjYxMGE5ZmRlZmJlNGY4Yjc3NjZmOTFhOGU5MzdlYTEmdHhUaW1lPTZCMUM1ODg0IiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1797040800000&sig=EcXd3GGsPlPs4FXwpLi-LK",
-          "logo": "https://img.sofascore.com/api/v1/team/3508/image",
-          "competition": "Euroleague",
-          "group": "F4K Sport",
-          "sport": "BASKETBALL",
-          "match_key": "12/12_02:15_olympiacos_panathinaikos"
-        },
-        {
-          "name": "🏀 [02:15 12/12] Panathinaikos vs Olympiacos (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvRjY2NlFRLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797040800000&sig=7OFwaXtc71fYMxyYKg296X",
-          "logo": "https://img.sofascore.com/api/v1/team/3508/image",
-          "competition": "Euroleague",
-          "group": "F4K Sport",
-          "sport": "BASKETBALL",
-          "match_key": "12/12_02:15_olympiacos_panathinaikos"
         },
         {
           "name": "🥊 [02:30 12/12] T. Fury vs A. Joshua (DAZN PPV FHD) - F4K Sport",
@@ -3969,7 +4026,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 12/12] Arminia Bielefeld vs 1. FC Kaiserslautern (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797019750-0-0-edb58904acdc37e201251141914079f2",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797020650-0-0-4a80f6be0b07b342f43e9beaf4e99fef",
           "logo": "https://sta.vnres.co/file/common/20261212/231f05bafc8f196ddb2080aa0a7567d3.jpg",
           "competition": "GER D2",
           "group": "🐿️ SocoLive",
