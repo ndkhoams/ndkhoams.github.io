@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 23:34:00",
+  "updated_at": "2026-12-12 23:49:38",
   "live_events": [
     {
       "key": "12/12_22:00_leeds_liverpool",
@@ -265,7 +265,7 @@
         },
         {
           "name": "⚽ [LIVE 12/12] Liverpool vs Leeds United (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797096791-0-0-4fa998814bd544bdc622d00b43f0d955",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797097691-0-0-48e1c7bd2b3c82b860cac795cc07481c",
           "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
@@ -468,7 +468,7 @@
         },
         {
           "name": "⚽ [LIVE 12/12] Ipswich Town vs Newcastle United (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1797096791-0-0-a87ebe168bf4324ed01f987f4f40bfe8",
+          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1797097691-0-0-c526f4eecda1023da36b120713b8382e",
           "logo": "https://sta.vnres.co/file/common/20261212/6989c4fd19de682caec4c172368bd4d4.png",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
@@ -850,7 +850,7 @@
         },
         {
           "name": "⚽ [LIVE 12/12] Villarreal CF vs Rayo Vallecano (BLV DỨA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-631373_lhd.m3u8?auth_key=1797096791-0-0-9b1aab93617b0bf494bb25a3487dd5aa",
+          "url": "https://pull.niues.live/live/stream-631373_lhd.m3u8?auth_key=1797097691-0-0-db6c4146a581122725fb785b81bd279f",
           "logo": "https://sta.vnres.co/file/common/20261211/bbfc64f9c4b2ab703e4cf7427975b3cb.jpg",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
@@ -862,106 +862,132 @@
       "number": 4
     },
     {
-      "key": "12/12_21:30_koln_leipzig",
-      "match_key": "12/12_21:30_koln_leipzig",
-      "c_home": "koln",
-      "c_away": "leipzig",
-      "homeTeam": "FC Koln",
-      "awayTeam": "RB Leipzig",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-      "time": "21:30",
-      "date": "12/12",
-      "timestamp": 1797085800000,
-      "league": "BUNDESLIGA",
-      "leagueName": "Bundesliga",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_bundesliga",
+      "key": "13/12_00:00_lecce_sassuolo",
+      "match_key": "13/12_00:00_lecce_sassuolo",
+      "c_home": "lecce",
+      "c_away": "sassuolo",
+      "homeTeam": "Lecce",
+      "awayTeam": "Sassuolo",
+      "homeLogo": "https://media.chuoichientv.net/media/uploads/20250623_125606_5147c1a2.png",
+      "awayLogo": "https://media.chuoichientv.net/media/uploads/20250623_133425_97f4783a.png",
+      "time": "00:00",
+      "date": "13/12",
+      "timestamp": 1797094800000,
+      "league": "SERIE_A",
+      "leagueName": "Serie A",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_seriea",
       "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
-          "name": "⚽ [21:30 12/12] Köln vs Leipzig (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xocb0nocl9/out/v1/63cd9062ae4f4c0f8f26a072e994c472/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2671/image",
-          "competition": "Bundesliga 🇩🇪",
+          "name": "⚽ [00:00 13/12] Lecce Vs Sassuolo (BLV Gà Siêu Mõm) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/300523.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
+          "home_logo": "https://img.cltvap.cc/football/team/28a386e37fde4527a230d963d6e0d8be.png",
+          "away_logo": "https://img.cltvap.cc/football/team/616bf242a532f72e970648f2ead423cf.png",
+          "competition": "Italian Serie A",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "13/12_00:00_lecce_sassuolo"
+        },
+        {
+          "name": "⚽ [00:00 13/12] Lecce vs Sassuolo (beIN ENGLISH FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2689/image",
+          "competition": "Serie A 🇮🇹",
           "group": "F4K Sport",
           "ref": "https://film4k.pl/",
-          "match_key": "12/12_21:30_koln_leipzig"
+          "match_key": "13/12_00:00_lecce_sassuolo"
         },
         {
-          "name": "⚽ [21:30 12/12] Köln vs Leipzig (SKY BUNDESLIGA FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2671/image",
-          "competition": "Bundesliga 🇩🇪",
+          "name": "⚽ [00:00 13/12] Lecce vs Sassuolo (SPORT 1 CZ FHD) - F4K Sport",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2689/image",
+          "competition": "Serie A 🇮🇹",
           "group": "F4K Sport",
           "ref": "https://film4k.pl/",
-          "match_key": "12/12_21:30_koln_leipzig"
+          "match_key": "13/12_00:00_lecce_sassuolo"
         },
         {
-          "name": "⚽ [21:30 12/12] Köln vs Leipzig (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9obHNkZW1vMi5mdXJjYWxvaWQuY29tL2xpdmUvMDA1ODgxMTQubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797116400000&sig=81Nx00lgeK1_ksu2dikm-x",
-          "logo": "https://img.sofascore.com/api/v1/team/2671/image",
-          "competition": "Bundesliga 🇩🇪",
+          "name": "⚽ [00:00 13/12] Lecce vs Sassuolo (CBS SPORTS FHD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9vdHRlLmNhY2hlLmFpdi1jZG4ubmV0L2lhZC1uaXRyby9saXZlL2NsaWVudHMvZGFzaC9lbmMvNXF6OHdtZG9tZS9vdXQvdjEvYjkzMjNlODUzZGNlNDI3ZWFjMjE0Yjc3YmQ0OGEyMDQvY2VuYy5tcGQiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTAuMC4wLjAgU2FmYXJpLzUzNy4zNiBFZGcvMTUwLjAuMC4wIiwibyI6Imh0dHBzOi8vYW1hem9uLmNvbSJ9.mpd?exp=1797116400000&sig=3jDOqxwsE95E0SBR2MaWkm",
+          "logo": "https://img.sofascore.com/api/v1/team/2689/image",
+          "competition": "Serie A 🇮🇹",
           "group": "F4K Sport",
           "ref": "https://film4k.pl/",
-          "match_key": "12/12_21:30_koln_leipzig"
+          "match_key": "13/12_00:00_lecce_sassuolo"
         },
         {
-          "name": "⚽ [21:30 12/12] Köln vs Leipzig (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvSDQ0NEFBQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797116400000&sig=0VZsbkzS8LsCmhYx8ZaGSs",
-          "logo": "https://img.sofascore.com/api/v1/team/2671/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "12/12_21:30_koln_leipzig"
+          "name": "⚽ [00:00 13/12] Lecce vs Sassuolo (BLV Chuối Kem) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125606_5147c1a2.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125606_5147c1a2.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133425_97f4783a.png",
+          "competition": "Serie A",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "13/12_00:00_lecce_sassuolo"
         },
         {
-          "name": "⚽ [21:30 12/12] Koln vs RB Leipzig (BLV Cận) [hls] - Giờ Vàng TV",
-          "url": "https://pzhgifbkllliv.vcdn.cloud/1796995347_hd/1796995347_hd@720p.m3u8",
-          "logo": "https://images.keovip88.net/images/teams/fc-koln.png",
+          "name": "⚽ [00:00 13/12] Lecce vs Sassuolo (BLV Chuối Kem) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125606_5147c1a2.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125606_5147c1a2.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133425_97f4783a.png",
+          "competition": "Serie A",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "13/12_00:00_lecce_sassuolo"
+        },
+        {
+          "name": "⚽ [00:00 13/12] Lecce vs Sassuolo (BLV Chuối Kem) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125606_5147c1a2.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125606_5147c1a2.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133425_97f4783a.png",
+          "competition": "Serie A",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "13/12_00:00_lecce_sassuolo"
+        },
+        {
+          "name": "⚽ [00:00 13/12] Lecce vs Sassuolo (BLV Chuối Kem) [FHD] [hls] - Chuối Chiên TV",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125606_5147c1a2.png",
           "competition": "",
-          "group": "⚡ Giờ Vàng TV",
+          "group": "⚡ Chuối Chiên TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "12/12_21:30_koln_leipzig"
+          "match_key": "13/12_00:00_lecce_sassuolo"
         },
         {
-          "name": "⚽ [21:30 12/12] FC Köln vs RB Leipzig (BLV Gà Siêu Tốc) [hls] - Gà Vàng 33 TV",
-          "url": "https://live2.zktsva.app/live/307240.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/8820980d12a844e7a76ceac3b6e67730.png",
+          "name": "⚽ [00:00 13/12] Lecce vs Sassuolo (BLV TÔM CHIÊN) [hls] - Bia Ôm TV",
+          "url": "https://cdnhls.xbdbotv.live/live/MTk3MTM0NzE6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Omx3YmRydGZmNzQ1eG00bnVvcG82ZDBqNA/index.m3u8",
+          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/lecce-7790",
           "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
+          "group": "⚡ Bia Ôm TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "12/12_21:30_koln_leipzig"
+          "match_key": "13/12_00:00_lecce_sassuolo"
         },
         {
-          "name": "⚽ [21:30 12/12] FC Köln vs RB Leipzig (BLV Tôn Quyền) - Vua Sân Cỏ TV",
-          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-17.m3u8",
-          "logo": "https://global-cdn.cdnx.tech/football/team/887b7663a0d47031528921d9972ae3a6.png",
+          "name": "⚽ [00:00 13/12] Lecce vs Sassuolo (BLV NGƯỜI TRÂU) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/lecce-sassu-seriea/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/57bb610a-afa1-4fb2-9dde-8ef84e827501",
           "competition": "",
-          "group": "⚡ Vua Sân Cỏ TV",
+          "group": "⚡ S8 TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "12/12_21:30_koln_leipzig"
+          "match_key": "13/12_00:00_lecce_sassuolo"
         },
         {
-          "name": "⚽ [21:30 12/12] 1. FC Köln vs RB Leipzig (BLV RỒNG ĐỎ) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/88508431.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/887b7663a0d47031528921d9972ae3a6.png!w80",
+          "name": "⚽ [00:00 13/12] Lecce vs Sassuolo (BLV Nobita) [hls] - Sao Kê TV",
+          "url": "https://wtyi0525.edgemaxcdn.org/live/x3-hd-1111/playlist.m3u8",
+          "logo": "https://static.flashscore.com/res/image/data/fPabg0DN-McvX4bye.png",
           "competition": "",
-          "group": "⚡ Cola TV",
+          "group": "⚡ Sao Kê TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "12/12_21:30_koln_leipzig"
-        },
-        {
-          "name": "⚽ [21:30 12/12] 1. FC Köln vs RB Leipzig (BLV RỒNG ĐỎ) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/88508431_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/887b7663a0d47031528921d9972ae3a6.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "12/12_21:30_koln_leipzig"
+          "match_key": "13/12_00:00_lecce_sassuolo"
         }
       ],
-      "displayTitle": "🔴 [21:30 12/12] FC Koln vs RB Leipzig",
+      "displayTitle": "🔴 [00:00 13/12] Lecce vs Sassuolo",
       "number": 5
     },
     {
@@ -1159,108 +1185,6 @@
       "number": 6
     },
     {
-      "key": "13/12_00:00_lecce_sassuolo",
-      "match_key": "13/12_00:00_lecce_sassuolo",
-      "c_home": "lecce",
-      "c_away": "sassuolo",
-      "homeTeam": "Lecce",
-      "awayTeam": "Sassuolo",
-      "homeLogo": "https://media.chuoichientv.net/media/uploads/20250623_125606_5147c1a2.png",
-      "awayLogo": "https://media.chuoichientv.net/media/uploads/20250623_133425_97f4783a.png",
-      "time": "00:00",
-      "date": "13/12",
-      "timestamp": 1797094800000,
-      "league": "SERIE_A",
-      "leagueName": "Serie A",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_seriea",
-      "isOngoing": false,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [00:00 13/12] Lecce Vs Sassuolo (BLV Gà Siêu Mõm) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/300523.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
-          "home_logo": "https://img.cltvap.cc/football/team/28a386e37fde4527a230d963d6e0d8be.png",
-          "away_logo": "https://img.cltvap.cc/football/team/616bf242a532f72e970648f2ead423cf.png",
-          "competition": "Italian Serie A",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "13/12_00:00_lecce_sassuolo"
-        },
-        {
-          "name": "⚽ [00:00 13/12] Lecce vs Sassuolo (BLV Chuối Kem) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125606_5147c1a2.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125606_5147c1a2.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133425_97f4783a.png",
-          "competition": "Serie A",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "13/12_00:00_lecce_sassuolo"
-        },
-        {
-          "name": "⚽ [00:00 13/12] Lecce vs Sassuolo (BLV Chuối Kem) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125606_5147c1a2.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125606_5147c1a2.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133425_97f4783a.png",
-          "competition": "Serie A",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "13/12_00:00_lecce_sassuolo"
-        },
-        {
-          "name": "⚽ [00:00 13/12] Lecce vs Sassuolo (BLV Chuối Kem) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125606_5147c1a2.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125606_5147c1a2.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133425_97f4783a.png",
-          "competition": "Serie A",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "13/12_00:00_lecce_sassuolo"
-        },
-        {
-          "name": "⚽ [00:00 13/12] Lecce vs Sassuolo (BLV Chuối Kem) [FHD] [hls] - Chuối Chiên TV",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125606_5147c1a2.png",
-          "competition": "",
-          "group": "⚡ Chuối Chiên TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "13/12_00:00_lecce_sassuolo"
-        },
-        {
-          "name": "⚽ [00:00 13/12] Lecce vs Sassuolo (BLV TÔM CHIÊN) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MTM0NzE6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Omx3YmRydGZmNzQ1eG00bnVvcG82ZDBqNA/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/lecce-7790",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "13/12_00:00_lecce_sassuolo"
-        },
-        {
-          "name": "⚽ [00:00 13/12] Lecce vs Sassuolo (BLV NGƯỜI TRÂU) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/lecce-sassu-seriea/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/57bb610a-afa1-4fb2-9dde-8ef84e827501",
-          "competition": "",
-          "group": "⚡ S8 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "13/12_00:00_lecce_sassuolo"
-        },
-        {
-          "name": "⚽ [00:00 13/12] Lecce vs Sassuolo (BLV Nobita) [hls] - Sao Kê TV",
-          "url": "https://wtyi0525.edgemaxcdn.org/live/x3-hd-1111/playlist.m3u8",
-          "logo": "https://static.flashscore.com/res/image/data/fPabg0DN-McvX4bye.png",
-          "competition": "",
-          "group": "⚡ Sao Kê TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "13/12_00:00_lecce_sassuolo"
-        }
-      ],
-      "displayTitle": "⚽ [00:00 13/12] Lecce vs Sassuolo",
-      "number": 7
-    },
-    {
       "key": "13/12_00:30_chelsea_mancity",
       "match_key": "13/12_00:30_chelsea_mancity",
       "c_home": "mancity",
@@ -1445,7 +1369,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 13/12] Manchester City vs Chelsea",
-      "number": 8
+      "number": 7
     },
     {
       "key": "13/12_00:30_barcelona_malaga",
@@ -1567,7 +1491,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 13/12] Malaga vs Barcelona",
-      "number": 9
+      "number": 8
     },
     {
       "key": "13/12_00:30_frankfurt_monchengladbach",
@@ -1629,7 +1553,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 13/12] Borussia Monchengladbach vs Eintracht Frankfurt",
-      "number": 10
+      "number": 9
     },
     {
       "key": "13/12_02:45_bologna_como",
@@ -1742,7 +1666,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 13/12] Como vs Bologna",
-      "number": 11
+      "number": 10
     },
     {
       "key": "13/12_02:45_angerssco_strasbourg",
@@ -1775,7 +1699,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 13/12] Angers Sco vs Strasbourg",
-      "number": 12
+      "number": 11
     },
     {
       "key": "13/12_02:45_brest_troyes",
@@ -1808,7 +1732,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 13/12] Brest vs Troyes",
-      "number": 13
+      "number": 12
     },
     {
       "key": "13/12_02:45_bilbao_lemans",
@@ -1841,7 +1765,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 13/12] Athletic Bilbao vs Le Mans",
-      "number": 14
+      "number": 13
     },
     {
       "key": "13/12_02:45_lens_ogcnice",
@@ -1881,7 +1805,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 13/12] Ogc Nice vs Lens",
-      "number": 15
+      "number": 14
     },
     {
       "key": "13/12_03:00_betis_santander",
@@ -1952,7 +1876,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 13/12] Real Betis vs Racing Santander",
-      "number": 16
+      "number": 15
     },
     {
       "key": "13/12_05:00_nba_bucks_nba_grizzlies",
@@ -2042,7 +1966,7 @@
         }
       ],
       "displayTitle": "🏀 [05:00 13/12] Memphis Grizzlies vs Milwaukee Bucks",
-      "number": 17
+      "number": 16
     },
     {
       "key": "13/12_07:00_nba_hornets_nba_wizards",
@@ -2094,7 +2018,7 @@
         }
       ],
       "displayTitle": "🏀 [07:00 13/12] Washington Wizards vs Charlotte Hornets",
-      "number": 18
+      "number": 17
     },
     {
       "key": "13/12_07:00_ducks_sabres",
@@ -2156,7 +2080,7 @@
         }
       ],
       "displayTitle": "🏀 [07:00 13/12] Sabres vs Ducks",
-      "number": 19
+      "number": 18
     },
     {
       "key": "13/12_07:00_blackhawks_mammoth",
@@ -2218,7 +2142,7 @@
         }
       ],
       "displayTitle": "🏀 [07:00 13/12] Blackhawks vs Mammoth",
-      "number": 20
+      "number": 19
     },
     {
       "key": "13/12_07:30_nba_76ers_nba_magic",
@@ -2298,7 +2222,7 @@
         }
       ],
       "displayTitle": "🏀 [07:30 13/12] Philadelphia 76ers vs Orlando Magic",
-      "number": 21
+      "number": 20
     },
     {
       "key": "13/12_08:00_nba_cavaliers_nba_warriors",
@@ -2360,7 +2284,7 @@
         }
       ],
       "displayTitle": "🏀 [08:00 13/12] Cleveland Cavaliers vs Golden State Warriors",
-      "number": 22
+      "number": 21
     },
     {
       "key": "13/12_08:30_nba_heat_nba_knicks",
@@ -2440,7 +2364,7 @@
         }
       ],
       "displayTitle": "🏀 [08:30 13/12] Miami Heat vs New York Knicks",
-      "number": 23
+      "number": 22
     },
     {
       "key": "13/12_09:00_nba_suns_nba_timberwolves",
@@ -2502,7 +2426,7 @@
         }
       ],
       "displayTitle": "🏀 [09:00 13/12] Phoenix Suns vs Minnesota Timberwolves",
-      "number": 24
+      "number": 23
     },
     {
       "key": "13/12_09:30_nba_jazz_nba_nuggets",
@@ -2582,7 +2506,7 @@
         }
       ],
       "displayTitle": "🏀 [09:30 13/12] Utah Jazz vs Denver Nuggets",
-      "number": 25
+      "number": 24
     },
     {
       "key": "13/12_10:00_nba_blazers_nba_hawks",
@@ -2644,7 +2568,7 @@
         }
       ],
       "displayTitle": "🏀 [10:00 13/12] Portland Trail Blazers vs Atlanta Hawks",
-      "number": 26
+      "number": 25
     },
     {
       "key": "13/12_17:00_thanhhoa_tphcm",
@@ -2697,7 +2621,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 13/12] Thanh Hoa vs TP Ho Chi Minh",
-      "number": 27
+      "number": 26
     },
     {
       "key": "13/12_18:30_lazio_roma",
@@ -2750,7 +2674,7 @@
         }
       ],
       "displayTitle": "⚽ [18:30 13/12] Lazio vs AS Roma",
-      "number": 28
+      "number": 27
     },
     {
       "key": "13/12_19:15_cahn_england",
@@ -2792,7 +2716,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 13/12] CAHN vs England",
-      "number": 29
+      "number": 28
     },
     {
       "key": "13/12_20:00_atleticomadrid_valencia",
@@ -2825,7 +2749,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 13/12] Atletico Madrid vs Valencia",
-      "number": 30
+      "number": 29
     },
     {
       "key": "13/12_21:00_arsenal_bournemouth",
@@ -2869,7 +2793,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 13/12] Arsenal vs Bournemouth",
-      "number": 31
+      "number": 30
     },
     {
       "key": "13/12_21:00_brighton_everton",
@@ -2913,7 +2837,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 13/12] Brighton vs Everton",
-      "number": 32
+      "number": 31
     },
     {
       "key": "13/12_21:00_nottingham_sunderland",
@@ -2957,7 +2881,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 13/12] Sunderland vs Nottingham Forest",
-      "number": 33
+      "number": 32
     },
     {
       "key": "13/12_21:00_intermilan_torino",
@@ -3001,7 +2925,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 13/12] Inter Milan vs Torino",
-      "number": 34
+      "number": 33
     },
     {
       "key": "13/12_21:00_lorient_losclille",
@@ -3034,7 +2958,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 13/12] Lorient vs Losc Lille",
-      "number": 35
+      "number": 34
     },
     {
       "key": "13/12_21:30_1fsvmainz05_freiburg",
@@ -3067,7 +2991,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 13/12] 1 Fsv Mainz 05 vs Sc Freiburg",
-      "number": 36
+      "number": 35
     },
     {
       "key": "13/12_22:15_bilbao_deportivo",
@@ -3100,7 +3024,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 13/12] Deportivo La Coruna vs Athletic Bilbao",
-      "number": 37
+      "number": 36
     },
     {
       "key": "13/12_23:15_monaco_rennais",
@@ -3133,7 +3057,7 @@
         }
       ],
       "displayTitle": "⚽ [23:15 13/12] Rennais vs Monaco",
-      "number": 38
+      "number": 37
     },
     {
       "key": "13/12_23:30_astonvilla_coventrycity",
@@ -3177,7 +3101,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 13/12] Coventry vs Aston Villa",
-      "number": 39
+      "number": 38
     },
     {
       "key": "13/12_23:30_bayern_tsghoffenheim",
@@ -3210,7 +3134,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 13/12] Tsg Hoffenheim vs Bayern Munich",
-      "number": 40
+      "number": 39
     },
     {
       "key": "14/12_00:00_fiorentina_parma",
@@ -3254,7 +3178,7 @@
         }
       ],
       "displayTitle": "⚽ [00:00 14/12] Parma vs Fiorentina",
-      "number": 41
+      "number": 40
     },
     {
       "key": "14/12_00:30_getafe_realsociedad",
@@ -3287,7 +3211,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 14/12] Real Sociedad vs Getafe",
-      "number": 42
+      "number": 41
     },
     {
       "key": "14/12_01:30_bremen_leverkusen",
@@ -3331,7 +3255,7 @@
         }
       ],
       "displayTitle": "⚽ [01:30 14/12] Werder Bremen vs Bayer Leverkusen",
-      "number": 43
+      "number": 42
     },
     {
       "key": "14/12_02:00_crystalpalace_manutd",
@@ -3375,7 +3299,7 @@
         }
       ],
       "displayTitle": "⚽ [02:00 14/12] Crystal Palace vs Manchester United",
-      "number": 44
+      "number": 43
     },
     {
       "key": "14/12_02:45_acmilan_napoli",
@@ -3408,7 +3332,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 14/12] Napoli vs AC Milan",
-      "number": 45
+      "number": 44
     },
     {
       "key": "14/12_02:45_lyon_marseille",
@@ -3441,7 +3365,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 14/12] Lyon vs Marseille",
-      "number": 46
+      "number": 45
     },
     {
       "key": "14/12_03:00_osasuna_realmadrid",
@@ -3474,7 +3398,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 14/12] Real Madrid vs Osasuna",
-      "number": 47
+      "number": 46
     },
     {
       "key": "14/12_07:00_antiguagfc_mancity",
@@ -3507,7 +3431,7 @@
         }
       ],
       "displayTitle": "⚽ [07:00 14/12] Antigua Gfc vs Manchester City",
-      "number": 48
+      "number": 47
     },
     {
       "key": "15/12_03:00_celtavigo_espanyol",
@@ -3540,7 +3464,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 15/12] Espanyol vs Celta Vigo",
-      "number": 49
+      "number": 48
     }
   ],
   "source_groups": [
@@ -4268,136 +4192,6 @@
       "name": "F4K Sport",
       "channels": [
         {
-          "name": "⚽ [21:30 12/12] Köln vs Leipzig (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xocb0nocl9/out/v1/63cd9062ae4f4c0f8f26a072e994c472/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2671/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport",
-          "match_key": "12/12_21:30_koln_leipzig"
-        },
-        {
-          "name": "⚽ [21:30 12/12] Köln vs Leipzig (SKY BUNDESLIGA FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2671/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport",
-          "match_key": "12/12_21:30_koln_leipzig"
-        },
-        {
-          "name": "⚽ [21:30 12/12] Köln vs Leipzig (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9obHNkZW1vMi5mdXJjYWxvaWQuY29tL2xpdmUvMDA1ODgxMTQubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797116400000&sig=81Nx00lgeK1_ksu2dikm-x",
-          "logo": "https://img.sofascore.com/api/v1/team/2671/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport",
-          "match_key": "12/12_21:30_koln_leipzig"
-        },
-        {
-          "name": "⚽ [21:30 12/12] Köln vs Leipzig (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvSDQ0NEFBQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797116400000&sig=0VZsbkzS8LsCmhYx8ZaGSs",
-          "logo": "https://img.sofascore.com/api/v1/team/2671/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport",
-          "match_key": "12/12_21:30_koln_leipzig"
-        },
-        {
-          "name": "⚽ [21:30 12/12] Dortmund vs Augsburg (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/abiovoqdr9/out/v1/87c64635c67042f282f02cec5e5774bf/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2673/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [21:30 12/12] Dortmund vs Augsburg (beIN ENGLISH FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2673/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [21:30 12/12] Dortmund vs Augsburg (SKY BUNDESLIGA FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1/eea6111c001f40d09881242cf50a4dd8/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2673/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [21:30 12/12] Dortmund vs Augsburg (SportzX TV+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIzOTYvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1797116400000&sig=dZWG5zBg_sPRuoEBHRPJlw",
-          "logo": "https://img.sofascore.com/api/v1/team/2673/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [21:30 12/12] Dortmund vs Augsburg (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9obHNkZW1vMi5mdXJjYWxvaWQuY29tL2xpdmUvMDA1ODgxMjAubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797116400000&sig=_NzkbqLaeDrXRX9bBSWvM1",
-          "logo": "https://img.sofascore.com/api/v1/team/2673/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [21:30 12/12] Dortmund vs Augsburg (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvSDQ0NEFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797116400000&sig=2rYM2UAxgC8_fDEULHykYs",
-          "logo": "https://img.sofascore.com/api/v1/team/2673/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [21:30 12/12] Paderborn vs Elversberg (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ugx0gqs3ns/out/v1/917d2afe9b614b59b1115548aecd5318/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2561/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [21:30 12/12] Paderborn vs Elversberg (SKY BUNDESLIGA FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3rm596wqdw/out/v1/9ba0ea722ef141b782c21d021ba45786/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2561/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [21:30 12/12] Paderborn vs Elversberg (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9obHNkZW1vMi5mdXJjYWxvaWQuY29tL2xpdmUvMDA1ODgxMTIubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797116400000&sig=METtoPJnv_OvFUsRbpDCQI",
-          "logo": "https://img.sofascore.com/api/v1/team/2561/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [21:30 12/12] Paderborn vs Elversberg (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvSDQ0NEFBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797116400000&sig=UJAXOtjSWhjbLIivubGI4u",
-          "logo": "https://img.sofascore.com/api/v1/team/2561/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [21:30 12/12] Stuttgart vs Union Berlin (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d4wzd70qdt/out/v1/adfbc349fb584d1b8feee611476d0373/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2677/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [21:30 12/12] Stuttgart vs Union Berlin (SKY BUNDESLIGA FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ubiowncrej/out/v1/def874d66d3b4dfa99c354ee7d0855c0/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2677/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [21:30 12/12] Stuttgart vs Union Berlin (SportzX TV+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIzOTcvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1797116400000&sig=BhoeRDII6LiGuGPBExBQoY",
-          "logo": "https://img.sofascore.com/api/v1/team/2677/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [21:30 12/12] Stuttgart vs Union Berlin (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9obHNkZW1vMi5mdXJjYWxvaWQuY29tL2xpdmUvMDA1ODgxMTkubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797116400000&sig=kCO7m62r-GT_vMp4abVMhh",
-          "logo": "https://img.sofascore.com/api/v1/team/2677/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport"
-        },
-        {
           "name": "⚽ [22:00 12/12] Fulham vs Brentford (FUBO SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mibl1kagx8/out/v1/38d1a6a0ee4e4ff2aa8b760d07cabb9e/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/43/image",
@@ -4943,12 +4737,44 @@
           "match_key": "12/12_23:15_paris_psg"
         },
         {
-          "name": "⚽ [21:25 12/12] Al-Ettifaq vs Al-Hazem (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvRklJSUFBQVFRUVFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797116400000&sig=3jki4e6X9czO4J1fz4rvjI",
-          "logo": "https://img.sofascore.com/api/v1/team/34318/image",
-          "competition": "Pro League 🇸🇦",
+          "name": "⚽ [00:00 13/12] Lecce vs Sassuolo (beIN ENGLISH FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2689/image",
+          "competition": "Serie A 🇮🇹",
           "group": "F4K Sport",
-          "match_key": "12/12_21:25_alettifaq_alhazem"
+          "match_key": "13/12_00:00_lecce_sassuolo"
+        },
+        {
+          "name": "⚽ [00:00 13/12] Lecce vs Sassuolo (SPORT 1 CZ FHD) - F4K Sport",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2689/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "match_key": "13/12_00:00_lecce_sassuolo"
+        },
+        {
+          "name": "⚽ [00:00 13/12] Lecce vs Sassuolo (CBS SPORTS FHD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9vdHRlLmNhY2hlLmFpdi1jZG4ubmV0L2lhZC1uaXRyby9saXZlL2NsaWVudHMvZGFzaC9lbmMvNXF6OHdtZG9tZS9vdXQvdjEvYjkzMjNlODUzZGNlNDI3ZWFjMjE0Yjc3YmQ0OGEyMDQvY2VuYy5tcGQiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTAuMC4wLjAgU2FmYXJpLzUzNy4zNiBFZGcvMTUwLjAuMC4wIiwibyI6Imh0dHBzOi8vYW1hem9uLmNvbSJ9.mpd?exp=1797116400000&sig=3jDOqxwsE95E0SBR2MaWkm",
+          "logo": "https://img.sofascore.com/api/v1/team/2689/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "match_key": "13/12_00:00_lecce_sassuolo"
+        },
+        {
+          "name": "⚽ [00:00 13/12] Palmeiras vs Sundowns (beIN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/1963/image",
+          "competition": "FIFA I-CUP",
+          "group": "F4K Sport",
+          "match_key": "13/12_00:00_palmeiras_sundowns"
+        },
+        {
+          "name": "⚽ [00:00 13/12] Palmeiras vs Sundowns (SporTV BR FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/1963/image",
+          "competition": "FIFA I-CUP",
+          "group": "F4K Sport",
+          "match_key": "13/12_00:00_palmeiras_sundowns"
         },
         {
           "name": "⚽ [00:30 13/12] Man City vs Chelsea (NBC SPORTS FHD) - F4K Sport",
@@ -4989,6 +4815,15 @@
           "competition": "LaLiga 2",
           "group": "F4K Sport",
           "match_key": "13/12_03:00_celtavigo_laspalmas"
+        },
+        {
+          "name": "🏆 [00:00 13/12] South Carolina St. vs Prairie View A&M (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIzODMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797116400000&sig=hiL4hE8deNATkKbta2S0rD",
+          "logo": "https://img.sofascore.com/api/v1/team/296514/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "13/12_00:00_prairieviewam_southcarolinast"
         },
         {
           "name": "🏆 [00:00 13/12] South Dakota State vs Youngstown State (SERVER 1 HD) - F4K Sport",
@@ -5088,6 +4923,15 @@
           "group": "F4K Sport",
           "sport": "RUGBY",
           "match_key": "13/12_00:30_rochelais_saracens"
+        },
+        {
+          "name": "🏆 [00:30 13/12] George Mason vs Old Dominion (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI0MTgvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797116400000&sig=8H_n68Sy57c7UPsKQfVF-6",
+          "logo": "https://img.sofascore.com/api/v1/team/49851/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "13/12_00:30_georgemason_olddominion"
         },
         {
           "name": "🥊 [05:00 13/12] C. Oliveira vs D. Lopes (PARAMOUNT+ FHD) - F4K Sport",
@@ -6189,8 +6033,7 @@
           "url": "https://pzhgifbkllliv.vcdn.cloud/1796995286_hd/1796995286_hd@720p.m3u8",
           "logo": "https://images.keovip88.net/images/teams/al-ettifaq.png",
           "competition": "",
-          "group": "⚡ Giờ Vàng TV",
-          "match_key": "12/12_21:25_alettifaq_alhazm"
+          "group": "⚡ Giờ Vàng TV"
         },
         {
           "name": "⚽ [21:30 12/12] Borussia Dortmund vs Augsburg (BLV Hứa) [hls] - Giờ Vàng TV",
@@ -7388,7 +7231,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 12/12] Liverpool vs Leeds United (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797096791-0-0-4fa998814bd544bdc622d00b43f0d955",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797097691-0-0-48e1c7bd2b3c82b860cac795cc07481c",
           "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
@@ -7396,7 +7239,7 @@
         },
         {
           "name": "⚽ [LIVE 12/12] Ipswich Town vs Newcastle United (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1797096791-0-0-a87ebe168bf4324ed01f987f4f40bfe8",
+          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1797097691-0-0-c526f4eecda1023da36b120713b8382e",
           "logo": "https://sta.vnres.co/file/common/20261212/6989c4fd19de682caec4c172368bd4d4.png",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
@@ -7404,7 +7247,7 @@
         },
         {
           "name": "⚽ [LIVE 12/12] Villarreal CF vs Rayo Vallecano (BLV DỨA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-631373_lhd.m3u8?auth_key=1797096791-0-0-9b1aab93617b0bf494bb25a3487dd5aa",
+          "url": "https://pull.niues.live/live/stream-631373_lhd.m3u8?auth_key=1797097691-0-0-db6c4146a581122725fb785b81bd279f",
           "logo": "https://sta.vnres.co/file/common/20261211/bbfc64f9c4b2ab703e4cf7427975b3cb.jpg",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
@@ -7412,7 +7255,7 @@
         },
         {
           "name": "⚽ [LIVE 12/12] Karsiyaka vs Korfez Basket (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1797096791-0-0-d438e27e4a35f23dd62d5cf10bcb1cfc",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1797097691-0-0-c9db4829d838bba475a99be293e1e2c6",
           "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
           "competition": "Super Ligi",
           "group": "🐿️ SocoLive",
@@ -7430,7 +7273,7 @@
       "league": "EPL",
       "state": "in",
       "is_completed": false,
-      "detail": "71'",
+      "detail": "87'",
       "date": "2026-12-12T15:00Z"
     },
     {
@@ -7441,7 +7284,7 @@
       "league": "EPL",
       "state": "in",
       "is_completed": false,
-      "detail": "75'",
+      "detail": "90'+1'",
       "date": "2026-12-12T15:00Z"
     },
     {
@@ -7452,7 +7295,7 @@
       "league": "EPL",
       "state": "in",
       "is_completed": false,
-      "detail": "74'",
+      "detail": "90'",
       "date": "2026-12-12T15:00Z"
     },
     {
@@ -7485,7 +7328,7 @@
       "league": "LALIGA",
       "state": "in",
       "is_completed": false,
-      "detail": "60'",
+      "detail": "76'",
       "date": "2026-12-12T15:15Z"
     },
     {
@@ -7606,7 +7449,7 @@
       "league": "LIGUE1",
       "state": "in",
       "is_completed": false,
-      "detail": "18'",
+      "detail": "34'",
       "date": "2026-12-12T16:15Z"
     },
     {
