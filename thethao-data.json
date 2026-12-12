@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 19:44:42",
+  "updated_at": "2026-12-12 19:59:55",
   "live_events": [
     {
       "key": "12/12_18:00_bacninh_haiphong",
@@ -28,17 +28,6 @@
           "competition": "Vietnam National Champion League",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "12/12_18:00_bacninh_haiphong"
-        },
-        {
-          "name": "⚽ [18:00 12/12] Hai Phong vs Bac Ninh (BLV Xôi Gấc) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/8055_hi-phong.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/8055_hi-phong.jpg",
-          "away_logo": "https://xoiche.live/media/teams/logos/1793294995035109175_73ac892c.png",
-          "competition": "V.League 1",
-          "group": "🍵 Xôi Chè TV",
-          "ref": "https://xoiche.live/",
           "match_key": "12/12_18:00_bacninh_haiphong"
         },
         {
@@ -92,7 +81,7 @@
       "match_key": "12/12_18:00_dongnai_ninhbinh",
       "c_home": "dongnai",
       "c_away": "ninhbinh",
-      "homeTeam": "Truong Tuoi Dong Nai",
+      "homeTeam": "Dong Nai",
       "awayTeam": "Ninh Binh",
       "homeLogo": "https://img.cltvap.cc/football/team/a9741c7972e214b1c312092c8b51acd8.png",
       "awayLogo": "https://img.cltvap.cc/football/team/5452226660be0829fdb40967dd4b0b77.png",
@@ -115,18 +104,9 @@
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
           "match_key": "12/12_18:00_dongnai_ninhbinh"
-        },
-        {
-          "name": "⚽ [LIVE 12/12] Truong Tuoi Dong Nai vs Ninh Binh FC (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797082991-0-0-b8071e053439fb846e067a739e52b0c4",
-          "logo": "https://sta.vnres.co/file/common/20261211/2fba17240ab40a852947ea2a6e29731b.jpg",
-          "competition": "VIE D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "12/12_18:00_dongnai_ninhbinh"
         }
       ],
-      "displayTitle": "🔴 [18:00 12/12] Truong Tuoi Dong Nai vs Ninh Binh",
+      "displayTitle": "🔴 [18:00 12/12] Dong Nai vs Ninh Binh",
       "number": 2
     },
     {
@@ -202,7 +182,7 @@
         },
         {
           "name": "⚽ [LIVE 12/12] Hong Linh Ha Tinh vs SHB Da Nang (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797082991-0-0-aa26181b41dc50b315adfdb288895b40",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797083951-0-0-d87bf374a2ec580bbdddd84a01417d79",
           "logo": "https://sta.vnres.co/file/common/20261212/231f05bafc8f196ddb2080aa0a7567d3.jpg",
           "competition": "VIE D1",
           "group": "🐿️ SocoLive",
@@ -228,7 +208,7 @@
       "league": "LALIGA",
       "leagueName": "La Liga",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_laliga",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -254,6 +234,15 @@
           "match_key": "12/12_20:00_alaves_levante"
         },
         {
+          "name": "⚽ [20:00 12/12] Levante vs Alavés (DAZN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tqqfj6jukw/out/v1/b8bad60ce8e24ecfb3e0cf9f3f52b732/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2849/image",
+          "competition": "LaLiga 🇪🇸",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "12/12_20:00_alaves_levante"
+        },
+        {
           "name": "⚽ [20:00 12/12] Levante vs Alavés (beIN ENGLISH FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2849/image",
@@ -272,6 +261,24 @@
           "match_key": "12/12_20:00_alaves_levante"
         },
         {
+          "name": "⚽ [20:00 12/12] Levante vs Alavés (ESPN DEPORTES HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIzOTMvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1797102000000&sig=wj9Taz0-hNL6k-CWznhl_D",
+          "logo": "https://img.sofascore.com/api/v1/team/2849/image",
+          "competition": "LaLiga 🇪🇸",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "12/12_20:00_alaves_levante"
+        },
+        {
+          "name": "⚽ [20:00 12/12] Levante vs Alavés (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvS0lJSUkubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797102000000&sig=T0uma4Giog0NCiS_13m9QV",
+          "logo": "https://img.sofascore.com/api/v1/team/2849/image",
+          "competition": "LaLiga 🇪🇸",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "12/12_20:00_alaves_levante"
+        },
+        {
           "name": "⚽ [20:00 12/12] Levante vs Alavés (BLV LÝ LIỀU LĨNH) [geo] - Phá Làng TV",
           "url": "https://pull.digitalcdn.net/live/e32d411320c04e35b99106c296f6ada9/index.m3u8",
           "logo": "https://imgts.sportpulseapiz.com/football/team/4zp5rzgh9z9q82w/image/small",
@@ -281,7 +288,7 @@
           "match_key": "12/12_20:00_alaves_levante"
         }
       ],
-      "displayTitle": "⚽ [20:00 12/12] Levante vs Alaves",
+      "displayTitle": "🔴 [20:00 12/12] Levante vs Alaves",
       "number": 4
     },
     {
@@ -2715,6 +2722,16 @@
       "name": "🐔 Gà Vàng / Tiếu Lâm",
       "channels": [
         {
+          "name": "⚽ [20:00 12/12] Levante Vs Deportivo Alaves (BLV Gà Ô Long) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/432017.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/3f3a136c558e4aefa30f173ea58e8490.png",
+          "home_logo": "https://img.cltvap.cc/football/team/2728d4cb86a245d6835a6d2fdbbd3baa.png",
+          "away_logo": "https://img.cltvap.cc/football/team/4014cd779b8949c5ab21908ea3dcda31.png",
+          "competition": "Spanish La Liga",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "12/12_20:00_alaves_levante"
+        },
+        {
           "name": "⚽ [18:00 12/12] Xm Hai Phong Fc Vs Bac Ninh (BLV Gà Siêu Gáy) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/0402fbeb5c375de21ee74f868d2b5f0b.png",
@@ -2783,16 +2800,6 @@
           "competition": "English Football League Championship",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "12/12_19:30_stokecity_westbromwichalbion"
-        },
-        {
-          "name": "⚽ [20:00 12/12] Levante Vs Deportivo Alaves (BLV Gà Ô Long) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/432017.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/3f3a136c558e4aefa30f173ea58e8490.png",
-          "home_logo": "https://img.cltvap.cc/football/team/2728d4cb86a245d6835a6d2fdbbd3baa.png",
-          "away_logo": "https://img.cltvap.cc/football/team/4014cd779b8949c5ab21908ea3dcda31.png",
-          "competition": "Spanish La Liga",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "12/12_20:00_alaves_levante"
         },
         {
           "name": "⚽ [21:00 12/12] Cagliari Vs Venezia (BLV Gà Siêu Kiêu) - Gà Vàng",
@@ -3300,16 +3307,6 @@
       "name": "🍵 Xôi Chè TV",
       "channels": [
         {
-          "name": "⚽ [18:00 12/12] Hai Phong vs Bac Ninh (BLV Xôi Gấc) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/8055_hi-phong.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/8055_hi-phong.jpg",
-          "away_logo": "https://xoiche.live/media/teams/logos/1793294995035109175_73ac892c.png",
-          "competition": "V.League 1",
-          "group": "🍵 Xôi Chè TV",
-          "match_key": "12/12_18:00_bacninh_haiphong"
-        },
-        {
           "name": "⚽ [20:00 12/12] Levante vs Alaves (BLV Khô Cay) - Xôi Chè",
           "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
           "logo": "https://apiv3.apifootball.com/badges/7259_levante.jpg",
@@ -3784,12 +3781,21 @@
           "match_key": "12/12_19:40_altaawoun_neom"
         },
         {
-          "name": "⚽ [17:30 12/12] Erzurumspor vs Kasımpaşa (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvSlVKVUpVQVFRUUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797102000000&sig=RmUZ8GjZp4e4wzlCV9G8cY",
-          "logo": "https://img.sofascore.com/api/v1/team/55603/image",
-          "competition": "Super Lig",
+          "name": "🏆 [19:45 12/12] Chelsea vs London City (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvSFJSUkFRLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797102000000&sig=j2vfG4iqIz8dkNYUvYbUcX",
+          "logo": "https://img.sofascore.com/api/v1/team/66768/image",
+          "competition": "Womens SL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
-          "match_key": "12/12_17:30_erzurumspor_kasmpasa"
+          "sport": "OTHER_SPORT",
+          "match_key": "12/12_19:45_chelsea_londoncity"
+        },
+        {
+          "name": "⚽ [20:00 12/12] Levante vs Alavés (DAZN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tqqfj6jukw/out/v1/b8bad60ce8e24ecfb3e0cf9f3f52b732/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2849/image",
+          "competition": "LaLiga 🇪🇸",
+          "group": "F4K Sport",
+          "match_key": "12/12_20:00_alaves_levante"
         },
         {
           "name": "⚽ [20:00 12/12] Levante vs Alavés (beIN ENGLISH FHD) - F4K Sport",
@@ -3802,6 +3808,22 @@
         {
           "name": "⚽ [20:00 12/12] Levante vs Alavés (ESPN DEPORTES FHD) - F4K Sport",
           "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2849/image",
+          "competition": "LaLiga 🇪🇸",
+          "group": "F4K Sport",
+          "match_key": "12/12_20:00_alaves_levante"
+        },
+        {
+          "name": "⚽ [20:00 12/12] Levante vs Alavés (ESPN DEPORTES HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIzOTMvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1797102000000&sig=wj9Taz0-hNL6k-CWznhl_D",
+          "logo": "https://img.sofascore.com/api/v1/team/2849/image",
+          "competition": "LaLiga 🇪🇸",
+          "group": "F4K Sport",
+          "match_key": "12/12_20:00_alaves_levante"
+        },
+        {
+          "name": "⚽ [20:00 12/12] Levante vs Alavés (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvS0lJSUkubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797102000000&sig=T0uma4Giog0NCiS_13m9QV",
           "logo": "https://img.sofascore.com/api/v1/team/2849/image",
           "competition": "LaLiga 🇪🇸",
           "group": "F4K Sport",
@@ -3894,15 +3916,6 @@
           "competition": "LaLiga 2",
           "group": "F4K Sport",
           "match_key": "13/12_03:00_celtavigo_laspalmas"
-        },
-        {
-          "name": "🏆 [19:45 12/12] Chelsea vs London City (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvSFJSUkFRLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797102000000&sig=j2vfG4iqIz8dkNYUvYbUcX",
-          "logo": "https://img.sofascore.com/api/v1/team/66768/image",
-          "competition": "Womens SL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "12/12_19:45_chelsea_londoncity"
         },
         {
           "name": "🏉 [20:00 12/12] Lions vs Toulouse (PREMIER SPORTS RUGBY) - F4K Sport",
@@ -5273,8 +5286,7 @@
           "url": "https://pull.digitalcdn.net/live/4a0f8ae47a5142c9aa9e2f8c05a442f5/index.m3u8",
           "logo": "https://imgts.sportpulseapiz.com/football/team/4jwq2gh42dem0ve/image/small",
           "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "match_key": "12/12_17:30_erzurumspor_kasimpasa"
+          "group": "⚡ Phá Làng TV"
         },
         {
           "name": "⚽ [18:00 12/12] XM Hải Phòng FC vs TDTT Bắc Ninh (BLV LÝ LONG) [geo] - Phá Làng TV",
@@ -5371,32 +5383,24 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "⚽ [LIVE 12/12] Stoke City vs West Bromwich Albion (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797082990-0-0-3763e22e0b6d57940f269efbe4775698",
-          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
-          "competition": "ENG LCH",
-          "group": "🐿️ SocoLive",
-          "match_key": "12/12_19:30_stokecity_westbromwichalbion"
-        },
-        {
-          "name": "⚽ [LIVE 12/12] Truong Tuoi Dong Nai vs Ninh Binh FC (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797082991-0-0-b8071e053439fb846e067a739e52b0c4",
-          "logo": "https://sta.vnres.co/file/common/20261211/2fba17240ab40a852947ea2a6e29731b.jpg",
-          "competition": "VIE D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "12/12_18:00_dongnai_ninhbinh"
-        },
-        {
           "name": "⚽ [LIVE 12/12] Hong Linh Ha Tinh vs SHB Da Nang (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797082991-0-0-aa26181b41dc50b315adfdb288895b40",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797083951-0-0-d87bf374a2ec580bbdddd84a01417d79",
           "logo": "https://sta.vnres.co/file/common/20261212/231f05bafc8f196ddb2080aa0a7567d3.jpg",
           "competition": "VIE D1",
           "group": "🐿️ SocoLive",
           "match_key": "12/12_18:00_danang_hatinh"
         },
         {
+          "name": "⚽ [LIVE 12/12] Stoke City vs West Bromwich Albion (BLV TẠ BIÊN GIỚI) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797083950-0-0-153823aff01a1bcdf959840d7f9e952c",
+          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
+          "competition": "ENG LCH",
+          "group": "🐿️ SocoLive",
+          "match_key": "12/12_19:30_stokecity_westbromwichalbion"
+        },
+        {
           "name": "⚽ [LIVE 12/12] Beijing vs Tianjin (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797082991-0-0-bb4c716a69809d2290fdd7bccf5cb31a",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797083950-0-0-74f686c3d392c06f5cc0f7f667eaa104",
           "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
           "competition": "CBA",
           "group": "🐿️ SocoLive",
@@ -5404,7 +5408,7 @@
         },
         {
           "name": "⚽ [LIVE 12/12] Beijing vs Tianjin (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1797082991-0-0-f44c2c23c43fac3986beac0f1778084f",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1797083950-0-0-1d06371c929e5721994bdf416cb26727",
           "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
           "competition": "CBA",
           "group": "🐿️ SocoLive",
