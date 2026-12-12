@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 11:19:20",
+  "updated_at": "2026-12-12 11:34:36",
   "live_events": [
     {
       "key": "12/12_18:00_dongnai_ninhbinh",
@@ -2658,21 +2658,12 @@
           "sport": "MMA"
         },
         {
-          "name": "🏆 [08:30 12/12] Kansas St vs Wichita State (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIzNzMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797073200000&sig=tCumQ6DDTfNFrsXuxzgBRN",
-          "logo": "https://img.sofascore.com/api/v1/team/41202/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
           "name": "🏆 [09:00 12/12] Montana State vs Mercer (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIzNDEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797073200000&sig=kQymzvCo1wtIYTh2OuTeDF",
           "logo": "https://img.sofascore.com/api/v1/team/327920/image",
           "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "12/12_09:00_mercer_montanastate"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [09:20 12/12] AUS vs NZ (WILLOW FHD) - F4K Sport",
@@ -2772,6 +2763,14 @@
           "group": "F4K Sport",
           "sport": "HOCKEY",
           "match_key": "12/12_10:00_kings_sharks"
+        },
+        {
+          "name": "🏆 [08:30 12/12] Kansas St vs Wichita State (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjIzNzMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797073200000&sig=tCumQ6DDTfNFrsXuxzgBRN",
+          "logo": "https://img.sofascore.com/api/v1/team/41202/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [15:00 12/12] SA-W vs IND-W (WILLOW FHD) - F4K Sport",
@@ -3417,11 +3416,19 @@
       "channels": [
         {
           "name": "⚽ [LIVE 12/12] LG Sakers vs Mobis Phoebus (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1797052690-0-0-d9bc7aa46c077f4f9b689877f06c70a3",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1797053650-0-0-71416966c895a5a93dcbab073a88728e",
           "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "KBL",
           "group": "🐿️ SocoLive",
           "match_key": "12/12_LIVE_lgsakers_mobisphoebus"
+        },
+        {
+          "name": "⚽ [LIVE 12/12] Anyang JungKwanJang vs Goyang Sono (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797053650-0-0-18e347e7e38a9d84c62c1b29a622f002",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "KBL",
+          "group": "🐿️ SocoLive",
+          "match_key": "12/12_LIVE_anyangjungkwanjang_goyangsono"
         }
       ]
     }
