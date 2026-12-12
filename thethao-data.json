@@ -1,18 +1,265 @@
 {
-  "updated_at": "2026-12-13 00:05:00",
+  "updated_at": "2026-12-13 00:20:14",
   "live_events": [
     {
-      "key": "12/12_22:15_rayovallecano_villarreal",
-      "match_key": "12/12_22:15_rayovallecano_villarreal",
-      "c_home": "villarreal",
-      "c_away": "rayovallecano",
-      "homeTeam": "Villarreal",
-      "awayTeam": "Rayo Vallecano",
-      "homeLogo": "https://apiv3.apifootball.com/badges/162_villarreal.jpg",
-      "awayLogo": "https://apiv3.apifootball.com/badges/7264_rayo-vallecano.jpg",
-      "time": "22:15",
-      "date": "12/12",
-      "timestamp": 1797088500000,
+      "key": "13/12_00:30_chelsea_mancity",
+      "match_key": "13/12_00:30_chelsea_mancity",
+      "c_home": "mancity",
+      "c_away": "chelsea",
+      "homeTeam": "Manchester City",
+      "awayTeam": "Chelsea",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+      "time": "00:30",
+      "date": "13/12",
+      "timestamp": 1797096600000,
+      "league": "EPL",
+      "leagueName": "EPL",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_epl",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [00:30 13/12] Manchester City Vs Chelsea (BLV Gà Siêu Phệ + Gà Siêu Quỷ) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/126492.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
+          "home_logo": "https://img.cltvap.cc/football/team/ec2c30faf28746e7b60788b56ae1b6e3.png",
+          "away_logo": "https://img.cltvap.cc/football/team/e498984443da45129524c96731153e82.png",
+          "competition": "English Premier League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV Xôi Gấc) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/80_manchester-city.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/80_manchester-city.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/88_chelsea.jpg",
+          "competition": "Premier League",
+          "group": "🍵 Xôi Chè TV",
+          "ref": "https://xoiche.live/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV Khô Cá) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/80_manchester-city.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/80_manchester-city.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/88_chelsea.jpg",
+          "competition": "Premier League",
+          "group": "🍵 Xôi Chè TV",
+          "ref": "https://xoiche.live/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Man City vs Chelsea (NBC SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/17/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Man City vs Chelsea (SKY SPORT PL FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/17/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Man City vs Chelsea (SKY SPORTS EPL) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS9lNWJhY2FjM2I4ZTczMDc5MWQ0Y2FiMjBhZTgxY2Q4Zi9pbmRleC5tM3U4P3M9RHh4MTNTM2RsT2phdmJSRnFSdFE2ZyZlPTIwNzUyODU2MzAmc2NoZW1lPSIsInVhIjoiTW96aWxsYSJ9.m3u8?exp=1797120000000&sig=Etkv2LecIJ9UEYLMCpw95_",
+          "logo": "https://img.sofascore.com/api/v1/team/17/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Man City vs Chelsea (SportzX TV+ HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI0MTkvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1797120000000&sig=PHRIZS9FG4f7IuW196aqNF",
+          "logo": "https://img.sofascore.com/api/v1/team/17/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Man City vs Chelsea (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvSENDQ2FhLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797120000000&sig=1BQO4MPpYMSicU7IGUC0P1",
+          "logo": "https://img.sofascore.com/api/v1/team/17/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV Chuối Chao) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125549_a4353df0.png",
+          "competition": "Ngoại Hạng Anh",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV Chuối Chao) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125549_a4353df0.png",
+          "competition": "Ngoại Hạng Anh",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV Chuối Chao) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125549_a4353df0.png",
+          "competition": "Ngoại Hạng Anh",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV Chuối Sấy) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125549_a4353df0.png",
+          "competition": "Ngoại Hạng Anh",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV Chuối Sấy) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125549_a4353df0.png",
+          "competition": "Ngoại Hạng Anh",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV Chuối Sấy) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125549_a4353df0.png",
+          "competition": "Ngoại Hạng Anh",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV Chuối Chao) [FHD] [hls] - Chuối Chiên TV",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
+          "competition": "",
+          "group": "⚡ Chuối Chiên TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV SAPPHIRE) [hls] - Bia Ôm TV",
+          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNTU6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmM0enUxN256M3lhaTdiMmwzcm1nY3hjaA/index.m3u8",
+          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-city-9",
+          "competition": "",
+          "group": "⚡ Bia Ôm TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV NEM NƯỚNG) [hls] - Bia Ôm TV",
+          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNTU6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnZvY3oxNDMyMGMwbG1wbjh1amRwemdneQ/index.m3u8",
+          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-city-9",
+          "competition": "",
+          "group": "⚡ Bia Ôm TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV SAPPORO) [hls] - Bia Ôm TV",
+          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNTU6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmVtYnRmYzFydmw1dWZxOGZra3p4eHozbA/index.m3u8",
+          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-city-9",
+          "competition": "",
+          "group": "⚡ Bia Ôm TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV NGƯỜI LỬNG) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/mnc-che-prem-lung/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/178c59d1-e702-4239-9451-186ed2002808",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV NGƯỜI CAT) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/mnc-che-prem-cat/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/178c59d1-e702-4239-9451-186ed2002808",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Man City vs Chelsea (BLV LÝ LONG) [geo] - Phá Làng TV",
+          "url": "https://pull.digitalcdn.net/live/0ea350602e714e64925c0dd977c43f35/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/p4jwq2ghd57m0ve/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Man City vs Chelsea (BLV LÝ LA LÀNG) [geo] - Phá Làng TV",
+          "url": "https://pull.digitalcdn.net/live/efdab305b9d34620b75ccf3080cfac07/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/p4jwq2ghd57m0ve/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [LIVE 13/12] Manchester City vs Chelsea (BLV TẠ BIÊN GIỚI) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797099550-0-0-db4308540f022ffcf7c949b656deaa35",
+          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
+          "competition": "ENG PR",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        }
+      ],
+      "displayTitle": "🔴 [00:30 13/12] Manchester City vs Chelsea",
+      "number": 1
+    },
+    {
+      "key": "13/12_00:30_barcelona_malaga",
+      "match_key": "13/12_00:30_barcelona_malaga",
+      "c_home": "malaga",
+      "c_away": "barcelona",
+      "homeTeam": "Malaga",
+      "awayTeam": "Barcelona",
+      "homeLogo": "https://media.chuoichientv.net/media/uploads/20250623_133416_6033b66c.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+      "time": "00:30",
+      "date": "13/12",
+      "timestamp": 1797096600000,
       "league": "LALIGA",
       "leagueName": "La Liga",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_laliga",
@@ -20,147 +267,171 @@
       "isCompleted": false,
       "sources": [
         {
-          "name": "⚽ [22:15 12/12] Villarreal Cf Vs Rayo Vallecano (BLV Gà Siêu Péo) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/303098.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "name": "⚽ [00:30 13/12] Malaga Vs Fc Barcelona (BLV Gà Siêu Gáy) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/3f3a136c558e4aefa30f173ea58e8490.png",
-          "home_logo": "https://img.cltvap.cc/football/team/c23f7906c95f439eafebb8575c30e7e3.png",
-          "away_logo": "https://img.cltvap.cc/football/team/4ab33f89575c48eca7f3026fcc782b93.png",
+          "home_logo": "https://img.cltvap.cc/football/team/57c2f658f8e348b985018c6d65c8caa0.png",
+          "away_logo": "https://img.cltvap.cc/football/team/c88eb303b56b45b088944ed95dc3d443.png",
           "competition": "Spanish La Liga",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "12/12_22:15_rayovallecano_villarreal"
+          "match_key": "13/12_00:30_barcelona_malaga"
         },
         {
-          "name": "⚽ [22:15 12/12] Villarreal vs Rayo Vallecano (BLV Khô Cay) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/162_villarreal.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/162_villarreal.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/7264_rayo-vallecano.jpg",
+          "name": "⚽ [00:30 13/12] Malaga vs Barcelona (BLV Tam Mao) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/7267_malaga.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/7267_malaga.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/97_barcelona.jpg",
           "competition": "La Liga",
           "group": "🍵 Xôi Chè TV",
           "ref": "https://xoiche.live/",
-          "match_key": "12/12_22:15_rayovallecano_villarreal"
+          "match_key": "13/12_00:30_barcelona_malaga"
         },
         {
-          "name": "⚽ [22:15 12/12] Villarreal vs Rayo Vallecano (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gfcajk5yoa/out/v1/2f5cb5663e73443380344b0fd4a49dbe/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2819/image",
+          "name": "⚽ [00:30 13/12] Málaga vs Barcelona (TSN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2830/image",
           "competition": "LaLiga 🇪🇸",
           "group": "F4K Sport",
           "ref": "https://film4k.pl/",
-          "match_key": "12/12_22:15_rayovallecano_villarreal"
+          "match_key": "13/12_00:30_barcelona_malaga"
         },
         {
-          "name": "⚽ [22:15 12/12] Villarreal vs Rayo Vallecano (beIN ENGLISH FHD) - F4K Sport",
+          "name": "⚽ [00:30 13/12] Málaga vs Barcelona (beIN ENGLISH FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2819/image",
+          "logo": "https://img.sofascore.com/api/v1/team/2830/image",
           "competition": "LaLiga 🇪🇸",
           "group": "F4K Sport",
           "ref": "https://film4k.pl/",
-          "match_key": "12/12_22:15_rayovallecano_villarreal"
+          "match_key": "13/12_00:30_barcelona_malaga"
         },
         {
-          "name": "⚽ [22:15 12/12] Villarreal vs Rayo Vallecano (D SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2819/image",
+          "name": "⚽ [00:30 13/12] Málaga vs Barcelona (FANCODE FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2830/image",
           "competition": "LaLiga 🇪🇸",
           "group": "F4K Sport",
           "ref": "https://film4k.pl/",
-          "match_key": "12/12_22:15_rayovallecano_villarreal"
+          "match_key": "13/12_00:30_barcelona_malaga"
         },
         {
-          "name": "⚽ [22:15 12/12] Villarreal vs Rayo Vallecano (CAZE TV FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2819/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "12/12_22:15_rayovallecano_villarreal"
-        },
-        {
-          "name": "⚽ [22:15 12/12] Villarreal vs Rayo Vallecano (ESPN DEPORTES FHD) - F4K Sport",
+          "name": "⚽ [00:30 13/12] Málaga vs Barcelona (ESPN DEPORTES FHD) - F4K Sport",
           "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2819/image",
+          "logo": "https://img.sofascore.com/api/v1/team/2830/image",
           "competition": "LaLiga 🇪🇸",
           "group": "F4K Sport",
           "ref": "https://film4k.pl/",
-          "match_key": "12/12_22:15_rayovallecano_villarreal"
+          "match_key": "13/12_00:30_barcelona_malaga"
         },
         {
-          "name": "⚽ [22:15 12/12] Villarreal vs Rayo Vallecano (ESPN DEPORTES HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI0MDEvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1797120000000&sig=CWls04o-29tYHPVtFx_0TG",
-          "logo": "https://img.sofascore.com/api/v1/team/2819/image",
+          "name": "⚽ [00:30 13/12] Málaga vs Barcelona (ESPN DEPORTES HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI0MTcvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1797120000000&sig=wxUNSjaBTyOrBjxVPhWW7X",
+          "logo": "https://img.sofascore.com/api/v1/team/2830/image",
           "competition": "LaLiga 🇪🇸",
           "group": "F4K Sport",
           "ref": "https://film4k.pl/",
-          "match_key": "12/12_22:15_rayovallecano_villarreal"
+          "match_key": "13/12_00:30_barcelona_malaga"
         },
         {
-          "name": "⚽ [22:15 12/12] Villarreal vs Rayo Vallecano (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvZ3RndGd0YUFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797120000000&sig=9tW3swf2rqyURmTQ-403bF",
-          "logo": "https://img.sofascore.com/api/v1/team/2819/image",
+          "name": "⚽ [00:30 13/12] Málaga vs Barcelona (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvSENDQ2EubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797120000000&sig=zu9F6MwJmk8PCDUa-I7dmm",
+          "logo": "https://img.sofascore.com/api/v1/team/2830/image",
           "competition": "LaLiga 🇪🇸",
           "group": "F4K Sport",
           "ref": "https://film4k.pl/",
-          "match_key": "12/12_22:15_rayovallecano_villarreal"
+          "match_key": "13/12_00:30_barcelona_malaga"
         },
         {
-          "name": "⚽ [22:15 12/12] Villarreal vs Rayo Vallecano (BLV Mason) [hls] - Giờ Vàng TV",
-          "url": "https://pzhgifbkllliv.vcdn.cloud/1796995545_hd/1796995545_hd@720p.m3u8",
-          "logo": "https://images.keovip88.net/images/teams/villarreal.png",
+          "name": "⚽ [00:30 13/12] Malaga vs Barcelona (BLV Chuối Nhỏ) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_133416_6033b66c.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133416_6033b66c.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png",
+          "competition": "La Liga",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "13/12_00:30_barcelona_malaga"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Malaga vs Barcelona (BLV Chuối Nhỏ) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_133416_6033b66c.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133416_6033b66c.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png",
+          "competition": "La Liga",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "13/12_00:30_barcelona_malaga"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Malaga vs Barcelona (BLV Chuối Nhỏ) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_133416_6033b66c.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133416_6033b66c.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png",
+          "competition": "La Liga",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "13/12_00:30_barcelona_malaga"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Málaga vs FC Barcelona (BLV HÀU NƯỚNG) [hls] - Bia Ôm TV",
+          "url": "https://cdnhls.xbdbotv.live/live/MTk3MzI1ODY6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmQ2NGpybHg3OHZuMm9wY3pkY2RkY2QzNQ/index.m3u8",
+          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/malaga-126",
           "competition": "",
-          "group": "⚡ Giờ Vàng TV",
+          "group": "⚡ Bia Ôm TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "12/12_22:15_rayovallecano_villarreal"
+          "match_key": "13/12_00:30_barcelona_malaga"
         },
         {
-          "name": "⚽ [22:15 12/12] Villarreal CF vs Rayo Vallecano (BLV Gà Siêu Péo) [hls] - Gà Vàng 33 TV",
-          "url": "https://live2.zktsva.app/live/303098.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/c23f7906c95f439eafebb8575c30e7e3.png",
+          "name": "⚽ [00:30 13/12] Malaga vs FC Barcelona (BLV NGƯỜI RÂM) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/mala-barce-laliga/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/3a9acb89-6ccf-4ef8-83b8-cbcea0d5bc0d",
           "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
+          "group": "⚡ S8 TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "12/12_22:15_rayovallecano_villarreal"
+          "match_key": "13/12_00:30_barcelona_malaga"
         },
         {
-          "name": "⚽ [22:15 12/12] Villarreal CF vs Rayo Vallecano (BLV Triệu Hằng) - Vua Sân Cỏ TV",
-          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-20.m3u8",
-          "logo": "https://global-cdn.cdnx.tech/football/team/aee62af96a956756cc29fe4831286357.png",
+          "name": "⚽ [00:30 13/12] Malaga vs Barcelona (BLV Tít) [hls] - Sao Kê TV",
+          "url": "https://wtyi0525.edgemaxcdn.org/live/x2-hd-1111/playlist.m3u8",
+          "logo": "https://static.flashscore.com/res/image/data/4jmiYe8k-MTxwaw7C.png",
+          "competition": "",
+          "group": "⚡ Sao Kê TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "13/12_00:30_barcelona_malaga"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Malaga vs FC Barcelona (BLV Ngô Quyền) - Vua Sân Cỏ TV",
+          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-10.m3u8",
+          "logo": "https://global-cdn.cdnx.tech/football/team/9c7c68ee0cad47be69a9d57e43261484.png",
           "competition": "",
           "group": "⚡ Vua Sân Cỏ TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "12/12_22:15_rayovallecano_villarreal"
+          "match_key": "13/12_00:30_barcelona_malaga"
         },
         {
-          "name": "⚽ [22:15 12/12] Villarreal vs Rayo Vallecano (BLV FANTA) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/16226575.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/aee62af96a956756cc29fe4831286357.png!w80",
+          "name": "⚽ [00:30 13/12] Malaga vs Barcelona (BLV LÝ LẦY LỘI) [geo] - Phá Làng TV",
+          "url": "https://pull.digitalcdn.net/live/3aab8d450fb8417491242f2245dd3431/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/9k82rekh4eerepz/image/small",
           "competition": "",
-          "group": "⚡ Cola TV",
+          "group": "⚡ Phá Làng TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "12/12_22:15_rayovallecano_villarreal"
+          "match_key": "13/12_00:30_barcelona_malaga"
         },
         {
-          "name": "⚽ [22:15 12/12] Villarreal vs Rayo Vallecano (BLV FANTA) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/16226575_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/aee62af96a956756cc29fe4831286357.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "12/12_22:15_rayovallecano_villarreal"
-        },
-        {
-          "name": "⚽ [LIVE 13/12] Villarreal CF vs Rayo Vallecano (BLV DỨA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-631373_lhd.m3u8?auth_key=1797098651-0-0-79d03463a2c97543f7505bda0037486a",
-          "logo": "https://sta.vnres.co/file/common/20261211/bbfc64f9c4b2ab703e4cf7427975b3cb.jpg",
+          "name": "⚽ [LIVE 13/12] Malaga vs FC Barcelona (BLV CR Bưởi) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=bd5edb171fc21412cbc33bb6bf5f8d29&txTime=6b1dd66f",
+          "logo": "https://sta.vnres.co/file/common/20261213/5a57799948a2e3d9f233cfc9005ee91f.png",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
-          "match_key": "12/12_22:15_rayovallecano_villarreal"
+          "match_key": "13/12_00:30_barcelona_malaga"
         }
       ],
-      "displayTitle": "🔴 [22:15 12/12] Villarreal vs Rayo Vallecano",
-      "number": 1
+      "displayTitle": "🔴 [00:30 13/12] Malaga vs Barcelona",
+      "number": 2
     },
     {
       "key": "13/12_00:00_lecce_sassuolo",
@@ -325,7 +596,87 @@
         }
       ],
       "displayTitle": "🔴 [00:00 13/12] Lecce vs Sassuolo",
-      "number": 2
+      "number": 3
+    },
+    {
+      "key": "13/12_00:30_frankfurt_monchengladbach",
+      "match_key": "13/12_00:30_frankfurt_monchengladbach",
+      "c_home": "monchengladbach",
+      "c_away": "frankfurt",
+      "homeTeam": "Borussia Monchengladbach",
+      "awayTeam": "Eintracht Frankfurt",
+      "homeLogo": "https://apiv3.apifootball.com/badges/77_borussia-mgladbach.jpg",
+      "awayLogo": "https://apiv3.apifootball.com/badges/3945_eintracht-frankfurt.jpg",
+      "time": "00:30",
+      "date": "13/12",
+      "timestamp": 1797096600000,
+      "league": "BUNDESLIGA",
+      "leagueName": "Bundesliga",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_bundesliga",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [00:30 13/12] Borussia Monchengladbach Vs Eintracht Frankfurt (BLV Gà Siêu Nhí) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/301263.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/94e565f0182c459ab1d76bc2c67ba277.png",
+          "home_logo": "https://img.cltvap.cc/football/team/999c033d7cd14dc38d05a0957f3230b4.png",
+          "away_logo": "https://img.cltvap.cc/football/team/e128d7b1a15940bb8e526fae5ce87ddc.png",
+          "competition": "Bundesliga",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "13/12_00:30_frankfurt_monchengladbach"
+        },
+        {
+          "name": "⚽ [00:30 13/12] B. Monchengladbach vs Eintracht Frankfurt (BLV Khô Mật) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/77_borussia-mgladbach.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/77_borussia-mgladbach.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/3945_eintracht-frankfurt.jpg",
+          "competition": "Bundesliga",
+          "group": "🍵 Xôi Chè TV",
+          "ref": "https://xoiche.live/",
+          "match_key": "13/12_00:30_frankfurt_monchengladbach"
+        },
+        {
+          "name": "⚽ [00:30 13/12] M'gladbach vs Frankfurt (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvSzQ0NFFRUVEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797120000000&sig=CsjkEU5nMHYbKnyVu8FMM-",
+          "logo": "https://img.sofascore.com/api/v1/team/2527/image",
+          "competition": "Bundesliga 🇩🇪",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "13/12_00:30_frankfurt_monchengladbach"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Borussia Mönchengladbach vs Eintracht Frankfurt (BLV Chuối Già) [FHD] [hls] - Chuối Chiên TV",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125554_b218cb7e.png",
+          "competition": "",
+          "group": "⚡ Chuối Chiên TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "13/12_00:30_frankfurt_monchengladbach"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Borussia Mönchengladbach vs Eintracht Frankfurt (BLV Vịt Nướng) [hls] - Bia Ôm TV",
+          "url": "https://cdnhls.xbdbotv.live/live/MTk3MzUwODU6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmxrOHo0MGFrMWwxOGZ0ZWdsbTBuaDgwNQ/index.m3u8",
+          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/borussia-monchengladbach-683",
+          "competition": "",
+          "group": "⚡ Bia Ôm TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "13/12_00:30_frankfurt_monchengladbach"
+        },
+        {
+          "name": "⚽ [LIVE 13/12] Borussia Monchengladbach vs Eintracht Frankfurt (BLV NHỊ CA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797099551-0-0-839c8018660e57eb91199703f530d15a",
+          "logo": "https://sta.vnres.co/file/common/20261213/2c603f028ebc3fdbc2833caa2795c073.jpg",
+          "competition": "GER D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "13/12_00:30_frankfurt_monchengladbach"
+        }
+      ],
+      "displayTitle": "🔴 [00:30 13/12] Borussia Monchengladbach vs Eintracht Frankfurt",
+      "number": 4
     },
     {
       "key": "12/12_23:15_paris_psg",
@@ -519,465 +870,7 @@
         }
       ],
       "displayTitle": "🔴 [23:15 12/12] Paris Saint-Germain vs Paris",
-      "number": 3
-    },
-    {
-      "key": "13/12_00:30_chelsea_mancity",
-      "match_key": "13/12_00:30_chelsea_mancity",
-      "c_home": "mancity",
-      "c_away": "chelsea",
-      "homeTeam": "Manchester City",
-      "awayTeam": "Chelsea",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-      "time": "00:30",
-      "date": "13/12",
-      "timestamp": 1797096600000,
-      "league": "EPL",
-      "leagueName": "EPL",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_epl",
-      "isOngoing": false,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [00:30 13/12] Manchester City Vs Chelsea (BLV Gà Siêu Phệ + Gà Siêu Quỷ) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/126492.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
-          "home_logo": "https://img.cltvap.cc/football/team/ec2c30faf28746e7b60788b56ae1b6e3.png",
-          "away_logo": "https://img.cltvap.cc/football/team/e498984443da45129524c96731153e82.png",
-          "competition": "English Premier League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "13/12_00:30_chelsea_mancity"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV Xôi Gấc) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/80_manchester-city.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/80_manchester-city.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/88_chelsea.jpg",
-          "competition": "Premier League",
-          "group": "🍵 Xôi Chè TV",
-          "ref": "https://xoiche.live/",
-          "match_key": "13/12_00:30_chelsea_mancity"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV Khô Cá) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/80_manchester-city.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/80_manchester-city.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/88_chelsea.jpg",
-          "competition": "Premier League",
-          "group": "🍵 Xôi Chè TV",
-          "ref": "https://xoiche.live/",
-          "match_key": "13/12_00:30_chelsea_mancity"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Man City vs Chelsea (NBC SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/17/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "13/12_00:30_chelsea_mancity"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Man City vs Chelsea (SKY SPORT PL FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/17/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "13/12_00:30_chelsea_mancity"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Man City vs Chelsea (SKY SPORTS EPL) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS9lNWJhY2FjM2I4ZTczMDc5MWQ0Y2FiMjBhZTgxY2Q4Zi9pbmRleC5tM3U4P3M9RHh4MTNTM2RsT2phdmJSRnFSdFE2ZyZlPTIwNzUyODU2MzAmc2NoZW1lPSIsInVhIjoiTW96aWxsYSJ9.m3u8?exp=1797120000000&sig=Etkv2LecIJ9UEYLMCpw95_",
-          "logo": "https://img.sofascore.com/api/v1/team/17/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "13/12_00:30_chelsea_mancity"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV Chuối Chao) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125549_a4353df0.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "13/12_00:30_chelsea_mancity"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV Chuối Chao) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125549_a4353df0.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "13/12_00:30_chelsea_mancity"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV Chuối Chao) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125549_a4353df0.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "13/12_00:30_chelsea_mancity"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV Chuối Sấy) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125549_a4353df0.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "13/12_00:30_chelsea_mancity"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV Chuối Sấy) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125549_a4353df0.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "13/12_00:30_chelsea_mancity"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV Chuối Sấy) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125549_a4353df0.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "13/12_00:30_chelsea_mancity"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV Chuối Chao) [FHD] [hls] - Chuối Chiên TV",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
-          "competition": "",
-          "group": "⚡ Chuối Chiên TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "13/12_00:30_chelsea_mancity"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV SAPPHIRE) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNTU6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmM0enUxN256M3lhaTdiMmwzcm1nY3hjaA/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-city-9",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "13/12_00:30_chelsea_mancity"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV NEM NƯỚNG) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNTU6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnZvY3oxNDMyMGMwbG1wbjh1amRwemdneQ/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-city-9",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "13/12_00:30_chelsea_mancity"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV SAPPORO) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNTU6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmVtYnRmYzFydmw1dWZxOGZra3p4eHozbA/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-city-9",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "13/12_00:30_chelsea_mancity"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV NGƯỜI LỬNG) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/mnc-che-prem-lung/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/178c59d1-e702-4239-9451-186ed2002808",
-          "competition": "",
-          "group": "⚡ S8 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "13/12_00:30_chelsea_mancity"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Manchester City vs Chelsea (BLV NGƯỜI CAT) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/mnc-che-prem-cat/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/178c59d1-e702-4239-9451-186ed2002808",
-          "competition": "",
-          "group": "⚡ S8 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "13/12_00:30_chelsea_mancity"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Man City vs Chelsea (BLV LÝ LONG) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/0ea350602e714e64925c0dd977c43f35/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/p4jwq2ghd57m0ve/image/small",
-          "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "13/12_00:30_chelsea_mancity"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Man City vs Chelsea (BLV LÝ LA LÀNG) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/efdab305b9d34620b75ccf3080cfac07/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/p4jwq2ghd57m0ve/image/small",
-          "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "13/12_00:30_chelsea_mancity"
-        },
-        {
-          "name": "⚽ [LIVE 13/12] Manchester City vs Chelsea (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797098650-0-0-d4b7aeeafa5b5c38530cfb5bc164d395",
-          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
-          "competition": "ENG PR",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "13/12_00:30_chelsea_mancity"
-        }
-      ],
-      "displayTitle": "⚽ [00:30 13/12] Manchester City vs Chelsea",
-      "number": 4
-    },
-    {
-      "key": "13/12_00:30_barcelona_malaga",
-      "match_key": "13/12_00:30_barcelona_malaga",
-      "c_home": "malaga",
-      "c_away": "barcelona",
-      "homeTeam": "Malaga",
-      "awayTeam": "Barcelona",
-      "homeLogo": "https://media.chuoichientv.net/media/uploads/20250623_133416_6033b66c.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-      "time": "00:30",
-      "date": "13/12",
-      "timestamp": 1797096600000,
-      "league": "LALIGA",
-      "leagueName": "La Liga",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_laliga",
-      "isOngoing": false,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [00:30 13/12] Malaga Vs Fc Barcelona (BLV Gà Siêu Gáy) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/3f3a136c558e4aefa30f173ea58e8490.png",
-          "home_logo": "https://img.cltvap.cc/football/team/57c2f658f8e348b985018c6d65c8caa0.png",
-          "away_logo": "https://img.cltvap.cc/football/team/c88eb303b56b45b088944ed95dc3d443.png",
-          "competition": "Spanish La Liga",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "13/12_00:30_barcelona_malaga"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Malaga vs Barcelona (BLV Tam Mao) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/7267_malaga.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/7267_malaga.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/97_barcelona.jpg",
-          "competition": "La Liga",
-          "group": "🍵 Xôi Chè TV",
-          "ref": "https://xoiche.live/",
-          "match_key": "13/12_00:30_barcelona_malaga"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Málaga vs Barcelona (TSN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2830/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "13/12_00:30_barcelona_malaga"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Málaga vs Barcelona (beIN ENGLISH FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2830/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "13/12_00:30_barcelona_malaga"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Málaga vs Barcelona (ESPN DEPORTES FHD) - F4K Sport",
-          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2830/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "13/12_00:30_barcelona_malaga"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Malaga vs Barcelona (BLV Chuối Nhỏ) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_133416_6033b66c.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133416_6033b66c.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png",
-          "competition": "La Liga",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "13/12_00:30_barcelona_malaga"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Malaga vs Barcelona (BLV Chuối Nhỏ) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_133416_6033b66c.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133416_6033b66c.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png",
-          "competition": "La Liga",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "13/12_00:30_barcelona_malaga"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Malaga vs Barcelona (BLV Chuối Nhỏ) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_133416_6033b66c.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133416_6033b66c.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png",
-          "competition": "La Liga",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "13/12_00:30_barcelona_malaga"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Málaga vs FC Barcelona (BLV HÀU NƯỚNG) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MzI1ODY6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmQ2NGpybHg3OHZuMm9wY3pkY2RkY2QzNQ/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/malaga-126",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "13/12_00:30_barcelona_malaga"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Malaga vs FC Barcelona (BLV NGƯỜI RÂM) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/mala-barce-laliga/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/3a9acb89-6ccf-4ef8-83b8-cbcea0d5bc0d",
-          "competition": "",
-          "group": "⚡ S8 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "13/12_00:30_barcelona_malaga"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Malaga vs Barcelona (BLV Tít) [hls] - Sao Kê TV",
-          "url": "https://wtyi0525.edgemaxcdn.org/live/x2-hd-1111/playlist.m3u8",
-          "logo": "https://static.flashscore.com/res/image/data/4jmiYe8k-MTxwaw7C.png",
-          "competition": "",
-          "group": "⚡ Sao Kê TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "13/12_00:30_barcelona_malaga"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Malaga vs FC Barcelona (BLV Ngô Quyền) - Vua Sân Cỏ TV",
-          "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-10.m3u8",
-          "logo": "https://global-cdn.cdnx.tech/football/team/9c7c68ee0cad47be69a9d57e43261484.png",
-          "competition": "",
-          "group": "⚡ Vua Sân Cỏ TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "13/12_00:30_barcelona_malaga"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Malaga vs Barcelona (BLV LÝ LẦY LỘI) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/3aab8d450fb8417491242f2245dd3431/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/9k82rekh4eerepz/image/small",
-          "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "13/12_00:30_barcelona_malaga"
-        },
-        {
-          "name": "⚽ [LIVE 13/12] Malaga vs FC Barcelona (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=52dd4d63988090dd33fe8e9b22fa9baf&txTime=6b1dd2eb",
-          "logo": "https://sta.vnres.co/file/common/20261213/5a57799948a2e3d9f233cfc9005ee91f.png",
-          "competition": "SPA D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "13/12_00:30_barcelona_malaga"
-        }
-      ],
-      "displayTitle": "⚽ [00:30 13/12] Malaga vs Barcelona",
       "number": 5
-    },
-    {
-      "key": "13/12_00:30_frankfurt_monchengladbach",
-      "match_key": "13/12_00:30_frankfurt_monchengladbach",
-      "c_home": "monchengladbach",
-      "c_away": "frankfurt",
-      "homeTeam": "Borussia Monchengladbach",
-      "awayTeam": "Eintracht Frankfurt",
-      "homeLogo": "https://apiv3.apifootball.com/badges/77_borussia-mgladbach.jpg",
-      "awayLogo": "https://apiv3.apifootball.com/badges/3945_eintracht-frankfurt.jpg",
-      "time": "00:30",
-      "date": "13/12",
-      "timestamp": 1797096600000,
-      "league": "BUNDESLIGA",
-      "leagueName": "Bundesliga",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_bundesliga",
-      "isOngoing": false,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [00:30 13/12] Borussia Monchengladbach Vs Eintracht Frankfurt (BLV Gà Siêu Nhí) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/301263.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/94e565f0182c459ab1d76bc2c67ba277.png",
-          "home_logo": "https://img.cltvap.cc/football/team/999c033d7cd14dc38d05a0957f3230b4.png",
-          "away_logo": "https://img.cltvap.cc/football/team/e128d7b1a15940bb8e526fae5ce87ddc.png",
-          "competition": "Bundesliga",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "13/12_00:30_frankfurt_monchengladbach"
-        },
-        {
-          "name": "⚽ [00:30 13/12] B. Monchengladbach vs Eintracht Frankfurt (BLV Khô Mật) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/77_borussia-mgladbach.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/77_borussia-mgladbach.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/3945_eintracht-frankfurt.jpg",
-          "competition": "Bundesliga",
-          "group": "🍵 Xôi Chè TV",
-          "ref": "https://xoiche.live/",
-          "match_key": "13/12_00:30_frankfurt_monchengladbach"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Borussia Mönchengladbach vs Eintracht Frankfurt (BLV Chuối Già) [FHD] [hls] - Chuối Chiên TV",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125554_b218cb7e.png",
-          "competition": "",
-          "group": "⚡ Chuối Chiên TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "13/12_00:30_frankfurt_monchengladbach"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Borussia Mönchengladbach vs Eintracht Frankfurt (BLV Vịt Nướng) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MzUwODU6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmxrOHo0MGFrMWwxOGZ0ZWdsbTBuaDgwNQ/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/borussia-monchengladbach-683",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "13/12_00:30_frankfurt_monchengladbach"
-        },
-        {
-          "name": "⚽ [LIVE 13/12] Borussia Monchengladbach vs Eintracht Frankfurt (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797098651-0-0-e0c5503d864f190b3bb8fd8b87d8c175",
-          "logo": "https://sta.vnres.co/file/common/20261212/231f05bafc8f196ddb2080aa0a7567d3.jpg",
-          "competition": "GER D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "13/12_00:30_frankfurt_monchengladbach"
-        }
-      ],
-      "displayTitle": "⚽ [00:30 13/12] Borussia Monchengladbach vs Eintracht Frankfurt",
-      "number": 6
     },
     {
       "key": "13/12_02:45_bologna_como",
@@ -1090,7 +983,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 13/12] Como vs Bologna",
-      "number": 7
+      "number": 6
     },
     {
       "key": "13/12_02:45_angerssco_strasbourg",
@@ -1123,7 +1016,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 13/12] Angers Sco vs Strasbourg",
-      "number": 8
+      "number": 7
     },
     {
       "key": "13/12_02:45_brest_troyes",
@@ -1156,7 +1049,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 13/12] Brest vs Troyes",
-      "number": 9
+      "number": 8
     },
     {
       "key": "13/12_02:45_bilbao_lemans",
@@ -1189,7 +1082,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 13/12] Athletic Bilbao vs Le Mans",
-      "number": 10
+      "number": 9
     },
     {
       "key": "13/12_02:45_lens_ogcnice",
@@ -1229,7 +1122,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 13/12] Ogc Nice vs Lens",
-      "number": 11
+      "number": 10
     },
     {
       "key": "13/12_03:00_betis_santander",
@@ -1333,7 +1226,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 13/12] Real Betis vs Racing Santander",
-      "number": 12
+      "number": 11
     },
     {
       "key": "13/12_05:00_nba_bucks_nba_grizzlies",
@@ -1423,7 +1316,7 @@
         }
       ],
       "displayTitle": "🏀 [05:00 13/12] Memphis Grizzlies vs Milwaukee Bucks",
-      "number": 13
+      "number": 12
     },
     {
       "key": "13/12_07:00_nba_hornets_nba_wizards",
@@ -1475,7 +1368,7 @@
         }
       ],
       "displayTitle": "🏀 [07:00 13/12] Washington Wizards vs Charlotte Hornets",
-      "number": 14
+      "number": 13
     },
     {
       "key": "13/12_07:00_ducks_sabres",
@@ -1537,7 +1430,7 @@
         }
       ],
       "displayTitle": "🏀 [07:00 13/12] Sabres vs Ducks",
-      "number": 15
+      "number": 14
     },
     {
       "key": "13/12_07:00_blackhawks_mammoth",
@@ -1599,7 +1492,7 @@
         }
       ],
       "displayTitle": "🏀 [07:00 13/12] Blackhawks vs Mammoth",
-      "number": 16
+      "number": 15
     },
     {
       "key": "13/12_07:30_nba_76ers_nba_magic",
@@ -1679,7 +1572,7 @@
         }
       ],
       "displayTitle": "🏀 [07:30 13/12] Philadelphia 76ers vs Orlando Magic",
-      "number": 17
+      "number": 16
     },
     {
       "key": "13/12_08:00_nba_cavaliers_nba_warriors",
@@ -1741,7 +1634,7 @@
         }
       ],
       "displayTitle": "🏀 [08:00 13/12] Cleveland Cavaliers vs Golden State Warriors",
-      "number": 18
+      "number": 17
     },
     {
       "key": "13/12_08:30_nba_heat_nba_knicks",
@@ -1821,7 +1714,7 @@
         }
       ],
       "displayTitle": "🏀 [08:30 13/12] Miami Heat vs New York Knicks",
-      "number": 19
+      "number": 18
     },
     {
       "key": "13/12_09:00_nba_suns_nba_timberwolves",
@@ -1883,7 +1776,7 @@
         }
       ],
       "displayTitle": "🏀 [09:00 13/12] Phoenix Suns vs Minnesota Timberwolves",
-      "number": 20
+      "number": 19
     },
     {
       "key": "13/12_09:30_nba_jazz_nba_nuggets",
@@ -1963,7 +1856,7 @@
         }
       ],
       "displayTitle": "🏀 [09:30 13/12] Utah Jazz vs Denver Nuggets",
-      "number": 21
+      "number": 20
     },
     {
       "key": "13/12_10:00_nba_blazers_nba_hawks",
@@ -2025,7 +1918,7 @@
         }
       ],
       "displayTitle": "🏀 [10:00 13/12] Portland Trail Blazers vs Atlanta Hawks",
-      "number": 22
+      "number": 21
     },
     {
       "key": "13/12_17:00_thanhhoa_tphcm",
@@ -2078,7 +1971,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 13/12] Thanh Hoa vs TP Ho Chi Minh",
-      "number": 23
+      "number": 22
     },
     {
       "key": "13/12_18:30_lazio_roma",
@@ -2131,7 +2024,7 @@
         }
       ],
       "displayTitle": "⚽ [18:30 13/12] Lazio vs AS Roma",
-      "number": 24
+      "number": 23
     },
     {
       "key": "13/12_19:15_cahn_england",
@@ -2173,7 +2066,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 13/12] CAHN vs England",
-      "number": 25
+      "number": 24
     },
     {
       "key": "13/12_20:00_atleticomadrid_valencia",
@@ -2206,7 +2099,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 13/12] Atletico Madrid vs Valencia",
-      "number": 26
+      "number": 25
     },
     {
       "key": "13/12_21:00_arsenal_bournemouth",
@@ -2250,7 +2143,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 13/12] Arsenal vs Bournemouth",
-      "number": 27
+      "number": 26
     },
     {
       "key": "13/12_21:00_brighton_everton",
@@ -2294,7 +2187,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 13/12] Brighton vs Everton",
-      "number": 28
+      "number": 27
     },
     {
       "key": "13/12_21:00_nottingham_sunderland",
@@ -2338,7 +2231,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 13/12] Sunderland vs Nottingham Forest",
-      "number": 29
+      "number": 28
     },
     {
       "key": "13/12_21:00_intermilan_torino",
@@ -2382,7 +2275,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 13/12] Inter Milan vs Torino",
-      "number": 30
+      "number": 29
     },
     {
       "key": "13/12_21:00_lorient_losclille",
@@ -2415,7 +2308,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 13/12] Lorient vs Losc Lille",
-      "number": 31
+      "number": 30
     },
     {
       "key": "13/12_21:30_1fsvmainz05_freiburg",
@@ -2448,7 +2341,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 13/12] 1 Fsv Mainz 05 vs Sc Freiburg",
-      "number": 32
+      "number": 31
     },
     {
       "key": "13/12_22:15_bilbao_deportivo",
@@ -2481,7 +2374,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 13/12] Deportivo La Coruna vs Athletic Bilbao",
-      "number": 33
+      "number": 32
     },
     {
       "key": "13/12_23:15_monaco_rennais",
@@ -2514,7 +2407,7 @@
         }
       ],
       "displayTitle": "⚽ [23:15 13/12] Rennais vs Monaco",
-      "number": 34
+      "number": 33
     },
     {
       "key": "13/12_23:30_astonvilla_coventrycity",
@@ -2558,7 +2451,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 13/12] Coventry vs Aston Villa",
-      "number": 35
+      "number": 34
     },
     {
       "key": "13/12_23:30_bayern_tsghoffenheim",
@@ -2591,7 +2484,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 13/12] Tsg Hoffenheim vs Bayern Munich",
-      "number": 36
+      "number": 35
     },
     {
       "key": "14/12_00:00_fiorentina_parma",
@@ -2635,7 +2528,7 @@
         }
       ],
       "displayTitle": "⚽ [00:00 14/12] Parma vs Fiorentina",
-      "number": 37
+      "number": 36
     },
     {
       "key": "14/12_00:30_getafe_realsociedad",
@@ -2668,7 +2561,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 14/12] Real Sociedad vs Getafe",
-      "number": 38
+      "number": 37
     },
     {
       "key": "14/12_01:30_bremen_leverkusen",
@@ -2712,7 +2605,7 @@
         }
       ],
       "displayTitle": "⚽ [01:30 14/12] Werder Bremen vs Bayer Leverkusen",
-      "number": 39
+      "number": 38
     },
     {
       "key": "14/12_02:00_crystalpalace_manutd",
@@ -2756,7 +2649,7 @@
         }
       ],
       "displayTitle": "⚽ [02:00 14/12] Crystal Palace vs Manchester United",
-      "number": 40
+      "number": 39
     },
     {
       "key": "14/12_02:45_acmilan_napoli",
@@ -2789,7 +2682,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 14/12] Napoli vs AC Milan",
-      "number": 41
+      "number": 40
     },
     {
       "key": "14/12_02:45_lyon_marseille",
@@ -2822,7 +2715,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 14/12] Lyon vs Marseille",
-      "number": 42
+      "number": 41
     },
     {
       "key": "14/12_03:00_osasuna_realmadrid",
@@ -2855,7 +2748,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 14/12] Real Madrid vs Osasuna",
-      "number": 43
+      "number": 42
     },
     {
       "key": "14/12_07:00_antiguagfc_mancity",
@@ -2888,7 +2781,7 @@
         }
       ],
       "displayTitle": "⚽ [07:00 14/12] Antigua Gfc vs Manchester City",
-      "number": 44
+      "number": 43
     },
     {
       "key": "15/12_03:00_celtavigo_espanyol",
@@ -2921,7 +2814,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 15/12] Espanyol vs Celta Vigo",
-      "number": 45
+      "number": 44
     }
   ],
   "source_groups": [
@@ -3604,6 +3497,16 @@
       "name": "🍵 Xôi Chè TV",
       "channels": [
         {
+          "name": "⚽ [00:30 13/12] Malaga vs Barcelona (BLV Tam Mao) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/7267_malaga.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/7267_malaga.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/97_barcelona.jpg",
+          "competition": "La Liga",
+          "group": "🍵 Xôi Chè TV",
+          "match_key": "13/12_00:30_barcelona_malaga"
+        },
+        {
           "name": "⚽ [00:30 13/12] B. Monchengladbach vs Eintracht Frankfurt (BLV Khô Mật) - Xôi Chè",
           "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
           "logo": "https://apiv3.apifootball.com/badges/77_borussia-mgladbach.jpg",
@@ -3632,16 +3535,6 @@
           "competition": "Premier League",
           "group": "🍵 Xôi Chè TV",
           "match_key": "13/12_00:30_chelsea_mancity"
-        },
-        {
-          "name": "⚽ [00:30 13/12] Malaga vs Barcelona (BLV Tam Mao) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/7267_malaga.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/7267_malaga.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/97_barcelona.jpg",
-          "competition": "La Liga",
-          "group": "🍵 Xôi Chè TV",
-          "match_key": "13/12_00:30_barcelona_malaga"
         },
         {
           "name": "⚽ [02:45 13/12] Como vs Bologna (BLV Khô Mật) - Xôi Chè",
@@ -4041,6 +3934,22 @@
           "match_key": "13/12_00:30_chelsea_mancity"
         },
         {
+          "name": "⚽ [00:30 13/12] Man City vs Chelsea (SportzX TV+ HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI0MTkvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1797120000000&sig=PHRIZS9FG4f7IuW196aqNF",
+          "logo": "https://img.sofascore.com/api/v1/team/17/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "group": "F4K Sport",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Man City vs Chelsea (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvSENDQ2FhLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797120000000&sig=1BQO4MPpYMSicU7IGUC0P1",
+          "logo": "https://img.sofascore.com/api/v1/team/17/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "group": "F4K Sport",
+          "match_key": "13/12_00:30_chelsea_mancity"
+        },
+        {
           "name": "⚽ [00:30 13/12] Málaga vs Barcelona (TSN SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2830/image",
@@ -4057,12 +3966,44 @@
           "match_key": "13/12_00:30_barcelona_malaga"
         },
         {
+          "name": "⚽ [00:30 13/12] Málaga vs Barcelona (FANCODE FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2830/image",
+          "competition": "LaLiga 🇪🇸",
+          "group": "F4K Sport",
+          "match_key": "13/12_00:30_barcelona_malaga"
+        },
+        {
           "name": "⚽ [00:30 13/12] Málaga vs Barcelona (ESPN DEPORTES FHD) - F4K Sport",
           "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2830/image",
           "competition": "LaLiga 🇪🇸",
           "group": "F4K Sport",
           "match_key": "13/12_00:30_barcelona_malaga"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Málaga vs Barcelona (ESPN DEPORTES HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI0MTcvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1797120000000&sig=wxUNSjaBTyOrBjxVPhWW7X",
+          "logo": "https://img.sofascore.com/api/v1/team/2830/image",
+          "competition": "LaLiga 🇪🇸",
+          "group": "F4K Sport",
+          "match_key": "13/12_00:30_barcelona_malaga"
+        },
+        {
+          "name": "⚽ [00:30 13/12] Málaga vs Barcelona (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvSENDQ2EubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797120000000&sig=zu9F6MwJmk8PCDUa-I7dmm",
+          "logo": "https://img.sofascore.com/api/v1/team/2830/image",
+          "competition": "LaLiga 🇪🇸",
+          "group": "F4K Sport",
+          "match_key": "13/12_00:30_barcelona_malaga"
+        },
+        {
+          "name": "⚽ [00:30 13/12] M'gladbach vs Frankfurt (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvSzQ0NFFRUVEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797120000000&sig=CsjkEU5nMHYbKnyVu8FMM-",
+          "logo": "https://img.sofascore.com/api/v1/team/2527/image",
+          "competition": "Bundesliga 🇩🇪",
+          "group": "F4K Sport",
+          "match_key": "13/12_00:30_frankfurt_monchengladbach"
         },
         {
           "name": "⚽ [00:30 13/12] Oviedo vs Real Sociedad B (Laliga Hypermotion ES) - F4K Sport",
@@ -4106,6 +4047,42 @@
           "group": "F4K Sport",
           "sport": "OTHER_SPORT",
           "match_key": "13/12_00:30_georgemason_olddominion"
+        },
+        {
+          "name": "🏒 [01:00 13/12] Bruins vs Devils (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI0MjMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797120000000&sig=xdNFAcfsmorY14Ig3PDSn2",
+          "logo": "https://img.sofascore.com/api/v1/team/3677/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "13/12_01:00_bruins_devils"
+        },
+        {
+          "name": "🏒 [01:00 13/12] Bruins vs Devils (SERVER 2 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI0MjEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797120000000&sig=D4xyqrjM1KRZebEasl0Bhi",
+          "logo": "https://img.sofascore.com/api/v1/team/3677/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "13/12_01:00_bruins_devils"
+        },
+        {
+          "name": "🏒 [01:00 13/12] Bruins vs Devils (SERVER 3 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI0MjIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797120000000&sig=ho5cLH6z4l176vLOmz4DgE",
+          "logo": "https://img.sofascore.com/api/v1/team/3677/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "13/12_01:00_bruins_devils"
+        },
+        {
+          "name": "🏒 [01:00 13/12] Blue Jackets vs Canadiens (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI0MjQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797120000000&sig=MV9MmovDUVQLxqDY8_DJtU",
+          "logo": "https://img.sofascore.com/api/v1/team/3683/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "13/12_01:00_bluejackets_canadiens"
         },
         {
           "name": "🥊 [05:00 13/12] C. Oliveira vs D. Lopes (PARAMOUNT+ FHD) - F4K Sport",
@@ -5586,7 +5563,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 13/12] Malaga vs FC Barcelona (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=52dd4d63988090dd33fe8e9b22fa9baf&txTime=6b1dd2eb",
+          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=bd5edb171fc21412cbc33bb6bf5f8d29&txTime=6b1dd66f",
           "logo": "https://sta.vnres.co/file/common/20261213/5a57799948a2e3d9f233cfc9005ee91f.png",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
@@ -5594,24 +5571,16 @@
         },
         {
           "name": "⚽ [LIVE 13/12] Manchester City vs Chelsea (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797098650-0-0-d4b7aeeafa5b5c38530cfb5bc164d395",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797099550-0-0-db4308540f022ffcf7c949b656deaa35",
           "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
           "match_key": "13/12_00:30_chelsea_mancity"
         },
         {
-          "name": "⚽ [LIVE 13/12] Villarreal CF vs Rayo Vallecano (BLV DỨA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-631373_lhd.m3u8?auth_key=1797098651-0-0-79d03463a2c97543f7505bda0037486a",
-          "logo": "https://sta.vnres.co/file/common/20261211/bbfc64f9c4b2ab703e4cf7427975b3cb.jpg",
-          "competition": "SPA D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "12/12_22:15_rayovallecano_villarreal"
-        },
-        {
           "name": "⚽ [LIVE 13/12] Borussia Monchengladbach vs Eintracht Frankfurt (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797098651-0-0-e0c5503d864f190b3bb8fd8b87d8c175",
-          "logo": "https://sta.vnres.co/file/common/20261212/231f05bafc8f196ddb2080aa0a7567d3.jpg",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797099551-0-0-839c8018660e57eb91199703f530d15a",
+          "logo": "https://sta.vnres.co/file/common/20261213/2c603f028ebc3fdbc2833caa2795c073.jpg",
           "competition": "GER D1",
           "group": "🐿️ SocoLive",
           "match_key": "13/12_00:30_frankfurt_monchengladbach"
@@ -5681,9 +5650,9 @@
       "home_score": "2",
       "away_score": "0",
       "league": "LALIGA",
-      "state": "in",
-      "is_completed": false,
-      "detail": "90'+2'",
+      "state": "post",
+      "is_completed": true,
+      "detail": "FT",
       "date": "2026-12-12T15:15Z"
     },
     {
@@ -5727,7 +5696,7 @@
       "league": "SERIE_A",
       "state": "in",
       "is_completed": false,
-      "detail": "3'",
+      "detail": "19'",
       "date": "2026-12-12T17:00Z"
     },
     {
@@ -5804,7 +5773,7 @@
       "league": "LIGUE1",
       "state": "in",
       "is_completed": false,
-      "detail": "45'+4'",
+      "detail": "HT",
       "date": "2026-12-12T16:15Z"
     },
     {
