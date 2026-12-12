@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 20:30:40",
+  "updated_at": "2026-12-12 20:45:44",
   "live_events": [
     {
       "key": "12/12_20:00_alaves_levante",
@@ -186,7 +186,7 @@
       "league": "SERIE_A",
       "leagueName": "Serie A",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_seriea",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -198,6 +198,15 @@
           "competition": "Italian Serie A",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "12/12_21:00_cagliari_venezia"
+        },
+        {
+          "name": "⚽ [21:00 12/12] Cagliari vs Venezia (SPORT 1 CZ FHD) - F4K Sport",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2719/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
           "match_key": "12/12_21:00_cagliari_venezia"
         },
         {
@@ -246,7 +255,7 @@
           "match_key": "12/12_21:00_cagliari_venezia"
         }
       ],
-      "displayTitle": "⚽ [21:00 12/12] Cagliari vs Venezia",
+      "displayTitle": "🔴 [21:00 12/12] Cagliari vs Venezia",
       "number": 2
     },
     {
@@ -1889,8 +1898,8 @@
       "c_away": "santander",
       "homeTeam": "Real Betis",
       "awayTeam": "Racing Santander",
-      "homeLogo": "https://img.cltvap.cc/football/team/79d543e6fcea4e8083e30af82380a747.png",
-      "awayLogo": "https://img.cltvap.cc/football/team/0747bed6010b493bbb243d7aaeb7e4a0.png",
+      "homeLogo": "https://apiv3.apifootball.com/badges/7261_real-betis.jpg",
+      "awayLogo": "https://apiv3.apifootball.com/badges/7220_racing-de-santander.jpg",
       "time": "03:00",
       "date": "13/12",
       "timestamp": 1797105600000,
@@ -1909,6 +1918,17 @@
           "competition": "Spanish La Liga",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "13/12_03:00_betis_santander"
+        },
+        {
+          "name": "⚽ [03:00 13/12] Betis vs Racing Santander (BLV Khô Cay) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/7261_real-betis.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/7261_real-betis.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/7220_racing-de-santander.jpg",
+          "competition": "La Liga",
+          "group": "🍵 Xôi Chè TV",
+          "ref": "https://xoiche.live/",
           "match_key": "13/12_03:00_betis_santander"
         },
         {
@@ -4063,6 +4083,16 @@
           "match_key": "13/12_02:45_bologna_como"
         },
         {
+          "name": "⚽ [03:00 13/12] Betis vs Racing Santander (BLV Khô Cay) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/7261_real-betis.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/7261_real-betis.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/7220_racing-de-santander.jpg",
+          "competition": "La Liga",
+          "group": "🍵 Xôi Chè TV",
+          "match_key": "13/12_03:00_betis_santander"
+        },
+        {
           "name": "⚽ [09:00 13/12] Vancouver Whitecaps vs St. Louis City (BLV Xôi Gấc) - Xôi Chè",
           "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
           "logo": "https://apiv3.apifootball.com/badges/289_vancouver-whitecaps-fc.jpg",
@@ -4445,6 +4475,14 @@
           "group": "F4K Sport",
           "sport": "RUGBY",
           "match_key": "12/12_20:00_harlequins_ospreys"
+        },
+        {
+          "name": "⚽ [21:00 12/12] Cagliari vs Venezia (SPORT 1 CZ FHD) - F4K Sport",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2719/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "match_key": "12/12_21:00_cagliari_venezia"
         },
         {
           "name": "⚽ [22:15 12/12] Cádiz vs Sabadell (Laliga Hypermotion ES) - F4K Sport",
@@ -7080,24 +7118,24 @@
       "channels": [
         {
           "name": "⚽ [LIVE 12/12] Stoke City vs West Bromwich Albion (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797085750-0-0-8f3013306e0d76ceb52e5ed3c092649d",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797086650-0-0-084d25ea8fc3db861b9168e5ae7ed777",
           "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "ENG LCH",
           "group": "🐿️ SocoLive",
           "match_key": "12/12_19:30_stokecity_westbromwichalbion"
         },
         {
-          "name": "⚽ [LIVE 12/12] Beijing vs Tianjin (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797085750-0-0-e6c91dae424be2f52c00deb3a4052551",
-          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "name": "⚽ [LIVE 12/12] Beijing vs Tianjin (BLV HUNTER) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1797086651-0-0-341e5d384bff7fb483cf49d6175b820a",
+          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
           "competition": "CBA",
           "group": "🐿️ SocoLive",
           "match_key": "12/12_18:35_beijingshougangducks_tianjinpioneers"
         },
         {
-          "name": "⚽ [LIVE 12/12] Beijing vs Tianjin (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1797085750-0-0-9862cb29378a004b8f6ee7b20abd38fe",
-          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
+          "name": "⚽ [LIVE 12/12] Beijing vs Tianjin (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797086650-0-0-ed0379d1112d576cfddef7901dad621e",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
           "competition": "CBA",
           "group": "🐿️ SocoLive",
           "match_key": "12/12_18:35_beijingshougangducks_tianjinpioneers"
@@ -7158,7 +7196,7 @@
       "league": "LALIGA",
       "state": "in",
       "is_completed": false,
-      "detail": "28'",
+      "detail": "44'",
       "date": "2026-12-12T13:00Z"
     },
     {
