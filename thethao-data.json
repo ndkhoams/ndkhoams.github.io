@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 07:30:28",
+  "updated_at": "2026-12-12 07:45:38",
   "live_events": [
     {
       "key": "12/12_08:00_nba_celtics_nba_spurs",
@@ -16,7 +16,7 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -75,6 +75,24 @@
           "competition": "",
           "group": "⚡ Cola TV",
           "ref": "https://tqm-mos.com/",
+          "match_key": "12/12_08:00_nba_celtics_nba_spurs"
+        },
+        {
+          "name": "🏀 [LIVE 12/12] Boston Celtics vs San Antonio Spurs (BLV ZERO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797039910-0-0-b2d5c90c22710c329e4f690bb4f11bdd",
+          "logo": "https://sta.vnres.co/file/common/20261206/a678c629e9edaa512d00e57029917151.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "12/12_08:00_nba_celtics_nba_spurs"
+        },
+        {
+          "name": "🏀 [LIVE 12/12] Boston Celtics vs San Antonio Spurs (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797039910-0-0-c92fbaa971ed0f7c438e0f2af3dfe881",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
           "match_key": "12/12_08:00_nba_celtics_nba_spurs"
         }
       ],
@@ -3689,12 +3707,28 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
+          "name": "🏀 [LIVE 12/12] Boston Celtics vs San Antonio Spurs (BLV ZERO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797039910-0-0-b2d5c90c22710c329e4f690bb4f11bdd",
+          "logo": "https://sta.vnres.co/file/common/20261206/a678c629e9edaa512d00e57029917151.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "12/12_08:00_nba_celtics_nba_spurs"
+        },
+        {
           "name": "⚽ [LIVE 12/12] Oriente Petrolero vs Real Oruro (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797038950-0-0-91271508b84869b2c2e7a777489f5608",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797039910-0-0-9355f0a117e7151816b64415137106e6",
           "logo": "https://sta.vnres.co/file/common/20261211/2fba17240ab40a852947ea2a6e29731b.jpg",
           "competition": "BOL D1",
           "group": "🐿️ SocoLive",
           "match_key": "12/12_07:30_orientepetrolero_realoruro"
+        },
+        {
+          "name": "🏀 [LIVE 12/12] Boston Celtics vs San Antonio Spurs (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797039910-0-0-c92fbaa971ed0f7c438e0f2af3dfe881",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "12/12_08:00_nba_celtics_nba_spurs"
         }
       ]
     }
