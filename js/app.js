@@ -127,7 +127,10 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         break;
       case 'Escape':
-        if (multiStreamManager && multiStreamManager.isActive && multiStreamManager.isWindowFill) {
+        const msModal = document.getElementById('msSelectorModal');
+        if (msModal && !msModal.classList.contains('hidden') && multiStreamManager) {
+          multiStreamManager.closeSelector();
+        } else if (multiStreamManager && multiStreamManager.isActive && multiStreamManager.isWindowFill) {
           multiStreamManager.toggleWindowFill(false);
         }
         break;

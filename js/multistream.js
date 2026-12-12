@@ -384,20 +384,29 @@ class MultiStreamManager {
   }
 
   fullscreenSlot(slotId) {
-    const video = document.getElementById(`msVideo_${slotId}`);
-    if (!video) return;
-    if (video.requestFullscreen) video.requestFullscreen();
-    else if (video.webkitRequestFullscreen) video.webkitRequestFullscreen();
+    const frame = document.querySelector(`.ms-frame[data-frame="${slotId}"]`);
+    const target = frame || document.getElementById(`msVideo_${slotId}`);
+    if (!target) return;
+    const fsEl = document.fullscreenElement || document.webkitFullscreenElement;
+    if (fsEl === target) {
+      if (document.exitFullscreen) document.exitFullscreen();
+      else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
+      return;
+    }
+    if (target.requestFullscreen) target.requestFullscreen();
+    else if (target.webkitRequestFullscreen) target.webkitRequestFullscreen();
   }
 
   toggleFullscreen() {
     const grid = document.getElementById('multiViewSection');
     if (!grid) return;
-    if (!document.fullscreenElement) {
+    const fsEl = document.fullscreenElement || document.webkitFullscreenElement;
+    if (!fsEl) {
       if (grid.requestFullscreen) grid.requestFullscreen();
       else if (grid.webkitRequestFullscreen) grid.webkitRequestFullscreen();
     } else {
       if (document.exitFullscreen) document.exitFullscreen();
+      else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
     }
   }
 
@@ -444,6 +453,23 @@ class MultiStreamManager {
     this.selectedTargetSlot = slotId;
     const modal = document.getElementById('msSelectorModal');
     if (!modal) return;
+
+    // Đảm bảo modal nằm bên trong phần tử đang Fullscreen (nếu có) để không bị Top Layer che khuất
+    const fsEl = document.fullscreenElement || document.webkitFullscreenElement;
+    if (fsEl) {
+      if (fsEl.tagName === 'VIDEO') {
+        if (document.exitFullscreen) document.exitFullscreen().catch(() => {});
+        else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
+      } else if (!fsEl.contains(modal)) {
+        fsEl.appendChild(modal);
+      }
+    } else {
+      const mvSection = document.getElementById('multiViewSection');
+      if (mvSection && modal.parentElement !== mvSection) {
+        mvSection.appendChild(modal);
+      }
+    }
+
     modal.classList.remove('hidden');
     document.getElementById('msSlotBadge').textContent = `MÀN HÌNH #${slotId}`;
     this.switchSelectorTab(this.selectorTab);
@@ -456,7 +482,13 @@ class MultiStreamManager {
 
   closeSelector() {
     const modal = document.getElementById('msSelectorModal');
-    if (modal) modal.classList.add('hidden');
+    if (modal) {
+      modal.classList.add('hidden');
+      const mvSection = document.getElementById('multiViewSection');
+      if (mvSection && modal.parentElement !== mvSection) {
+        mvSection.appendChild(modal);
+      }
+    }
     this.selectedTargetSlot = null;
   }
 

@@ -40,7 +40,7 @@ function fetchWithSafeTimeout(url, options = {}, timeoutMs = 4500) {
   if (typeof AbortController !== 'undefined' && timeoutMs > 0) {
     controller = new AbortController();
     timer = setTimeout(() => {
-      try { controller.abort(); } catch (e) {}
+      try { controller.abort(); } catch (e) { }
     }, timeoutMs);
   }
   const fetchOpts = { ...options };
@@ -337,52 +337,58 @@ class SportsManager {
     if (!teamName) return '';
     const norm = this.normalizeName(teamName);
     const cNorm = this.normalizeName(side === 'home' ? evt.c_home : evt.c_away);
+    const sportInfo = evt ? this.getSportInfo(evt) : null;
+    const isFootball = !sportInfo || sportInfo.name === 'Bóng đá';
+    const rawLg = ((evt && evt.league) || '').toLowerCase();
+    const cacheKey = isFootball ? norm : `${norm}_${rawLg || 'sport'}`;
 
-    // 1. Check Pre-mapped Clubs first (Official verified crests)
-    if (this.premappedClubs[norm]) return this.premappedClubs[norm];
-    if (cNorm && this.premappedClubs[cNorm]) return this.premappedClubs[cNorm];
+    // 1. Check Pre-mapped Football Clubs ONLY when event is Football (avoid Spurs -> Tottenham, Wolves, etc.)
+    if (isFootball) {
+      if (this.premappedClubs[norm]) return this.premappedClubs[norm];
+      if (cNorm && this.premappedClubs[cNorm]) return this.premappedClubs[cNorm];
+    }
 
     // 2. Check direct event logo properties (ignore apiv3.apifootball.com / favicon)
     const directLogo = (side === 'home' ? evt.homeLogo : evt.awayLogo) || '';
-    const isBad = !directLogo || directLogo.includes('apiv3.apifootball.com/badges') || directLogo.includes('favicon');
+    const isBad = !directLogo || directLogo.includes('apiv3.apifootball.com/badges') || directLogo.includes('favicon') || (!isFootball && directLogo.includes('/soccer/'));
     if (directLogo && !isBad) return directLogo;
 
     // 3. Check source item logos if source contains team logo
     if (side === 'home' && evt.sources && evt.sources.length > 0) {
       const srcLogo = evt.sources[0]?.logo;
-      if (srcLogo && (srcLogo.includes('/team/') || srcLogo.includes('/teams/') || srcLogo.includes('teamlogos')) && !srcLogo.includes('apiv3')) {
+      if (srcLogo && (srcLogo.includes('/team/') || srcLogo.includes('/teams/') || srcLogo.includes('teamlogos')) && !srcLogo.includes('apiv3') && (isFootball || !srcLogo.includes('/soccer/'))) {
         return srcLogo;
       }
     }
 
     // 3. Check memory cache
-    if (this.teamLogosCache[norm]) return this.teamLogosCache[norm];
-    if (cNorm && this.teamLogosCache[cNorm]) return this.teamLogosCache[cNorm];
+    if (this.teamLogosCache[cacheKey]) return this.teamLogosCache[cacheKey];
+    if (isFootball && cNorm && this.teamLogosCache[cNorm]) return this.teamLogosCache[cNorm];
 
     // 4. Check Standings Map (EPL, LaLiga, Serie A, Bundesliga, Ligue 1, UCL, NBA, V-League)
-    if (this.standingsLogoMap[norm]) return this.standingsLogoMap[norm];
-    if (cNorm && this.standingsLogoMap[cNorm]) return this.standingsLogoMap[cNorm];
+    if (isFootball) {
+      if (this.standingsLogoMap[norm]) return this.standingsLogoMap[norm];
+      if (cNorm && this.standingsLogoMap[cNorm]) return this.standingsLogoMap[cNorm];
+    } else {
+      if (this.standingsLogoMap[norm] && !this.standingsLogoMap[norm].includes('/soccer/')) return this.standingsLogoMap[norm];
+    }
 
     // 5. Check Country Flags
     if (this.countryFlagsMap[norm]) return this.countryFlagsMap[norm];
     if (cNorm && this.countryFlagsMap[cNorm]) return this.countryFlagsMap[cNorm];
 
-    // 6. Check Pre-mapped Clubs
-    if (this.premappedClubs[norm]) return this.premappedClubs[norm];
-    if (cNorm && this.premappedClubs[cNorm]) return this.premappedClubs[cNorm];
-
     // 7. Check LocalStorage Cache
     try {
-      const localLogo = localStorage.getItem('tvplay_logo_' + norm);
+      const localLogo = localStorage.getItem('tvplay_logo_' + cacheKey);
       if (localLogo) {
-        this.teamLogosCache[norm] = localLogo;
+        this.teamLogosCache[cacheKey] = localLogo;
         return localLogo;
       }
-    } catch (e) {}
+    } catch (e) { }
 
     // 8. Trigger background asynchronous search from ESPN Global Database
     if (idx !== undefined && side) {
-      this.asyncFetchTeamLogo(teamName, norm, idx, side);
+      this.asyncFetchTeamLogo(teamName, cacheKey, idx, side);
     }
 
     return '';
@@ -410,7 +416,7 @@ class SportsManager {
           this.teamLogosCache[normKey] = logoUrl;
           try {
             localStorage.setItem('tvplay_logo_' + normKey, logoUrl);
-          } catch (e) {}
+          } catch (e) { }
 
           // Dynamically replace fallback initials with the newly discovered logo
           const imgEl = document.getElementById(`team-logo-${idx}-${side}`);
@@ -440,7 +446,7 @@ class SportsManager {
 
     try {
       // Xóa cache cũ để buộc tải mới hoàn toàn từ server
-      try { localStorage.removeItem('tvplay_sports_cache'); } catch (e) {}
+      try { localStorage.removeItem('tvplay_sports_cache'); } catch (e) { }
       this.sportsData = null;
       await this.loadSports(true);
       if (text) text.textContent = 'Đã cập nhật';
@@ -534,7 +540,7 @@ class SportsManager {
         this.sportsData = data;
         try {
           localStorage.setItem('tvplay_sports_cache', JSON.stringify(data));
-        } catch (e) {}
+        } catch (e) { }
 
         const deduplicated = this.deduplicateEvents(data.live_events || []);
         const active = this.filterAndNormalizeEvents(deduplicated, data);
@@ -663,7 +669,7 @@ class SportsManager {
         const mAway = getCanonical(m.awayTeam || m.c_away);
 
         const teamsMatch = (cHome && mHome && cHome === mHome && cAway === mAway) ||
-                           (cHome && mHome && cHome === mAway && cAway === mHome);
+          (cHome && mHome && cHome === mAway && cAway === mHome);
 
         if (teamsMatch) {
           const sameDate = !evtDate || !m.date || evtDate === m.date;
@@ -766,7 +772,7 @@ class SportsManager {
     const timeUp = String(evt.time || '').toUpperCase().trim();
     const titleUp = `${evt.name || ''} ${evt.displayTitle || ''}`.toUpperCase();
     if (['FT', 'FINAL', 'KẾT THÚC', 'POSTPONED', 'CANCELED', 'CANCELLED'].includes(timeUp) ||
-        /\b(FT|FINAL|AET|POSTPONED|CANCELED|CANCELLED)\b|\(FT\)|\[FT\]|KẾT THÚC/.test(titleUp)) {
+      /\b(FT|FINAL|AET|POSTPONED|CANCELED|CANCELLED)\b|\(FT\)|\[FT\]|KẾT THÚC/.test(titleUp)) {
       return true;
     }
 
@@ -774,7 +780,7 @@ class SportsManager {
     const detailUp = fx ? String(fx.detail || '').toUpperCase() : '';
     const fxState = fx ? String(fx.state || '').toLowerCase() : '';
     if (fx && (fx.is_completed === true || fxState === 'post' ||
-        /\b(FT|FINAL|AET|AP|FULL TIME|POSTPONED|CANCELED|CANCELLED)\b/.test(detailUp))) {
+      /\b(FT|FINAL|AET|AP|FULL TIME|POSTPONED|CANCELED|CANCELLED)\b/.test(detailUp))) {
       return true;
     }
 
@@ -898,10 +904,10 @@ class SportsManager {
     }
 
     // 2. Rugby / Bóng bầu dục (Autumn Nations, Nations Championship, Six Nations, NRL...)
-    if (rawLeague === 'RUGBY' || combined.includes('rugby') || combined.includes('bóng bầu dục') || combined.includes('nations championship') || 
-        combined.includes('autumn nations') || combined.includes('six nations') || combined.includes('all blacks') ||
-        (combined.includes('italy') && combined.includes('argentina') && (combined.includes('nations') || combined.includes('rugby'))) ||
-        (combined.includes('wales') && combined.includes('new zealand') && (combined.includes('nations') || combined.includes('rugby')))) {
+    if (rawLeague === 'RUGBY' || combined.includes('rugby') || combined.includes('bóng bầu dục') || combined.includes('nations championship') ||
+      combined.includes('autumn nations') || combined.includes('six nations') || combined.includes('all blacks') ||
+      (combined.includes('italy') && combined.includes('argentina') && (combined.includes('nations') || combined.includes('rugby'))) ||
+      (combined.includes('wales') && combined.includes('new zealand') && (combined.includes('nations') || combined.includes('rugby')))) {
       return {
         name: 'Bóng bầu dục',
         icon: '🏉',
@@ -931,21 +937,23 @@ class SportsManager {
       };
     }
 
-    // 5. Basketball / Bóng rổ
-    if (rawLeague === 'NBA' || combined.includes('nba') || combined.includes('bóng rổ') || combined.includes('basketball')) {
+    // 5. Basketball / Bóng rổ (NBA, NBL, Euroleague, LNB, BBL...)
+    if (rawLeague === 'NBA' || rawLeague === 'BASKETBALL' || combined.includes('🏀') ||
+      combined.includes('nba') || combined.includes('bóng rổ') || combined.includes('basketball') ||
+      combined.includes('euroleague') || combined.includes('liga endesa') || /\b(nbl|lnb|bbl|lpb|cba|vtb)\b/.test(combined)) {
       return {
         name: 'Bóng rổ',
         icon: '🏀',
         badgeColor: 'bg-amber-500/15 border-amber-500/35 text-amber-300',
-        cleanLeague: 'Bóng rổ NBA'
+        cleanLeague: (evt.leagueName && evt.leagueName !== 'OTHER') ? evt.leagueName : 'Bóng rổ NBA'
       };
     }
 
     // 6. American Football / NFL / NCAAF / Bóng bầu dục Mỹ
     if (rawLeague === 'NFL' || rawLeague === 'NCAAF' ||
-        combined.includes('nfl') || combined.includes('ncaaf') || combined.includes('american football') ||
-        combined.includes('bóng bầu dục mỹ') || combined.includes('cfl') || combined.includes('🏈') ||
-        (combined.includes('ncaa') && !combined.includes('soccer') && !combined.includes('bóng đá') && !combined.includes('basketball'))) {
+      combined.includes('nfl') || combined.includes('ncaaf') || combined.includes('american football') ||
+      combined.includes('bóng bầu dục mỹ') || combined.includes('cfl') || combined.includes('🏈') ||
+      (combined.includes('ncaa') && !combined.includes('soccer') && !combined.includes('bóng đá') && !combined.includes('basketball'))) {
       return {
         name: 'Bóng bầu dục Mỹ',
         icon: '🏈',
@@ -955,7 +963,8 @@ class SportsManager {
     }
 
     // 7. Ice Hockey / Khúc côn cầu
-    if (rawLeague === 'NHL' || combined.includes('nhl') || combined.includes('khúc côn cầu') || combined.includes('hockey')) {
+    if (rawLeague === 'NHL' || rawLeague === 'HOCKEY' || combined.includes('🏒') ||
+      combined.includes('nhl') || combined.includes('khúc côn cầu') || combined.includes('hockey')) {
       return {
         name: 'Khúc côn cầu',
         icon: '🏒',
@@ -965,7 +974,8 @@ class SportsManager {
     }
 
     // 8. Võ thuật / UFC / Boxing / MMA
-    if (combined.includes('ufc') || combined.includes('boxing') || combined.includes('mma') || combined.includes('one championship') || combined.includes('võ thuật')) {
+    if (rawLeague === 'MMA' || combined.includes('🥊') || combined.includes('ufc') ||
+      combined.includes('boxing') || combined.includes('mma') || combined.includes('one championship') || combined.includes('võ thuật')) {
       return {
         name: 'Võ thuật',
         icon: '🥊',
@@ -975,12 +985,45 @@ class SportsManager {
     }
 
     // 9. Volleyball / Bóng chuyền
-    if (combined.includes('volleyball') || combined.includes('bóng chuyền')) {
+    if (rawLeague === 'VOLLEYBALL' || combined.includes('🏐') || combined.includes('volleyball') ||
+      combined.includes('bóng chuyền') || combined.includes('tauron liga') || combined.includes('plusliga') || combined.includes('superlega')) {
       return {
         name: 'Bóng chuyền',
         icon: '🏐',
         badgeColor: 'bg-blue-500/15 border-blue-500/35 text-blue-300',
-        cleanLeague: evt.leagueName || 'Bóng chuyền'
+        cleanLeague: (evt.leagueName && evt.leagueName !== 'Bóng đá Quốc tế' && evt.leagueName !== 'OTHER') ? evt.leagueName : 'Bóng chuyền'
+      };
+    }
+
+    // 10. Handball / Bóng ném
+    if (rawLeague === 'HANDBALL' || combined.includes('🤾') || combined.includes('handball') ||
+      combined.includes('bóng ném') || combined.includes('andebol')) {
+      return {
+        name: 'Bóng ném',
+        icon: '🤾',
+        badgeColor: 'bg-teal-500/15 border-teal-500/35 text-teal-300',
+        cleanLeague: (evt.leagueName && evt.leagueName !== 'OTHER') ? evt.leagueName : 'Bóng ném'
+      };
+    }
+
+    // 11. Billiards / Bi-a
+    if (rawLeague === 'BILLIARDS' || combined.includes('🎱') || combined.includes('billiards') ||
+      combined.includes('bi-a') || combined.includes('snooker')) {
+      return {
+        name: 'Bi-a',
+        icon: '🎱',
+        badgeColor: 'bg-indigo-500/15 border-indigo-500/35 text-indigo-300',
+        cleanLeague: evt.leagueName || 'Bi-a / Billiards'
+      };
+    }
+
+    // 12. Thể thao khác (không phải bóng đá)
+    if (rawLeague === 'OTHER_SPORT') {
+      return {
+        name: 'Thể thao',
+        icon: '🏆',
+        badgeColor: 'bg-purple-500/15 border-purple-500/35 text-purple-300',
+        cleanLeague: evt.leagueName || 'Thể thao khác'
       };
     }
 
@@ -1114,9 +1157,8 @@ class SportsManager {
 
       html += `
         <div onclick="window.sportsManager.toggleMatchExpand(${idx})" 
-             class="glass-card rounded-2xl p-4 space-y-3 border ${
-               isEventActive ? 'border-[var(--accent)] bg-orange-500/[0.04]' : isExpanded ? 'border-white/25 bg-white/[0.04]' : 'border-white/10 hover:border-white/20'
-             } transition-all duration-200 cursor-pointer relative overflow-hidden select-none">
+             class="glass-card rounded-2xl p-4 space-y-3 border ${isEventActive ? 'border-[var(--accent)] bg-orange-500/[0.04]' : isExpanded ? 'border-white/25 bg-white/[0.04]' : 'border-white/10 hover:border-white/20'
+        } transition-all duration-200 cursor-pointer relative overflow-hidden select-none">
           
           <!-- Top Row: Sport Name & League, Kick-off Time & Status Badge -->
           <div class="flex items-center justify-between gap-2 text-xs text-[var(--label-2)]">
@@ -1218,23 +1260,22 @@ class SportsManager {
               <!-- Stream Buttons Flex Grid -->
               <div class="flex items-center gap-2 flex-wrap">
                 ${sources.map((src, sIdx) => {
-                  const isSelected = isEventActive && this.activeSourceIdx === sIdx;
-                  const label = this.formatStreamButtonLabel(src.name, sIdx);
+          const isSelected = isEventActive && this.activeSourceIdx === sIdx;
+          const label = this.formatStreamButtonLabel(src.name, sIdx);
 
-                  return `
+          return `
                     <button type="button" 
                             onclick="window.sportsManager.playSpecificStream(${idx}, ${sIdx}, event)" 
-                            class="px-3 py-2 rounded-xl text-xs font-semibold flex items-center gap-2 transition-all duration-150 active:scale-95 cursor-pointer ${
-                              isSelected 
-                                ? 'bg-gradient-to-r from-[#ff6500] to-[#ff9f0a] text-white shadow-lg shadow-orange-500/30 border border-white/30' 
-                                : 'glass-pill text-white/90 hover:bg-white/20 hover:text-white border border-white/10'
-                            }">
+                            class="px-3 py-2 rounded-xl text-xs font-semibold flex items-center gap-2 transition-all duration-150 active:scale-95 cursor-pointer ${isSelected
+              ? 'bg-gradient-to-r from-[#ff6500] to-[#ff9f0a] text-white shadow-lg shadow-orange-500/30 border border-white/30'
+              : 'glass-pill text-white/90 hover:bg-white/20 hover:text-white border border-white/10'
+            }">
                       <span class="w-2 h-2 rounded-full ${isSelected ? 'bg-white animate-ping' : 'bg-emerald-400'}"></span>
                       <span>${label}</span>
                       <svg class="w-3 h-3 text-white/60 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
                     </button>
                   `;
-                }).join('')}
+        }).join('')}
               </div>
             </div>
           ` : ''}

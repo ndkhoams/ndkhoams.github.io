@@ -1003,6 +1003,11 @@ body.has-pseudo-fullscreen #playerSection {
 /* ========================================================================= */
 @media (min-width: 1024px) {
 
+  /* 0. Mở rộng khung bao ngoài tối đa ở chế độ rạp chiếu phim (đặc biệt trên màn hình 2K/4K) */
+  body.is-theater-mode .tv-shell-container {
+    max-width: min(98vw, 3560px) !important;
+  }
+
   /* 1. Cột khung phát video mở rộng toàn bộ 12 cột */
   body.is-theater-mode #playerStickyWrapper {
     grid-column: 1 / -1 !important;
@@ -1012,13 +1017,18 @@ body.has-pseudo-fullscreen #playerSection {
     z-index: 20 !important;
   }
 
-  /* 2. Màn hình phát video mở rộng cinema cao cấp, luôn nhìn thấy thanh điều khiển */
+  body.is-theater-mode #playerSection {
+    background: #000000 !important;
+  }
+
+  /* 2. Màn hình phát video giữ đúng tỷ lệ 16:9 chuẩn xác, không bị méo thành hình vuông hay dư viền đen trên/dưới ở màn 4K */
   body.is-theater-mode #playerSurface {
-    width: 100% !important;
-    height: min(78vh, calc(100vw * 9 / 16)) !important;
-    max-height: 80vh !important;
-    min-height: 480px !important;
-    aspect-ratio: auto !important;
+    width: min(100%, calc(76vh * 16 / 9)) !important;
+    height: auto !important;
+    max-height: 76vh !important;
+    aspect-ratio: 16 / 9 !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
     background: #000000 !important;
   }
 
@@ -1035,9 +1045,9 @@ body.has-pseudo-fullscreen #playerSection {
     overflow: visible !important;
   }
 
-  /* Lưới danh sách trận đấu dàn đều 2-3 cột cân đối đẹp mắt */
+  /* Lưới danh sách trận đấu dàn đều 2-4 cột cân đối đẹp mắt */
   body.is-theater-mode #sportsContainer {
-    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)) !important;
+    grid-template-columns: repeat(auto-fill, minmax(22rem, 1fr)) !important;
     gap: 1rem !important;
   }
 }
@@ -1049,7 +1059,9 @@ body.ms-window-fill {
   overflow: hidden !important;
 }
 
-#multiViewSection.is-window-fill {
+#multiViewSection.is-window-fill,
+#multiViewSection:fullscreen,
+#multiViewSection:-webkit-full-screen {
   position: fixed !important;
   inset: 0 !important;
   z-index: 50 !important;
@@ -1067,7 +1079,9 @@ body.ms-window-fill {
   flex-direction: column !important;
 }
 
-#multiViewSection.is-window-fill>div {
+#multiViewSection.is-window-fill > .ms-shell,
+#multiViewSection:fullscreen > .ms-shell,
+#multiViewSection:-webkit-full-screen > .ms-shell {
   height: 100% !important;
   width: 100% !important;
   display: flex !important;
@@ -1078,7 +1092,9 @@ body.ms-window-fill {
   background: rgba(14, 16, 22, 0.98) !important;
 }
 
-#multiViewSection.is-window-fill #multiViewGrid {
+#multiViewSection.is-window-fill #multiViewGrid,
+#multiViewSection:fullscreen #multiViewGrid,
+#multiViewSection:-webkit-full-screen #multiViewGrid {
   flex: 1 1 0% !important;
   height: 100% !important;
   min-height: 0 !important;
@@ -1087,38 +1103,63 @@ body.ms-window-fill {
   gap: 6px !important;
 }
 
-#multiViewSection.is-window-fill .ms-frame {
+#multiViewSection.is-window-fill .ms-frame,
+#multiViewSection:fullscreen .ms-frame,
+#multiViewSection:-webkit-full-screen .ms-frame {
   height: 100% !important;
   width: 100% !important;
   min-height: 0 !important;
   aspect-ratio: unset !important;
 }
 
-#multiViewSection.is-window-fill .ms-video-container {
+#multiViewSection.is-window-fill .ms-video-container,
+#multiViewSection:fullscreen .ms-video-container,
+#multiViewSection:-webkit-full-screen .ms-video-container,
+.ms-frame:fullscreen .ms-video-container,
+.ms-frame:-webkit-full-screen .ms-video-container {
   width: 100% !important;
   height: 100% !important;
 }
 
-#multiViewSection.is-window-fill .ms-video-container video {
+#multiViewSection.is-window-fill .ms-video-container video,
+#multiViewSection:fullscreen .ms-video-container video,
+#multiViewSection:-webkit-full-screen .ms-video-container video,
+.ms-frame:fullscreen .ms-video-container video,
+.ms-frame:-webkit-full-screen .ms-video-container video {
   width: 100% !important;
   height: 100% !important;
   object-fit: contain !important;
 }
 
-#multiViewSection.is-window-fill #multiViewGrid.layout-1x1 {
+.ms-frame:fullscreen,
+.ms-frame:-webkit-full-screen {
+  width: 100vw !important;
+  height: 100vh !important;
+  border-radius: 0 !important;
+  border: none !important;
+  background: #000000 !important;
+}
+
+#multiViewSection.is-window-fill #multiViewGrid.layout-1x1,
+#multiViewSection:fullscreen #multiViewGrid.layout-1x1,
+#multiViewSection:-webkit-full-screen #multiViewGrid.layout-1x1 {
   grid-template-columns: 1fr !important;
   grid-template-rows: 1fr !important;
 }
 
 @media (min-width: 768px) {
-  #multiViewSection.is-window-fill #multiViewGrid.layout-1x2 {
+  #multiViewSection.is-window-fill #multiViewGrid.layout-1x2,
+  #multiViewSection:fullscreen #multiViewGrid.layout-1x2,
+  #multiViewSection:-webkit-full-screen #multiViewGrid.layout-1x2 {
     grid-template-columns: 1fr 1fr !important;
     grid-template-rows: 1fr !important;
   }
 }
 
 @media (max-width: 767px) {
-  #multiViewSection.is-window-fill #multiViewGrid.layout-1x2 {
+  #multiViewSection.is-window-fill #multiViewGrid.layout-1x2,
+  #multiViewSection:fullscreen #multiViewGrid.layout-1x2,
+  #multiViewSection:-webkit-full-screen #multiViewGrid.layout-1x2 {
     grid-template-columns: 1fr !important;
     grid-template-rows: 1fr 1fr !important;
   }
@@ -1127,7 +1168,11 @@ body.ms-window-fill {
 @media (min-width: 768px) {
 
   #multiViewSection.is-window-fill #multiViewGrid.layout-1\+2,
-  #multiViewSection.is-window-fill #multiViewGrid.layout-1plus2 {
+  #multiViewSection.is-window-fill #multiViewGrid.layout-1plus2,
+  #multiViewSection:fullscreen #multiViewGrid.layout-1\+2,
+  #multiViewSection:fullscreen #multiViewGrid.layout-1plus2,
+  #multiViewSection:-webkit-full-screen #multiViewGrid.layout-1\+2,
+  #multiViewSection:-webkit-full-screen #multiViewGrid.layout-1plus2 {
     grid-template-columns: 2fr 1fr !important;
     grid-template-rows: 1fr 1fr !important;
   }
@@ -1136,13 +1181,156 @@ body.ms-window-fill {
 @media (max-width: 767px) {
 
   #multiViewSection.is-window-fill #multiViewGrid.layout-1\+2,
-  #multiViewSection.is-window-fill #multiViewGrid.layout-1plus2 {
+  #multiViewSection.is-window-fill #multiViewGrid.layout-1plus2,
+  #multiViewSection:fullscreen #multiViewGrid.layout-1\+2,
+  #multiViewSection:fullscreen #multiViewGrid.layout-1plus2,
+  #multiViewSection:-webkit-full-screen #multiViewGrid.layout-1\+2,
+  #multiViewSection:-webkit-full-screen #multiViewGrid.layout-1plus2 {
     grid-template-columns: 1fr !important;
     grid-template-rows: 2fr 1fr 1fr !important;
   }
 }
 
-#multiViewSection.is-window-fill #multiViewGrid.layout-2x2 {
+#multiViewSection.is-window-fill #multiViewGrid.layout-2x2,
+#multiViewSection:fullscreen #multiViewGrid.layout-2x2,
+#multiViewSection:-webkit-full-screen #multiViewGrid.layout-2x2 {
   grid-template-columns: 1fr 1fr !important;
   grid-template-rows: 1fr 1fr !important;
+}
+
+/* ========================================================================= */
+/* 7. 4K / ULTRA-WIDE & HIGH-RES DESKTOP OPTIMIZATION (>= 1920px / 4K)       */
+/* ========================================================================= */
+@media (min-width: 1920px) {
+  html {
+    font-size: 17px;
+  }
+
+  .tv-shell-container {
+    max-width: min(94vw, 2400px) !important;
+  }
+
+  .ambient-glow {
+    width: min(65vw, 1500px);
+    height: min(34vh, 620px);
+  }
+
+  .desktop-sidebar-scroll {
+    max-height: calc(100vh - 12.5rem) !important;
+  }
+
+  body:not(.is-theater-mode) #playerSection {
+    background: #000000 !important;
+  }
+
+  body:not(.is-theater-mode) #playerSurface {
+    width: min(100%, calc((100vh - 13.5rem) * 16 / 9));
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (min-width: 2400px) {
+  html {
+    font-size: 19.5px;
+  }
+
+  .tv-shell-container {
+    max-width: min(95vw, 3200px) !important;
+    padding-left: 1.75rem !important;
+    padding-right: 1.75rem !important;
+  }
+
+  body:not(.is-theater-mode) #mainLayoutGrid {
+    grid-template-columns: minmax(0, 1.85fr) minmax(26rem, 1fr) !important;
+    gap: 1.5rem !important;
+  }
+
+  body:not(.is-theater-mode) #playerStickyWrapper,
+  body:not(.is-theater-mode) #sidebarStickyWrapper {
+    grid-column: span 1 / span 1 !important;
+  }
+
+  .yt-btn {
+    width: 2.3rem;
+    height: 2.3rem;
+    border-radius: 0.55rem;
+  }
+
+  .yt-progress-container {
+    height: 1.1rem;
+  }
+
+  .yt-progress-bar-bg {
+    height: 0.24rem;
+  }
+
+  .yt-progress-container:hover .yt-progress-bar-bg {
+    height: 0.36rem;
+  }
+
+  .yt-vol-slider {
+    width: 4.5rem;
+    height: 0.24rem;
+  }
+
+  .group-hover-vol:hover .yt-volume-slider-wrap,
+  .yt-volume-slider-wrap:focus-within {
+    width: 5rem;
+  }
+
+  .timeline-channel-col {
+    width: 7.5rem;
+  }
+
+  .timeline-corner-cell,
+  .timeline-ruler {
+    height: 2.6rem;
+    font-size: 0.72rem;
+  }
+
+  .timeline-channel-cell,
+  .timeline-row {
+    height: 4.4rem;
+  }
+
+  .program-block {
+    top: 0.4rem;
+    height: 3.6rem;
+    padding: 0.4rem 0.75rem;
+  }
+
+  .program-block .p-top {
+    font-size: 0.68rem;
+  }
+
+  .program-block .p-title {
+    font-size: 0.82rem;
+  }
+
+  .time-slot-label {
+    width: 11rem;
+    font-size: 0.75rem;
+  }
+
+  #multiViewGrid {
+    min-height: 36rem;
+  }
+}
+
+@media (min-width: 2560px) {
+  .tv-shell-container {
+    max-width: min(95vw, 3440px) !important;
+  }
+
+  body:not(.is-theater-mode) #sportsContainer {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 0.85rem !important;
+  }
+}
+
+@media (min-width: 3200px) {
+  html {
+    font-size: 22px;
+  }
 }
