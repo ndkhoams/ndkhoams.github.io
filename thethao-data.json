@@ -1,95 +1,6 @@
 {
-  "updated_at": "2026-12-13 11:33:41",
+  "updated_at": "2026-12-13 11:48:41",
   "live_events": [
-    {
-      "key": "13/12_09:00_nba_suns_nba_timberwolves",
-      "match_key": "13/12_09:00_nba_suns_nba_timberwolves",
-      "c_home": "nba_suns",
-      "c_away": "nba_timberwolves",
-      "homeTeam": "Phoenix Suns",
-      "awayTeam": "Minnesota Timberwolves",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-      "time": "09:00",
-      "date": "13/12",
-      "timestamp": 1797127200000,
-      "league": "NBA",
-      "leagueName": "NBA",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "🏀 [09:00 13/12] Suns vs Timberwolves (NBA PASS FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9hZG1pbjIuZm9ybWF0dXJhbWF4aS5jb20uYnIvbmJhNi5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cHM6Ly9yb3hpZXN0cmVhbXMuaW5mby8iLCJvIjoiaHR0cHM6Ly9yb3hpZXN0cmVhbXMuaW5mbyJ9.m3u8?exp=1797159600000&sig=8AVlwaIEDKVFvnp9MFdMR0",
-          "logo": "https://img.sofascore.com/api/v1/team/3416/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "13/12_09:00_nba_suns_nba_timberwolves"
-        },
-        {
-          "name": "🏀 [09:00 13/12] Suns vs Timberwolves (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI0OTUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797159600000&sig=gqF4oj9ZNB7kuQ-20Equ0S",
-          "logo": "https://img.sofascore.com/api/v1/team/3416/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "13/12_09:00_nba_suns_nba_timberwolves"
-        },
-        {
-          "name": "🏀 [09:00 13/12] Suns vs Timberwolves (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS81NjE4MjdlYi02ZDQzLTQwYTUtODZjYS1mM2M5NWExN2FmYzkvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797159600000&sig=AVfI8JiGfpM0BtKV97Ve8D",
-          "logo": "https://img.sofascore.com/api/v1/team/3416/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "13/12_09:00_nba_suns_nba_timberwolves"
-        },
-        {
-          "name": "🏀 [09:00 13/12] Suns vs Timberwolves (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvWTQ0NEFBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797159600000&sig=SLBJqm3-9mKWmB1NWMSltU",
-          "logo": "https://img.sofascore.com/api/v1/team/3416/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "13/12_09:00_nba_suns_nba_timberwolves"
-        },
-        {
-          "name": "🏀 [09:00 13/12] Phoenix Suns vs Minnesota Timberwolves (BLV Ngu) [hls] - Giờ Vàng TV",
-          "url": "https://pzhgifbkllliv.vcdn.cloud/1797096824_hd/1797096824_hd@720p.m3u8",
-          "logo": "https://cdn.keobongvip.digital/images/basketball-teams/6a6855785a58edb23c76c99ed6601a33.png",
-          "competition": "",
-          "group": "⚡ Giờ Vàng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "13/12_09:00_nba_suns_nba_timberwolves"
-        },
-        {
-          "name": "🏀 [09:00 13/12] Phoenix suns vs Minnesota Timberwolves (BLV 247) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/90865415.m3u8",
-          "logo": "https://img.cltvap.cc/basketball/team/da3c882a7e0bc592b4c1ba9d8c5fb68d.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "13/12_09:00_nba_suns_nba_timberwolves"
-        },
-        {
-          "name": "🏀 [09:00 13/12] Phoenix suns vs Minnesota Timberwolves (BLV 247) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/90865415_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/basketball/team/da3c882a7e0bc592b4c1ba9d8c5fb68d.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "13/12_09:00_nba_suns_nba_timberwolves"
-        }
-      ],
-      "displayTitle": "🏀 [09:00 13/12] Phoenix Suns vs Minnesota Timberwolves",
-      "number": 1
-    },
     {
       "key": "13/12_09:30_nba_jazz_nba_nuggets",
       "match_key": "13/12_09:30_nba_jazz_nba_nuggets",
@@ -167,7 +78,7 @@
         },
         {
           "name": "🏀 [LIVE 13/12] Utah Jazz vs Denver Nuggets (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1797139931-0-0-432849e348ce6ca6e7955bd713bf3166",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1797140831-0-0-3d0bb0c1bcf7c81676b3d00e410c2442",
           "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -176,7 +87,7 @@
         },
         {
           "name": "🏀 [LIVE 13/12] Utah Jazz vs Denver Nuggets (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797139931-0-0-66dab72288a3fc847f2ef61bdad3f487",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797140831-0-0-f9a8fb53ef2b6aa51279d4c7f3688331",
           "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -185,7 +96,7 @@
         }
       ],
       "displayTitle": "🏀 [09:30 13/12] Utah Jazz vs Denver Nuggets",
-      "number": 2
+      "number": 1
     },
     {
       "key": "13/12_10:00_nba_blazers_nba_hawks",
@@ -283,18 +194,18 @@
           "match_key": "13/12_10:00_nba_blazers_nba_hawks"
         },
         {
-          "name": "🏀 [LIVE 13/12] Portland Trail Blazers vs Atlanta Hawks (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1797139931-0-0-6e6ce1c12edd176100d0df3bee39c057",
-          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
+          "name": "🏀 [LIVE 13/12] Portland Trail Blazers vs Atlanta Hawks (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797140831-0-0-93ed5a7f975b6908e4bc0fd5f28a3987",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
           "match_key": "13/12_10:00_nba_blazers_nba_hawks"
         },
         {
-          "name": "🏀 [LIVE 13/12] Portland Trail Blazers vs Atlanta Hawks (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797139931-0-0-da8c341dd1e9d579bdf17f3279f5e701",
-          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "name": "🏀 [LIVE 13/12] Portland Trail Blazers vs Atlanta Hawks (BLV HUNTER) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1797140831-0-0-64808cbf03784a733bcfe60fd53342d9",
+          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
@@ -302,7 +213,7 @@
         }
       ],
       "displayTitle": "🏀 [10:00 13/12] Portland Trail Blazers vs Atlanta Hawks",
-      "number": 3
+      "number": 2
     },
     {
       "key": "13/12_17:00_thanhhoa_tphcm",
@@ -451,7 +362,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 13/12] Thanh Hoa vs TP Ho Chi Minh",
-      "number": 4
+      "number": 3
     },
     {
       "key": "13/12_18:30_lazio_roma",
@@ -627,7 +538,7 @@
         }
       ],
       "displayTitle": "⚽ [18:30 13/12] Lazio vs AS Roma",
-      "number": 5
+      "number": 4
     },
     {
       "key": "13/12_19:15_cahn_england",
@@ -705,7 +616,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 13/12] CAHN vs England",
-      "number": 6
+      "number": 5
     },
     {
       "key": "13/12_19:30_heidenheimer_vflbochum",
@@ -745,7 +656,7 @@
         }
       ],
       "displayTitle": "⚽ [19:30 13/12] Vfl Bochum vs Heidenheimer",
-      "number": 7
+      "number": 6
     },
     {
       "key": "13/12_20:00_atleticomadrid_valencia",
@@ -858,7 +769,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 13/12] Atletico Madrid vs Valencia",
-      "number": 8
+      "number": 7
     },
     {
       "key": "13/12_21:00_arsenal_bournemouth",
@@ -1043,7 +954,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 13/12] Arsenal vs Bournemouth",
-      "number": 9
+      "number": 8
     },
     {
       "key": "13/12_21:00_brighton_everton",
@@ -1165,7 +1076,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 13/12] Brighton vs Everton",
-      "number": 10
+      "number": 9
     },
     {
       "key": "13/12_21:00_nottingham_sunderland",
@@ -1227,7 +1138,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 13/12] Sunderland vs Nottingham Forest",
-      "number": 11
+      "number": 10
     },
     {
       "key": "13/12_21:00_intermilan_torino",
@@ -1307,7 +1218,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 13/12] Inter Milan vs Torino",
-      "number": 12
+      "number": 11
     },
     {
       "key": "13/12_21:00_lorient_losclille",
@@ -1340,7 +1251,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 13/12] Lorient vs Losc Lille",
-      "number": 13
+      "number": 12
     },
     {
       "key": "13/12_21:30_1fsvmainz05_freiburg",
@@ -1373,7 +1284,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 13/12] 1 Fsv Mainz 05 vs Sc Freiburg",
-      "number": 14
+      "number": 13
     },
     {
       "key": "13/12_22:15_bilbao_deportivo",
@@ -1415,7 +1326,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 13/12] Deportivo La Coruna vs Athletic Bilbao",
-      "number": 15
+      "number": 14
     },
     {
       "key": "13/12_23:15_monaco_rennais",
@@ -1448,7 +1359,7 @@
         }
       ],
       "displayTitle": "⚽ [23:15 13/12] Rennais vs Monaco",
-      "number": 16
+      "number": 15
     },
     {
       "key": "13/12_23:15_monaco_rennes",
@@ -1481,7 +1392,7 @@
         }
       ],
       "displayTitle": "⚽ [23:15 13/12] Rennes vs Monaco",
-      "number": 17
+      "number": 16
     },
     {
       "key": "13/12_23:30_astonvilla_coventrycity",
@@ -1594,7 +1505,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 13/12] Coventry City vs Aston Villa",
-      "number": 18
+      "number": 17
     },
     {
       "key": "13/12_23:30_bayern_tsghoffenheim",
@@ -1645,7 +1556,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 13/12] Hoffenheim vs Bayern Munich",
-      "number": 19
+      "number": 18
     },
     {
       "key": "13/12_23:30_bayern_tsg1899hoffenheim",
@@ -1676,7 +1587,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 13/12] Tsg 1899 Hoffenheim vs Bayern Munich",
-      "number": 20
+      "number": 19
     },
     {
       "key": "14/12_00:00_fiorentina_parma",
@@ -1798,7 +1709,7 @@
         }
       ],
       "displayTitle": "⚽ [00:00 14/12] Parma vs Fiorentina",
-      "number": 21
+      "number": 20
     },
     {
       "key": "14/12_00:30_getafe_realsociedad",
@@ -1858,7 +1769,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 14/12] Real Sociedad vs Getafe",
-      "number": 22
+      "number": 21
     },
     {
       "key": "14/12_01:30_bremen_leverkusen",
@@ -1929,7 +1840,7 @@
         }
       ],
       "displayTitle": "⚽ [01:30 14/12] Werder Bremen vs Bayer Leverkusen",
-      "number": 23
+      "number": 22
     },
     {
       "key": "14/12_02:00_crystalpalace_manutd",
@@ -2027,7 +1938,7 @@
         }
       ],
       "displayTitle": "⚽ [02:00 14/12] Crystal Palace vs Manchester United",
-      "number": 24
+      "number": 23
     },
     {
       "key": "14/12_02:45_acmilan_napoli",
@@ -2087,7 +1998,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 14/12] Napoli vs AC Milan",
-      "number": 25
+      "number": 24
     },
     {
       "key": "14/12_02:45_lyon_marseille",
@@ -2140,7 +2051,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 14/12] Lyon vs Marseille",
-      "number": 26
+      "number": 25
     },
     {
       "key": "14/12_03:00_osasuna_realmadrid",
@@ -2191,7 +2102,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 14/12] Real Madrid vs Osasuna",
-      "number": 27
+      "number": 26
     },
     {
       "key": "14/12_07:00_antiguagfc_mancity",
@@ -2224,7 +2135,7 @@
         }
       ],
       "displayTitle": "⚽ [07:00 14/12] Antigua Gfc vs Manchester City",
-      "number": 28
+      "number": 27
     },
     {
       "key": "15/12_03:00_celtavigo_espanyol",
@@ -2257,7 +2168,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 15/12] Espanyol vs Celta Vigo",
-      "number": 29
+      "number": 28
     }
   ],
   "source_groups": [
@@ -3128,8 +3039,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3416/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "13/12_09:00_nba_suns_nba_timberwolves"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [09:00 13/12] Suns vs Timberwolves (SERVER 1 HD) - F4K Sport",
@@ -3137,8 +3047,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3416/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "13/12_09:00_nba_suns_nba_timberwolves"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [09:00 13/12] Suns vs Timberwolves (HD QUALITY) - F4K Sport",
@@ -3146,8 +3055,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3416/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "13/12_09:00_nba_suns_nba_timberwolves"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [09:00 13/12] Suns vs Timberwolves (LOW QUALITY) - F4K Sport",
@@ -3155,8 +3063,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3416/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "13/12_09:00_nba_suns_nba_timberwolves"
+          "sport": "NBA"
         },
         {
           "name": "🏒 [09:00 13/12] Avalanche vs Capitals (Altitude Sports FHD) - F4K Sport",
@@ -3180,8 +3087,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "13/12_09:20_aus_nz"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [09:20 13/12] AUS vs NZ (TNT SPORTS FHD) - F4K Sport",
@@ -3189,8 +3095,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "13/12_09:20_aus_nz"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [09:20 13/12] AUS vs NZ (FANCODE FHD) - F4K Sport",
@@ -3198,8 +3103,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "13/12_09:20_aus_nz"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [09:20 13/12] AUS vs NZ (WILLOW ALT) - F4K Sport",
@@ -3207,8 +3111,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "13/12_09:20_aus_nz"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [09:20 13/12] AUS vs NZ (TAPMAD FHD) - F4K Sport",
@@ -3216,8 +3119,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "13/12_09:20_aus_nz"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [09:20 13/12] AUS vs NZ (TEN SPORTS HD) - F4K Sport",
@@ -3225,8 +3127,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "13/12_09:20_aus_nz"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [09:20 13/12] AUS vs NZ (PTV SPORTS HD) - F4K Sport",
@@ -3234,8 +3135,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "13/12_09:20_aus_nz"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [09:20 13/12] AUS vs NZ (LOW QUALITY) - F4K Sport",
@@ -3243,8 +3143,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "13/12_09:20_aus_nz"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏀 [09:30 13/12] Jazz vs Nuggets (NBA PASS FHD) - F4K Sport",
@@ -4073,8 +3972,7 @@
           "url": "https://pzhgifbkllliv.vcdn.cloud/1797096824_hd/1797096824_hd@720p.m3u8",
           "logo": "https://cdn.keobongvip.digital/images/basketball-teams/6a6855785a58edb23c76c99ed6601a33.png",
           "competition": "",
-          "group": "⚡ Giờ Vàng TV",
-          "match_key": "13/12_09:00_nba_suns_nba_timberwolves"
+          "group": "⚡ Giờ Vàng TV"
         },
         {
           "name": "🏀 [09:30 13/12] Utah Jazz vs Denver Nuggets (BLV Nem) [hls] - Giờ Vàng TV",
@@ -4167,16 +4065,14 @@
           "url": "https://live05.wecile.app/live/90865415.m3u8",
           "logo": "https://img.cltvap.cc/basketball/team/da3c882a7e0bc592b4c1ba9d8c5fb68d.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "13/12_09:00_nba_suns_nba_timberwolves"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "🏀 [09:00 13/12] Phoenix suns vs Minnesota Timberwolves (BLV 247) [hls 2] - Cola TV",
           "url": "https://live05.yefpwmc.app/live/90865415_tsc.m3u8",
           "logo": "https://img.cltvap.cc/basketball/team/da3c882a7e0bc592b4c1ba9d8c5fb68d.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "13/12_09:00_nba_suns_nba_timberwolves"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [09:10 13/12] Vancouver Whitecaps vs Thành phố St. Louis SC (BLV TEPPY) [hls] - Cola TV",
@@ -5464,8 +5360,16 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
+          "name": "🏀 [LIVE 13/12] Portland Trail Blazers vs Atlanta Hawks (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797140831-0-0-93ed5a7f975b6908e4bc0fd5f28a3987",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "13/12_10:00_nba_blazers_nba_hawks"
+        },
+        {
           "name": "🏀 [LIVE 13/12] Utah Jazz vs Denver Nuggets (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1797139931-0-0-432849e348ce6ca6e7955bd713bf3166",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1797140831-0-0-3d0bb0c1bcf7c81676b3d00e410c2442",
           "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -5473,7 +5377,7 @@
         },
         {
           "name": "🏀 [LIVE 13/12] Utah Jazz vs Denver Nuggets (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797139931-0-0-66dab72288a3fc847f2ef61bdad3f487",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797140831-0-0-f9a8fb53ef2b6aa51279d4c7f3688331",
           "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -5481,16 +5385,8 @@
         },
         {
           "name": "🏀 [LIVE 13/12] Portland Trail Blazers vs Atlanta Hawks (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1797139931-0-0-6e6ce1c12edd176100d0df3bee39c057",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1797140831-0-0-64808cbf03784a733bcfe60fd53342d9",
           "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "13/12_10:00_nba_blazers_nba_hawks"
-        },
-        {
-          "name": "🏀 [LIVE 13/12] Portland Trail Blazers vs Atlanta Hawks (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797139931-0-0-da8c341dd1e9d579bdf17f3279f5e701",
-          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "13/12_10:00_nba_blazers_nba_hawks"
@@ -5899,12 +5795,12 @@
       "away_team": "Minnesota Timberwolves",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-      "home_score": "114",
+      "home_score": "119",
       "away_score": "131",
       "league": "NBA",
-      "state": "in",
-      "is_completed": false,
-      "detail": "1:15 - 4th",
+      "state": "post",
+      "is_completed": true,
+      "detail": "Final",
       "date": "2026-12-13T02:00Z"
     },
     {
@@ -5912,12 +5808,12 @@
       "away_team": "Denver Nuggets",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-      "home_score": "96",
-      "away_score": "111",
+      "home_score": "103",
+      "away_score": "123",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "10:44 - 4th",
+      "detail": "5:37 - 4th",
       "date": "2026-12-13T02:30Z"
     },
     {
@@ -5925,12 +5821,12 @@
       "away_team": "Atlanta Hawks",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-      "home_score": "61",
-      "away_score": "67",
+      "home_score": "79",
+      "away_score": "90",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "11:23 - 3rd",
+      "detail": "3:31 - 3rd",
       "date": "2026-12-13T03:00Z"
     }
   ]
