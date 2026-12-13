@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 18:06:23",
+  "updated_at": "2026-12-13 18:21:25",
   "live_events": [
     {
       "key": "13/12_17:00_thanhhoa_tphcm",
@@ -132,7 +132,7 @@
       "league": "SERIE_A",
       "leagueName": "Serie A",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_seriea",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -155,6 +155,24 @@
           "competition": "Serie A",
           "group": "🍵 Xôi Chè TV",
           "ref": "https://xoiche.live/",
+          "match_key": "13/12_18:30_lazio_roma"
+        },
+        {
+          "name": "⚽ [18:30 13/12] Lazio vs Roma (TNT SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2699/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "13/12_18:30_lazio_roma"
+        },
+        {
+          "name": "⚽ [18:30 13/12] Lazio vs Roma (SPORT 1 CZ FHD) - F4K Sport",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2699/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
           "match_key": "13/12_18:30_lazio_roma"
         },
         {
@@ -291,7 +309,7 @@
         },
         {
           "name": "⚽ [LIVE 13/12] Lazio vs AS Roma (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797163510-0-0-35ecd5333ae8e7dde671d8a967da6ce3",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797164410-0-0-0a69a82dcc21dc9bb68c3ea71efb0efd",
           "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "ITA D1",
           "group": "🐿️ SocoLive",
@@ -299,7 +317,7 @@
           "match_key": "13/12_18:30_lazio_roma"
         }
       ],
-      "displayTitle": "⚽ [18:30 13/12] Lazio vs AS Roma",
+      "displayTitle": "🔴 [18:30 13/12] Lazio vs AS Roma",
       "number": 2
     },
     {
@@ -2125,6 +2143,16 @@
       "name": "🐔 Gà Vàng / Tiếu Lâm",
       "channels": [
         {
+          "name": "⚽ [18:30 13/12] Lazio Vs As Roma (BLV Gà Siêu Son) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/306290.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
+          "home_logo": "https://img.cltvap.cc/football/team/a7d8df44da2f4c73a00009220fcd94a4.png",
+          "away_logo": "https://img.cltvap.cc/football/team/7a192686d30c1ad031d2fb605eaf2f2a.png",
+          "competition": "Italian Serie A",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "13/12_18:30_lazio_roma"
+        },
+        {
           "name": "⚽ [17:00 13/12] Clb Thanh Hoa Vs Cong An Ho Chi Minh City (BLV Gà Siêu Gáy) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/0402fbeb5c375de21ee74f868d2b5f0b.png",
@@ -2143,16 +2171,6 @@
           "competition": "Turkish Super League",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "13/12_17:30_genclerbirligisk_kocaelispor"
-        },
-        {
-          "name": "⚽ [18:30 13/12] Lazio Vs As Roma (BLV Gà Siêu Son) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/306290.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
-          "home_logo": "https://img.cltvap.cc/football/team/a7d8df44da2f4c73a00009220fcd94a4.png",
-          "away_logo": "https://img.cltvap.cc/football/team/7a192686d30c1ad031d2fb605eaf2f2a.png",
-          "competition": "Italian Serie A",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "13/12_18:30_lazio_roma"
         },
         {
           "name": "⚽ [19:15 13/12] Cong An Ha Noi Fc Vs Hoang Anh Gia Lai (BLV Gà Siêu Bệu) - Gà Vàng",
@@ -2650,15 +2668,6 @@
           "match_key": "13/12_17:00_thanhhoa_tphcm"
         },
         {
-          "name": "⚽ [15:00 13/12] WS Wanderers vs Wellington Phoenix (BLV Tam Mao) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/1051_western-sydney-wanderers.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/1051_western-sydney-wanderers.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/1054_wellington-phoenix.jpg",
-          "competition": "A-League Men",
-          "group": "🍵 Xôi Chè TV"
-        },
-        {
           "name": "⚽ [18:30 13/12] Lazio vs AS Roma (Khầy Lương Khô) - Xôi Chè",
           "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
           "logo": "https://apiv3.apifootball.com/badges/93_lazio.jpg",
@@ -2667,6 +2676,15 @@
           "competition": "Serie A",
           "group": "🍵 Xôi Chè TV",
           "match_key": "13/12_18:30_lazio_roma"
+        },
+        {
+          "name": "⚽ [15:00 13/12] WS Wanderers vs Wellington Phoenix (BLV Tam Mao) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/1051_western-sydney-wanderers.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/1051_western-sydney-wanderers.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/1054_wellington-phoenix.jpg",
+          "competition": "A-League Men",
+          "group": "🍵 Xôi Chè TV"
         },
         {
           "name": "⚽ [19:30 13/12] Senegal U17 vs France U17 (BLV Xôi Gấc) - Xôi Chè",
@@ -2950,6 +2968,22 @@
           "competition": "Eredivisie",
           "group": "F4K Sport",
           "match_key": "13/12_18:15_psv_telstar"
+        },
+        {
+          "name": "⚽ [18:30 13/12] Lazio vs Roma (TNT SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2699/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "match_key": "13/12_18:30_lazio_roma"
+        },
+        {
+          "name": "⚽ [18:30 13/12] Lazio vs Roma (SPORT 1 CZ FHD) - F4K Sport",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2699/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "match_key": "13/12_18:30_lazio_roma"
         },
         {
           "name": "⚽ [19:30 13/12] Senegal U17 vs France U17 (TSN SPORTS FHD) - F4K Sport",
@@ -5055,7 +5089,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 13/12] Lazio vs AS Roma (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797163510-0-0-35ecd5333ae8e7dde671d8a967da6ce3",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797164410-0-0-0a69a82dcc21dc9bb68c3ea71efb0efd",
           "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "ITA D1",
           "group": "🐿️ SocoLive",
@@ -5063,7 +5097,7 @@
         },
         {
           "name": "⚽ [LIVE 13/12] Turk Telekom vs Trabzonspor (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797163510-0-0-d5d930b6a787bd8372c701c66608d63c",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797164410-0-0-896dee9d05144d5a8409c1cfa526093f",
           "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "Super Ligi",
           "group": "🐿️ SocoLive",
@@ -5071,7 +5105,7 @@
         },
         {
           "name": "⚽ [LIVE 13/12] Lokomotiv Kuban vs Uralmash Ekaterinburg (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797163511-0-0-2a069962aa170b21532ba796751796c8",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797164411-0-0-4a602fdcf2b384779f38bd58e53bcdd3",
           "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
           "competition": "VTBUL",
           "group": "🐿️ SocoLive",
@@ -5079,11 +5113,19 @@
         },
         {
           "name": "⚽ [LIVE 13/12] Turk Telekom vs Trabzonspor (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797163510-0-0-a970ff2da1d4e3cf3efc000864490f5d",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797164411-0-0-69cc2cf85b2c002ac10ad60e13aebdc0",
           "logo": "https://sta.vnres.co/file/common/20261206/a678c629e9edaa512d00e57029917151.jpg",
           "competition": "Super Ligi",
           "group": "🐿️ SocoLive",
           "match_key": "13/12_LIVE_trabzonspor_turktelekom"
+        },
+        {
+          "name": "⚽ [LIVE 13/12] Nanjing Tongxi vs Shanghai (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797164411-0-0-fbcc0b0a7437388b8322b07391711d45",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "CBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "13/12_LIVE_nanjingtongxi_shanghai"
         }
       ]
     }
