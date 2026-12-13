@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 05:37:38",
+  "updated_at": "2026-12-14 05:52:42",
   "live_events": [
     {
       "key": "14/12_03:30_nba_raptors_nba_thunder",
@@ -119,7 +119,7 @@
         },
         {
           "name": "🏀 [LIVE 14/12] Indiana Pacers vs Detroit Pistons (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797204971-0-0-2acbefdeaedb40abb9b76f321712d7e1",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797205931-0-0-2827fd713199095f9df0d5bb6fb2e3f9",
           "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -145,7 +145,7 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -174,6 +174,24 @@
           "competition": "",
           "group": "⚡ Cola TV",
           "ref": "https://tqm-mos.com/",
+          "match_key": "14/12_06:00_nba_bulls_nba_rockets"
+        },
+        {
+          "name": "🏀 [LIVE 14/12] Chicago Bulls vs Houston Rockets (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797205931-0-0-89fe81156c4adc4fe7bd875fa06bff8b",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "14/12_06:00_nba_bulls_nba_rockets"
+        },
+        {
+          "name": "🏀 [LIVE 14/12] Chicago Bulls vs Houston Rockets (BLV HENRY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1797205931-0-0-169b9b0b1a4e5b106f6817cc8a91303e",
+          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
           "match_key": "14/12_06:00_nba_bulls_nba_rockets"
         }
       ],
@@ -1161,14 +1179,6 @@
           "sport": "NBA"
         },
         {
-          "name": "🏆 [03:00 14/12] Utah Utes vs Abilene Christian (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI1NzQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797224400000&sig=_5-hUTt79XrRXTlhxC4Vxp",
-          "logo": "https://img.sofascore.com/api/v1/team/34644/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
           "name": "🏀 [03:30 14/12] Thunder vs Raptors (TSN SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/3418/image",
@@ -1201,8 +1211,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/41223/image",
           "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "14/12_03:30_houston_lsu"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [04:00 14/12] Detroit vs Cleary Cougars (SERVER 1 HD) - F4K Sport",
@@ -1358,22 +1367,6 @@
           "match_key": "14/12_05:00_nba_pacers_nba_pistons"
         },
         {
-          "name": "⚽ [03:30 14/12] Porto vs Estrela Amadora (D SPORTS FHD) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/3002/image",
-          "competition": "Liga Portugal",
-          "group": "F4K Sport",
-          "match_key": "14/12_03:30_estrelaamadora_porto"
-        },
-        {
-          "name": "⚽ [03:30 14/12] Porto vs Estrela Amadora (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40Ny9obHMvS0tLS0EubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797224400000&sig=vChfWolfJjtLVnL_6bTBgJ",
-          "logo": "https://img.sofascore.com/api/v1/team/3002/image",
-          "competition": "Liga Portugal",
-          "group": "F4K Sport",
-          "match_key": "14/12_03:30_estrelaamadora_porto"
-        },
-        {
           "name": "⚽ [09:05 14/12] Guadalajara vs Cruz Azul (FOX DEPORTES) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/1938/image",
@@ -1388,6 +1381,14 @@
           "competition": "Liga MX",
           "group": "F4K Sport",
           "match_key": "14/12_09:07_cruzazul_guadalajarachivas"
+        },
+        {
+          "name": "🏆 [03:00 14/12] Utah Utes vs Abilene Christian (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI1NzQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797224400000&sig=_5-hUTt79XrRXTlhxC4Vxp",
+          "logo": "https://img.sofascore.com/api/v1/team/34644/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏀 [06:00 14/12] Bulls vs Rockets (SERVER 1 HD) - F4K Sport",
@@ -2068,19 +2069,43 @@
       "channels": [
         {
           "name": "⚽ [LIVE 14/12] Macara vs Sociedad Deportiva Aucas (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797204971-0-0-2addb9208d32e2af8ed29d555e9b07a7",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797205931-0-0-d91387dac43c405d7a9f2bd52fdb9ccb",
           "logo": "https://sta.vnres.co/file/common/20261209/76126c480190c287854ec57f7c77391d.jpg",
           "competition": "ECU D1",
           "group": "🐿️ SocoLive",
           "match_key": "14/12_LIVE_macara_realsociedad"
         },
         {
+          "name": "🏀 [LIVE 14/12] Chicago Bulls vs Houston Rockets (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797205931-0-0-89fe81156c4adc4fe7bd875fa06bff8b",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "14/12_06:00_nba_bulls_nba_rockets"
+        },
+        {
           "name": "🏀 [LIVE 14/12] Indiana Pacers vs Detroit Pistons (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797204971-0-0-2acbefdeaedb40abb9b76f321712d7e1",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797205931-0-0-2827fd713199095f9df0d5bb6fb2e3f9",
           "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "14/12_05:00_nba_pacers_nba_pistons"
+        },
+        {
+          "name": "🏀 [LIVE 14/12] Chicago Bulls vs Houston Rockets (BLV HENRY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1797205931-0-0-169b9b0b1a4e5b106f6817cc8a91303e",
+          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "14/12_06:00_nba_bulls_nba_rockets"
+        },
+        {
+          "name": "⚽ [LIVE 14/12] Independiente Santa Fe vs Atletico Bucaramanga (BLV NHỊ CA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797205931-0-0-b2b65f48237dfc571f6e4d8fef9227b4",
+          "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
+          "competition": "COL D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "14/12_06:30_atleticobucaramanga_independientesantafe"
         }
       ]
     }
@@ -2412,12 +2437,12 @@
       "away_team": "Toronto Raptors",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-      "home_score": "95",
-      "away_score": "93",
+      "home_score": "106",
+      "away_score": "101",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "8:09 - 4th",
+      "detail": "2:39 - 4th",
       "date": "2026-12-13T20:30Z"
     },
     {
@@ -2425,12 +2450,12 @@
       "away_team": "Detroit Pistons",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-      "home_score": "26",
-      "away_score": "26",
+      "home_score": "46",
+      "away_score": "38",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "11:23 - 2nd",
+      "detail": "5:24 - 2nd",
       "date": "2026-12-13T22:00Z"
     },
     {
