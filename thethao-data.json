@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 16:21:09",
+  "updated_at": "2026-12-13 16:36:07",
   "live_events": [
     {
       "key": "13/12_17:00_thanhhoa_tphcm",
@@ -2023,9 +2023,9 @@
       "number": 28
     },
     {
-      "key": "15/12_03:00_celtavigo_espanyol",
-      "match_key": "15/12_03:00_celtavigo_espanyol",
-      "c_home": "espanyol",
+      "key": "15/12_03:00_celtavigo_rcdespanyoldebarcelona",
+      "match_key": "15/12_03:00_celtavigo_rcdespanyoldebarcelona",
+      "c_home": "rcdespanyoldebarcelona",
       "c_away": "celtavigo",
       "homeTeam": "Espanyol",
       "awayTeam": "Celta Vigo",
@@ -2041,6 +2041,17 @@
       "isCompleted": false,
       "sources": [
         {
+          "name": "⚽ [03:00 15/12] Rcd Espanyol De Barcelona Vs Rc Celta (BLV Gà Siêu Mõm) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/300523.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/3f3a136c558e4aefa30f173ea58e8490.png",
+          "home_logo": "https://img.cltvap.cc/football/team/4cafa9091c17436c940653e5d9982aed.png",
+          "away_logo": "https://img.cltvap.cc/football/team/4cae02e963f046f381c25a5d16039d0b.png",
+          "competition": "Spanish La Liga",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "15/12_03:00_celtavigo_rcdespanyoldebarcelona"
+        },
+        {
           "name": "⚽ [03:00 15/12] Espanyol vs Celta Vigo (BLV Xôi Gấc) - Xôi Chè",
           "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
           "logo": "https://apiv3.apifootball.com/badges/7268_espanyol.jpg",
@@ -2049,7 +2060,7 @@
           "competition": "La Liga",
           "group": "🍵 Xôi Chè TV",
           "ref": "https://xoiche.live/",
-          "match_key": "15/12_03:00_celtavigo_espanyol"
+          "match_key": "15/12_03:00_celtavigo_rcdespanyoldebarcelona"
         }
       ],
       "displayTitle": "⚽ [03:00 15/12] Espanyol vs Celta Vigo",
@@ -2810,70 +2821,6 @@
     {
       "name": "F4K Sport",
       "channels": [
-        {
-          "name": "🏆 [09:20 13/12] AUS vs NZ (WILLOW FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/63zkowywac/out/v1/ac4b041175cf47a395e65598a9c8b2b3/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [09:20 13/12] AUS vs NZ (TNT SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [09:20 13/12] AUS vs NZ (FANCODE FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [09:20 13/12] AUS vs NZ (WILLOW ALT) - F4K Sport",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/63zkowywac/out/v1/ac4b041175cf47a395e65598a9c8b2b3/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [09:20 13/12] AUS vs NZ (TAPMAD FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YWJiY2ZmMzFlYTU0MGE4MWMyYjQxYjc2MC8wMWExNGFiYzA2NDIxNTY3ZWU5MzFlMTA5ZmE1NzcvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8ifQ.m3u8?exp=1797177600000&sig=IZF7reml0hTdojyKDZVOmV",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [09:20 13/12] AUS vs NZ (TEN SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3Rlbi1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1797177600000&sig=avZHVQqlZUWV23Fez6JH04",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [09:20 13/12] AUS vs NZ (PTV SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3B0di1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1797177600000&sig=CHMIPnOnaH7lMW7ajWuvEV",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [09:20 13/12] AUS vs NZ (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMva3l5eUFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797177600000&sig=TWsSYrvqi2eyI1-iOh54Is",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
         {
           "name": "🏆 [10:15 13/12] UGA vs KUW (ICC TV FHD) - F4K Sport",
           "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797160095~acl=*%2Fchannel(vcg-01-ch-hd-06)%2F*~id=96bc7139-3edd-47ca-8f83-cfabcae165c5~data=hdntl,QjtJTg%3D%3D~hmac=d3f496d4d01ff9d51c7589744c169d7721797972cf681c5ee18646e7d7fc4cd4/manifest.mpd",
@@ -5093,27 +5040,27 @@
       "channels": [
         {
           "name": "⚽ [LIVE 13/12] Java United F.C. vs Persatuan Sepakbola Makassar (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797157210-0-0-e4879aedaeb2d664192e551e95198643",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797158111-0-0-3e66516126967f0d56eeeb2e39cbc5d1",
           "logo": "https://sta.vnres.co/file/common/20261209/76126c480190c287854ec57f7c77391d.jpg",
           "competition": "IDN D1",
           "group": "🐿️ SocoLive",
           "match_key": "13/12_15:30_javaunited_persatuansepakbolamakassar"
         },
         {
-          "name": "⚽ [LIVE 13/12] KCC Egis vs KoGas (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797157211-0-0-ac9cd17e1c4ee3c8156165f358516877",
-          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
-          "competition": "KBL",
-          "group": "🐿️ SocoLive",
-          "match_key": "13/12_LIVE_kccegis_kogas"
-        },
-        {
           "name": "⚽ [LIVE 13/12] Perth Lynx W vs Tasmania Jewels W (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797157210-0-0-089645c958f8618a56b54c9481b5511a",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797158110-0-0-90dbfba0fa0407e73cb089e11e735c97",
           "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "WNBL",
           "group": "🐿️ SocoLive",
           "match_key": "13/12_LIVE_perthlynxw_tasmaniajewelsw"
+        },
+        {
+          "name": "⚽ [LIVE 13/12] Turk Telekom vs Trabzonspor (BLV ZERO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797158110-0-0-6bc6936b2a8ea331901e8424d051a66f",
+          "logo": "https://sta.vnres.co/file/common/20261206/a678c629e9edaa512d00e57029917151.jpg",
+          "competition": "Super Ligi",
+          "group": "🐿️ SocoLive",
+          "match_key": "13/12_LIVE_trabzonspor_turktelekom"
         }
       ]
     }
