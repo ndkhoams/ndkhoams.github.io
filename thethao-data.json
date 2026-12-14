@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 00:10:14",
+  "updated_at": "2026-12-15 00:25:12",
   "live_events": [
     {
       "key": "15/12_00:30_atalanta_genoa",
@@ -16,7 +16,7 @@
       "league": "SERIE_A",
       "leagueName": "Serie A",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_seriea",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -42,8 +42,8 @@
           "match_key": "15/12_00:30_atalanta_genoa"
         },
         {
-          "name": "⚽ [00:30 15/12] Atalanta vs Genoa (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9yers3oton/out/v1/07fa5610054e44f29bd5b1fef79c3e9b/cenc.mpd",
+          "name": "⚽ [00:30 15/12] Atalanta vs Genoa (beIN ENGLISH FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2686/image",
           "competition": "Serie A 🇮🇹",
           "group": "F4K Sport",
@@ -51,8 +51,8 @@
           "match_key": "15/12_00:30_atalanta_genoa"
         },
         {
-          "name": "⚽ [00:30 15/12] Atalanta vs Genoa (beIN ENGLISH FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "name": "⚽ [00:30 15/12] Atalanta vs Genoa (DAZN ITALIA) - F4K Sport",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9yers3oton/out/v1/07fa5610054e44f29bd5b1fef79c3e9b/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2686/image",
           "competition": "Serie A 🇮🇹",
           "group": "F4K Sport",
@@ -165,7 +165,7 @@
           "match_key": "15/12_00:30_atalanta_genoa"
         }
       ],
-      "displayTitle": "⚽ [00:30 15/12] Atalanta vs Genoa",
+      "displayTitle": "🔴 [00:30 15/12] Atalanta vs Genoa",
       "number": 1
     },
     {
@@ -1267,6 +1267,16 @@
       "name": "🐔 Gà Vàng / Tiếu Lâm",
       "channels": [
         {
+          "name": "⚽ [00:30 15/12] Atalanta Vs Genoa (BLV Gà Siêu Gáy) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
+          "home_logo": "https://img.cltvap.cc/football/team/1fb162414c1d48018423ea8b749ac1b8.png",
+          "away_logo": "https://img.cltvap.cc/football/team/0bb9d6f52ebc48018824c0e63bd5479d.png",
+          "competition": "Italian Serie A",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "15/12_00:30_atalanta_genoa"
+        },
+        {
           "name": "⚽ [00:00 15/12] Gaziantep Futbol Kulb Vs Besiktas Jk (BLV Gà Siêu Tốc) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/307240.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/88c3b85732ee112ba91f7868272d1aa1.png",
@@ -1285,16 +1295,6 @@
           "competition": "Greek Super League",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "15/12_00:00_aekifisias_oficrete"
-        },
-        {
-          "name": "⚽ [00:30 15/12] Atalanta Vs Genoa (BLV Gà Siêu Gáy) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
-          "home_logo": "https://img.cltvap.cc/football/team/1fb162414c1d48018423ea8b749ac1b8.png",
-          "away_logo": "https://img.cltvap.cc/football/team/0bb9d6f52ebc48018824c0e63bd5479d.png",
-          "competition": "Italian Serie A",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "15/12_00:30_atalanta_genoa"
         },
         {
           "name": "⚽ [00:30 15/12] Fc Otelul Galati Vs Petrolul Ploiesti (BLV Gà Siêu Tồ) - Gà Vàng",
@@ -1742,6 +1742,16 @@
           "match_key": "15/12_23:00_levskisofia_ludogoretsrazgrad"
         },
         {
+          "name": "⚽ [00:30 16/12] Al Ahli SC vs Al Ettifaq (BLV Khô Mật) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/359_al-ahli.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/359_al-ahli.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/6329_al-ettifaq.jpg",
+          "competition": "Saudi League",
+          "group": "🍵 Xôi Chè TV",
+          "match_key": "16/12_00:30_alahli_alettifaq"
+        },
+        {
           "name": "⚽ [03:00 16/12] Antequera vs Villarreal (BLV Xôi Gấc) - Xôi Chè",
           "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
           "logo": "https://apiv3.apifootball.com/badges/7126_antequera.jpg",
@@ -1799,16 +1809,16 @@
           "match_key": "15/12_00:00_besiktasjk_gaziantepfutbolkulb"
         },
         {
-          "name": "⚽ [00:30 15/12] Atalanta vs Genoa (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9yers3oton/out/v1/07fa5610054e44f29bd5b1fef79c3e9b/cenc.mpd",
+          "name": "⚽ [00:30 15/12] Atalanta vs Genoa (beIN ENGLISH FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2686/image",
           "competition": "Serie A 🇮🇹",
           "group": "F4K Sport",
           "match_key": "15/12_00:30_atalanta_genoa"
         },
         {
-          "name": "⚽ [00:30 15/12] Atalanta vs Genoa (beIN ENGLISH FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "name": "⚽ [00:30 15/12] Atalanta vs Genoa (DAZN ITALIA) - F4K Sport",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9yers3oton/out/v1/07fa5610054e44f29bd5b1fef79c3e9b/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2686/image",
           "competition": "Serie A 🇮🇹",
           "group": "F4K Sport",
@@ -3265,7 +3275,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 15/12] Gaziantep Futbol Kulübü vs Besiktas JK (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797271751-0-0-1f9d3db4f7eec410b96bac67552429f1",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797272651-0-0-0904c422bc2f99788807fa942bb8b8bc",
           "logo": "https://sta.vnres.co/file/common/20261215/021b71e3d462274a588d591ef3103e67.jpg",
           "competition": "TUR D1",
           "group": "🐿️ SocoLive",
@@ -3273,7 +3283,7 @@
         },
         {
           "name": "⚽ [LIVE 15/12] FC Otelul Galati vs Petrolul Ploiesti (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797271751-0-0-4e3c39d2cd0cf6d6fdf0a35d07fa05c9",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797272651-0-0-94a62f7657c54aa3f00b0cefc46d4c66",
           "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
           "competition": "ROM D1",
           "group": "🐿️ SocoLive",
