@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 22:19:25",
+  "updated_at": "2026-12-15 22:34:23",
   "live_events": [
     {
       "key": "16/12_18:00_danang_slna",
@@ -220,6 +220,39 @@
       "number": 5
     },
     {
+      "key": "17/12_18:00_hatinh_ninhbinh",
+      "match_key": "17/12_18:00_hatinh_ninhbinh",
+      "c_home": "hatinh",
+      "c_away": "ninhbinh",
+      "homeTeam": "Ha Tinh",
+      "awayTeam": "Ninh Binh",
+      "homeLogo": "https://img.cltvap.cc/football/team/83dd94c5ca68e8f9a3980f036afcb511.png",
+      "awayLogo": "https://img.cltvap.cc/football/team/5452226660be0829fdb40967dd4b0b77.png",
+      "time": "18:00",
+      "date": "17/12",
+      "timestamp": 1797505200000,
+      "league": "VLEAGUE",
+      "leagueName": "V-League 1",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_vleague",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [18:00 17/12] Hong Linh Ha Tinh Vs Ninh Binh Fc (BLV Gà Siêu Son) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/306290.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/0402fbeb5c375de21ee74f868d2b5f0b.png",
+          "home_logo": "https://img.cltvap.cc/football/team/83dd94c5ca68e8f9a3980f036afcb511.png",
+          "away_logo": "https://img.cltvap.cc/football/team/5452226660be0829fdb40967dd4b0b77.png",
+          "competition": "Vietnam National Champion League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "17/12_18:00_hatinh_ninhbinh"
+        }
+      ],
+      "displayTitle": "⚽ [18:00 17/12] Ha Tinh vs Ninh Binh",
+      "number": 6
+    },
+    {
       "key": "17/12_19:15_cahn_haiphong",
       "match_key": "17/12_19:15_cahn_haiphong",
       "c_home": "cahn",
@@ -250,7 +283,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 17/12] CAHN vs Hai Phong",
-      "number": 6
+      "number": 7
     }
   ],
   "source_groups": [
@@ -1460,16 +1493,14 @@
           "url": "https://live05.wecile.app/live/14830711.m3u8",
           "logo": "https://img.cltvap.cc/football/team/0d3bb2d6888675737416820204aa951f.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "15/12_20:00_nagaland_sreenidideccan33tv"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [20:00 15/12] Nagaland vs Sreenidi Deccan (BLV GIÀ LÀNG) [hls 2] - Cola TV",
           "url": "https://live05.yefpwmc.app/live/14830711_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/0d3bb2d6888675737416820204aa951f.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "15/12_20:00_nagaland_sreenidideccan33tv"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [21:00 15/12] CLB U23 Benfica vs CLB U23 Portimonense (BLV 247) [hls] - Cola TV",
@@ -1842,8 +1873,7 @@
           "url": "https://live2.zktsva.app/live/301263.m3u8",
           "logo": "https://img.cltvap.cc/football/team/0d3bb2d6888675737416820204aa951f.png",
           "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "15/12_20:00_nagaland_sreenidideccan33tv"
+          "group": "⚡ Gà Vàng 33 TV"
         },
         {
           "name": "⚽ [21:00 15/12] Benfica U23 vs Portimonense U23 (BLV Gà Siêu Kiêu) [hls] - Gà Vàng 33 TV",
@@ -2122,15 +2152,23 @@
       "channels": [
         {
           "name": "⚽ [LIVE 15/12] Benfica U23 vs Portimonense U23 (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797351491-0-0-3f4f716c6f2a887fa0467ba10ebc8fc0",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797352391-0-0-7e3580ffb7c94e1c29f752eeaef98dee",
           "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "POR LRU23",
           "group": "🐿️ SocoLive",
           "match_key": "15/12_21:00_benfica_youth_portimonenseu23_youth"
         },
         {
+          "name": "⚽ [LIVE 15/12] Levski Sofia vs Ludogorets Razgrad (BLV CACAO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797352391-0-0-4fd92b774d34924f9879a7f5b2d2e640",
+          "logo": "https://sta.vnres.co/file/common/20261215/508baf0a78e8837e2da382818ff8acb8.jpg",
+          "competition": "BUL Cup",
+          "group": "🐿️ SocoLive",
+          "match_key": "15/12_23:00_levskisofia_ludogoretsrazgrad"
+        },
+        {
           "name": "⚽ [LIVE 15/12] Benfica U23 vs Portimonense U23 (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797351491-0-0-d1ee70d633a79661c7918c337861c9d8",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797352391-0-0-9ad1101d6b817845137bf933481bded2",
           "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
           "competition": "POR LRU23",
           "group": "🐿️ SocoLive",
