@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 07:17:26",
+  "updated_at": "2026-12-15 07:32:29",
   "live_events": [
     {
       "key": "15/12_07:00_nba_hornets_nba_raptors",
@@ -61,7 +61,7 @@
         },
         {
           "name": "🏀 [LIVE 15/12] Charlotte Hornets vs Toronto Raptors (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797297371-0-0-979acdfc37986fb5e01dc06913af0286",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797298271-0-0-ad3f2aa54b075509657546ba873e5612",
           "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -70,7 +70,7 @@
         },
         {
           "name": "🏀 [LIVE 15/12] Charlotte Hornets vs Toronto Raptors (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797297371-0-0-1dac47d482b32f5570d8fa5a91d63d3c",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797298271-0-0-e12c8c4409bd17b4a96720eaaeefd8c4",
           "logo": "https://sta.vnres.co/file/common/20261206/a678c629e9edaa512d00e57029917151.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -272,6 +272,16 @@
       "isCompleted": false,
       "sources": [
         {
+          "name": "🏀 [07:30 15/12] Celtics vs Wizards (NBA PASS FHD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9hZG1pbjIuZm9ybWF0dXJhbWF4aS5jb20uYnIvbmJhNC5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cHM6Ly9yb3hpZXN0cmVhbXMuaW5mby8iLCJvIjoiaHR0cHM6Ly9yb3hpZXN0cmVhbXMuaW5mbyJ9.m3u8?exp=1797318000000&sig=8srJIyuTzGx0IwQcaqCQQD",
+          "logo": "https://img.sofascore.com/api/v1/team/3422/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "15/12_07:30_nba_celtics_nba_wizards"
+        },
+        {
           "name": "🏀 [07:30 15/12] Celtics vs Wizards (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI2NDUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797318000000&sig=4NUl_OL7kJJg5WPdn31ZUI",
           "logo": "https://img.sofascore.com/api/v1/team/3422/image",
@@ -284,6 +294,26 @@
         {
           "name": "🏀 [07:30 15/12] Celtics vs Wizards (SERVER 2 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI2NTIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797318000000&sig=6F4MxT_zfeyi4iWmS1G7sz",
+          "logo": "https://img.sofascore.com/api/v1/team/3422/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "15/12_07:30_nba_celtics_nba_wizards"
+        },
+        {
+          "name": "🏀 [07:30 15/12] Celtics vs Wizards (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS8xMGJlY2E0ZC04OGU5LTQ4ZmQtYmI4Ny1lOGViMzgyN2Y5YzgvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797318000000&sig=Ch23fRn_wlDrNOlSeOEvZH",
+          "logo": "https://img.sofascore.com/api/v1/team/3422/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "15/12_07:30_nba_celtics_nba_wizards"
+        },
+        {
+          "name": "🏀 [07:30 15/12] Celtics vs Wizards (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvSkpKSkEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797318000000&sig=iQY-8Ubb7tmBABvd7gyq02",
           "logo": "https://img.sofascore.com/api/v1/team/3422/image",
           "competition": "NBA",
           "group": "F4K Sport",
@@ -310,18 +340,18 @@
           "match_key": "15/12_07:30_nba_celtics_nba_wizards"
         },
         {
-          "name": "🏀 [LIVE 15/12] Boston Celtics vs Washington Wizards (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797297371-0-0-4ecb0e31efb5eb0d0121e96c1a51f8cd",
-          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "name": "🏀 [LIVE 15/12] Boston Celtics vs Washington Wizards (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797298271-0-0-2b8ec13ee2d080dcb3c5ef2b028cc7d7",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
           "match_key": "15/12_07:30_nba_celtics_nba_wizards"
         },
         {
-          "name": "🏀 [LIVE 15/12] Boston Celtics vs Washington Wizards (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797297371-0-0-2e425c031f9599a89c16a300b4785a1b",
-          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "name": "🏀 [LIVE 15/12] Boston Celtics vs Washington Wizards (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797298271-0-0-15e268f072bc1dd2e64ae3873bd6bf2e",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
@@ -330,6 +360,70 @@
       ],
       "displayTitle": "🏀 [07:30 15/12] Boston Celtics vs Washington Wizards",
       "number": 4
+    },
+    {
+      "key": "15/12_08:00_nba_bulls_nba_heat",
+      "match_key": "15/12_08:00_nba_bulls_nba_heat",
+      "c_home": "nba_bulls",
+      "c_away": "nba_heat",
+      "homeTeam": "Chicago Bulls",
+      "awayTeam": "Miami Heat",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+      "time": "08:00",
+      "date": "15/12",
+      "timestamp": 1797296400000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "🏀 [08:00 15/12] Bulls vs Heat (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI2NDgvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797318000000&sig=O2t2eivGQ9u6QaOOrsVApR",
+          "logo": "https://img.sofascore.com/api/v1/team/3409/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "15/12_08:00_nba_bulls_nba_heat"
+        }
+      ],
+      "displayTitle": "🏀 [08:00 15/12] Chicago Bulls vs Miami Heat",
+      "number": 5
+    },
+    {
+      "key": "15/12_08:00_nba_bucks_nba_mavericks",
+      "match_key": "15/12_08:00_nba_bucks_nba_mavericks",
+      "c_home": "nba_mavericks",
+      "c_away": "nba_bucks",
+      "homeTeam": "Dallas Mavericks",
+      "awayTeam": "Milwaukee Bucks",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+      "time": "08:00",
+      "date": "15/12",
+      "timestamp": 1797296400000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "🏀 [08:00 15/12] Mavericks vs Bucks (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI2NDkvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797318000000&sig=EAO0zFv5C3CeZuKInrVGIN",
+          "logo": "https://img.sofascore.com/api/v1/team/3411/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "15/12_08:00_nba_bucks_nba_mavericks"
+        }
+      ],
+      "displayTitle": "🏀 [08:00 15/12] Dallas Mavericks vs Milwaukee Bucks",
+      "number": 6
     },
     {
       "key": "15/12_08:00_nba_grizzlies_nba_warriors",
@@ -350,6 +444,16 @@
       "isCompleted": false,
       "sources": [
         {
+          "name": "🏀 [08:00 15/12] Grizzlies vs Warriors (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI2NTEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797318000000&sig=Wy6g2NLdO9O97pMYQWrg0m",
+          "logo": "https://img.sofascore.com/api/v1/team/3415/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "15/12_08:00_nba_grizzlies_nba_warriors"
+        },
+        {
           "name": "🏀 [08:00 15/12] Memphis Grizzlies vs Golden State Warriors (BLV TARZAAN) [hls] - Cola TV",
           "url": "https://live05.wecile.app/live/56998120.m3u8",
           "logo": "https://img.cltvap.cc/basketball/team/5150102b33043405b63b2e7c72759fa8.png!w80",
@@ -369,7 +473,7 @@
         }
       ],
       "displayTitle": "🏀 [08:00 15/12] Memphis Grizzlies vs Golden State Warriors",
-      "number": 5
+      "number": 7
     },
     {
       "key": "15/12_08:30_nba_knicks_nba_rockets",
@@ -409,7 +513,7 @@
         }
       ],
       "displayTitle": "🏀 [08:30 15/12] Houston Rockets vs New York Knicks",
-      "number": 6
+      "number": 8
     },
     {
       "key": "15/12_09:00_nba_jazz_nba_timberwolves",
@@ -449,7 +553,7 @@
         }
       ],
       "displayTitle": "🏀 [09:00 15/12] Utah Jazz vs Minnesota Timberwolves",
-      "number": 7
+      "number": 9
     },
     {
       "key": "16/12_18:00_danang_slna",
@@ -482,7 +586,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 16/12] SLNA vs Da Nang",
-      "number": 8
+      "number": 10
     },
     {
       "key": "16/12_18:00_bacninh_namdinh",
@@ -526,7 +630,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 16/12] Nam Dinh vs Bac Ninh",
-      "number": 9
+      "number": 11
     },
     {
       "key": "17/12_02:30_crystalpalace_sunderland",
@@ -559,7 +663,7 @@
         }
       ],
       "displayTitle": "⚽ [02:30 17/12] Crystal Palace vs Sunderland",
-      "number": 10
+      "number": 12
     },
     {
       "key": "17/12_03:00_bournemouth_liverpool",
@@ -592,7 +696,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 17/12] Liverpool vs Bournemouth",
-      "number": 11
+      "number": 13
     }
   ],
   "source_groups": [
@@ -1140,6 +1244,15 @@
           "match_key": "15/12_07:00_flyers_panthers"
         },
         {
+          "name": "🏀 [07:30 15/12] Celtics vs Wizards (NBA PASS FHD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9hZG1pbjIuZm9ybWF0dXJhbWF4aS5jb20uYnIvbmJhNC5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cHM6Ly9yb3hpZXN0cmVhbXMuaW5mby8iLCJvIjoiaHR0cHM6Ly9yb3hpZXN0cmVhbXMuaW5mbyJ9.m3u8?exp=1797318000000&sig=8srJIyuTzGx0IwQcaqCQQD",
+          "logo": "https://img.sofascore.com/api/v1/team/3422/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "15/12_07:30_nba_celtics_nba_wizards"
+        },
+        {
           "name": "🏀 [07:30 15/12] Celtics vs Wizards (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI2NDUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797318000000&sig=4NUl_OL7kJJg5WPdn31ZUI",
           "logo": "https://img.sofascore.com/api/v1/team/3422/image",
@@ -1151,6 +1264,24 @@
         {
           "name": "🏀 [07:30 15/12] Celtics vs Wizards (SERVER 2 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI2NTIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797318000000&sig=6F4MxT_zfeyi4iWmS1G7sz",
+          "logo": "https://img.sofascore.com/api/v1/team/3422/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "15/12_07:30_nba_celtics_nba_wizards"
+        },
+        {
+          "name": "🏀 [07:30 15/12] Celtics vs Wizards (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS8xMGJlY2E0ZC04OGU5LTQ4ZmQtYmI4Ny1lOGViMzgyN2Y5YzgvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797318000000&sig=Ch23fRn_wlDrNOlSeOEvZH",
+          "logo": "https://img.sofascore.com/api/v1/team/3422/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "15/12_07:30_nba_celtics_nba_wizards"
+        },
+        {
+          "name": "🏀 [07:30 15/12] Celtics vs Wizards (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvSkpKSkEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797318000000&sig=iQY-8Ubb7tmBABvd7gyq02",
           "logo": "https://img.sofascore.com/api/v1/team/3422/image",
           "competition": "NBA",
           "group": "F4K Sport",
@@ -1176,6 +1307,15 @@
           "match_key": "15/12_07:30_canadiens_oilers"
         },
         {
+          "name": "🏒 [07:30 15/12] Canadiens vs Oilers (NHL PASS FHD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9hZG1pbjIuZm9ybWF0dXJhbWF4aS5jb20uYnIvbmhsMy5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cHM6Ly9yb3hpZXN0cmVhbXMuaW5mby8iLCJvIjoiaHR0cHM6Ly9yb3hpZXN0cmVhbXMuaW5mbyJ9.m3u8?exp=1797318000000&sig=wEzbEaVerVyAdhqkC47SjA",
+          "logo": "https://img.sofascore.com/api/v1/team/3690/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "15/12_07:30_canadiens_oilers"
+        },
+        {
           "name": "🏒 [07:30 15/12] Canadiens vs Oilers (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI2NDcvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797318000000&sig=lKo5GNAX01eDefV7MKgTlG",
           "logo": "https://img.sofascore.com/api/v1/team/3690/image",
@@ -1183,6 +1323,51 @@
           "group": "F4K Sport",
           "sport": "HOCKEY",
           "match_key": "15/12_07:30_canadiens_oilers"
+        },
+        {
+          "name": "🏒 [07:30 15/12] Canadiens vs Oilers (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS9lMDI4ZWVhNy0wYzgxLTRiODItOTcxYy02YjRlYmI0Mjc2OTcvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797318000000&sig=Gnq75_bexbRak8gVeCTtFU",
+          "logo": "https://img.sofascore.com/api/v1/team/3690/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "15/12_07:30_canadiens_oilers"
+        },
+        {
+          "name": "🏀 [08:00 15/12] Bulls vs Heat (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI2NDgvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797318000000&sig=O2t2eivGQ9u6QaOOrsVApR",
+          "logo": "https://img.sofascore.com/api/v1/team/3409/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "15/12_08:00_nba_bulls_nba_heat"
+        },
+        {
+          "name": "🏀 [08:00 15/12] Mavericks vs Bucks (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI2NDkvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797318000000&sig=EAO0zFv5C3CeZuKInrVGIN",
+          "logo": "https://img.sofascore.com/api/v1/team/3411/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "15/12_08:00_nba_bucks_nba_mavericks"
+        },
+        {
+          "name": "🏀 [08:00 15/12] Grizzlies vs Warriors (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI2NTEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797318000000&sig=Wy6g2NLdO9O97pMYQWrg0m",
+          "logo": "https://img.sofascore.com/api/v1/team/3415/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "15/12_08:00_nba_grizzlies_nba_warriors"
+        },
+        {
+          "name": "🥊 [08:00 15/12] WWE vs RAW (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI2NTQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797318000000&sig=cvPw8g_9MjX6qNftaRPHuP",
+          "logo": "https://www.wwe.com/f/styles/medium/public/2026/11/John_Cena_Classic_2026_Logo_0.png",
+          "competition": "WWE",
+          "group": "F4K Sport",
+          "sport": "MMA",
+          "match_key": "15/12_08:00_raw_wwe"
         },
         {
           "name": "🥊 [08:00 15/12] WWE vs RAW (NETFLIX PPV FHD) - F4K Sport",
@@ -2000,16 +2185,8 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "🏀 [LIVE 15/12] Boston Celtics vs Washington Wizards (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797297371-0-0-4ecb0e31efb5eb0d0121e96c1a51f8cd",
-          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "15/12_07:30_nba_celtics_nba_wizards"
-        },
-        {
           "name": "🏀 [LIVE 15/12] Charlotte Hornets vs Toronto Raptors (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797297371-0-0-979acdfc37986fb5e01dc06913af0286",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797298271-0-0-ad3f2aa54b075509657546ba873e5612",
           "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -2017,7 +2194,7 @@
         },
         {
           "name": "🏀 [LIVE 15/12] Boston Celtics vs Washington Wizards (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797297371-0-0-2e425c031f9599a89c16a300b4785a1b",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797298271-0-0-2b8ec13ee2d080dcb3c5ef2b028cc7d7",
           "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -2025,15 +2202,23 @@
         },
         {
           "name": "🏀 [LIVE 15/12] Charlotte Hornets vs Toronto Raptors (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797297371-0-0-1dac47d482b32f5570d8fa5a91d63d3c",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797298271-0-0-e12c8c4409bd17b4a96720eaaeefd8c4",
           "logo": "https://sta.vnres.co/file/common/20261206/a678c629e9edaa512d00e57029917151.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "15/12_07:00_nba_hornets_nba_raptors"
         },
         {
+          "name": "🏀 [LIVE 15/12] Boston Celtics vs Washington Wizards (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797298271-0-0-15e268f072bc1dd2e64ae3873bd6bf2e",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "15/12_07:30_nba_celtics_nba_wizards"
+        },
+        {
           "name": "⚽ [LIVE 15/12] Univ Catolica vs Everton CD (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797297371-0-0-d8cd1bbad0ad90ec85a0505308a97782",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797298271-0-0-ecaf435b46899766f90281a0043c9a80",
           "logo": "https://sta.vnres.co/file/common/20261209/76126c480190c287854ec57f7c77391d.jpg",
           "competition": "CHI D1",
           "group": "🐿️ SocoLive",
@@ -2257,12 +2442,12 @@
       "away_team": "Toronto Raptors",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-      "home_score": "7",
-      "away_score": "6",
+      "home_score": "21",
+      "away_score": "21",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "8:47 - 1st",
+      "detail": "1:55 - 1st",
       "date": "2026-12-15T00:00Z"
     },
     {
@@ -2270,12 +2455,12 @@
       "away_team": "Brooklyn Nets",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-      "home_score": "3",
-      "away_score": "2",
+      "home_score": "21",
+      "away_score": "11",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "9:22 - 1st",
+      "detail": "4:02 - 1st",
       "date": "2026-12-15T00:00Z"
     },
     {
@@ -2283,12 +2468,12 @@
       "away_team": "Philadelphia 76ers",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-      "home_score": "16",
-      "away_score": "9",
+      "home_score": "26",
+      "away_score": "26",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "6:30 - 1st",
+      "detail": "1:42 - 1st",
       "date": "2026-12-15T00:00Z"
     },
     {
