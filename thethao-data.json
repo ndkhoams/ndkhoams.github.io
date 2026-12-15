@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 23:04:38",
+  "updated_at": "2026-12-15 23:19:26",
   "live_events": [
     {
       "key": "16/12_07:00_bruins_panthers",
@@ -172,8 +172,8 @@
       "c_away": "nba_spurs",
       "homeTeam": "Cleveland Cavaliers",
       "awayTeam": "San Antonio Spurs",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
       "time": "08:00",
       "date": "16/12",
       "timestamp": 1797382800000,
@@ -234,8 +234,8 @@
       "c_away": "nba_nuggets",
       "homeTeam": "Portland Trail Blazers",
       "awayTeam": "Denver Nuggets",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
       "time": "11:00",
       "date": "16/12",
       "timestamp": 1797393600000,
@@ -739,8 +739,8 @@
           "match_key": "16/12_03:00_cartagena_sevilla"
         },
         {
-          "name": "⚽ [03:00 16/12] Antequera Cf Vs Villarreal Cf (BLV Gà Siêu Nhí) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/301263.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "name": "⚽ [03:00 16/12] Antequera Cf Vs Villarreal Cf (BLV Gà Siêu Mõm) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/300523.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/7067abeb61660895f3ca0227675ef16f.png",
           "home_logo": "https://img.cltvap.cc/football/team/3ce8a0b3d4f346dda8a2f11f3bda7bdf.png",
           "away_logo": "https://img.cltvap.cc/football/team/c23f7906c95f439eafebb8575c30e7e3.png",
@@ -1187,6 +1187,86 @@
           "competition": "Pro League 🇸🇦",
           "group": "F4K Sport",
           "match_key": "16/12_00:00_alahli_alettifaq"
+        },
+        {
+          "name": "⚽ [01:00 16/12] Europa vs Málaga (FANCODE FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/135672/image",
+          "competition": "Copa Del Rey 🇪🇸",
+          "group": "F4K Sport",
+          "match_key": "16/12_01:00_ceeuropa_malaga"
+        },
+        {
+          "name": "⚽ [01:00 16/12] Zamora vs Real Betis (PREMIER SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/24379/image",
+          "competition": "Copa Del Rey 🇪🇸",
+          "group": "F4K Sport",
+          "match_key": "16/12_01:00_betis_zamora"
+        },
+        {
+          "name": "⚽ [01:00 16/12] Zamora vs Real Betis (FANCODE FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/24379/image",
+          "competition": "Copa Del Rey 🇪🇸",
+          "group": "F4K Sport",
+          "match_key": "16/12_01:00_betis_zamora"
+        },
+        {
+          "name": "⚽ [03:00 16/12] Real Zaragoza vs Barcelona (PREMIER SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2815/image",
+          "competition": "Copa Del Rey 🇪🇸",
+          "group": "F4K Sport",
+          "match_key": "16/12_03:00_barcelona_realzaragoza"
+        },
+        {
+          "name": "⚽ [03:00 16/12] Real Zaragoza vs Barcelona (FANCODE FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2815/image",
+          "competition": "Copa Del Rey 🇪🇸",
+          "group": "F4K Sport",
+          "match_key": "16/12_03:00_barcelona_realzaragoza"
+        },
+        {
+          "name": "⚽ [03:00 16/12] Man City vs Bradford (beIN ENGLISH FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/17/image",
+          "competition": "EFL Cup 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "group": "F4K Sport",
+          "match_key": "16/12_03:00_bradfordcity_mancity"
+        },
+        {
+          "name": "⚽ [03:00 16/12] Man City vs Bradford (FANCODE FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/17/image",
+          "competition": "EFL Cup 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "group": "F4K Sport",
+          "match_key": "16/12_03:00_bradfordcity_mancity"
+        },
+        {
+          "name": "⚽ [03:00 16/12] Bologna vs Palermo (D SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2685/image",
+          "competition": "Coppa Italia 🇮🇹",
+          "group": "F4K Sport",
+          "match_key": "16/12_03:00_bologna_palermo"
+        },
+        {
+          "name": "⚽ [03:00 16/12] Bologna vs Palermo (ITALIA 1 FHD) - F4K Sport",
+          "url": "https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2685/image",
+          "competition": "Coppa Italia 🇮🇹",
+          "group": "F4K Sport",
+          "match_key": "16/12_03:00_bologna_palermo"
+        },
+        {
+          "name": "⚽ [03:00 16/12] Bologna vs Palermo (SPORT 1 CZ) - F4K Sport",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2685/image",
+          "competition": "Coppa Italia 🇮🇹",
+          "group": "F4K Sport",
+          "match_key": "16/12_03:00_bologna_palermo"
         },
         {
           "name": "🏀 [07:00 16/12] Bruins vs Panthers (NBA PASS FHD) - F4K Sport",
@@ -2869,7 +2949,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 15/12] Levski Sofia vs Ludogorets Razgrad (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797354191-0-0-350504b7a96aa4b6001c7290d90d3419",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797355091-0-0-19e56d945de5e10396c7888637465db4",
           "logo": "https://sta.vnres.co/file/common/20261215/508baf0a78e8837e2da382818ff8acb8.jpg",
           "competition": "BUL Cup",
           "group": "🐿️ SocoLive",
@@ -3067,147 +3147,30 @@
       "date": "2026-12-09T20:00Z"
     },
     {
-      "home_team": "Charlotte Hornets",
-      "away_team": "Toronto Raptors",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-      "home_score": "110",
-      "away_score": "99",
+      "home_team": "Cleveland Cavaliers",
+      "away_team": "San Antonio Spurs",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+      "home_score": "0",
+      "away_score": "0",
       "league": "NBA",
-      "state": "post",
-      "is_completed": true,
-      "detail": "Final",
-      "date": "2026-12-15T00:00Z"
+      "state": "pre",
+      "is_completed": false,
+      "detail": "12/15 - 8:00 PM EST",
+      "date": "2026-12-16T01:00Z"
     },
     {
-      "home_team": "Detroit Pistons",
-      "away_team": "Brooklyn Nets",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-      "home_score": "106",
-      "away_score": "108",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Denver Nuggets",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+      "home_score": "0",
+      "away_score": "0",
       "league": "NBA",
-      "state": "post",
-      "is_completed": true,
-      "detail": "Final",
-      "date": "2026-12-15T00:00Z"
-    },
-    {
-      "home_team": "Orlando Magic",
-      "away_team": "Philadelphia 76ers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-      "home_score": "133",
-      "away_score": "101",
-      "league": "NBA",
-      "state": "post",
-      "is_completed": true,
-      "detail": "Final",
-      "date": "2026-12-15T00:00Z"
-    },
-    {
-      "home_team": "Boston Celtics",
-      "away_team": "Washington Wizards",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-      "home_score": "134",
-      "away_score": "103",
-      "league": "NBA",
-      "state": "post",
-      "is_completed": true,
-      "detail": "Final",
-      "date": "2026-12-15T00:30Z"
-    },
-    {
-      "home_team": "Chicago Bulls",
-      "away_team": "Miami Heat",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-      "home_score": "120",
-      "away_score": "125",
-      "league": "NBA",
-      "state": "post",
-      "is_completed": true,
-      "detail": "Final",
-      "date": "2026-12-15T01:00Z"
-    },
-    {
-      "home_team": "Dallas Mavericks",
-      "away_team": "Milwaukee Bucks",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-      "home_score": "119",
-      "away_score": "104",
-      "league": "NBA",
-      "state": "post",
-      "is_completed": true,
-      "detail": "Final",
-      "date": "2026-12-15T01:00Z"
-    },
-    {
-      "home_team": "Memphis Grizzlies",
-      "away_team": "Golden State Warriors",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-      "home_score": "135",
-      "away_score": "129",
-      "league": "NBA",
-      "state": "post",
-      "is_completed": true,
-      "detail": "Final",
-      "date": "2026-12-15T01:00Z"
-    },
-    {
-      "home_team": "Houston Rockets",
-      "away_team": "New York Knicks",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-      "home_score": "107",
-      "away_score": "113",
-      "league": "NBA",
-      "state": "post",
-      "is_completed": true,
-      "detail": "Final",
-      "date": "2026-12-15T01:30Z"
-    },
-    {
-      "home_team": "Phoenix Suns",
-      "away_team": "Atlanta Hawks",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-      "home_score": "124",
-      "away_score": "106",
-      "league": "NBA",
-      "state": "post",
-      "is_completed": true,
-      "detail": "Final",
-      "date": "2026-12-15T02:00Z"
-    },
-    {
-      "home_team": "Utah Jazz",
-      "away_team": "Minnesota Timberwolves",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-      "home_score": "115",
-      "away_score": "119",
-      "league": "NBA",
-      "state": "post",
-      "is_completed": true,
-      "detail": "Final",
-      "date": "2026-12-15T02:00Z"
-    },
-    {
-      "home_team": "Los Angeles Lakers",
-      "away_team": "New Orleans Pelicans",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-      "home_score": "111",
-      "away_score": "103",
-      "league": "NBA",
-      "state": "post",
-      "is_completed": true,
-      "detail": "Final",
-      "date": "2026-12-15T03:00Z"
+      "state": "pre",
+      "is_completed": false,
+      "detail": "12/15 - 11:00 PM EST",
+      "date": "2026-12-16T04:00Z"
     }
   ]
 }
