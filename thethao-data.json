@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 16:21:28",
+  "updated_at": "2026-12-16 16:36:34",
   "live_events": [
     {
       "key": "16/12_18:00_danang_slna",
@@ -180,17 +180,6 @@
           "match_key": "16/12_18:00_bacninh_namdinh"
         },
         {
-          "name": "⚽ [18:00 16/12] Nam Dinh vs Bac Ninh (BLV Xôi Gấc) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/8060_nam-nh.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/8060_nam-nh.jpg",
-          "away_logo": "https://xoiche.live/media/teams/logos/1793294995035109175_73ac892c.png",
-          "competition": "V.League 1",
-          "group": "🍵 Xôi Chè TV",
-          "ref": "https://xoiche.live/",
-          "match_key": "16/12_18:00_bacninh_namdinh"
-        },
-        {
           "name": "⚽ [18:00 16/12] Nam Dinh vs Bắc Ninh (BLV Chuối Già) [FHD] - Chuối Chiên",
           "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
           "logo": "https://media.chuoichientv.net/media/20251204_035149_f918db1e.png",
@@ -221,6 +210,15 @@
           "competition": "V.League 1",
           "group": "🍌 Chuối Chiên TV",
           "ref": "https://live.chuoichien.tv/",
+          "match_key": "16/12_18:00_bacninh_namdinh"
+        },
+        {
+          "name": "⚽ [18:00 16/12] Nam Dinh vs Bac Ninh (BLV Xôi Gấc) [hls] - Khô Gà TV",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/8060_nam-nh.jpg",
+          "competition": "",
+          "group": "⚡ Khô Gà TV",
+          "ref": "https://tqm-mos.com/",
           "match_key": "16/12_18:00_bacninh_namdinh"
         },
         {
@@ -577,6 +575,39 @@
       "number": 7
     },
     {
+      "key": "18/12_03:00_brighton_panathinaikos",
+      "match_key": "18/12_03:00_brighton_panathinaikos",
+      "c_home": "panathinaikos",
+      "c_away": "brighton",
+      "homeTeam": "Panathinaikos",
+      "awayTeam": "Brighton",
+      "homeLogo": "https://img.cltvap.cc/football/team/bd7aa5be4c2c9a2f20e6597ee2c1738b.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+      "time": "03:00",
+      "date": "18/12",
+      "timestamp": 1797537600000,
+      "league": "UCL",
+      "leagueName": "Champions League",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [03:00 18/12] Panathinaikos Vs Brighton Hove Albion (BLV Gà Siêu Ngố) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/bac4ad312be54f50bffae58c25318e38.png",
+          "home_logo": "https://img.cltvap.cc/football/team/bd7aa5be4c2c9a2f20e6597ee2c1738b.png",
+          "away_logo": "https://img.cltvap.cc/football/team/29083e9b799845be80570fa263aa5be7.png",
+          "competition": "UEFA Champions League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "18/12_03:00_brighton_panathinaikos"
+        }
+      ],
+      "displayTitle": "⚽ [03:00 18/12] Panathinaikos vs Brighton",
+      "number": 8
+    },
+    {
       "key": "18/12_03:00_atalanta_mjallbyaif",
       "match_key": "18/12_03:00_atalanta_mjallbyaif",
       "c_home": "atalanta",
@@ -607,7 +638,40 @@
         }
       ],
       "displayTitle": "⚽ [03:00 18/12] Atalanta vs Mjallby Aif",
-      "number": 8
+      "number": 9
+    },
+    {
+      "key": "18/12_03:00_egnatia_sportingcp",
+      "match_key": "18/12_03:00_egnatia_sportingcp",
+      "c_home": "sportingcp",
+      "c_away": "egnatia",
+      "homeTeam": "Sporting CP",
+      "awayTeam": "Egnatia",
+      "homeLogo": "https://img.cltvap.cc/football/team/1fe75f826dab40e6e89cbe961c7e9116.png",
+      "awayLogo": "https://img.cltvap.cc/football/team/caa1464dfa3740d8e7ba32959576cb66.png",
+      "time": "03:00",
+      "date": "18/12",
+      "timestamp": 1797537600000,
+      "league": "UCL",
+      "leagueName": "Champions League",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [03:00 18/12] Sporting Braga Vs Egnatia (BLV Gà Siêu Mõm) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/300523.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/bac4ad312be54f50bffae58c25318e38.png",
+          "home_logo": "https://img.cltvap.cc/football/team/1fe75f826dab40e6e89cbe961c7e9116.png",
+          "away_logo": "https://img.cltvap.cc/football/team/caa1464dfa3740d8e7ba32959576cb66.png",
+          "competition": "UEFA Champions League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "18/12_03:00_egnatia_sportingcp"
+        }
+      ],
+      "displayTitle": "⚽ [03:00 18/12] Sporting CP vs Egnatia",
+      "number": 10
     },
     {
       "key": "18/12_19:15_england_viettel",
@@ -640,7 +704,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 18/12] The Cong Viettel vs England",
-      "number": 9
+      "number": 11
     }
   ],
   "source_groups": [
@@ -1153,6 +1217,16 @@
           "match_key": "16/12_15:30_maduraunited_persijajakarta"
         },
         {
+          "name": "⚽ [17:00 16/12] Kashima Antlers vs Machida (BLV Xôi Gấc) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/5053_kashima-antlers.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/5053_kashima-antlers.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/5085_machida-zelvia.jpg",
+          "competition": "J1 League",
+          "group": "🍵 Xôi Chè TV",
+          "match_key": "16/12_17:00_kashimaantlers_machidazelvia"
+        },
+        {
           "name": "⚽ [18:00 16/12] Ho Chi Minh vs Kuching City FC (BLV Khô Cóc) - Xôi Chè",
           "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
           "logo": "https://apiv3.apifootball.com/badges/438_cong-an-h-chi-minh.jpg",
@@ -1161,16 +1235,6 @@
           "competition": "ASEAN Club Championship",
           "group": "🍵 Xôi Chè TV",
           "match_key": "16/12_18:00_kuchingcity_tphcm"
-        },
-        {
-          "name": "⚽ [18:00 16/12] Nam Dinh vs Bac Ninh (BLV Xôi Gấc) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/8060_nam-nh.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/8060_nam-nh.jpg",
-          "away_logo": "https://xoiche.live/media/teams/logos/1793294995035109175_73ac892c.png",
-          "competition": "V.League 1",
-          "group": "🍵 Xôi Chè TV",
-          "match_key": "16/12_18:00_bacninh_namdinh"
         },
         {
           "name": "⚽ [18:00 16/12] Song Lam Nghe An vs Da Nang (BLV Khô Cá) - Xôi Chè",
@@ -3047,11 +3111,35 @@
       "channels": [
         {
           "name": "⚽ [LIVE 16/12] Persija Jakarta vs Madura United (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797416411-0-0-39f65edc7c71498558d8a6312a7d06af",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797417311-0-0-2c7fe8e921263709d19e0e246efffbbb",
           "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "IDN D1",
           "group": "🐿️ SocoLive",
           "match_key": "16/12_15:30_maduraunited_persijajakarta"
+        },
+        {
+          "name": "⚽ [LIVE 16/12] Woori WON W vs S-Birds W (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797417311-0-0-aa88ee7cbd423f36cd9a0ba3b7b3f6cc",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "competition": "WKBL",
+          "group": "🐿️ SocoLive",
+          "match_key": "16/12_LIVE_sbirdsw_wooriwonw"
+        },
+        {
+          "name": "⚽ [LIVE 16/12] KCC Egis vs Anyang JungKwanJang (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797417311-0-0-036dc8187eadc6c52f99ef0f69fd6406",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "KBL",
+          "group": "🐿️ SocoLive",
+          "match_key": "16/12_LIVE_anyangjungkwanjang_kccegis"
+        },
+        {
+          "name": "⚽ [LIVE 16/12] KCC Egis vs Anyang JungKwanJang (BLV ZERO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797417311-0-0-79134a204ab722fc34bafef654177690",
+          "logo": "https://sta.vnres.co/file/common/20261206/a678c629e9edaa512d00e57029917151.jpg",
+          "competition": "KBL",
+          "group": "🐿️ SocoLive",
+          "match_key": "16/12_LIVE_anyangjungkwanjang_kccegis"
         }
       ]
     }
