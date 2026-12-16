@@ -1,132 +1,6 @@
 {
-  "updated_at": "2026-12-16 10:50:27",
+  "updated_at": "2026-12-16 11:05:28",
   "live_events": [
-    {
-      "key": "16/12_08:00_nba_cavaliers_nba_spurs",
-      "match_key": "16/12_08:00_nba_cavaliers_nba_spurs",
-      "c_home": "nba_cavaliers",
-      "c_away": "nba_spurs",
-      "homeTeam": "Cleveland Cavaliers",
-      "awayTeam": "San Antonio Spurs",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-      "time": "08:00",
-      "date": "16/12",
-      "timestamp": 1797382800000,
-      "league": "NBA",
-      "leagueName": "NBA",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "🏀 [08:00 16/12] Cavaliers vs Spurs (TSN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/3432/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "16/12_08:00_nba_cavaliers_nba_spurs"
-        },
-        {
-          "name": "🏀 [08:00 16/12] Cavaliers vs Spurs (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI2OTkvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797415200000&sig=j1UVnkX1axXx8obZRFCO1e",
-          "logo": "https://img.sofascore.com/api/v1/team/3432/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "16/12_08:00_nba_cavaliers_nba_spurs"
-        },
-        {
-          "name": "🏀 [08:00 16/12] Cavaliers vs Spurs (SERVER 2 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MDAvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797415200000&sig=2zj2HyqZEkPaE-ejU_gAnV",
-          "logo": "https://img.sofascore.com/api/v1/team/3432/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "16/12_08:00_nba_cavaliers_nba_spurs"
-        },
-        {
-          "name": "🏀 [08:00 16/12] Cavaliers vs Spurs (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS9hZWU2YWUxNy01ZDkwLTRjMTItOWZhMS0yZjJmNGE1NTE2Y2UvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797415200000&sig=HWJjPgGGRiwotol-xxYqsa",
-          "logo": "https://img.sofascore.com/api/v1/team/3432/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "16/12_08:00_nba_cavaliers_nba_spurs"
-        },
-        {
-          "name": "🏀 [08:00 16/12] Cavaliers vs Spurs (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvRjY2Ni5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797415200000&sig=9EkD1dTesgcCQmkgTCjw8W",
-          "logo": "https://img.sofascore.com/api/v1/team/3432/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "16/12_08:00_nba_cavaliers_nba_spurs"
-        },
-        {
-          "name": "🏀 [LIVE 16/12] Cleveland Cavaliers vs San Antonio Spurs (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1797396551-0-0-2ad3d4c45e911806c183ac400da4cf3b",
-          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "16/12_08:00_nba_cavaliers_nba_spurs"
-        },
-        {
-          "name": "🏀 [LIVE 16/12] Cleveland Cavaliers vs San Antonio Spurs (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797396551-0-0-dfef71782ef7d3d39b8bc9aa47c0f3ea",
-          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "16/12_08:00_nba_cavaliers_nba_spurs"
-        },
-        {
-          "name": "🏀 [LIVE 16/12] Cleveland Cavaliers vs San Antonio Spurs (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797396596-0-0-496725b4696f9af4b4db7f404f9a3249",
-          "logo": "https://sta.vnres.co/file/common/20261206/a678c629e9edaa512d00e57029917151.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "16/12_08:00_nba_cavaliers_nba_spurs"
-        },
-        {
-          "name": "🏀 [LIVE 16/12] Cleveland Cavaliers vs San Antonio Spurs (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797396551-0-0-2361c0c9d149dba36fc231f96bce76a2",
-          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "16/12_08:00_nba_cavaliers_nba_spurs"
-        },
-        {
-          "name": "🏀 [LIVE 16/12] Cleveland Cavaliers vs San Antonio Spurs (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797396595-0-0-2d3c8aedaf48da46d49c42c564b23543",
-          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "16/12_08:00_nba_cavaliers_nba_spurs"
-        },
-        {
-          "name": "🏀 [LIVE 16/12] Cleveland Cavaliers vs San Antonio Spurs (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1797396570-0-0-d3134222a52b59dda81c642c709cd7ab",
-          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "16/12_08:00_nba_cavaliers_nba_spurs"
-        }
-      ],
-      "displayTitle": "🏀 [08:00 16/12] Cleveland Cavaliers vs San Antonio Spurs",
-      "number": 1
-    },
     {
       "key": "16/12_11:00_nba_blazers_nba_nuggets",
       "match_key": "16/12_11:00_nba_blazers_nba_nuggets",
@@ -147,7 +21,7 @@
       "sources": [
         {
           "name": "🏀 [11:00 16/12] Trail Blazers vs Nuggets (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MjUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797415200000&sig=iaH3uXdsbu9MvKHKoRFaZn",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MjUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797418800000&sig=NwZSNZkUByKAt7vP1mwAVa",
           "logo": "https://img.sofascore.com/api/v1/team/3414/image",
           "competition": "NBA",
           "group": "F4K Sport",
@@ -157,17 +31,91 @@
         },
         {
           "name": "🏀 [11:00 16/12] Trail Blazers vs Nuggets (SERVER 2 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MjYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797415200000&sig=BGeWRTbmRajDph9dUoIxuM",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MjYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797418800000&sig=8sPs82PksaRx6JlhM90e0j",
           "logo": "https://img.sofascore.com/api/v1/team/3414/image",
           "competition": "NBA",
           "group": "F4K Sport",
           "ref": "https://film4k.pl/",
           "sport": "NBA",
           "match_key": "16/12_11:00_nba_blazers_nba_nuggets"
+        },
+        {
+          "name": "🏀 [11:00 16/12] Trail Blazers vs Nuggets (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS85ZGFjMDQ3ZC1mOTIwLTQxYTMtOGMwNS0wMGFjOWY1NTU1NjAvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797418800000&sig=XevcKkjwoF3SA5iCX9cBMr",
+          "logo": "https://img.sofascore.com/api/v1/team/3414/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "16/12_11:00_nba_blazers_nba_nuggets"
+        },
+        {
+          "name": "🏀 [11:00 16/12] Trail Blazers vs Nuggets (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvRjY2Ni5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797418800000&sig=Bjyl2vGtnup4NYAvFHhLrl",
+          "logo": "https://img.sofascore.com/api/v1/team/3414/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "16/12_11:00_nba_blazers_nba_nuggets"
+        },
+        {
+          "name": "🏀 [LIVE 16/12] Portland Trail Blazers vs Denver Nuggets (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797397451-0-0-60f84bc67ae19729346ac4b11d5e7d78",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "16/12_11:00_nba_blazers_nba_nuggets"
+        },
+        {
+          "name": "🏀 [LIVE 16/12] Portland Trail Blazers vs Denver Nuggets (BLV HUNTER) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1797397451-0-0-f38da40907766a58f958adfff682ce97",
+          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "16/12_11:00_nba_blazers_nba_nuggets"
+        },
+        {
+          "name": "🏀 [LIVE 16/12] Portland Trail Blazers vs Denver Nuggets (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797397451-0-0-0df23c5b6ab6608436a14cd327fa9416",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "16/12_11:00_nba_blazers_nba_nuggets"
+        },
+        {
+          "name": "🏀 [LIVE 16/12] Portland Trail Blazers vs Denver Nuggets (BLV ZERO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797397451-0-0-3aa14045ff9a0c9978d6ac51d1e364ea",
+          "logo": "https://sta.vnres.co/file/common/20261206/a678c629e9edaa512d00e57029917151.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "16/12_11:00_nba_blazers_nba_nuggets"
+        },
+        {
+          "name": "🏀 [LIVE 16/12] Portland Trail Blazers vs Denver Nuggets (BLV HENRY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1797397451-0-0-5e01083578129e347f43a3bd9da03fd8",
+          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "16/12_11:00_nba_blazers_nba_nuggets"
+        },
+        {
+          "name": "🏀 [LIVE 16/12] Portland Trail Blazers vs Denver Nuggets (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797397451-0-0-f71efb640a72012c4f08bb3657f926b1",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "16/12_11:00_nba_blazers_nba_nuggets"
         }
       ],
       "displayTitle": "🏀 [11:00 16/12] Portland Trail Blazers vs Denver Nuggets",
-      "number": 2
+      "number": 1
     },
     {
       "key": "16/12_18:00_danang_slna",
@@ -244,7 +192,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 16/12] SLNA vs Da Nang",
-      "number": 3
+      "number": 2
     },
     {
       "key": "16/12_18:00_bacninh_namdinh",
@@ -330,7 +278,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 16/12] Nam Dinh vs Tdtt Bac Ninh",
-      "number": 4
+      "number": 3
     },
     {
       "key": "17/12_02:30_crystalpalace_sunderland",
@@ -374,7 +322,7 @@
         }
       ],
       "displayTitle": "⚽ [02:30 17/12] Crystal Palace vs Sunderland",
-      "number": 5
+      "number": 4
     },
     {
       "key": "17/12_03:00_bournemouth_liverpool",
@@ -418,7 +366,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 17/12] Liverpool vs Bournemouth",
-      "number": 6
+      "number": 5
     },
     {
       "key": "17/12_17:00_hanoi_thanhhoa",
@@ -451,7 +399,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 17/12] Thanh Hoa vs Hanoi FC",
-      "number": 7
+      "number": 6
     },
     {
       "key": "17/12_18:00_hatinh_ninhbinh",
@@ -484,7 +432,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 17/12] Ha Tinh vs Ninh Binh",
-      "number": 8
+      "number": 7
     },
     {
       "key": "17/12_19:15_cahn_haiphong",
@@ -517,7 +465,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 17/12] CAHN vs Hai Phong",
-      "number": 9
+      "number": 8
     }
   ],
   "source_groups": [
@@ -1204,49 +1152,130 @@
       "name": "F4K Sport",
       "channels": [
         {
-          "name": "🏀 [08:00 16/12] Cavaliers vs Spurs (TSN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/3432/image",
-          "competition": "NBA",
+          "name": "🏆 [09:00 16/12] North Texas vs Buffalo (TSN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4302/image",
+          "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "16/12_08:00_nba_cavaliers_nba_spurs"
+          "sport": "OTHER_SPORT",
+          "match_key": "16/12_09:00_buffalo_northtexas"
         },
         {
-          "name": "🏀 [08:00 16/12] Cavaliers vs Spurs (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI2OTkvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797415200000&sig=j1UVnkX1axXx8obZRFCO1e",
-          "logo": "https://img.sofascore.com/api/v1/team/3432/image",
-          "competition": "NBA",
+          "name": "🏆 [09:00 16/12] North Texas vs Buffalo (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MTAvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797418800000&sig=DLkBX7M259nzzzBu2WLdmY",
+          "logo": "https://img.sofascore.com/api/v1/team/4302/image",
+          "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "16/12_08:00_nba_cavaliers_nba_spurs"
+          "sport": "OTHER_SPORT",
+          "match_key": "16/12_09:00_buffalo_northtexas"
         },
         {
-          "name": "🏀 [08:00 16/12] Cavaliers vs Spurs (SERVER 2 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MDAvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797415200000&sig=2zj2HyqZEkPaE-ejU_gAnV",
-          "logo": "https://img.sofascore.com/api/v1/team/3432/image",
-          "competition": "NBA",
+          "name": "🏆 [09:00 16/12] North Texas vs Buffalo (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvU1NTUy5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797418800000&sig=HgFqH4yrW3EfNhazy6gpni",
+          "logo": "https://img.sofascore.com/api/v1/team/4302/image",
+          "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "16/12_08:00_nba_cavaliers_nba_spurs"
+          "sport": "OTHER_SPORT",
+          "match_key": "16/12_09:00_buffalo_northtexas"
         },
         {
-          "name": "🏀 [08:00 16/12] Cavaliers vs Spurs (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS9hZWU2YWUxNy01ZDkwLTRjMTItOWZhMS0yZjJmNGE1NTE2Y2UvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797415200000&sig=HWJjPgGGRiwotol-xxYqsa",
-          "logo": "https://img.sofascore.com/api/v1/team/3432/image",
-          "competition": "NBA",
+          "name": "🏆 [09:00 16/12] South Carolina vs Clemson (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MDYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797418800000&sig=wsYIHb1WuwQz4FxhSQJTl6",
+          "logo": "https://img.sofascore.com/api/v1/team/86810/image",
+          "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "16/12_08:00_nba_cavaliers_nba_spurs"
+          "sport": "OTHER_SPORT",
+          "match_key": "16/12_09:00_clemson_southcarolina"
         },
         {
-          "name": "🏀 [08:00 16/12] Cavaliers vs Spurs (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvRjY2Ni5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797415200000&sig=9EkD1dTesgcCQmkgTCjw8W",
-          "logo": "https://img.sofascore.com/api/v1/team/3432/image",
+          "name": "🏆 [09:00 16/12] Wake Forest vs Gardner-Webb (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MDkvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797418800000&sig=sHdYZKui7e3dT4vpsO2gtH",
+          "logo": "https://img.sofascore.com/api/v1/team/34652/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "16/12_09:00_gardnerwebb_wakeforest"
+        },
+        {
+          "name": "🏒 [09:00 16/12] Mammoth vs Islanders (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MDcvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797418800000&sig=HIJItO6rnhNl3lB1xYhIFO",
+          "logo": "https://img.sofascore.com/api/v1/team/530472/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "16/12_09:00_islanders_mammoth"
+        },
+        {
+          "name": "🏒 [09:00 16/12] Mammoth vs Islanders (SERVER 2 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MDgvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797418800000&sig=mUNtO9o3lehjHGOrlLewKF",
+          "logo": "https://img.sofascore.com/api/v1/team/530472/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "16/12_09:00_islanders_mammoth"
+        },
+        {
+          "name": "🏒 [09:00 16/12] Mammoth vs Islanders (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS9lOTEzN2UxOS00ZWY2LTQ0ZjUtYjZmMC0yMzUzM2YwYjNiYjAvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797418800000&sig=xmkl9ECYMBPmk6Pt_e-73H",
+          "logo": "https://img.sofascore.com/api/v1/team/530472/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "16/12_09:00_islanders_mammoth"
+        },
+        {
+          "name": "🏒 [09:30 16/12] Stars vs Capitals (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MTEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797418800000&sig=O2EW0RAMtBp4OL0zjN3t5R",
+          "logo": "https://img.sofascore.com/api/v1/team/3684/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "16/12_09:30_capitals_stars"
+        },
+        {
+          "name": "🏒 [09:30 16/12] Stars vs Capitals (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS82YTU5NTdhMi04NDQzLTRiZjMtOTQ3Ny1jZWY5ZTA0MWM5YmYvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797418800000&sig=eUHHdpqv1gStITJAgiPLVZ",
+          "logo": "https://img.sofascore.com/api/v1/team/3684/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "16/12_09:30_capitals_stars"
+        },
+        {
+          "name": "🏀 [11:00 16/12] Trail Blazers vs Nuggets (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MjUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797418800000&sig=NwZSNZkUByKAt7vP1mwAVa",
+          "logo": "https://img.sofascore.com/api/v1/team/3414/image",
           "competition": "NBA",
           "group": "F4K Sport",
           "sport": "NBA",
-          "match_key": "16/12_08:00_nba_cavaliers_nba_spurs"
+          "match_key": "16/12_11:00_nba_blazers_nba_nuggets"
+        },
+        {
+          "name": "🏀 [11:00 16/12] Trail Blazers vs Nuggets (SERVER 2 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MjYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797418800000&sig=8sPs82PksaRx6JlhM90e0j",
+          "logo": "https://img.sofascore.com/api/v1/team/3414/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "16/12_11:00_nba_blazers_nba_nuggets"
+        },
+        {
+          "name": "🏀 [11:00 16/12] Trail Blazers vs Nuggets (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS85ZGFjMDQ3ZC1mOTIwLTQxYTMtOGMwNS0wMGFjOWY1NTU1NjAvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797418800000&sig=XevcKkjwoF3SA5iCX9cBMr",
+          "logo": "https://img.sofascore.com/api/v1/team/3414/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "16/12_11:00_nba_blazers_nba_nuggets"
+        },
+        {
+          "name": "🏀 [11:00 16/12] Trail Blazers vs Nuggets (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvRjY2Ni5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797418800000&sig=Bjyl2vGtnup4NYAvFHhLrl",
+          "logo": "https://img.sofascore.com/api/v1/team/3414/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "16/12_11:00_nba_blazers_nba_nuggets"
         },
         {
           "name": "🏒 [08:00 16/12] Wild vs Maple Leafs (PREMIER SPORTS FHD) - F4K Sport",
@@ -1266,7 +1295,7 @@
         },
         {
           "name": "🏒 [08:00 16/12] Wild vs Maple Leafs (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MDIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797415200000&sig=JGIznlwbwdpJnRdsRBJrx3",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MDIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797418800000&sig=nmObE2H2dhVFIocGX-OYcH",
           "logo": "https://img.sofascore.com/api/v1/team/3689/image",
           "competition": "NHL",
           "group": "F4K Sport",
@@ -1274,7 +1303,7 @@
         },
         {
           "name": "🏒 [08:00 16/12] Wild vs Maple Leafs (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS8xMWUxMjU5My04NWYyLTQ3ZjItOTVmZC0zZWNjMGJkNTRjMjgvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797415200000&sig=i4w6PddYyu3oSILbRlCvA9",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS8xMWUxMjU5My04NWYyLTQ3ZjItOTVmZC0zZWNjMGJkNTRjMjgvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797418800000&sig=smj1JcYvSD9BuglTw00dxn",
           "logo": "https://img.sofascore.com/api/v1/team/3689/image",
           "competition": "NHL",
           "group": "F4K Sport",
@@ -1282,7 +1311,7 @@
         },
         {
           "name": "🏒 [08:00 16/12] Predators vs Kraken (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MDMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797415200000&sig=e1I0jWOn2s1NNqo6a1_ep6",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MDMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797418800000&sig=GS_apqMDVJUAIsQAejMP4U",
           "logo": "https://img.sofascore.com/api/v1/team/3705/image",
           "competition": "NHL",
           "group": "F4K Sport",
@@ -1290,7 +1319,7 @@
         },
         {
           "name": "🏒 [08:00 16/12] Predators vs Kraken (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS85MGY5Nzg4NC04NjY3LTQ0ZWYtOTNhYS01YTUzNjE0ZjZhM2EvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797415200000&sig=yIgQGdJLGxPTWQ5UAME5Ul",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS85MGY5Nzg4NC04NjY3LTQ0ZWYtOTNhYS01YTUzNjE0ZjZhM2EvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797418800000&sig=bz1FmuXb_5fypwLCPpt4fH",
           "logo": "https://img.sofascore.com/api/v1/team/3705/image",
           "competition": "NHL",
           "group": "F4K Sport",
@@ -1298,7 +1327,7 @@
         },
         {
           "name": "🏒 [08:00 16/12] Blues vs Jets (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MDEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797415200000&sig=SrKRHPy8LCzTAhPPiIiDWT",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MDEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797418800000&sig=TPfn62mTJwpAv-g-QpQMEH",
           "logo": "https://img.sofascore.com/api/v1/team/3695/image",
           "competition": "NHL",
           "group": "F4K Sport",
@@ -1306,119 +1335,11 @@
         },
         {
           "name": "🏒 [08:00 16/12] Blues vs Jets (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS8wMzI0NDc3Ni1jOWY0LTQyZTAtYmI3Ni0wYmRkZDlhZDBiMmIvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797415200000&sig=dBdiC8gfT93xbTe77ASLtW",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS8wMzI0NDc3Ni1jOWY0LTQyZTAtYmI3Ni0wYmRkZDlhZDBiMmIvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797418800000&sig=OC2I44svFwBThP1ZcDUOZG",
           "logo": "https://img.sofascore.com/api/v1/team/3695/image",
           "competition": "NHL",
           "group": "F4K Sport",
           "sport": "HOCKEY"
-        },
-        {
-          "name": "🏆 [09:00 16/12] North Texas vs Buffalo (TSN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/4302/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "16/12_09:00_buffalo_northtexas"
-        },
-        {
-          "name": "🏆 [09:00 16/12] North Texas vs Buffalo (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MTAvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797415200000&sig=myKXIXk06--s4AbEsaoT97",
-          "logo": "https://img.sofascore.com/api/v1/team/4302/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "16/12_09:00_buffalo_northtexas"
-        },
-        {
-          "name": "🏆 [09:00 16/12] North Texas vs Buffalo (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvU1NTUy5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797415200000&sig=fEtM9MoM9yB7IIfeCtB5yX",
-          "logo": "https://img.sofascore.com/api/v1/team/4302/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "16/12_09:00_buffalo_northtexas"
-        },
-        {
-          "name": "🏆 [09:00 16/12] South Carolina vs Clemson (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MDYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797415200000&sig=lh4OXceWB0BfO_4mypgn2Z",
-          "logo": "https://img.sofascore.com/api/v1/team/86810/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "16/12_09:00_clemson_southcarolina"
-        },
-        {
-          "name": "🏆 [09:00 16/12] Wake Forest vs Gardner-Webb (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MDkvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797415200000&sig=JnM-45hphDP-VeCvDiAMYw",
-          "logo": "https://img.sofascore.com/api/v1/team/34652/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "16/12_09:00_gardnerwebb_wakeforest"
-        },
-        {
-          "name": "🏒 [09:00 16/12] Mammoth vs Islanders (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MDcvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797415200000&sig=MqwReSiCx7QDBuIaU2Y8rg",
-          "logo": "https://img.sofascore.com/api/v1/team/530472/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY",
-          "match_key": "16/12_09:00_islanders_mammoth"
-        },
-        {
-          "name": "🏒 [09:00 16/12] Mammoth vs Islanders (SERVER 2 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MDgvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797415200000&sig=gRdhvnKcrABuwdwey3wH8z",
-          "logo": "https://img.sofascore.com/api/v1/team/530472/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY",
-          "match_key": "16/12_09:00_islanders_mammoth"
-        },
-        {
-          "name": "🏒 [09:00 16/12] Mammoth vs Islanders (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS9lOTEzN2UxOS00ZWY2LTQ0ZjUtYjZmMC0yMzUzM2YwYjNiYjAvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797415200000&sig=JATsoB0Ehy3Hk9dmQg1Iv7",
-          "logo": "https://img.sofascore.com/api/v1/team/530472/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY",
-          "match_key": "16/12_09:00_islanders_mammoth"
-        },
-        {
-          "name": "🏒 [09:30 16/12] Stars vs Capitals (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MTEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797415200000&sig=UyZHzjKCLNUruStTAVPsPf",
-          "logo": "https://img.sofascore.com/api/v1/team/3684/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY",
-          "match_key": "16/12_09:30_capitals_stars"
-        },
-        {
-          "name": "🏒 [09:30 16/12] Stars vs Capitals (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS82YTU5NTdhMi04NDQzLTRiZjMtOTQ3Ny1jZWY5ZTA0MWM5YmYvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797415200000&sig=cGnBc5mbyssWVaq8MgWrki",
-          "logo": "https://img.sofascore.com/api/v1/team/3684/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY",
-          "match_key": "16/12_09:30_capitals_stars"
-        },
-        {
-          "name": "🏀 [11:00 16/12] Trail Blazers vs Nuggets (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MjUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797415200000&sig=iaH3uXdsbu9MvKHKoRFaZn",
-          "logo": "https://img.sofascore.com/api/v1/team/3414/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "16/12_11:00_nba_blazers_nba_nuggets"
-        },
-        {
-          "name": "🏀 [11:00 16/12] Trail Blazers vs Nuggets (SERVER 2 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3MjYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797415200000&sig=BGeWRTbmRajDph9dUoIxuM",
-          "logo": "https://img.sofascore.com/api/v1/team/3414/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "16/12_11:00_nba_blazers_nba_nuggets"
         },
         {
           "name": "🏆 [15:00 16/12] SA-W vs IND-W (WILLOW FHD) - F4K Sport",
@@ -1440,7 +1361,7 @@
         },
         {
           "name": "🏆 [15:00 16/12] SA-W vs IND-W (SKY CRICKET FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS83YzEzYTUxNTc2YjlmZjI2MDFmMDhmNWQ1N2RkNTE2OS9pbmRleC5tM3U4P3M9dWlYRVMyZVB0N3hUcFFuYkp4bjdEZyZlPTIwNzQ2ODQ0NzQmc2NoZW1lPWh0dHBzIiwidWEiOiJNb3ppbGxhIn0.m3u8?exp=1797415200000&sig=LOgm0630WmfPV4J4mkBMXy",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS83YzEzYTUxNTc2YjlmZjI2MDFmMDhmNWQ1N2RkNTE2OS9pbmRleC5tM3U4P3M9dWlYRVMyZVB0N3hUcFFuYkp4bjdEZyZlPTIwNzQ2ODQ0NzQmc2NoZW1lPWh0dHBzIiwidWEiOiJNb3ppbGxhIn0.m3u8?exp=1797418800000&sig=fyaVzd4J1M7FEOIKN3x8dG",
           "logo": "https://img.sofascore.com/api/v1/team/213118/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1449,7 +1370,7 @@
         },
         {
           "name": "🏆 [15:00 16/12] SA-W vs IND-W (A SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L2Etc3BvcnRzL21hc3Rlci5tM3U4In0.m3u8?exp=1797415200000&sig=GwlXb3aQWBnQNzSTnApKjR",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L2Etc3BvcnRzL21hc3Rlci5tM3U4In0.m3u8?exp=1797418800000&sig=nrVVkbxPlDlRP0QVpR5SfU",
           "logo": "https://img.sofascore.com/api/v1/team/213118/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1458,7 +1379,7 @@
         },
         {
           "name": "🏆 [15:00 16/12] SA-W vs IND-W (HOTSTAR (IND)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZldHYuaG90c3Rhci5jb20vbXAxL2dlYy1pbmRpYS0xNTQwMDY1NzgyL2ZjZTk1ODA5OWNhODRmYzNiOTgwZTY1MWE0YTY2OGE4L2luZGV4Lm1wZCIsInIiOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuaG90c3Rhci5jb20iLCJjIjoiaGRudGw9ZXhwPTE3OTY4ODg4NjR-YWNsPSUyZip-aWQ9NGQzYjdkZTA4OGVlYWVjMjIwN2JiZDk5M2M0NGRkOWF-ZGF0YT1oZG50bH5obWFjPWUzZTE1ODBiMDg3YzE1M2ZlZTZhNDcwNzc4MWQwOWMwNWI0MzBhNjdiZDlmZWNjY2Y4YmExZDYyNWQwNDAwZjgifQ.mpd?exp=1797415200000&sig=phakzHbjlBwWXuyDqdUcBk",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZldHYuaG90c3Rhci5jb20vbXAxL2dlYy1pbmRpYS0xNTQwMDY1NzgyL2ZjZTk1ODA5OWNhODRmYzNiOTgwZTY1MWE0YTY2OGE4L2luZGV4Lm1wZCIsInIiOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuaG90c3Rhci5jb20iLCJjIjoiaGRudGw9ZXhwPTE3OTY4ODg4NjR-YWNsPSUyZip-aWQ9NGQzYjdkZTA4OGVlYWVjMjIwN2JiZDk5M2M0NGRkOWF-ZGF0YT1oZG50bH5obWFjPWUzZTE1ODBiMDg3YzE1M2ZlZTZhNDcwNzc4MWQwOWMwNWI0MzBhNjdiZDlmZWNjY2Y4YmExZDYyNWQwNDAwZjgifQ.mpd?exp=1797418800000&sig=kIADYmvNVzqthBkYwYVAAJ",
           "logo": "https://img.sofascore.com/api/v1/team/213118/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1503,7 +1424,7 @@
         },
         {
           "name": "🏆 [15:30 16/12] IND vs SL (TAPMAD FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YWI4YWY4OTE1ZmM2MDBiMWUzZTk2ODNmMC8wMWExNGFiOTUzZGQxZWE1NDBhODFjMmI0MWI3NWYvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8ifQ.m3u8?exp=1797415200000&sig=0r4P0mnJoA2_SsUwpQhFtF",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YWI4YWY4OTE1ZmM2MDBiMWUzZTk2ODNmMC8wMWExNGFiOTUzZGQxZWE1NDBhODFjMmI0MWI3NWYvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8ifQ.m3u8?exp=1797418800000&sig=vTiCofk8WnoieWFJcKCWbS",
           "logo": "https://img.sofascore.com/api/v1/team/187765/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1512,7 +1433,7 @@
         },
         {
           "name": "🏆 [15:30 16/12] IND vs SL (HOTSTAR HIN (IND)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZldHYuaG90c3Rhci5jb20vbXAyL2dlYy1pbmRpYS0xNTQwMDY4Mjk4LzlmOTllMWFmMGJkYzQ2NWI4YTMwMTVlM2ExYTY4OWQ4L2luZGV4Lm1wZCIsInVhIjoiSG90c3Rhcjtpbi5zdGFydHYuaG90c3Rhci8yNS4wMi4yNC44LjExMTY5U3BvcnRzTG92ZXJzKEFuZHJvaWQvMTUpIiwiciI6Imh0dHBzOi8vd3d3LmhvdHN0YXIuY29tLyIsIm8iOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbSIsImMiOiJoZG50bD1leHA9MTc5NzIzNTc0OH5hY2w9JTJmKn5pZD1mZGYzMWZlYmRiMDcxNzczNjMyM2Y4ZjBiNTQyYWFiM35kYXRhPWhkbnRsfmhtYWM9NmJhZDliZDlmZTdmZTJmZjc4NzkzZWJmNDQ1YWFmMmMyNDNkMzk1NjVkOWRjNDczNWM0ZjVjOGUzOTM1NGM0OSJ9.mpd?exp=1797415200000&sig=4kW3QuwA3wrhdbPm27p4sV",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZldHYuaG90c3Rhci5jb20vbXAyL2dlYy1pbmRpYS0xNTQwMDY4Mjk4LzlmOTllMWFmMGJkYzQ2NWI4YTMwMTVlM2ExYTY4OWQ4L2luZGV4Lm1wZCIsInVhIjoiSG90c3Rhcjtpbi5zdGFydHYuaG90c3Rhci8yNS4wMi4yNC44LjExMTY5U3BvcnRzTG92ZXJzKEFuZHJvaWQvMTUpIiwiciI6Imh0dHBzOi8vd3d3LmhvdHN0YXIuY29tLyIsIm8iOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbSIsImMiOiJoZG50bD1leHA9MTc5NzIzNTc0OH5hY2w9JTJmKn5pZD1mZGYzMWZlYmRiMDcxNzczNjMyM2Y4ZjBiNTQyYWFiM35kYXRhPWhkbnRsfmhtYWM9NmJhZDliZDlmZTdmZTJmZjc4NzkzZWJmNDQ1YWFmMmMyNDNkMzk1NjVkOWRjNDczNWM0ZjVjOGUzOTM1NGM0OSJ9.mpd?exp=1797418800000&sig=sK0HKD8G5Jmbr4sIfapOih",
           "logo": "https://img.sofascore.com/api/v1/team/187765/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1521,7 +1442,7 @@
         },
         {
           "name": "🏆 [15:30 16/12] IND vs SL (HOTSTAR ENG (IND)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZldHYuaG90c3Rhci5jb20vbXAxL2dlYy1pbmRpYS0xNTQwMDY4MjUwLzFkMDc1MmUyZjYwNTQwNDg4NmZlYzRhYjQ5Y2MzMzUwL2luZGV4Lm1wZCIsInVhIjoiSG90c3Rhcjtpbi5zdGFydHYuaG90c3Rhci8yNS4wMi4yNC44LjExMTY5JTIwKEFuZHJvaWQvMTUpIiwiciI6Imh0dHBzOi8vd3d3LmhvdHN0YXIuY29tLyIsIm8iOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbSIsImMiOiJoZG50bD1leHA9MTc5NzIzNTc0OH5hY2w9JTJmKn5pZD1mZGYzMWZlYmRiMDcxNzczNjMyM2Y4ZjBiNTQyYWFiM35kYXRhPWhkbnRsfmhtYWM9NmJhZDliZDlmZTdmZTJmZjc4NzkzZWJmNDQ1YWFmMmMyNDNkMzk1NjVkOWRjNDczNWM0ZjVjOGUzOTM1NGM0OSJ9.mpd?exp=1797415200000&sig=UUEcTkieetpubBTWE7Z-J2",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZldHYuaG90c3Rhci5jb20vbXAxL2dlYy1pbmRpYS0xNTQwMDY4MjUwLzFkMDc1MmUyZjYwNTQwNDg4NmZlYzRhYjQ5Y2MzMzUwL2luZGV4Lm1wZCIsInVhIjoiSG90c3Rhcjtpbi5zdGFydHYuaG90c3Rhci8yNS4wMi4yNC44LjExMTY5JTIwKEFuZHJvaWQvMTUpIiwiciI6Imh0dHBzOi8vd3d3LmhvdHN0YXIuY29tLyIsIm8iOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbSIsImMiOiJoZG50bD1leHA9MTc5NzIzNTc0OH5hY2w9JTJmKn5pZD1mZGYzMWZlYmRiMDcxNzczNjMyM2Y4ZjBiNTQyYWFiM35kYXRhPWhkbnRsfmhtYWM9NmJhZDliZDlmZTdmZTJmZjc4NzkzZWJmNDQ1YWFmMmMyNDNkMzk1NjVkOWRjNDczNWM0ZjVjOGUzOTM1NGM0OSJ9.mpd?exp=1797418800000&sig=49YuyvMgcRiC2AC-TX1wvl",
           "logo": "https://img.sofascore.com/api/v1/team/187765/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1530,7 +1451,7 @@
         },
         {
           "name": "🏆 [15:30 16/12] IND vs SL (STAR SPORTS (IND)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9qaW90dnBsbGl2ZS5jZG4uamlvLmNvbS9icGstdHYvU3RhclNwb3J0c0hEMkhpbl9CVFMvV0RWTGl2ZS9pbmRleC5tcGQiLCJjIjoiJTVGJTVGaGRuZWElNUYlNUY9c3Q9MTc5NzE0NjczNn5leHA9MTc5NzE2ODMzNn5hY2w9L2Jway10di9TdGFyU3BvcnRzSEQySGluX0JUUy9XRFZMaXZlLyp-aG1hYz05YzJhODA1ZmYyMWUzM2VlZTkxNmZkYzgxYTllMWI3MDA5MDMzZmVjNzdiYjY3Mzc1NzhkNTkyNzY5OGNiZjk2In0.mpd?exp=1797415200000&sig=0_ChDBDEP6hocIPoWHD2PC",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9qaW90dnBsbGl2ZS5jZG4uamlvLmNvbS9icGstdHYvU3RhclNwb3J0c0hEMkhpbl9CVFMvV0RWTGl2ZS9pbmRleC5tcGQiLCJjIjoiJTVGJTVGaGRuZWElNUYlNUY9c3Q9MTc5NzE0NjczNn5leHA9MTc5NzE2ODMzNn5hY2w9L2Jway10di9TdGFyU3BvcnRzSEQySGluX0JUUy9XRFZMaXZlLyp-aG1hYz05YzJhODA1ZmYyMWUzM2VlZTkxNmZkYzgxYTllMWI3MDA5MDMzZmVjNzdiYjY3Mzc1NzhkNTkyNzY5OGNiZjk2In0.mpd?exp=1797418800000&sig=8q4WrN5nWERLSEw_jKUpKV",
           "logo": "https://img.sofascore.com/api/v1/team/187765/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1539,7 +1460,7 @@
         },
         {
           "name": "🏆 [15:30 16/12] IND vs SL (FANCODE (IND)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9pbi1tYy12b2QuZmFuY29kZS5jb20vbXVtYmFpLzQyNTExNjFfZW5nbGlzaF9obHNfZmRjMDYzYjIxYjM3NzgzXzF0YS1kaV9oMjY0L2luZGV4Lm0zdTgifQ.m3u8?exp=1797415200000&sig=fpG0k8-Rzfkh353hPWbgxz",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9pbi1tYy12b2QuZmFuY29kZS5jb20vbXVtYmFpLzQyNTExNjFfZW5nbGlzaF9obHNfZmRjMDYzYjIxYjM3NzgzXzF0YS1kaV9oMjY0L2luZGV4Lm0zdTgifQ.m3u8?exp=1797418800000&sig=TsjsNaWygPnLSuBfUYe5kl",
           "logo": "https://img.sofascore.com/api/v1/team/187765/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1548,7 +1469,7 @@
         },
         {
           "name": "🏆 [15:30 16/12] IND vs SL (JIO HOTSTAR (IND)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9qY2V2ZW50cy5ob3RzdGFyLmNvbS9icGstdHYvM2UyZmMxZGQ0ODA5M2U2YmUzNTZhMTEyMGM5NDFlODQvSmlvSG90c3Rhci8zZTJmYzFkZDQ4MDkzZTZiZTM1NmExMTIwYzk0MWU4NC5tM3U4IiwiciI6Imh0dHBzOi8vd3d3LmhvdHN0YXIuY29tLyIsIm8iOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbSIsImMiOiJoZG50bD1leHA9MTc5NzE4NzQ1Nn5hY2w9JTJmKn5pZD03MTYwYTdlOWQ4MDdiYThkZmE3MjM5MGQzZWY2NjcwNX5kYXRhPWhkbnRsfmhtYWM9MjIzNmMwMGRjOTIzMjgwZDI5ZDQzODVkNjRiNTQ0ZjNiZTY2YTNmYTBkMjQxMzk1YmZiZTM4NDQyYzMyNjY0MCJ9.m3u8?exp=1797415200000&sig=o0ets-X6SFEvXQ9pClSK1Q",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9qY2V2ZW50cy5ob3RzdGFyLmNvbS9icGstdHYvM2UyZmMxZGQ0ODA5M2U2YmUzNTZhMTEyMGM5NDFlODQvSmlvSG90c3Rhci8zZTJmYzFkZDQ4MDkzZTZiZTM1NmExMTIwYzk0MWU4NC5tM3U4IiwiciI6Imh0dHBzOi8vd3d3LmhvdHN0YXIuY29tLyIsIm8iOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbSIsImMiOiJoZG50bD1leHA9MTc5NzE4NzQ1Nn5hY2w9JTJmKn5pZD03MTYwYTdlOWQ4MDdiYThkZmE3MjM5MGQzZWY2NjcwNX5kYXRhPWhkbnRsfmhtYWM9MjIzNmMwMGRjOTIzMjgwZDI5ZDQzODVkNjRiNTQ0ZjNiZTY2YTNmYTBkMjQxMzk1YmZiZTM4NDQyYzMyNjY0MCJ9.m3u8?exp=1797418800000&sig=1zYwYPwC-b8Qm-A7TXqdAc",
           "logo": "https://img.sofascore.com/api/v1/team/187765/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1593,7 +1514,7 @@
         },
         {
           "name": "🏆 [07:30 17/12] AUS vs NZ (TAPMAD FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YWJiY2ZmMzFlYTU0MGE4MWMyYjQxYjc2MC8wMWExNGFiYzA2NDIxNTY3ZWU5MzFlMTA5ZmE1NzcvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8ifQ.m3u8?exp=1797415200000&sig=ZdYPPAiNVIOYqE59w66uqA",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YWJiY2ZmMzFlYTU0MGE4MWMyYjQxYjc2MC8wMWExNGFiYzA2NDIxNTY3ZWU5MzFlMTA5ZmE1NzcvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8ifQ.m3u8?exp=1797418800000&sig=iw1UZcU9XbofKZ7PTxZ6QD",
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1602,7 +1523,7 @@
         },
         {
           "name": "🏆 [07:30 17/12] AUS vs NZ (TEN SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3Rlbi1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1797415200000&sig=3aJ-5kP2HI3yD1pz4_UT5H",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3Rlbi1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1797418800000&sig=BxUr3fmy1anxnHeEhRkIdo",
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1611,7 +1532,7 @@
         },
         {
           "name": "🏆 [07:30 17/12] AUS vs NZ (PTV SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3B0di1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1797415200000&sig=mrw-iIywMsKrCBN_oNKXLG",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3B0di1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1797418800000&sig=MXnWUYfAsaFU8Lv5jzan68",
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1620,7 +1541,7 @@
         },
         {
           "name": "🏆 [07:30 17/12] AUS vs NZ (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMva3l5eUFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797415200000&sig=pebM2xd9QKJNeUCyD9b3xa",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMva3l5eUFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797418800000&sig=VkNP_RbRJRH0MDcgC4mRaK",
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -2171,52 +2092,52 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "🏀 [LIVE 16/12] Cleveland Cavaliers vs San Antonio Spurs (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1797396551-0-0-2ad3d4c45e911806c183ac400da4cf3b",
-          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "16/12_08:00_nba_cavaliers_nba_spurs"
-        },
-        {
-          "name": "🏀 [LIVE 16/12] Cleveland Cavaliers vs San Antonio Spurs (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797396551-0-0-dfef71782ef7d3d39b8bc9aa47c0f3ea",
+          "name": "🏀 [LIVE 16/12] Portland Trail Blazers vs Denver Nuggets (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797397451-0-0-60f84bc67ae19729346ac4b11d5e7d78",
           "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
-          "match_key": "16/12_08:00_nba_cavaliers_nba_spurs"
+          "match_key": "16/12_11:00_nba_blazers_nba_nuggets"
         },
         {
-          "name": "🏀 [LIVE 16/12] Cleveland Cavaliers vs San Antonio Spurs (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797396596-0-0-496725b4696f9af4b4db7f404f9a3249",
-          "logo": "https://sta.vnres.co/file/common/20261206/a678c629e9edaa512d00e57029917151.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "16/12_08:00_nba_cavaliers_nba_spurs"
-        },
-        {
-          "name": "🏀 [LIVE 16/12] Cleveland Cavaliers vs San Antonio Spurs (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797396551-0-0-2361c0c9d149dba36fc231f96bce76a2",
-          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "16/12_08:00_nba_cavaliers_nba_spurs"
-        },
-        {
-          "name": "🏀 [LIVE 16/12] Cleveland Cavaliers vs San Antonio Spurs (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797396595-0-0-2d3c8aedaf48da46d49c42c564b23543",
-          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "16/12_08:00_nba_cavaliers_nba_spurs"
-        },
-        {
-          "name": "🏀 [LIVE 16/12] Cleveland Cavaliers vs San Antonio Spurs (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1797396570-0-0-d3134222a52b59dda81c642c709cd7ab",
+          "name": "🏀 [LIVE 16/12] Portland Trail Blazers vs Denver Nuggets (BLV HUNTER) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1797397451-0-0-f38da40907766a58f958adfff682ce97",
           "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
-          "match_key": "16/12_08:00_nba_cavaliers_nba_spurs"
+          "match_key": "16/12_11:00_nba_blazers_nba_nuggets"
+        },
+        {
+          "name": "🏀 [LIVE 16/12] Portland Trail Blazers vs Denver Nuggets (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797397451-0-0-0df23c5b6ab6608436a14cd327fa9416",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "16/12_11:00_nba_blazers_nba_nuggets"
+        },
+        {
+          "name": "🏀 [LIVE 16/12] Portland Trail Blazers vs Denver Nuggets (BLV ZERO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797397451-0-0-3aa14045ff9a0c9978d6ac51d1e364ea",
+          "logo": "https://sta.vnres.co/file/common/20261206/a678c629e9edaa512d00e57029917151.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "16/12_11:00_nba_blazers_nba_nuggets"
+        },
+        {
+          "name": "🏀 [LIVE 16/12] Portland Trail Blazers vs Denver Nuggets (BLV HENRY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1797397451-0-0-5e01083578129e347f43a3bd9da03fd8",
+          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "16/12_11:00_nba_blazers_nba_nuggets"
+        },
+        {
+          "name": "🏀 [LIVE 16/12] Portland Trail Blazers vs Denver Nuggets (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797397451-0-0-f71efb640a72012c4f08bb3657f926b1",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "16/12_11:00_nba_blazers_nba_nuggets"
         }
       ]
     }
@@ -2417,9 +2338,9 @@
       "home_score": "113",
       "away_score": "117",
       "league": "NBA",
-      "state": "in",
-      "is_completed": false,
-      "detail": "End of 4th",
+      "state": "post",
+      "is_completed": true,
+      "detail": "Final",
       "date": "2026-12-16T01:00Z"
     },
     {
