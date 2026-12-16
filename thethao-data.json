@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 18:51:51",
+  "updated_at": "2026-12-16 19:06:48",
   "live_events": [
     {
       "key": "16/12_18:00_danang_slna",
@@ -304,7 +304,7 @@
         },
         {
           "name": "⚽ [LIVE 16/12] Thep Xanh Nam Dinh FC vs Bac Ninh (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797425411-0-0-1aeb08531f9c3be75a991821894b6097",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797426311-0-0-995f371309f5067874be4f1e2e1cb2aa",
           "logo": "https://sta.vnres.co/file/common/20261215/508baf0a78e8837e2da382818ff8acb8.jpg",
           "competition": "VIE D1",
           "group": "🐿️ SocoLive",
@@ -749,6 +749,39 @@
       ],
       "displayTitle": "⚽ [19:15 18/12] The Cong Viettel vs England",
       "number": 12
+    },
+    {
+      "key": "19/12_22:00_fulham_leeds",
+      "match_key": "19/12_22:00_fulham_leeds",
+      "c_home": "leeds",
+      "c_away": "fulham",
+      "homeTeam": "Leeds United",
+      "awayTeam": "Fulham",
+      "homeLogo": "https://apiv3.apifootball.com/badges/3103_leeds-united.jpg",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+      "time": "22:00",
+      "date": "19/12",
+      "timestamp": 1797692400000,
+      "league": "EPL",
+      "leagueName": "EPL",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_epl",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [22:00 19/12] Leeds vs Fulham (BLV Xôi Gấc) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/3103_leeds-united.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/3103_leeds-united.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/3085_fulham.jpg",
+          "competition": "Premier League",
+          "group": "🍵 Xôi Chè TV",
+          "ref": "https://xoiche.live/",
+          "match_key": "19/12_22:00_fulham_leeds"
+        }
+      ],
+      "displayTitle": "⚽ [22:00 19/12] Leeds United vs Fulham",
+      "number": 13
     }
   ],
   "source_groups": [
@@ -1241,16 +1274,6 @@
       "name": "🍵 Xôi Chè TV",
       "channels": [
         {
-          "name": "⚽ [17:00 16/12] Kashima Antlers vs Machida (BLV Xôi Gấc) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/5053_kashima-antlers.jpg",
-          "home_logo": "https://apiv3.apifootball.com/badges/5053_kashima-antlers.jpg",
-          "away_logo": "https://apiv3.apifootball.com/badges/5085_machida-zelvia.jpg",
-          "competition": "J1 League",
-          "group": "🍵 Xôi Chè TV",
-          "match_key": "16/12_17:00_kashimaantlers_machidazelvia"
-        },
-        {
           "name": "⚽ [18:00 16/12] Ho Chi Minh vs Kuching City FC (BLV Khô Cóc) - Xôi Chè",
           "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
           "logo": "https://apiv3.apifootball.com/badges/438_cong-an-h-chi-minh.jpg",
@@ -1360,6 +1383,16 @@
           "group": "🍵 Xôi Chè TV"
         },
         {
+          "name": "⚽ [03:00 17/12] Napoli vs Fiorentina (BLV Khô Mật) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/152_napoli.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/152_napoli.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/4974_fiorentina.jpg",
+          "competition": "Coppa Italia",
+          "group": "🍵 Xôi Chè TV",
+          "match_key": "17/12_03:00_fiorentina_napoli"
+        },
+        {
           "name": "⚽ [03:00 17/12] Liverpool vs Bournemouth (Khầy Lương Khô) - Xôi Chè",
           "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
           "logo": "https://apiv3.apifootball.com/badges/84_liverpool.jpg",
@@ -1388,6 +1421,16 @@
           "competition": "V.League 1",
           "group": "🍵 Xôi Chè TV",
           "match_key": "17/12_18:00_hatinh_ninhbinh"
+        },
+        {
+          "name": "⚽ [18:30 17/12] Shan Utd vs Port MTI FC (BLV Khô Mật) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/402_shan-united.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/402_shan-united.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/413_port.jpg",
+          "competition": "ASEAN Club Championship",
+          "group": "🍵 Xôi Chè TV",
+          "match_key": "17/12_18:30_portmti_shanutd"
         },
         {
           "name": "⚽ [19:00 17/12] Svay Rieng vs Lion City (BLV Xôi Gấc) - Xôi Chè",
@@ -1452,7 +1495,7 @@
         },
         {
           "name": "🏆 [15:00 16/12] SA-W vs IND-W (SKY CRICKET FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS83YzEzYTUxNTc2YjlmZjI2MDFmMDhmNWQ1N2RkNTE2OS9pbmRleC5tM3U4P3M9dWlYRVMyZVB0N3hUcFFuYkp4bjdEZyZlPTIwNzQ2ODQ0NzQmc2NoZW1lPWh0dHBzIiwidWEiOiJNb3ppbGxhIn0.m3u8?exp=1797444000000&sig=_HQnPh7GE2Q-4XyPxCahHY",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS83YzEzYTUxNTc2YjlmZjI2MDFmMDhmNWQ1N2RkNTE2OS9pbmRleC5tM3U4P3M9dWlYRVMyZVB0N3hUcFFuYkp4bjdEZyZlPTIwNzQ2ODQ0NzQmc2NoZW1lPWh0dHBzIiwidWEiOiJNb3ppbGxhIn0.m3u8?exp=1797447600000&sig=OpySmbRLK06PVpzqAtoAoO",
           "logo": "https://img.sofascore.com/api/v1/team/213118/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1460,7 +1503,7 @@
         },
         {
           "name": "🏆 [15:00 16/12] SA-W vs IND-W (A SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L2Etc3BvcnRzL21hc3Rlci5tM3U4In0.m3u8?exp=1797444000000&sig=CVn0E-ahGtOQBD11BGstnb",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L2Etc3BvcnRzL21hc3Rlci5tM3U4In0.m3u8?exp=1797447600000&sig=a8N9aBQm-B4WGlnhB3s3HQ",
           "logo": "https://img.sofascore.com/api/v1/team/213118/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1468,7 +1511,7 @@
         },
         {
           "name": "🏆 [15:00 16/12] SA-W vs IND-W (HOTSTAR (IND)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZldHYuaG90c3Rhci5jb20vbXAxL2dlYy1pbmRpYS0xNTQwMDY1NzgyL2ZjZTk1ODA5OWNhODRmYzNiOTgwZTY1MWE0YTY2OGE4L2luZGV4Lm1wZCIsInIiOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuaG90c3Rhci5jb20iLCJjIjoiaGRudGw9ZXhwPTE3OTY4ODg4NjR-YWNsPSUyZip-aWQ9NGQzYjdkZTA4OGVlYWVjMjIwN2JiZDk5M2M0NGRkOWF-ZGF0YT1oZG50bH5obWFjPWUzZTE1ODBiMDg3YzE1M2ZlZTZhNDcwNzc4MWQwOWMwNWI0MzBhNjdiZDlmZWNjY2Y4YmExZDYyNWQwNDAwZjgifQ.mpd?exp=1797444000000&sig=qZCdqMtK204GqlbrVu33b4",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZldHYuaG90c3Rhci5jb20vbXAxL2dlYy1pbmRpYS0xNTQwMDY1NzgyL2ZjZTk1ODA5OWNhODRmYzNiOTgwZTY1MWE0YTY2OGE4L2luZGV4Lm1wZCIsInIiOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuaG90c3Rhci5jb20iLCJjIjoiaGRudGw9ZXhwPTE3OTY4ODg4NjR-YWNsPSUyZip-aWQ9NGQzYjdkZTA4OGVlYWVjMjIwN2JiZDk5M2M0NGRkOWF-ZGF0YT1oZG50bH5obWFjPWUzZTE1ODBiMDg3YzE1M2ZlZTZhNDcwNzc4MWQwOWMwNWI0MzBhNjdiZDlmZWNjY2Y4YmExZDYyNWQwNDAwZjgifQ.mpd?exp=1797447600000&sig=vLK1XG-uqSlwr9ETZkneUC",
           "logo": "https://img.sofascore.com/api/v1/team/213118/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1492,7 +1535,7 @@
         },
         {
           "name": "🏀 [15:15 16/12] THU vs STR (TEN SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3Rlbi1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1797444000000&sig=sEOTrKSQSYgBt5SMgrFUyO",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3Rlbi1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1797447600000&sig=_bD9ugOXVzot0omxk6ctN0",
           "logo": "https://img.sofascore.com/api/v1/team/187758/image",
           "competition": "BBL",
           "group": "F4K Sport",
@@ -1500,7 +1543,7 @@
         },
         {
           "name": "🏀 [15:15 16/12] THU vs STR (TAPMAD FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YWJiY2ZmMzFlYTU0MGE4MWMyYjQxYjc2MC8wMWExNGFiYzA2NDIxNTY3ZWU5MzFlMTA5ZmE1NzcvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8ifQ.m3u8?exp=1797444000000&sig=zyJidmlEYq2xlfOuBzudvi",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YWJiY2ZmMzFlYTU0MGE4MWMyYjQxYjc2MC8wMWExNGFiYzA2NDIxNTY3ZWU5MzFlMTA5ZmE1NzcvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8ifQ.m3u8?exp=1797447600000&sig=UB8sYw4wqB9UAZcfU_RW2J",
           "logo": "https://img.sofascore.com/api/v1/team/187758/image",
           "competition": "BBL",
           "group": "F4K Sport",
@@ -1532,7 +1575,7 @@
         },
         {
           "name": "🏆 [15:30 16/12] IND vs SL (TAPMAD FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YWI4YWY4OTE1ZmM2MDBiMWUzZTk2ODNmMC8wMWExNGFiOTUzZGQxZWE1NDBhODFjMmI0MWI3NWYvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8ifQ.m3u8?exp=1797444000000&sig=FvQLn-Pq5z4XJVBXXubFuK",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YWI4YWY4OTE1ZmM2MDBiMWUzZTk2ODNmMC8wMWExNGFiOTUzZGQxZWE1NDBhODFjMmI0MWI3NWYvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8ifQ.m3u8?exp=1797447600000&sig=fNN1OFmEKL6HJpGgp8nn2D",
           "logo": "https://img.sofascore.com/api/v1/team/187765/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1540,7 +1583,7 @@
         },
         {
           "name": "🏆 [15:30 16/12] IND vs SL (HOTSTAR ENG (IND)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZldHYuaG90c3Rhci5jb20vbXAxL2dlYy1pbmRpYS0xNTQwMDY4MjUwLzFkMDc1MmUyZjYwNTQwNDg4NmZlYzRhYjQ5Y2MzMzUwL2luZGV4Lm1wZCIsInVhIjoiSG90c3Rhcjtpbi5zdGFydHYuaG90c3Rhci8yNS4wMi4yNC44LjExMTY5JTIwKEFuZHJvaWQvMTUpIiwiciI6Imh0dHBzOi8vd3d3LmhvdHN0YXIuY29tLyIsIm8iOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbSIsImMiOiJoZG50bD1leHA9MTc5NzIzNTc0OH5hY2w9JTJmKn5pZD1mZGYzMWZlYmRiMDcxNzczNjMyM2Y4ZjBiNTQyYWFiM35kYXRhPWhkbnRsfmhtYWM9NmJhZDliZDlmZTdmZTJmZjc4NzkzZWJmNDQ1YWFmMmMyNDNkMzk1NjVkOWRjNDczNWM0ZjVjOGUzOTM1NGM0OSJ9.mpd?exp=1797444000000&sig=g28ELBt6bLqvavWmBxtBku",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZldHYuaG90c3Rhci5jb20vbXAxL2dlYy1pbmRpYS0xNTQwMDY4MjUwLzFkMDc1MmUyZjYwNTQwNDg4NmZlYzRhYjQ5Y2MzMzUwL2luZGV4Lm1wZCIsInVhIjoiSG90c3Rhcjtpbi5zdGFydHYuaG90c3Rhci8yNS4wMi4yNC44LjExMTY5JTIwKEFuZHJvaWQvMTUpIiwiciI6Imh0dHBzOi8vd3d3LmhvdHN0YXIuY29tLyIsIm8iOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbSIsImMiOiJoZG50bD1leHA9MTc5NzIzNTc0OH5hY2w9JTJmKn5pZD1mZGYzMWZlYmRiMDcxNzczNjMyM2Y4ZjBiNTQyYWFiM35kYXRhPWhkbnRsfmhtYWM9NmJhZDliZDlmZTdmZTJmZjc4NzkzZWJmNDQ1YWFmMmMyNDNkMzk1NjVkOWRjNDczNWM0ZjVjOGUzOTM1NGM0OSJ9.mpd?exp=1797447600000&sig=c2k3SZMt4IpenG5WbN66oz",
           "logo": "https://img.sofascore.com/api/v1/team/187765/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1548,7 +1591,7 @@
         },
         {
           "name": "🏆 [15:30 16/12] IND vs SL (HOTSTAR HIN (IND)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZldHYuaG90c3Rhci5jb20vbXAyL2dlYy1pbmRpYS0xNTQwMDY4Mjk4LzlmOTllMWFmMGJkYzQ2NWI4YTMwMTVlM2ExYTY4OWQ4L2luZGV4Lm1wZCIsInVhIjoiSG90c3Rhcjtpbi5zdGFydHYuaG90c3Rhci8yNS4wMi4yNC44LjExMTY5U3BvcnRzTG92ZXJzKEFuZHJvaWQvMTUpIiwiciI6Imh0dHBzOi8vd3d3LmhvdHN0YXIuY29tLyIsIm8iOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbSIsImMiOiJoZG50bD1leHA9MTc5NzIzNTc0OH5hY2w9JTJmKn5pZD1mZGYzMWZlYmRiMDcxNzczNjMyM2Y4ZjBiNTQyYWFiM35kYXRhPWhkbnRsfmhtYWM9NmJhZDliZDlmZTdmZTJmZjc4NzkzZWJmNDQ1YWFmMmMyNDNkMzk1NjVkOWRjNDczNWM0ZjVjOGUzOTM1NGM0OSJ9.mpd?exp=1797444000000&sig=phqlyvAtcsDNE0o_DqN5_d",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZldHYuaG90c3Rhci5jb20vbXAyL2dlYy1pbmRpYS0xNTQwMDY4Mjk4LzlmOTllMWFmMGJkYzQ2NWI4YTMwMTVlM2ExYTY4OWQ4L2luZGV4Lm1wZCIsInVhIjoiSG90c3Rhcjtpbi5zdGFydHYuaG90c3Rhci8yNS4wMi4yNC44LjExMTY5U3BvcnRzTG92ZXJzKEFuZHJvaWQvMTUpIiwiciI6Imh0dHBzOi8vd3d3LmhvdHN0YXIuY29tLyIsIm8iOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbSIsImMiOiJoZG50bD1leHA9MTc5NzIzNTc0OH5hY2w9JTJmKn5pZD1mZGYzMWZlYmRiMDcxNzczNjMyM2Y4ZjBiNTQyYWFiM35kYXRhPWhkbnRsfmhtYWM9NmJhZDliZDlmZTdmZTJmZjc4NzkzZWJmNDQ1YWFmMmMyNDNkMzk1NjVkOWRjNDczNWM0ZjVjOGUzOTM1NGM0OSJ9.mpd?exp=1797447600000&sig=mo6yWc6SzZYowvpbIwnppG",
           "logo": "https://img.sofascore.com/api/v1/team/187765/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1556,7 +1599,7 @@
         },
         {
           "name": "🏆 [15:30 16/12] IND vs SL (FANCODE (IND)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9pbi1tYy12b2QuZmFuY29kZS5jb20vbXVtYmFpLzQyNTExNjJfZW5nbGlzaF9obHNfNzcxMzc0NGJiNTczODg4XzF0YS1kaV9oMjY0L2luZGV4Lm0zdTgifQ.m3u8?exp=1797444000000&sig=dpbqTln7Thl7kP2uWaDjws",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9pbi1tYy12b2QuZmFuY29kZS5jb20vbXVtYmFpLzQyNTExNjJfZW5nbGlzaF9obHNfNzcxMzc0NGJiNTczODg4XzF0YS1kaV9oMjY0L2luZGV4Lm0zdTgifQ.m3u8?exp=1797447600000&sig=AIhymx-Cv50iX2NuQvKKd8",
           "logo": "https://img.sofascore.com/api/v1/team/187765/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1564,7 +1607,7 @@
         },
         {
           "name": "🏆 [15:30 16/12] IND vs SL (SS HINDI - IN) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9qY2V2ZW50cy5ob3RzdGFyLmNvbS9icGstdHYvM2UyZmMxZGQ0ODA5M2U2YmUzNTZhMTEyMGM5NDFlODQvSmlvSG90c3Rhci8zZTJmYzFkZDQ4MDkzZTZiZTM1NmExMTIwYzk0MWU4NC5tM3U4IiwiciI6Imh0dHBzOi8vd3d3LmhvdHN0YXIuY29tLyIsIm8iOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbSIsImMiOiJoZG50bD1leHA9MTc5NzQ0ODQ5Mn5hY2w9JTJmKn5pZD01Y2M0ZTBhYmFlZThiY2VhZDk4ZTJkMzJiMTcyNzVlYn5kYXRhPWhkbnRsfmhtYWM9NTYyMWE5N2E5YWRjMDIyMGRlODYxMzIxMWNjNjI2ZWI2ZDg3MTBlNWEwYTEyN2VkNmY3Y2RjMTUwMGQ0YWMzOSJ9.m3u8?exp=1797444000000&sig=jYPCcX0ccvsg_K1YthqGN8",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9qY2V2ZW50cy5ob3RzdGFyLmNvbS9icGstdHYvM2UyZmMxZGQ0ODA5M2U2YmUzNTZhMTEyMGM5NDFlODQvSmlvSG90c3Rhci8zZTJmYzFkZDQ4MDkzZTZiZTM1NmExMTIwYzk0MWU4NC5tM3U4IiwiciI6Imh0dHBzOi8vd3d3LmhvdHN0YXIuY29tLyIsIm8iOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbSIsImMiOiJoZG50bD1leHA9MTc5NzQ0ODQ5Mn5hY2w9JTJmKn5pZD01Y2M0ZTBhYmFlZThiY2VhZDk4ZTJkMzJiMTcyNzVlYn5kYXRhPWhkbnRsfmhtYWM9NTYyMWE5N2E5YWRjMDIyMGRlODYxMzIxMWNjNjI2ZWI2ZDg3MTBlNWEwYTEyN2VkNmY3Y2RjMTUwMGQ0YWMzOSJ9.m3u8?exp=1797447600000&sig=-WOfMVqbbP0YXKkI80Ur88",
           "logo": "https://img.sofascore.com/api/v1/team/187765/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1572,7 +1615,7 @@
         },
         {
           "name": "🏆 [15:30 16/12] IND vs SL (SS HINDI HD - IN) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9qY2V2ZW50cy5ob3RzdGFyLmNvbS9icGstdHYvMDgyYzc1ZmEyZmVjNjE2NDdlOTE5MjE0MGQ0ODhkMzAvSmlvSG90c3Rhci8wODJjNzVmYTJmZWM2MTY0N2U5MTkyMTQwZDQ4OGQzMC5tM3U4IiwiciI6Imh0dHBzOi8vd3d3LmhvdHN0YXIuY29tLyIsIm8iOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbSIsImMiOiJoZG50bD1leHA9MTc5NzQ0ODQ5Mn5hY2w9JTJmKn5pZD01Y2M0ZTBhYmFlZThiY2VhZDk4ZTJkMzJiMTcyNzVlYn5kYXRhPWhkbnRsfmhtYWM9NTYyMWE5N2E5YWRjMDIyMGRlODYxMzIxMWNjNjI2ZWI2ZDg3MTBlNWEwYTEyN2VkNmY3Y2RjMTUwMGQ0YWMzOSJ9.m3u8?exp=1797444000000&sig=pAqRo0-DdQumbdNW9-FVFt",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9qY2V2ZW50cy5ob3RzdGFyLmNvbS9icGstdHYvMDgyYzc1ZmEyZmVjNjE2NDdlOTE5MjE0MGQ0ODhkMzAvSmlvSG90c3Rhci8wODJjNzVmYTJmZWM2MTY0N2U5MTkyMTQwZDQ4OGQzMC5tM3U4IiwiciI6Imh0dHBzOi8vd3d3LmhvdHN0YXIuY29tLyIsIm8iOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbSIsImMiOiJoZG50bD1leHA9MTc5NzQ0ODQ5Mn5hY2w9JTJmKn5pZD01Y2M0ZTBhYmFlZThiY2VhZDk4ZTJkMzJiMTcyNzVlYn5kYXRhPWhkbnRsfmhtYWM9NTYyMWE5N2E5YWRjMDIyMGRlODYxMzIxMWNjNjI2ZWI2ZDg3MTBlNWEwYTEyN2VkNmY3Y2RjMTUwMGQ0YWMzOSJ9.m3u8?exp=1797447600000&sig=uSrFsSfi9QCD7ZvKFykYCR",
           "logo": "https://img.sofascore.com/api/v1/team/187765/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1580,7 +1623,7 @@
         },
         {
           "name": "🏆 [15:30 16/12] IND vs SL (SS TAMIL - iN) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9qY2V2ZW50cy5ob3RzdGFyLmNvbS9icGstdHYvZWU2MTAwNzMxOTE0OTJiZGMxOGY4NWNhZmFkZjI3NTEvSmlvSG90c3Rhci9lZTYxMDA3MzE5MTQ5MmJkYzE4Zjg1Y2FmYWRmMjc1MS5tM3U4IiwiciI6Imh0dHBzOi8vd3d3LmhvdHN0YXIuY29tLyIsIm8iOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbSIsImMiOiJoZG50bD1leHA9MTc5NzQ0ODQ5Mn5hY2w9JTJmKn5pZD01Y2M0ZTBhYmFlZThiY2VhZDk4ZTJkMzJiMTcyNzVlYn5kYXRhPWhkbnRsfmhtYWM9NTYyMWE5N2E5YWRjMDIyMGRlODYxMzIxMWNjNjI2ZWI2ZDg3MTBlNWEwYTEyN2VkNmY3Y2RjMTUwMGQ0YWMzOSJ9.m3u8?exp=1797444000000&sig=5dVGdbDsLaDggMu1oeCLBG",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9qY2V2ZW50cy5ob3RzdGFyLmNvbS9icGstdHYvZWU2MTAwNzMxOTE0OTJiZGMxOGY4NWNhZmFkZjI3NTEvSmlvSG90c3Rhci9lZTYxMDA3MzE5MTQ5MmJkYzE4Zjg1Y2FmYWRmMjc1MS5tM3U4IiwiciI6Imh0dHBzOi8vd3d3LmhvdHN0YXIuY29tLyIsIm8iOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbSIsImMiOiJoZG50bD1leHA9MTc5NzQ0ODQ5Mn5hY2w9JTJmKn5pZD01Y2M0ZTBhYmFlZThiY2VhZDk4ZTJkMzJiMTcyNzVlYn5kYXRhPWhkbnRsfmhtYWM9NTYyMWE5N2E5YWRjMDIyMGRlODYxMzIxMWNjNjI2ZWI2ZDg3MTBlNWEwYTEyN2VkNmY3Y2RjMTUwMGQ0YWMzOSJ9.m3u8?exp=1797447600000&sig=jErqJqpI3rPpqoI2kW1ZTT",
           "logo": "https://img.sofascore.com/api/v1/team/187765/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1588,7 +1631,7 @@
         },
         {
           "name": "🏆 [15:30 16/12] IND vs SL (SS TELUGU - IN) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9qY2V2ZW50cy5ob3RzdGFyLmNvbS9icGstdHYvYjRjODQ2NzhiNTVkNTgwZDdhOTAzN2QyNjViZTEwMmYvSmlvSG90c3Rhci9iNGM4NDY3OGI1NWQ1ODBkN2E5MDM3ZDI2NWJlMTAyZi5tM3U4IiwiciI6Imh0dHBzOi8vd3d3LmhvdHN0YXIuY29tLyIsIm8iOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbSIsImMiOiJoZG50bD1leHA9MTc5NzQ0ODQ5Mn5hY2w9JTJmKn5pZD01Y2M0ZTBhYmFlZThiY2VhZDk4ZTJkMzJiMTcyNzVlYn5kYXRhPWhkbnRsfmhtYWM9NTYyMWE5N2E5YWRjMDIyMGRlODYxMzIxMWNjNjI2ZWI2ZDg3MTBlNWEwYTEyN2VkNmY3Y2RjMTUwMGQ0YWMzOSJ9.m3u8?exp=1797444000000&sig=L2hIOYRVcAo3vDugLukgtE",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9qY2V2ZW50cy5ob3RzdGFyLmNvbS9icGstdHYvYjRjODQ2NzhiNTVkNTgwZDdhOTAzN2QyNjViZTEwMmYvSmlvSG90c3Rhci9iNGM4NDY3OGI1NWQ1ODBkN2E5MDM3ZDI2NWJlMTAyZi5tM3U4IiwiciI6Imh0dHBzOi8vd3d3LmhvdHN0YXIuY29tLyIsIm8iOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbSIsImMiOiJoZG50bD1leHA9MTc5NzQ0ODQ5Mn5hY2w9JTJmKn5pZD01Y2M0ZTBhYmFlZThiY2VhZDk4ZTJkMzJiMTcyNzVlYn5kYXRhPWhkbnRsfmhtYWM9NTYyMWE5N2E5YWRjMDIyMGRlODYxMzIxMWNjNjI2ZWI2ZDg3MTBlNWEwYTEyN2VkNmY3Y2RjMTUwMGQ0YWMzOSJ9.m3u8?exp=1797447600000&sig=uU8fcKx_LorXCEoSZpIZM0",
           "logo": "https://img.sofascore.com/api/v1/team/187765/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1596,7 +1639,7 @@
         },
         {
           "name": "🏆 [17:00 16/12] Gamba Osaka vs Kashiwa (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvVlZWVi5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797444000000&sig=qPg4TLldvGKt-ybkEfwpd_",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvVlZWVi5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797447600000&sig=8ic0j_54URsZFA1RfbyvR1",
           "logo": "https://img.sofascore.com/api/v1/team/3138/image",
           "competition": "J1 League",
           "group": "F4K Sport",
@@ -1605,7 +1648,7 @@
         },
         {
           "name": "🏆 [17:00 16/12] Kashima vs Machida (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvVlZWVmEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797444000000&sig=V0Di6-ZKpIYXyt1KN4Wcv6",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvVlZWVmEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797447600000&sig=R8fHfwufBn1TD9wepuKIko",
           "logo": "https://img.sofascore.com/api/v1/team/3134/image",
           "competition": "J1 League",
           "group": "F4K Sport",
@@ -1650,7 +1693,7 @@
         },
         {
           "name": "🏆 [07:30 17/12] AUS vs NZ (TAPMAD FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YWJiY2ZmMzFlYTU0MGE4MWMyYjQxYjc2MC8wMWExNGFiYzA2NDIxNTY3ZWU5MzFlMTA5ZmE1NzcvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8ifQ.m3u8?exp=1797444000000&sig=zyJidmlEYq2xlfOuBzudvi",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YWJiY2ZmMzFlYTU0MGE4MWMyYjQxYjc2MC8wMWExNGFiYzA2NDIxNTY3ZWU5MzFlMTA5ZmE1NzcvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8ifQ.m3u8?exp=1797447600000&sig=UB8sYw4wqB9UAZcfU_RW2J",
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1659,7 +1702,7 @@
         },
         {
           "name": "🏆 [07:30 17/12] AUS vs NZ (TEN SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3Rlbi1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1797444000000&sig=sEOTrKSQSYgBt5SMgrFUyO",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3Rlbi1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1797447600000&sig=_bD9ugOXVzot0omxk6ctN0",
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1668,7 +1711,7 @@
         },
         {
           "name": "🏆 [07:30 17/12] AUS vs NZ (PTV SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3B0di1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1797444000000&sig=00TXYLSiVspupfy4aoZtNC",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3B0di1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1797447600000&sig=SX-y71Q0K_LGEpfkYMsUgc",
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1677,7 +1720,7 @@
         },
         {
           "name": "🏆 [07:30 17/12] AUS vs NZ (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMva3l5eUFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797444000000&sig=oXOPfhdLiKwfmDUdfc3kfL",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMva3l5eUFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797447600000&sig=kZDWFF4NCkfxCoIfA7K9nn",
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1689,66 +1732,6 @@
     {
       "name": "🍌 Chuối Chiên TV",
       "channels": [
-        {
-          "name": "⚽ [17:00 16/12] Gamba Osaka vs Kashiwa Reysol (BLV Chuối Tây) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_132412_e5fc55e1.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_132412_e5fc55e1.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_132408_f7de4656.png",
-          "competition": "J1 League",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "16/12_17:00_gambaosaka_kashiwareysol"
-        },
-        {
-          "name": "⚽ [17:00 16/12] Gamba Osaka vs Kashiwa Reysol (BLV Chuối Tây) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_132412_e5fc55e1.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_132412_e5fc55e1.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_132408_f7de4656.png",
-          "competition": "J1 League",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "16/12_17:00_gambaosaka_kashiwareysol"
-        },
-        {
-          "name": "⚽ [17:00 16/12] Gamba Osaka vs Kashiwa Reysol (BLV Chuối Tây) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_132412_e5fc55e1.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_132412_e5fc55e1.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_132408_f7de4656.png",
-          "competition": "J1 League",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "16/12_17:00_gambaosaka_kashiwareysol"
-        },
-        {
-          "name": "⚽ [17:00 16/12] Kashima vs Machida Zelvia (BLV Chuối Lá) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_132411_ccc1be3a.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_132411_ccc1be3a.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_132416_e9d110f2.png",
-          "competition": "J1 League",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "16/12_17:00_kashimaantlers_machidazelvia"
-        },
-        {
-          "name": "⚽ [17:00 16/12] Kashima vs Machida Zelvia (BLV Chuối Lá) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_132411_ccc1be3a.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_132411_ccc1be3a.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_132416_e9d110f2.png",
-          "competition": "J1 League",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "16/12_17:00_kashimaantlers_machidazelvia"
-        },
-        {
-          "name": "⚽ [17:00 16/12] Kashima vs Machida Zelvia (BLV Chuối Lá) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_132411_ccc1be3a.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_132411_ccc1be3a.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_132416_e9d110f2.png",
-          "competition": "J1 League",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "16/12_17:00_kashimaantlers_machidazelvia"
-        },
         {
           "name": "⚽ [18:00 16/12] TP. Hồ Chí Minh vs Kuching FA (BLV Trốc Tru) [FHD] - Chuối Chiên",
           "url": "https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
@@ -1900,6 +1883,36 @@
           "match_key": "16/12_19:00_pusamaniaborneo_ratchaburi"
         },
         {
+          "name": "⚽ [22:00 16/12] El Mokawloon vs Future FC (BLV Chuối Tây) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_141700_3e4c26e4.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_141700_3e4c26e4.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130130_0a3cecdf.png",
+          "competition": "Ngoại Hạng Ai Cập",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "16/12_22:00_elmokawloon_future"
+        },
+        {
+          "name": "⚽ [22:00 16/12] El Mokawloon vs Future FC (BLV Chuối Tây) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_141700_3e4c26e4.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_141700_3e4c26e4.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130130_0a3cecdf.png",
+          "competition": "Ngoại Hạng Ai Cập",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "16/12_22:00_elmokawloon_future"
+        },
+        {
+          "name": "⚽ [22:00 16/12] El Mokawloon vs Future FC (BLV Chuối Tây) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_141700_3e4c26e4.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_141700_3e4c26e4.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130130_0a3cecdf.png",
+          "competition": "Ngoại Hạng Ai Cập",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "16/12_22:00_elmokawloon_future"
+        },
+        {
           "name": "⚽ [23:00 16/12] Paris Saint Germain vs Mamelodi Sundowns (BLV Chuối Kem) [FHD] - Chuối Chiên",
           "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
           "logo": "https://media.chuoichientv.net/media/uploads/20250623_125513_ca6329d9.png",
@@ -1928,6 +1941,36 @@
           "competition": "FIFA Intercontinental Cup",
           "group": "🍌 Chuối Chiên TV",
           "match_key": "16/12_23:00_mamelodisundowns_psg"
+        },
+        {
+          "name": "⚽ [00:30 17/12] Al-Fayha vs Al-Nassr (BLV Chuối Lá) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134005_86951109.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134005_86951109.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133413_57842973.png",
+          "competition": "Saudi Pro League",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "16/12_23:00_alfayha_alnassr"
+        },
+        {
+          "name": "⚽ [00:30 17/12] Al-Fayha vs Al-Nassr (BLV Chuối Lá) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134005_86951109.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134005_86951109.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133413_57842973.png",
+          "competition": "Saudi Pro League",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "16/12_23:00_alfayha_alnassr"
+        },
+        {
+          "name": "⚽ [00:30 17/12] Al-Fayha vs Al-Nassr (BLV Chuối Lá) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134005_86951109.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134005_86951109.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133413_57842973.png",
+          "competition": "Saudi Pro League",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "16/12_23:00_alfayha_alnassr"
         },
         {
           "name": "⚽ [01:00 17/12] Reddis vs Real Sociedad (BLV Chuối Sấy) [FHD] - Chuối Chiên",
@@ -3221,7 +3264,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 16/12] Thep Xanh Nam Dinh FC vs Bac Ninh (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797425411-0-0-1aeb08531f9c3be75a991821894b6097",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797426311-0-0-995f371309f5067874be4f1e2e1cb2aa",
           "logo": "https://sta.vnres.co/file/common/20261215/508baf0a78e8837e2da382818ff8acb8.jpg",
           "competition": "VIE D1",
           "group": "🐿️ SocoLive",
@@ -3229,43 +3272,35 @@
         },
         {
           "name": "⚽ [LIVE 16/12] Perth vs Melbourne United (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1797425411-0-0-95415e540ed1253ab34405ebf7bb2a05",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1797426311-0-0-1ab4c3f13c8e45de1e3d674657cfe5ee",
           "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "NBL",
           "group": "🐿️ SocoLive",
           "match_key": "16/12_17:30_melbourneunited_perthwildcats"
         },
         {
-          "name": "⚽ [LIVE 16/12] KCC Egis vs Anyang JungKwanJang (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797425411-0-0-fd2f21ae35e89af953177a6d97fe2379",
-          "logo": "https://sta.vnres.co/file/common/20261206/a678c629e9edaa512d00e57029917151.jpg",
-          "competition": "KBL",
-          "group": "🐿️ SocoLive",
-          "match_key": "16/12_17:00_anyangjungkwanjangredboosters_jeonjukccegis"
-        },
-        {
-          "name": "⚽ [LIVE 16/12] KCC Egis vs Anyang JungKwanJang (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797425411-0-0-8273ef5191a327c1d1236f01b090a9b0",
-          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
-          "competition": "KBL",
-          "group": "🐿️ SocoLive",
-          "match_key": "16/12_17:00_anyangjungkwanjangredboosters_jeonjukccegis"
-        },
-        {
           "name": "⚽ [LIVE 16/12] Perth vs Melbourne United (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797425411-0-0-dd77269f98516d14c2d58df569aa0252",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797426311-0-0-5832a226eb286bf7411297e96ca71bc9",
           "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "NBL",
           "group": "🐿️ SocoLive",
           "match_key": "16/12_17:30_melbourneunited_perthwildcats"
         },
         {
-          "name": "⚽ [LIVE 16/12] Woori WON W vs S-Birds W (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797425411-0-0-6f33d7d9fc6c0d62ad5d111cbfdac081",
-          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
-          "competition": "WKBL",
+          "name": "⚽ [LIVE 16/12] KCC Egis vs Anyang JungKwanJang (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797426311-0-0-0f614c7b86eab85654557b2e4e2a17fe",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "KBL",
           "group": "🐿️ SocoLive",
-          "match_key": "16/12_LIVE_sbirdsw_wooriwonw"
+          "match_key": "16/12_17:00_anyangjungkwanjangredboosters_jeonjukccegis"
+        },
+        {
+          "name": "⚽ [LIVE 16/12] KCC Egis vs Anyang JungKwanJang (BLV ZERO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797426311-0-0-9ba6dd470fccdedb38a1b9eda63bf493",
+          "logo": "https://sta.vnres.co/file/common/20261206/a678c629e9edaa512d00e57029917151.jpg",
+          "competition": "KBL",
+          "group": "🐿️ SocoLive",
+          "match_key": "16/12_17:00_anyangjungkwanjangredboosters_jeonjukccegis"
         }
       ]
     }
