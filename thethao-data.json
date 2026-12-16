@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 21:22:25",
+  "updated_at": "2026-12-16 21:37:22",
   "live_events": [
     {
       "key": "17/12_02:30_crystalpalace_sunderland",
@@ -551,16 +551,6 @@
           "match_key": "16/12_21:30_alfateh_alkholood"
         },
         {
-          "name": "⚽ [19:25 16/12] Al Jandal Vs Al Orobah Fc (BLV Gà Siêu Bệu) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/289650.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/21d45d61bedc9b55780ced7ac5284099.png",
-          "home_logo": "https://img.cltvap.cc/football/team/fd5aee9ffe07250e37324ffc26a296a3.png",
-          "away_logo": "https://img.cltvap.cc/football/team/6b326376b7791573f27a88fe9e9942a7.png",
-          "competition": "Saudi Arabia Division 1",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "16/12_19:25_aljandal_alorobah"
-        },
-        {
           "name": "⚽ [19:40 16/12] Al Okhdood Vs Al Jeel (BLV Gà Siêu Kiêu) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/741294.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/21d45d61bedc9b55780ced7ac5284099.png",
@@ -946,14 +936,24 @@
           "match_key": "16/12_21:30_alfateh_alkholood"
         },
         {
-          "name": "⚽ [21:45 16/12] Al Shabab vs Neom SC (Khầy Lương Khô) - Xôi Chè",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
+          "name": "⚽ [21:45 16/12] Al Shabab vs Neom SC (BLV Khô Cay) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
           "logo": "https://apiv3.apifootball.com/badges/6327_al-shabab.jpg",
           "home_logo": "https://apiv3.apifootball.com/badges/6327_al-shabab.jpg",
           "away_logo": "https://apiv3.apifootball.com/badges/18904_neom.jpg",
           "competition": "Saudi League",
           "group": "🍵 Xôi Chè TV",
           "match_key": "16/12_21:45_alshabab_neom"
+        },
+        {
+          "name": "⚽ [23:00 16/12] PSG vs Mamelodi Sundowns (Khầy Lương Khô) - Xôi Chè",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/100_psg.jpg",
+          "home_logo": "https://apiv3.apifootball.com/badges/100_psg.jpg",
+          "away_logo": "https://apiv3.apifootball.com/badges/6744_mamelodi-sundowns-fc.jpg",
+          "competition": "FIFA Intercontinental Cup",
+          "group": "🍵 Xôi Chè TV",
+          "match_key": "16/12_23:00_mamelodisundowns_psg"
         },
         {
           "name": "⚽ [23:00 16/12] Al Fayha vs Al Nassr (BLV Khô Cóc) - Xôi Chè",
@@ -1218,12 +1218,36 @@
           "sport": "OTHER_SPORT"
         },
         {
+          "name": "⚽ [21:30 16/12] Al-Fateh vs Al-Kholood (SportzX Live) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvc2QtMS00NTk5Njc2Lm0zdTg_dHhTZWNyZXQ9MWQ1NWM3NjkzMDY5N2I2NTk4MWQ0YWM3MDA5NWIzYWQmdHhUaW1lPTZCMjJCNjVGIiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1797454800000&sig=ShNxRiVsA7m1nw0mpl0BBs",
+          "logo": "https://img.sofascore.com/api/v1/team/56023/image",
+          "competition": "Pro League 🇸🇦",
+          "group": "F4K Sport",
+          "match_key": "16/12_21:30_alfateh_alkholood"
+        },
+        {
           "name": "⚽ [21:30 16/12] Al-Fateh vs Al-Kholood (LOW QUALITY) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvSlJSUkFBQUFBUVFRLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797454800000&sig=JIJL20HH5IMzvwQmgEOHDc",
           "logo": "https://img.sofascore.com/api/v1/team/56023/image",
           "competition": "Pro League 🇸🇦",
           "group": "F4K Sport",
           "match_key": "16/12_21:30_alfateh_alkholood"
+        },
+        {
+          "name": "⚽ [21:30 16/12] Al-Fateh vs Al-Kholood (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMzk3OS56dW5kcml4bWVkaWFwaXBlbGluZS5jb20vbGl2ZS9jaGFubmVsMTgubTN1OCIsInIiOiJodHRwczovL3hsei5kb21haW5rcXQuY2MvIn0.m3u8?exp=1797454800000&sig=JNoqssmDvzZsrIqWxMlrE9",
+          "logo": "https://img.sofascore.com/api/v1/team/56023/image",
+          "competition": "Pro League 🇸🇦",
+          "group": "F4K Sport",
+          "match_key": "16/12_21:30_alfateh_alkholood"
+        },
+        {
+          "name": "⚽ [21:45 16/12] Al-Shabab vs Neom (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvSEhWVi5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797454800000&sig=HxcPPMsUQLrFIbEQI3FGjB",
+          "logo": "https://img.sofascore.com/api/v1/team/34313/image",
+          "competition": "Pro League 🇸🇦",
+          "group": "F4K Sport",
+          "match_key": "16/12_21:45_alshabab_neom"
         },
         {
           "name": "🏆 [07:30 17/12] AUS vs NZ (WILLOW FHD) - F4K Sport",
@@ -2125,8 +2149,7 @@
           "url": "https://live2.zktsva.app/live/307240.m3u8",
           "logo": "https://img.cltvap.cc/football/team/112d2346959358934a9daf50169ba7b4.png",
           "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "16/12_19:10_alanwarclub_aljabalain33tv"
+          "group": "⚡ Gà Vàng 33 TV"
         },
         {
           "name": "⚽ [23:00 16/12] Paris Saint Germain vs Mamelodi Sundowns (BLV Gà Siêu Phệ + Gà Siêu Quỷ) [hls] - Gà Vàng 33 TV",
@@ -2440,16 +2463,14 @@
           "url": "https://live05.wecile.app/live/41943555.m3u8",
           "logo": "https://img.cltvap.cc/football/team/112d2346959358934a9daf50169ba7b4.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "16/12_19:10_alanwarsa_aljabalain"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [19:10 16/12] Al Anwar SA vs Al Jabalain (BLV  KHÔNG ĐỘ) [hls 2] - Cola TV",
           "url": "https://live05.yefpwmc.app/live/41943555_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/112d2346959358934a9daf50169ba7b4.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "16/12_19:10_alanwarsa_aljabalain"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [21:00 16/12] SC Vianense vs Mafra (BLV AQUA) [hls] - Cola TV",
@@ -2752,11 +2773,35 @@
       "channels": [
         {
           "name": "⚽ [LIVE 16/12] Al Fateh vs Al Kholood (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797434471-0-0-c2379f7b4aac9755e4b73f816e696982",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797435371-0-0-970c15cf9c26e12cae2678caf18fd238",
           "logo": "https://sta.vnres.co/file/common/20261209/76126c480190c287854ec57f7c77391d.jpg",
           "competition": "KSA PR",
           "group": "🐿️ SocoLive",
           "match_key": "16/12_21:30_alfateh_alkholood"
+        },
+        {
+          "name": "⚽ [LIVE 16/12] Saratov vs Enisey (BLV ZERO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797435371-0-0-18ce187eca7bfac826a229d612651c80",
+          "logo": "https://sta.vnres.co/file/common/20261216/1216a093ab67c76460988acde0e2db82.jpg",
+          "competition": "VTBUL",
+          "group": "🐿️ SocoLive",
+          "match_key": "16/12_LIVE_enisey_saratov"
+        },
+        {
+          "name": "⚽ [LIVE 16/12] Al Wehda Mecca vs Al Ula FC (BLV NHỊ CA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797435371-0-0-deae0d8284914925bef90db49257e6a5",
+          "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
+          "competition": "KSA D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "16/12_22:15_alula_alwehdamecca"
+        },
+        {
+          "name": "⚽ [LIVE 16/12] Saratov vs Enisey (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797435371-0-0-2f7190436d1d7d06f972ec09a03df6d3",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "VTBUL",
+          "group": "🐿️ SocoLive",
+          "match_key": "16/12_LIVE_enisey_saratov"
         }
       ]
     }
