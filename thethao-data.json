@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 01:25:20",
+  "updated_at": "2026-12-18 01:40:17",
   "live_events": [
     {
       "key": "18/12_03:00_brighton_panathinaikos",
@@ -212,6 +212,38 @@
       "number": 4
     },
     {
+      "key": "18/12_07:00_nba_76ers_nba_mavericks",
+      "match_key": "18/12_07:00_nba_76ers_nba_mavericks",
+      "c_home": "nba_76ers",
+      "c_away": "nba_mavericks",
+      "homeTeam": "Philadelphia 76ers",
+      "awayTeam": "Dallas Mavericks",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+      "time": "07:00",
+      "date": "18/12",
+      "timestamp": 1797552000000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "🏀 [07:00 18/12] 76ers vs Mavericks (TSN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3420/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "18/12_07:00_nba_76ers_nba_mavericks"
+        }
+      ],
+      "displayTitle": "🏀 [07:00 18/12] Philadelphia 76ers vs Dallas Mavericks",
+      "number": 5
+    },
+    {
       "key": "18/12_19:15_england_viettel",
       "match_key": "18/12_19:15_england_viettel",
       "c_home": "viettel",
@@ -242,7 +274,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 18/12] The Cong Viettel vs England",
-      "number": 5
+      "number": 6
     },
     {
       "key": "18/12_23:00_alhilal_pyramids",
@@ -275,7 +307,7 @@
         }
       ],
       "displayTitle": "⚽ [23:00 18/12] Pyramids vs Al Hilal",
-      "number": 6
+      "number": 7
     },
     {
       "key": "19/12_00:30_frosinone_lazio",
@@ -308,7 +340,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 19/12] Frosinone vs Lazio",
-      "number": 7
+      "number": 8
     },
     {
       "key": "19/12_02:30_bayern_bremen",
@@ -341,7 +373,7 @@
         }
       ],
       "displayTitle": "⚽ [02:30 19/12] Bayern Munich vs Werder Bremen",
-      "number": 8
+      "number": 9
     },
     {
       "key": "19/12_02:45_intermilan_lecce",
@@ -374,7 +406,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 19/12] Lecce vs Inter Milan",
-      "number": 9
+      "number": 10
     },
     {
       "key": "19/12_19:30_brentford_newcastle",
@@ -407,7 +439,7 @@
         }
       ],
       "displayTitle": "⚽ [19:30 19/12] Brentford vs Newcastle United",
-      "number": 10
+      "number": 11
     },
     {
       "key": "19/12_20:00_santander_sevilla",
@@ -440,7 +472,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 19/12] Sevilla vs Racing Santander",
-      "number": 11
+      "number": 12
     },
     {
       "key": "19/12_21:00_parma_sassuolo",
@@ -473,7 +505,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 19/12] Sassuolo vs Parma",
-      "number": 12
+      "number": 13
     },
     {
       "key": "19/12_21:30_frankfurt_leverkusen",
@@ -506,7 +538,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 19/12] Bayer Leverkusen vs Eintracht Frankfurt",
-      "number": 13
+      "number": 14
     },
     {
       "key": "19/12_21:30_1fsvmainz05_kln",
@@ -539,7 +571,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 19/12] 1 Fsv Mainz 05 vs Kln",
-      "number": 14
+      "number": 15
     },
     {
       "key": "19/12_22:00_bournemouth_coventrycity",
@@ -572,7 +604,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 19/12] Bournemouth vs Coventry City",
-      "number": 15
+      "number": 16
     },
     {
       "key": "19/12_22:00_fulham_leeds",
@@ -605,7 +637,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 19/12] Leeds United vs Fulham",
-      "number": 16
+      "number": 17
     },
     {
       "key": "19/12_22:00_hull_mancity",
@@ -638,7 +670,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 19/12] Manchester City vs Hull City",
-      "number": 17
+      "number": 18
     },
     {
       "key": "19/12_22:15_rcdespanyoldebarcelona_valencia",
@@ -671,7 +703,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 19/12] Valencia vs Rcd Espanyol De Barcelona",
-      "number": 18
+      "number": 19
     }
   ],
   "source_groups": [
@@ -697,16 +729,6 @@
           "competition": "Copa del Rey",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "18/12_01:00_andorra_tenerife"
-        },
-        {
-          "name": "⚽ [02:00 18/12] Wisla Plock Vs Lech Poznan (BLV Gà Siêu Kiêu) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/741294.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/889c19181d34b5f3c2369456d5cd94bc.png",
-          "home_logo": "https://img.cltvap.cc/football/team/fe2e0149c2ee47aee1338f2b152e2962.png",
-          "away_logo": "https://img.cltvap.cc/football/team/d49ab93fbac0f4602293bac98b94d9c0.png",
-          "competition": "PKO Bank Polski EKSTRAKLASA",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "18/12_02:00_lechpoznan_wislaplock"
         },
         {
           "name": "⚽ [03:00 18/12] Panathinaikos Vs Brighton Hove Albion (BLV Gà Siêu Ngố) - Gà Vàng",
@@ -1400,6 +1422,14 @@
           "match_key": "18/12_00:45_excelsior31_nec"
         },
         {
+          "name": "⚽ [01:00 18/12] Cádiz vs Sporting (SportzX TV+ HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI4MDMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797555600000&sig=WYFL-75we9EiSiLoGfb01A",
+          "logo": "https://img.sofascore.com/api/v1/team/4488/image",
+          "competition": "Copa Del Rey 🇪🇸",
+          "group": "F4K Sport",
+          "match_key": "18/12_01:00_cadiz_sportingcp"
+        },
+        {
           "name": "⚽ [01:00 18/12] Cádiz vs Sporting (SportzX Live) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvaGQtZW4tMS00Njc1ODM4Lm0zdTg_dHhTZWNyZXQ9ZDE3NmZkN2ZkNDNhM2NkYjM1YTRiM2Y4MTg2MGM1YjUmdHhUaW1lPTZCMjQzOUEzIiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1797555600000&sig=5atARZTcehtIGyWWfq8M-l",
           "logo": "https://img.sofascore.com/api/v1/team/4488/image",
@@ -1422,6 +1452,14 @@
           "competition": "Copa Del Rey 🇪🇸",
           "group": "F4K Sport",
           "match_key": "18/12_01:00_cadiz_sportingcp"
+        },
+        {
+          "name": "⚽ [01:00 18/12] Andorra vs Tenerife (SportzX TV+ HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI4MDIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797555600000&sig=ZM6k0fBbC5-oFmYFHdjxIr",
+          "logo": "https://img.sofascore.com/api/v1/team/324871/image",
+          "competition": "Copa Del Rey 🇪🇸",
+          "group": "F4K Sport",
+          "match_key": "18/12_01:00_andorra_tenerife"
         },
         {
           "name": "⚽ [01:00 18/12] Andorra vs Tenerife (SportzX Live) - F4K Sport",
@@ -1497,6 +1535,24 @@
           "match_key": "18/12_05:00_banw_nzw"
         },
         {
+          "name": "🏀 [07:00 18/12] 76ers vs Mavericks (TSN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3420/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "18/12_07:00_nba_76ers_nba_mavericks"
+        },
+        {
+          "name": "🏒 [07:00 18/12] Bruins vs Blues (PREMIER SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3677/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "18/12_07:00_blues_bruins"
+        },
+        {
           "name": "🏆 [07:30 18/12] AUS vs NZ (WILLOW FHD) - F4K Sport",
           "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zoxjp9a3dy/out/v1/36ae1c864a294b98a7a2be833f1fb7f0/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
@@ -1569,13 +1625,22 @@
           "match_key": "18/12_07:30_aus_nz"
         },
         {
-          "name": "🏈 [08:15 18/12] Chargers vs 49ers (ESPN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gydpsasesk/out/v1/e72cc4e21f604a56849c35f6e52ece6e/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/4429/image",
-          "competition": "NFL",
+          "name": "🏒 [08:00 18/12] Oilers vs Stars (PREMIER SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3686/image",
+          "competition": "NHL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "18/12_08:15_49ers_chargers"
+          "sport": "HOCKEY",
+          "match_key": "18/12_08:00_oilers_stars"
+        },
+        {
+          "name": "🏒 [08:00 18/12] Oilers vs Stars (SKY SPORTS MIX FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3686/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "18/12_08:00_oilers_stars"
         },
         {
           "name": "🏈 [08:15 18/12] Chargers vs 49ers (TSN SPORTS FHD) - F4K Sport",
@@ -1587,8 +1652,8 @@
           "match_key": "18/12_08:15_49ers_chargers"
         },
         {
-          "name": "🏈 [08:15 18/12] Chargers vs 49ers (TSN4 SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "name": "🏈 [08:15 18/12] Chargers vs 49ers (TSN 3 SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/4429/image",
           "competition": "NFL",
           "group": "F4K Sport",
@@ -1605,62 +1670,8 @@
           "match_key": "18/12_08:15_49ers_chargers"
         },
         {
-          "name": "🏈 [08:15 18/12] Chargers vs 49ers (ESPN DEPORTES FHD) - F4K Sport",
-          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/4429/image",
-          "competition": "NFL",
-          "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "18/12_08:15_49ers_chargers"
-        },
-        {
-          "name": "🏈 [08:15 18/12] Chargers vs 49ers (ESPN MNF HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI2NTMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797555600000&sig=2B9JkYbRiJEc_co9CcbjVc",
-          "logo": "https://img.sofascore.com/api/v1/team/4429/image",
-          "competition": "NFL",
-          "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "18/12_08:15_49ers_chargers"
-        },
-        {
-          "name": "🏈 [08:15 18/12] Chargers vs 49ers (ESPN MNF FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZWRlc2NvLmZvcm1hdHVyYW1heGkuY29tLmJyL25mbC5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cHM6Ly9yb3hpZXN0cmVhbXMuaW5mby8iLCJvIjoiaHR0cHM6Ly9yb3hpZXN0cmVhbXMuaW5mbyJ9.m3u8?exp=1797555600000&sig=g9vQkMcK_7qJdYvN3k1kSE",
-          "logo": "https://img.sofascore.com/api/v1/team/4429/image",
-          "competition": "NFL",
-          "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "18/12_08:15_49ers_chargers"
-        },
-        {
-          "name": "🏈 [08:15 18/12] Chargers vs 49ers (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI2MzIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797555600000&sig=VAyrTo4zPWXrONVSH3lb-G",
-          "logo": "https://img.sofascore.com/api/v1/team/4429/image",
-          "competition": "NFL",
-          "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "18/12_08:15_49ers_chargers"
-        },
-        {
-          "name": "🏈 [08:15 18/12] Chargers vs 49ers (SERVER 2 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI2MzEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797555600000&sig=kB4GcJQ4txOB5ROiD2_yuV",
-          "logo": "https://img.sofascore.com/api/v1/team/4429/image",
-          "competition": "NFL",
-          "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "18/12_08:15_49ers_chargers"
-        },
-        {
-          "name": "🏈 [08:15 18/12] Chargers vs 49ers (SERVER 3 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI2MzMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797555600000&sig=K1KtzVD46KrNIWZHhOTdeh",
-          "logo": "https://img.sofascore.com/api/v1/team/4429/image",
-          "competition": "NFL",
-          "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "18/12_08:15_49ers_chargers"
-        },
-        {
-          "name": "🏈 [08:15 18/12] Chargers vs 49ers (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41MC9obHMvS0dHRy5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797555600000&sig=UmfXG6bT2EyIzisTJC6riW",
+          "name": "🏈 [08:15 18/12] Chargers vs 49ers (SporTV BR FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/4429/image",
           "competition": "NFL",
           "group": "F4K Sport",
@@ -2132,7 +2143,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 18/12] Andorra CF vs Tenerife (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797535451-0-0-a49129f7b049b46c6d09218e72e97067",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797536351-0-0-5ff19a276808e0fd943dbeeb5765a19c",
           "logo": "https://sta.vnres.co/file/common/20261209/76126c480190c287854ec57f7c77391d.jpg",
           "competition": "SPA Cup",
           "group": "🐿️ SocoLive",
