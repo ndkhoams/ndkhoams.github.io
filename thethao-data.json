@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 04:40:51",
+  "updated_at": "2026-12-18 04:55:52",
   "live_events": [
     {
       "key": "18/12_03:00_brighton_panathinaikos",
@@ -194,48 +194,6 @@
       "number": 2
     },
     {
-      "key": "18/12_03:00_lincolnredimps_monaco",
-      "match_key": "18/12_03:00_lincolnredimps_monaco",
-      "c_home": "monaco",
-      "c_away": "lincolnredimps",
-      "homeTeam": "Monaco",
-      "awayTeam": "Lincoln Red Imps",
-      "homeLogo": "https://img.cltvap.cc/football/team/ef6e6571516e4389acafc239e71462bf.png",
-      "awayLogo": "https://img.cltvap.cc/football/team/340ccfb377aa78986e1b515dfb05ce7f.png",
-      "time": "03:00",
-      "date": "18/12",
-      "timestamp": 1797537600000,
-      "league": "UCL",
-      "leagueName": "Champions League",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [03:00 18/12] As Monaco Vs Lincoln Red Imps Fc (BLV Gà Siêu Nhí) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/301263.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/bac4ad312be54f50bffae58c25318e38.png",
-          "home_logo": "https://img.cltvap.cc/football/team/ef6e6571516e4389acafc239e71462bf.png",
-          "away_logo": "https://img.cltvap.cc/football/team/340ccfb377aa78986e1b515dfb05ce7f.png",
-          "competition": "UEFA Champions League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "18/12_03:00_lincolnredimps_monaco"
-        },
-        {
-          "name": "⚽ [LIVE 18/12] AS Monaco vs Lincoln Red Imps FC (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797547151-0-0-ed23ce5dbee24498cb704528778dfc21",
-          "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
-          "competition": "UEFA ECL",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "18/12_03:00_lincolnredimps_monaco"
-        }
-      ],
-      "displayTitle": "🔴 [03:00 18/12] Monaco vs Lincoln Red Imps",
-      "number": 3
-    },
-    {
       "key": "18/12_03:00_egnatia_sportingcp",
       "match_key": "18/12_03:00_egnatia_sportingcp",
       "c_home": "sportingcp",
@@ -266,7 +224,7 @@
         }
       ],
       "displayTitle": "🔴 [03:00 18/12] Sporting CP vs Egnatia",
-      "number": 4
+      "number": 3
     },
     {
       "key": "18/12_07:00_nba_76ers_nba_mavericks",
@@ -298,7 +256,7 @@
         }
       ],
       "displayTitle": "🏀 [07:00 18/12] Philadelphia 76ers vs Dallas Mavericks",
-      "number": 5
+      "number": 4
     },
     {
       "key": "18/12_19:15_england_viettel",
@@ -364,7 +322,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 18/12] The Cong Viettel vs England",
-      "number": 6
+      "number": 5
     },
     {
       "key": "19/12_00:30_frosinone_lazio",
@@ -397,7 +355,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 19/12] Frosinone vs Lazio",
-      "number": 7
+      "number": 6
     },
     {
       "key": "19/12_02:30_bayern_bremen",
@@ -407,7 +365,7 @@
       "homeTeam": "Bayern Munich",
       "awayTeam": "Werder Bremen",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-      "awayLogo": "https://img.cltvap.cc/football/team/54a9f7be8dcf4bbdb76187f4f8e6400d.png",
+      "awayLogo": "https://media.chuoichientv.net/media/uploads/20250623_125554_076ca6ba.png",
       "time": "02:30",
       "date": "19/12",
       "timestamp": 1797622200000,
@@ -427,10 +385,43 @@
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
           "match_key": "19/12_02:30_bayern_bremen"
+        },
+        {
+          "name": "⚽ [02:30 19/12] Bayern München vs Werder Bremen (BLV Trốc Tru) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125553_909d7704.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125553_909d7704.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125554_076ca6ba.png",
+          "competition": "Bundesliga",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "19/12_02:30_bayern_bremen"
+        },
+        {
+          "name": "⚽ [02:30 19/12] Bayern München vs Werder Bremen (BLV Trốc Tru) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125553_909d7704.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125553_909d7704.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125554_076ca6ba.png",
+          "competition": "Bundesliga",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "19/12_02:30_bayern_bremen"
+        },
+        {
+          "name": "⚽ [02:30 19/12] Bayern München vs Werder Bremen (BLV Trốc Tru) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125553_909d7704.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125553_909d7704.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125554_076ca6ba.png",
+          "competition": "Bundesliga",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "19/12_02:30_bayern_bremen"
         }
       ],
       "displayTitle": "⚽ [02:30 19/12] Bayern Munich vs Werder Bremen",
-      "number": 8
+      "number": 7
     },
     {
       "key": "19/12_02:45_intermilan_lecce",
@@ -463,7 +454,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 19/12] Lecce vs Inter Milan",
-      "number": 9
+      "number": 8
     },
     {
       "key": "19/12_19:30_brentford_newcastle",
@@ -496,7 +487,7 @@
         }
       ],
       "displayTitle": "⚽ [19:30 19/12] Brentford vs Newcastle United",
-      "number": 10
+      "number": 9
     },
     {
       "key": "19/12_20:00_santander_sevilla",
@@ -529,7 +520,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 19/12] Sevilla vs Racing Santander",
-      "number": 11
+      "number": 10
     },
     {
       "key": "19/12_21:00_parma_sassuolo",
@@ -562,7 +553,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 19/12] Sassuolo vs Parma",
-      "number": 12
+      "number": 11
     },
     {
       "key": "19/12_21:30_frankfurt_leverkusen",
@@ -595,7 +586,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 19/12] Bayer Leverkusen vs Eintracht Frankfurt",
-      "number": 13
+      "number": 12
     },
     {
       "key": "19/12_21:30_1fsvmainz05_kln",
@@ -628,7 +619,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 19/12] 1 Fsv Mainz 05 vs Kln",
-      "number": 14
+      "number": 13
     },
     {
       "key": "19/12_22:00_bournemouth_coventrycity",
@@ -661,7 +652,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 19/12] Bournemouth vs Coventry City",
-      "number": 15
+      "number": 14
     },
     {
       "key": "19/12_22:00_fulham_leeds",
@@ -694,7 +685,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 19/12] Leeds United vs Fulham",
-      "number": 16
+      "number": 15
     },
     {
       "key": "19/12_22:00_hull_mancity",
@@ -727,7 +718,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 19/12] Manchester City vs Hull City",
-      "number": 17
+      "number": 16
     },
     {
       "key": "19/12_22:15_rcdespanyoldebarcelona_valencia",
@@ -760,7 +751,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 19/12] Valencia vs Rcd Espanyol De Barcelona",
-      "number": 18
+      "number": 17
     }
   ],
   "source_groups": [
@@ -788,16 +779,6 @@
           "match_key": "18/12_03:00_brighton_panathinaikos"
         },
         {
-          "name": "⚽ [03:00 18/12] Fleetwood Town Vs Everton (BLV Gà Siêu Bệu) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/289650.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/8aa596d6e755efdca6776d946ebfcd32.png",
-          "home_logo": "https://img.cltvap.cc/football/team/e9e4ef61f8774c7df9bcfc7a4cc32a08.png",
-          "away_logo": "https://img.cltvap.cc/football/team/fdcff36e72474aa59d3c9f20afce7649.png",
-          "competition": "English Football League Cup",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "18/12_03:00_everton_fleetwoodtown"
-        },
-        {
           "name": "⚽ [03:00 18/12] Afc Ajax Vs Getafe (BLV Gà Siêu Tồ) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/bac4ad312be54f50bffae58c25318e38.png",
@@ -816,16 +797,6 @@
           "competition": "UEFA Champions League",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "18/12_03:00_atalanta_mjallbyaif"
-        },
-        {
-          "name": "⚽ [03:00 18/12] As Monaco Vs Lincoln Red Imps Fc (BLV Gà Siêu Nhí) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/301263.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/bac4ad312be54f50bffae58c25318e38.png",
-          "home_logo": "https://img.cltvap.cc/football/team/ef6e6571516e4389acafc239e71462bf.png",
-          "away_logo": "https://img.cltvap.cc/football/team/340ccfb377aa78986e1b515dfb05ce7f.png",
-          "competition": "UEFA Champions League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "18/12_03:00_lincolnredimps_monaco"
         },
         {
           "name": "⚽ [03:00 18/12] Sporting Braga Vs Egnatia (BLV Gà Siêu Mõm) - Gà Vàng",
@@ -1443,22 +1414,6 @@
       "name": "F4K Sport",
       "channels": [
         {
-          "name": "🏀 [02:00 18/12] Fenerbahçe vs Maccabi Tel-Aviv (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvUzQ0NFFRUVFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797566400000&sig=41fA_dM36WXhasgANmzPi2",
-          "logo": "https://img.sofascore.com/api/v1/team/3514/image",
-          "competition": "Euroleague",
-          "group": "F4K Sport",
-          "sport": "BASKETBALL"
-        },
-        {
-          "name": "🏀 [02:00 18/12] ASVEL vs Dubai (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvUzQ0NFFRUVFBQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797566400000&sig=TnjNR_C04qTiLRkAQF44A2",
-          "logo": "https://img.sofascore.com/api/v1/team/3536/image",
-          "competition": "Euroleague",
-          "group": "F4K Sport",
-          "sport": "BASKETBALL"
-        },
-        {
           "name": "🏀 [02:45 18/12] Real Madrid vs Valencia (LOW QUALITY) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvUzQ0NFFRUVFBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797566400000&sig=0YIrdaa5VZWCsYpWYkjf9t",
           "logo": "https://img.sofascore.com/api/v1/team/3540/image",
@@ -1521,7 +1476,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/23959/image",
           "competition": "EFL Cup 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
-          "match_key": "18/12_03:00_everton_fleetwoodtown"
+          "match_key": "18/12_03:00_everton_fleetwood"
         },
         {
           "name": "⚽ [03:00 18/12] Fleetwood vs Everton (SKY SPORT PL FHD) - F4K Sport",
@@ -1529,7 +1484,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/23959/image",
           "competition": "EFL Cup 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
-          "match_key": "18/12_03:00_everton_fleetwoodtown"
+          "match_key": "18/12_03:00_everton_fleetwood"
         },
         {
           "name": "⚽ [03:00 18/12] Fleetwood vs Everton (CBS SPORTS FHD) - F4K Sport",
@@ -1537,7 +1492,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/23959/image",
           "competition": "EFL Cup 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
-          "match_key": "18/12_03:00_everton_fleetwoodtown"
+          "match_key": "18/12_03:00_everton_fleetwood"
         },
         {
           "name": "⚽ [03:00 18/12] Fleetwood vs Everton (FANCODE FHD) - F4K Sport",
@@ -1545,7 +1500,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/23959/image",
           "competition": "EFL Cup 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
-          "match_key": "18/12_03:00_everton_fleetwoodtown"
+          "match_key": "18/12_03:00_everton_fleetwood"
         },
         {
           "name": "⚽ [03:00 18/12] Fleetwood vs Everton (NOVA SPORTS FHD) - F4K Sport",
@@ -1553,7 +1508,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/23959/image",
           "competition": "EFL Cup 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
-          "match_key": "18/12_03:00_everton_fleetwoodtown"
+          "match_key": "18/12_03:00_everton_fleetwood"
         },
         {
           "name": "⚽ [03:00 18/12] Fleetwood vs Everton (SportzX TV+ HD) - F4K Sport",
@@ -1561,7 +1516,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/23959/image",
           "competition": "EFL Cup 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
-          "match_key": "18/12_03:00_everton_fleetwoodtown"
+          "match_key": "18/12_03:00_everton_fleetwood"
         },
         {
           "name": "⚽ [03:00 18/12] Fleetwood vs Everton (LOW QUALITY) - F4K Sport",
@@ -1569,7 +1524,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/23959/image",
           "competition": "EFL Cup 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
-          "match_key": "18/12_03:00_everton_fleetwoodtown"
+          "match_key": "18/12_03:00_everton_fleetwood"
         },
         {
           "name": "⚽ [03:00 18/12] Granada vs Athletic Club (DAZN SPORTS FHD) - F4K Sport",
@@ -2036,6 +1991,22 @@
           "match_key": "18/12_03:45_benfica_tondela"
         },
         {
+          "name": "🏀 [02:00 18/12] Fenerbahçe vs Maccabi Tel-Aviv (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvUzQ0NFFRUVFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797566400000&sig=41fA_dM36WXhasgANmzPi2",
+          "logo": "https://img.sofascore.com/api/v1/team/3514/image",
+          "competition": "Euroleague",
+          "group": "F4K Sport",
+          "sport": "BASKETBALL"
+        },
+        {
+          "name": "🏀 [02:00 18/12] ASVEL vs Dubai (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvUzQ0NFFRUVFBQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797566400000&sig=TnjNR_C04qTiLRkAQF44A2",
+          "logo": "https://img.sofascore.com/api/v1/team/3536/image",
+          "competition": "Euroleague",
+          "group": "F4K Sport",
+          "sport": "BASKETBALL"
+        },
+        {
           "name": "🏆 [05:00 18/12] NZ-W vs BAN-W (TNT SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/213115/image",
@@ -2278,36 +2249,6 @@
           "match_key": "18/12_03:00_ajax_getafe"
         },
         {
-          "name": "⚽ [03:00 18/12] Fleetwood Town vs Everton (BLV Trốc Tru) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_130904_95bc912d.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130904_95bc912d.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_7d798d13.png",
-          "competition": "Cúp Liên đoàn Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "18/12_03:00_everton_fleetwoodtown"
-        },
-        {
-          "name": "⚽ [03:00 18/12] Fleetwood Town vs Everton (BLV Trốc Tru) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_130904_95bc912d.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130904_95bc912d.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_7d798d13.png",
-          "competition": "Cúp Liên đoàn Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "18/12_03:00_everton_fleetwoodtown"
-        },
-        {
-          "name": "⚽ [03:00 18/12] Fleetwood Town vs Everton (BLV Trốc Tru) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_130904_95bc912d.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130904_95bc912d.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_7d798d13.png",
-          "competition": "Cúp Liên đoàn Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "18/12_03:00_everton_fleetwoodtown"
-        },
-        {
           "name": "⚽ [03:00 18/12] Granada CF vs Athletic Club (BLV Chuối Kem) [FHD] - Chuối Chiên",
           "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
           "logo": "https://media.chuoichientv.net/media/uploads/20250623_133418_bf7621c6.png",
@@ -2516,6 +2457,36 @@
           "competition": "VĐQG Roma",
           "group": "🍌 Chuối Chiên TV",
           "match_key": "18/12_22:00_arges_farulconstanta"
+        },
+        {
+          "name": "⚽ [02:30 19/12] Bayern München vs Werder Bremen (BLV Trốc Tru) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125553_909d7704.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125553_909d7704.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125554_076ca6ba.png",
+          "competition": "Bundesliga",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "19/12_02:30_bayern_bremen"
+        },
+        {
+          "name": "⚽ [02:30 19/12] Bayern München vs Werder Bremen (BLV Trốc Tru) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125553_909d7704.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125553_909d7704.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125554_076ca6ba.png",
+          "competition": "Bundesliga",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "19/12_02:30_bayern_bremen"
+        },
+        {
+          "name": "⚽ [02:30 19/12] Bayern München vs Werder Bremen (BLV Trốc Tru) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125553_909d7704.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125553_909d7704.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125554_076ca6ba.png",
+          "competition": "Bundesliga",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "19/12_02:30_bayern_bremen"
         }
       ]
     },
@@ -2575,7 +2546,7 @@
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/fleetwood-town-317",
           "competition": "",
           "group": "⚡ Bia Ôm TV",
-          "match_key": "18/12_03:00_everton_fleetwoodtown"
+          "match_key": "18/12_03:00_everton_fleetwood"
         }
       ]
     },
@@ -2603,7 +2574,7 @@
           "logo": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghkvlq82w/image/small",
           "competition": "",
           "group": "⚡ Phá Làng TV",
-          "match_key": "18/12_03:00_everton_fleetwoodtown"
+          "match_key": "18/12_03:00_everton_fleetwood"
         },
         {
           "name": "⚽ [03:00 18/12] Granada vs Athletic Bilbao (BLV LÃM LÀNG) [geo] - Phá Làng TV",
@@ -2639,7 +2610,7 @@
           "logo": "https://s8tvkc.top/wp-json/s8-image/0001efa4-eb22-4547-956f-920218afa285",
           "competition": "",
           "group": "⚡ S8 TV",
-          "match_key": "18/12_03:00_everton_fleetwoodtown"
+          "match_key": "18/12_03:00_everton_fleetwood"
         },
         {
           "name": "⚽ [03:00 18/12] Real Avila CF vs Real Madrid (BLV NGƯỜI LỬNG) [hls] - S8 TV",
@@ -2680,11 +2651,11 @@
       "channels": [
         {
           "name": "⚽ [LIVE 18/12] AS Monaco vs Lincoln Red Imps FC (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797547151-0-0-ed23ce5dbee24498cb704528778dfc21",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797548059-0-0-aca98e9afa2cea61c95406fa69923094",
           "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
           "competition": "UEFA ECL",
           "group": "🐿️ SocoLive",
-          "match_key": "18/12_03:00_lincolnredimps_monaco"
+          "match_key": "18/12_LIVE_lincolnredimps_monaco"
         }
       ]
     }
