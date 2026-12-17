@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-18 06:10:51",
+  "updated_at": "2026-12-18 06:25:59",
   "live_events": [
+    {
+      "key": "18/12_07:00_nba_blazers_nba_pacers",
+      "match_key": "18/12_07:00_nba_blazers_nba_pacers",
+      "c_home": "nba_pacers",
+      "c_away": "nba_blazers",
+      "homeTeam": "Indiana Pacers",
+      "awayTeam": "Portland Trail Blazers",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+      "time": "07:00",
+      "date": "18/12",
+      "timestamp": 1797552000000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "🏀 [07:00 18/12] Pacers vs Trail Blazers (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI4MzMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797573600000&sig=i6QqKtRFYkymFWEHLR6xkd",
+          "logo": "https://img.sofascore.com/api/v1/team/3419/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "18/12_07:00_nba_blazers_nba_pacers"
+        }
+      ],
+      "displayTitle": "🏀 [07:00 18/12] Indiana Pacers vs Portland Trail Blazers",
+      "number": 1
+    },
     {
       "key": "18/12_07:00_nba_76ers_nba_mavericks",
       "match_key": "18/12_07:00_nba_76ers_nba_mavericks",
@@ -28,10 +60,30 @@
           "ref": "https://film4k.pl/",
           "sport": "NBA",
           "match_key": "18/12_07:00_nba_76ers_nba_mavericks"
+        },
+        {
+          "name": "🏀 [07:00 18/12] 76ers vs Mavericks (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI4MzkvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797573600000&sig=msoTg6-eZ43iGscWGIIcdA",
+          "logo": "https://img.sofascore.com/api/v1/team/3420/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "18/12_07:00_nba_76ers_nba_mavericks"
+        },
+        {
+          "name": "🏀 [07:00 18/12] 76ers vs Mavericks (SERVER 2 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI4MzIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797573600000&sig=Od0puxbHCtN0F1vEEiqRBz",
+          "logo": "https://img.sofascore.com/api/v1/team/3420/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "18/12_07:00_nba_76ers_nba_mavericks"
         }
       ],
       "displayTitle": "🏀 [07:00 18/12] Philadelphia 76ers vs Dallas Mavericks",
-      "number": 1
+      "number": 2
     },
     {
       "key": "18/12_19:15_england_viettel",
@@ -97,7 +149,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 18/12] The Cong Viettel vs England",
-      "number": 2
+      "number": 3
     },
     {
       "key": "19/12_00:30_frosinone_lazio",
@@ -163,7 +215,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 19/12] Frosinone vs Lazio",
-      "number": 3
+      "number": 4
     },
     {
       "key": "19/12_02:30_bayern_bremen",
@@ -229,7 +281,7 @@
         }
       ],
       "displayTitle": "⚽ [02:30 19/12] Bayern Munich vs Werder Bremen",
-      "number": 4
+      "number": 5
     },
     {
       "key": "19/12_02:45_intermilan_lecce",
@@ -262,7 +314,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 19/12] Lecce vs Inter Milan",
-      "number": 5
+      "number": 6
     },
     {
       "key": "19/12_19:30_brentford_newcastle",
@@ -295,7 +347,7 @@
         }
       ],
       "displayTitle": "⚽ [19:30 19/12] Brentford vs Newcastle United",
-      "number": 6
+      "number": 7
     },
     {
       "key": "19/12_20:00_santander_sevilla",
@@ -328,7 +380,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 19/12] Sevilla vs Racing Santander",
-      "number": 7
+      "number": 8
     },
     {
       "key": "19/12_21:00_parma_sassuolo",
@@ -361,7 +413,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 19/12] Sassuolo vs Parma",
-      "number": 8
+      "number": 9
     },
     {
       "key": "19/12_21:30_frankfurt_leverkusen",
@@ -394,7 +446,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 19/12] Bayer Leverkusen vs Eintracht Frankfurt",
-      "number": 9
+      "number": 10
     },
     {
       "key": "19/12_21:30_1fsvmainz05_kln",
@@ -427,7 +479,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 19/12] 1 Fsv Mainz 05 vs Kln",
-      "number": 10
+      "number": 11
     },
     {
       "key": "19/12_22:00_bournemouth_coventrycity",
@@ -460,7 +512,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 19/12] Bournemouth vs Coventry City",
-      "number": 11
+      "number": 12
     },
     {
       "key": "19/12_22:00_fulham_leeds",
@@ -493,7 +545,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 19/12] Leeds United vs Fulham",
-      "number": 12
+      "number": 13
     },
     {
       "key": "19/12_22:00_hull_mancity",
@@ -526,7 +578,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 19/12] Manchester City vs Hull City",
-      "number": 13
+      "number": 14
     },
     {
       "key": "19/12_22:15_rcdespanyoldebarcelona_valencia",
@@ -559,7 +611,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 19/12] Valencia vs Rcd Espanyol De Barcelona",
-      "number": 14
+      "number": 15
     }
   ],
   "source_groups": [
@@ -1181,8 +1233,35 @@
           "match_key": "18/12_05:00_banw_nzw"
         },
         {
+          "name": "🏀 [07:00 18/12] Pacers vs Trail Blazers (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI4MzMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797573600000&sig=i6QqKtRFYkymFWEHLR6xkd",
+          "logo": "https://img.sofascore.com/api/v1/team/3419/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "18/12_07:00_nba_blazers_nba_pacers"
+        },
+        {
           "name": "🏀 [07:00 18/12] 76ers vs Mavericks (TSN SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3420/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "18/12_07:00_nba_76ers_nba_mavericks"
+        },
+        {
+          "name": "🏀 [07:00 18/12] 76ers vs Mavericks (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI4MzkvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797573600000&sig=msoTg6-eZ43iGscWGIIcdA",
+          "logo": "https://img.sofascore.com/api/v1/team/3420/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "18/12_07:00_nba_76ers_nba_mavericks"
+        },
+        {
+          "name": "🏀 [07:00 18/12] 76ers vs Mavericks (SERVER 2 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI4MzIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797573600000&sig=Od0puxbHCtN0F1vEEiqRBz",
           "logo": "https://img.sofascore.com/api/v1/team/3420/image",
           "competition": "NBA",
           "group": "F4K Sport",
@@ -1197,6 +1276,51 @@
           "group": "F4K Sport",
           "sport": "HOCKEY",
           "match_key": "18/12_07:00_blues_bruins"
+        },
+        {
+          "name": "🏒 [07:00 18/12] Bruins vs Blues (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI4MjgvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797573600000&sig=ZLx5tFyGIsyOu5HOxKI3mA",
+          "logo": "https://img.sofascore.com/api/v1/team/3677/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "18/12_07:00_blues_bruins"
+        },
+        {
+          "name": "🏒 [07:00 18/12] Blue Jackets vs Kraken (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI4MjYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797573600000&sig=OQPGj_7Ok-7Cp9YMh1i00I",
+          "logo": "https://img.sofascore.com/api/v1/team/3683/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "18/12_07:00_bluejackets_kraken"
+        },
+        {
+          "name": "🏒 [07:00 18/12] Penguins vs Kings (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI4MjkvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797573600000&sig=ulJWDamEykgqUpRUdkQKqU",
+          "logo": "https://img.sofascore.com/api/v1/team/3697/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "18/12_07:00_kings_penguins"
+        },
+        {
+          "name": "🏒 [07:00 18/12] Lightning vs Flames (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI4MjUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797573600000&sig=CVGL2F5M5uLTOfBpEKJRrZ",
+          "logo": "https://img.sofascore.com/api/v1/team/3694/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "18/12_07:00_flames_lightning"
+        },
+        {
+          "name": "🏒 [07:00 18/12] Capitals vs Red Wings (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI4MzYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797573600000&sig=xWnNLftWMkXEw22482o6D6",
+          "logo": "https://img.sofascore.com/api/v1/team/3691/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "18/12_07:00_capitals_redwings"
         },
         {
           "name": "🏆 [07:30 18/12] AUS vs NZ (WILLOW FHD) - F4K Sport",
