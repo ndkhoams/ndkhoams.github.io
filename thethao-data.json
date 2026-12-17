@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 11:23:47",
+  "updated_at": "2026-12-17 11:38:54",
   "live_events": [
     {
       "key": "17/12_09:47_nba_lakers_nba_timberwolves",
@@ -91,7 +91,7 @@
         },
         {
           "name": "🏀 [LIVE 17/12] Minnesota Timberwolves vs Los Angeles Lakers (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797484991-0-0-53b72b8cde87e3ae59814247cc3676d8",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797485891-0-0-89067eb016b22026490d7307c35dc4c5",
           "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -100,7 +100,7 @@
         },
         {
           "name": "🏀 [LIVE 17/12] Minnesota Timberwolves vs Los Angeles Lakers (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797484991-0-0-3c9fa1d7033a8300ca713c6b6f4c08ad",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797485891-0-0-b2c0dc09526ee6f0ac79682e86422607",
           "logo": "https://sta.vnres.co/file/common/20261217/1b744cb49391add1fd0f59d33d527aee.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -733,6 +733,39 @@
       "number": 9
     },
     {
+      "key": "18/12_23:00_alhilal_pyramids",
+      "match_key": "18/12_23:00_alhilal_pyramids",
+      "c_home": "pyramids",
+      "c_away": "alhilal",
+      "homeTeam": "Pyramids",
+      "awayTeam": "Al Hilal",
+      "homeLogo": "https://img.cltvap.cc/football/team/0c750c05518db78eeabc97fb11574fed.png",
+      "awayLogo": "https://img.cltvap.cc/football/team/a691d27e179273d643d91b9693771b47.png",
+      "time": "23:00",
+      "date": "18/12",
+      "timestamp": 1797609600000,
+      "league": "UCL",
+      "leagueName": "Champions League",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [23:00 18/12] Pyramids Fc Vs Al Hilal Omdurman (BLV Gà Siêu Tồ) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/97065c7c186a2f4773545c0c8c2c922f.png",
+          "home_logo": "https://img.cltvap.cc/football/team/0c750c05518db78eeabc97fb11574fed.png",
+          "away_logo": "https://img.cltvap.cc/football/team/a691d27e179273d643d91b9693771b47.png",
+          "competition": "CAF Champions League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "18/12_23:00_alhilal_pyramids"
+        }
+      ],
+      "displayTitle": "⚽ [23:00 18/12] Pyramids vs Al Hilal",
+      "number": 10
+    },
+    {
       "key": "19/12_22:00_fulham_leeds",
       "match_key": "19/12_22:00_fulham_leeds",
       "c_home": "leeds",
@@ -763,7 +796,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 19/12] Leeds United vs Fulham",
-      "number": 10
+      "number": 11
     }
   ],
   "source_groups": [
@@ -1171,6 +1204,16 @@
           "match_key": "18/12_19:15_england_viettel"
         },
         {
+          "name": "⚽ [19:45 18/12] Al Hamriyah Vs Emirates Club (BLV Gà Siêu Bệu) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/289650.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/684a3d03405f1e1f3db1a06088745316.png",
+          "home_logo": "https://img.cltvap.cc/football/team/0c59a7ee212419337f22448dca90fc6e.png",
+          "away_logo": "https://img.cltvap.cc/football/team/2573bf2c6c4ddc6dbce17e19c469d228.png",
+          "competition": "United Arab Emirates Division 1 Group A",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "18/12_19:45_alhamriyah_emiratesclub"
+        },
+        {
           "name": "⚽ [20:00 18/12] Star City Football Club Vs Dpmm Fc (BLV Gà Siêu Tốc) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/307240.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/70dd3b1e69708842440893f5a8b46632.png",
@@ -1191,6 +1234,16 @@
           "match_key": "18/12_20:00_alkhaleej_diraiyah"
         },
         {
+          "name": "⚽ [20:00 18/12] Hay Alamir Hasan Vs Al Ramtha Sc (BLV Gà Siêu Nhí) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/301263.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/28fe29ca21d45f70c379923c2fdde37c.png",
+          "home_logo": "https://img.cltvap.cc/football/team/4826e757ca880807dcdd0227f4641292.png",
+          "away_logo": "https://img.cltvap.cc/football/team/c2e153d0aab300e5ef811234c98cdbe6.png",
+          "competition": "Jordan Cup",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "18/12_20:00_alramtha_hayalamirhasan"
+        },
+        {
           "name": "⚽ [20:30 18/12] Al Helal Al Sahely Vs Sabbab Al Bidaa (BLV Gà Siêu Mõm) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/300523.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/14c5c6648af93348ea5be142ea237ea2.png",
@@ -1199,6 +1252,26 @@
           "competition": "Yemen League Division 1",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "18/12_20:30_alhelalalsahely_sabbabalbidaa"
+        },
+        {
+          "name": "⚽ [22:00 18/12] Farul Constanta Vs Arges (BLV Gà Siêu Kiêu) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/741294.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/3888349404e5d5d09f977b30df0ee151.png",
+          "home_logo": "https://img.cltvap.cc/football/team/3091777d4e5cf166b1039ac3fffe05ae.png",
+          "away_logo": "https://img.cltvap.cc/football/team/f5d0b3f174168088f64f65b47af718fa.png",
+          "competition": "Romanian Super Liga",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "18/12_22:00_arges_farulconstanta"
+        },
+        {
+          "name": "⚽ [23:00 18/12] Pyramids Fc Vs Al Hilal Omdurman (BLV Gà Siêu Tồ) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/97065c7c186a2f4773545c0c8c2c922f.png",
+          "home_logo": "https://img.cltvap.cc/football/team/0c750c05518db78eeabc97fb11574fed.png",
+          "away_logo": "https://img.cltvap.cc/football/team/a691d27e179273d643d91b9693771b47.png",
+          "competition": "CAF Champions League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "18/12_23:00_alhilal_pyramids"
         },
         {
           "name": "🥊 [23:00 18/12] Al Salt Vs Al Faisaly Amman (BLV Gà Siêu Son) - Gà Vàng",
@@ -1465,70 +1538,6 @@
           "sport": "OTHER_SPORT"
         },
         {
-          "name": "🏆 [08:30 17/12] Troy vs Louisiana Tech (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3ODQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797505200000&sig=0O_AaB0hvxHLamGDFNa48J",
-          "logo": "https://img.sofascore.com/api/v1/team/86646/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [08:30 17/12] Minnesota vs TX Southern (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3ODMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797505200000&sig=uj7eMoRYd1ljqRjC2K1skn",
-          "logo": "https://img.sofascore.com/api/v1/team/34617/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏀 [08:30 17/12] Rockets vs Bucks (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3ODUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797505200000&sig=U_QW44j77owVAVIG0klATl",
-          "logo": "https://img.sofascore.com/api/v1/team/3412/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "sport": "NBA"
-        },
-        {
-          "name": "🏀 [08:30 17/12] Rockets vs Bucks (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS82Mjg1MDQ2Ny02NzE2LTQ5MGUtYWQxMC1jMTFiYzc5ZDUzYWEvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797505200000&sig=vRYCUuDVaCJTUsggnjccb5",
-          "logo": "https://img.sofascore.com/api/v1/team/3412/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "sport": "NBA"
-        },
-        {
-          "name": "🏀 [08:30 17/12] Rockets vs Bucks (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvVU5OTkFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797505200000&sig=l8AUMtY2xe0yE9-9PHuW89",
-          "logo": "https://img.sofascore.com/api/v1/team/3412/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "sport": "NBA"
-        },
-        {
-          "name": "🏆 [09:00 17/12] Utah Utes vs Portland Pilots (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3ODYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797505200000&sig=AHU7zTQWCwP65xP36HxwfX",
-          "logo": "https://img.sofascore.com/api/v1/team/34644/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [09:00 17/12] Texas vs Memphis (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3ODcvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797505200000&sig=Cqjug2Q0ysqg6aDxsxl9p3",
-          "logo": "https://img.sofascore.com/api/v1/team/34616/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [09:00 17/12] Louisville vs LIU (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3ODkvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797505200000&sig=GddDHbH8_YWna6AG3YSMT_",
-          "logo": "https://img.sofascore.com/api/v1/team/34662/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
           "name": "🏒 [09:00 17/12] Ducks vs Canucks (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3OTAvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797505200000&sig=FlMyc0hogo4z2XD02pVWM7",
           "logo": "https://img.sofascore.com/api/v1/team/3675/image",
@@ -1667,6 +1676,14 @@
           "group": "F4K Sport",
           "sport": "OTHER_SPORT",
           "match_key": "17/12_10:30_oregon_southernuniv"
+        },
+        {
+          "name": "🏆 [08:30 17/12] Troy vs Louisiana Tech (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI3ODQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797505200000&sig=0O_AaB0hvxHLamGDFNa48J",
+          "logo": "https://img.sofascore.com/api/v1/team/86646/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT"
         }
       ]
     },
@@ -3110,7 +3127,7 @@
       "channels": [
         {
           "name": "🏀 [LIVE 17/12] Minnesota Timberwolves vs Los Angeles Lakers (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797484991-0-0-53b72b8cde87e3ae59814247cc3676d8",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797485891-0-0-89067eb016b22026490d7307c35dc4c5",
           "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -3118,7 +3135,7 @@
         },
         {
           "name": "🏀 [LIVE 17/12] Minnesota Timberwolves vs Los Angeles Lakers (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797484991-0-0-3c9fa1d7033a8300ca713c6b6f4c08ad",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797485891-0-0-b2c0dc09526ee6f0ac79682e86422607",
           "logo": "https://sta.vnres.co/file/common/20261217/1b744cb49391add1fd0f59d33d527aee.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -3553,12 +3570,12 @@
       "away_team": "Los Angeles Lakers",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-      "home_score": "73",
-      "away_score": "84",
+      "home_score": "93",
+      "away_score": "95",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "5:25 - 3rd",
+      "detail": "End of 3rd",
       "date": "2026-12-17T02:47Z"
     }
   ]
