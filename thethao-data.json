@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 02:40:28",
+  "updated_at": "2026-12-18 02:55:35",
   "live_events": [
     {
       "key": "18/12_03:00_brighton_panathinaikos",
@@ -16,7 +16,7 @@
       "league": "UCL",
       "leagueName": "Champions League",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -112,7 +112,7 @@
           "match_key": "18/12_03:00_brighton_panathinaikos"
         }
       ],
-      "displayTitle": "⚽ [03:00 18/12] Panathinaikos vs Brighton",
+      "displayTitle": "🔴 [03:00 18/12] Panathinaikos vs Brighton",
       "number": 1
     },
     {
@@ -130,7 +130,7 @@
       "league": "UCL",
       "leagueName": "Champions League",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -142,6 +142,33 @@
           "competition": "UEFA Champions League",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "18/12_03:00_atalanta_mjallbyaif"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Atalanta vs Mjällby (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n4u0t9rkq3/out/v1/cfe9d99cde9b4ae19eb6185ead2ef681/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2686/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "18/12_03:00_atalanta_mjallbyaif"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Atalanta vs Mjällby (SPORT 1 CZ FHD) - F4K Sport",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2686/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "18/12_03:00_atalanta_mjallbyaif"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Atalanta vs Mjällby (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41MC9obHMvTEVFRVFRUS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797559200000&sig=mIMmQv27SbyuWUc2BkZQed",
+          "logo": "https://img.sofascore.com/api/v1/team/2686/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
           "match_key": "18/12_03:00_atalanta_mjallbyaif"
         },
         {
@@ -178,7 +205,7 @@
           "match_key": "18/12_03:00_atalanta_mjallbyaif"
         }
       ],
-      "displayTitle": "⚽ [03:00 18/12] Atalanta vs Mjallby",
+      "displayTitle": "🔴 [03:00 18/12] Atalanta vs Mjallby",
       "number": 2
     },
     {
@@ -196,7 +223,7 @@
       "league": "UCL",
       "leagueName": "Champions League",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -212,7 +239,7 @@
         },
         {
           "name": "⚽ [LIVE 18/12] AS Monaco vs Lincoln Red Imps FC (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797539951-0-0-d21d73c5e3bab9206bf21b615475cf19",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797540851-0-0-9f63b65c1edebc41be1d50044589b693",
           "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
           "competition": "UEFA ECL",
           "group": "🐿️ SocoLive",
@@ -220,7 +247,7 @@
           "match_key": "18/12_03:00_lincolnredimps_monaco"
         }
       ],
-      "displayTitle": "⚽ [03:00 18/12] Monaco vs Lincoln Red Imps",
+      "displayTitle": "🔴 [03:00 18/12] Monaco vs Lincoln Red Imps",
       "number": 3
     },
     {
@@ -238,7 +265,7 @@
       "league": "UCL",
       "leagueName": "Champions League",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -253,7 +280,7 @@
           "match_key": "18/12_03:00_egnatia_sportingcp"
         }
       ],
-      "displayTitle": "⚽ [03:00 18/12] Sporting CP vs Egnatia",
+      "displayTitle": "🔴 [03:00 18/12] Sporting CP vs Egnatia",
       "number": 4
     },
     {
@@ -322,39 +349,6 @@
       "number": 6
     },
     {
-      "key": "18/12_23:00_alhilal_pyramids",
-      "match_key": "18/12_23:00_alhilal_pyramids",
-      "c_home": "pyramids",
-      "c_away": "alhilal",
-      "homeTeam": "Pyramids",
-      "awayTeam": "Al Hilal",
-      "homeLogo": "https://img.cltvap.cc/football/team/0c750c05518db78eeabc97fb11574fed.png",
-      "awayLogo": "https://img.cltvap.cc/football/team/a691d27e179273d643d91b9693771b47.png",
-      "time": "23:00",
-      "date": "18/12",
-      "timestamp": 1797609600000,
-      "league": "UCL",
-      "leagueName": "Champions League",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
-      "isOngoing": false,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [23:00 18/12] Pyramids Fc Vs Al Hilal Omdurman (BLV Gà Siêu Tồ) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/97065c7c186a2f4773545c0c8c2c922f.png",
-          "home_logo": "https://img.cltvap.cc/football/team/0c750c05518db78eeabc97fb11574fed.png",
-          "away_logo": "https://img.cltvap.cc/football/team/a691d27e179273d643d91b9693771b47.png",
-          "competition": "CAF Champions League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "18/12_23:00_alhilal_pyramids"
-        }
-      ],
-      "displayTitle": "⚽ [23:00 18/12] Pyramids vs Al Hilal",
-      "number": 7
-    },
-    {
       "key": "19/12_00:30_frosinone_lazio",
       "match_key": "19/12_00:30_frosinone_lazio",
       "c_home": "frosinone",
@@ -385,7 +379,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 19/12] Frosinone vs Lazio",
-      "number": 8
+      "number": 7
     },
     {
       "key": "19/12_02:30_bayern_bremen",
@@ -418,7 +412,7 @@
         }
       ],
       "displayTitle": "⚽ [02:30 19/12] Bayern Munich vs Werder Bremen",
-      "number": 9
+      "number": 8
     },
     {
       "key": "19/12_02:45_intermilan_lecce",
@@ -451,7 +445,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 19/12] Lecce vs Inter Milan",
-      "number": 10
+      "number": 9
     },
     {
       "key": "19/12_19:30_brentford_newcastle",
@@ -484,7 +478,7 @@
         }
       ],
       "displayTitle": "⚽ [19:30 19/12] Brentford vs Newcastle United",
-      "number": 11
+      "number": 10
     },
     {
       "key": "19/12_20:00_santander_sevilla",
@@ -517,7 +511,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 19/12] Sevilla vs Racing Santander",
-      "number": 12
+      "number": 11
     },
     {
       "key": "19/12_21:00_parma_sassuolo",
@@ -550,7 +544,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 19/12] Sassuolo vs Parma",
-      "number": 13
+      "number": 12
     },
     {
       "key": "19/12_21:30_frankfurt_leverkusen",
@@ -583,7 +577,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 19/12] Bayer Leverkusen vs Eintracht Frankfurt",
-      "number": 14
+      "number": 13
     },
     {
       "key": "19/12_21:30_1fsvmainz05_kln",
@@ -616,7 +610,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 19/12] 1 Fsv Mainz 05 vs Kln",
-      "number": 15
+      "number": 14
     },
     {
       "key": "19/12_22:00_bournemouth_coventrycity",
@@ -649,7 +643,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 19/12] Bournemouth vs Coventry City",
-      "number": 16
+      "number": 15
     },
     {
       "key": "19/12_22:00_fulham_leeds",
@@ -682,7 +676,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 19/12] Leeds United vs Fulham",
-      "number": 17
+      "number": 16
     },
     {
       "key": "19/12_22:00_hull_mancity",
@@ -715,7 +709,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 19/12] Manchester City vs Hull City",
-      "number": 18
+      "number": 17
     },
     {
       "key": "19/12_22:15_rcdespanyoldebarcelona_valencia",
@@ -748,13 +742,53 @@
         }
       ],
       "displayTitle": "⚽ [22:15 19/12] Valencia vs Rcd Espanyol De Barcelona",
-      "number": 19
+      "number": 18
     }
   ],
   "source_groups": [
     {
       "name": "🐔 Gà Vàng / Tiếu Lâm",
       "channels": [
+        {
+          "name": "⚽ [03:00 18/12] Real Avila Cf Vs Real Madrid (BLV Gà Siêu Phệ + Gà Siêu Quỷ) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/126492.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/7067abeb61660895f3ca0227675ef16f.png",
+          "home_logo": "https://img.cltvap.cc/football/team/e5c323ac27d1484791d2ae8fd1839246.png",
+          "away_logo": "https://img.cltvap.cc/football/team/5d83fbd4a22c445080c53e8ab832a889.png",
+          "competition": "Copa del Rey",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "18/12_03:00_realavila_realmadrid"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Panathinaikos Vs Brighton Hove Albion (BLV Gà Siêu Ngố) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/bac4ad312be54f50bffae58c25318e38.png",
+          "home_logo": "https://img.cltvap.cc/football/team/bd7aa5be4c2c9a2f20e6597ee2c1738b.png",
+          "away_logo": "https://img.cltvap.cc/football/team/29083e9b799845be80570fa263aa5be7.png",
+          "competition": "UEFA Champions League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "18/12_03:00_brighton_panathinaikos"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Fleetwood Town Vs Everton (BLV Gà Siêu Bệu) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/289650.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/8aa596d6e755efdca6776d946ebfcd32.png",
+          "home_logo": "https://img.cltvap.cc/football/team/e9e4ef61f8774c7df9bcfc7a4cc32a08.png",
+          "away_logo": "https://img.cltvap.cc/football/team/fdcff36e72474aa59d3c9f20afce7649.png",
+          "competition": "English Football League Cup",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "18/12_03:00_everton_fleetwoodtown"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Afc Ajax Vs Getafe (BLV Gà Siêu Tồ) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/bac4ad312be54f50bffae58c25318e38.png",
+          "home_logo": "https://img.cltvap.cc/football/team/187929503752357480bce47813a9741f.png",
+          "away_logo": "https://img.cltvap.cc/football/team/46f7af864f494251bb2f5e916d22048a.png",
+          "competition": "UEFA Champions League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "18/12_03:00_ajax_getafe"
+        },
         {
           "name": "⚽ [01:00 18/12] Cadiz Cf Vs Sporting Gijon (BLV Gà Siêu Péo) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/303098.m3u8|Referer=https://gavangtvttbdo.tv/",
@@ -774,26 +808,6 @@
           "competition": "Copa del Rey",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "18/12_01:00_andorra_tenerife"
-        },
-        {
-          "name": "⚽ [03:00 18/12] Panathinaikos Vs Brighton Hove Albion (BLV Gà Siêu Ngố) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/bac4ad312be54f50bffae58c25318e38.png",
-          "home_logo": "https://img.cltvap.cc/football/team/bd7aa5be4c2c9a2f20e6597ee2c1738b.png",
-          "away_logo": "https://img.cltvap.cc/football/team/29083e9b799845be80570fa263aa5be7.png",
-          "competition": "UEFA Champions League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "18/12_03:00_brighton_panathinaikos"
-        },
-        {
-          "name": "⚽ [03:00 18/12] Afc Ajax Vs Getafe (BLV Gà Siêu Tồ) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/bac4ad312be54f50bffae58c25318e38.png",
-          "home_logo": "https://img.cltvap.cc/football/team/187929503752357480bce47813a9741f.png",
-          "away_logo": "https://img.cltvap.cc/football/team/46f7af864f494251bb2f5e916d22048a.png",
-          "competition": "UEFA Champions League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "18/12_03:00_ajax_getafe"
         },
         {
           "name": "⚽ [03:00 18/12] Atalanta Vs Mjallby Aif (BLV Gà Siêu Gáy) - Gà Vàng",
@@ -824,26 +838,6 @@
           "competition": "UEFA Champions League",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "18/12_03:00_egnatia_sportingcp"
-        },
-        {
-          "name": "⚽ [03:00 18/12] Fleetwood Town Vs Everton (BLV Gà Siêu Bệu) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/289650.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/8aa596d6e755efdca6776d946ebfcd32.png",
-          "home_logo": "https://img.cltvap.cc/football/team/e9e4ef61f8774c7df9bcfc7a4cc32a08.png",
-          "away_logo": "https://img.cltvap.cc/football/team/fdcff36e72474aa59d3c9f20afce7649.png",
-          "competition": "English Football League Cup",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "18/12_03:00_everton_fleetwoodtown"
-        },
-        {
-          "name": "⚽ [03:00 18/12] Real Avila Cf Vs Real Madrid (BLV Gà Siêu Phệ + Gà Siêu Quỷ) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/126492.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/7067abeb61660895f3ca0227675ef16f.png",
-          "home_logo": "https://img.cltvap.cc/football/team/e5c323ac27d1484791d2ae8fd1839246.png",
-          "away_logo": "https://img.cltvap.cc/football/team/5d83fbd4a22c445080c53e8ab832a889.png",
-          "competition": "Copa del Rey",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "18/12_03:00_realavila_realmadrid"
         },
         {
           "name": "⚽ [15:30 18/12] Persatuan Sepak Bola Indonesia Kediri Vs Java United Fc (BLV Gà Siêu Mõm) - Gà Vàng",
@@ -1016,16 +1010,6 @@
           "match_key": "18/12_22:00_arges_farulconstanta"
         },
         {
-          "name": "⚽ [23:00 18/12] Pyramids Fc Vs Al Hilal Omdurman (BLV Gà Siêu Tồ) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/97065c7c186a2f4773545c0c8c2c922f.png",
-          "home_logo": "https://img.cltvap.cc/football/team/0c750c05518db78eeabc97fb11574fed.png",
-          "away_logo": "https://img.cltvap.cc/football/team/a691d27e179273d643d91b9693771b47.png",
-          "competition": "CAF Champions League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "18/12_23:00_alhilal_pyramids"
-        },
-        {
           "name": "🥊 [23:00 18/12] Al Salt Vs Al Faisaly Amman (BLV Gà Siêu Son) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/306290.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/28fe29ca21d45f70c379923c2fdde37c.png",
@@ -1034,6 +1018,16 @@
           "competition": "Jordan Cup",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "18/12_23:00_alfaisalyamman_alsalt"
+        },
+        {
+          "name": "⚽ [23:00 18/12] Al Ain Fc Vs Al Sadd Sports Club (BLV Gà Siêu Tồ) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/336fb550d9bb4e0eaabb133529502e5e.png",
+          "home_logo": "https://img.cltvap.cc/football/team/8fc6d1f4c53e4205860341ed9214c6fc.png",
+          "away_logo": "https://img.cltvap.cc/football/team/5c794bfbf3227563c85323bb624721ec.png",
+          "competition": "Qatar-UAE Super Cup",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "18/12_23:00_alain_alsaddsportsclub"
         },
         {
           "name": "⚽ [00:00 19/12] Amedspor Vs Goztepe (BLV Gà Siêu Tốc) - Gà Vàng",
@@ -1451,22 +1445,6 @@
       "name": "F4K Sport",
       "channels": [
         {
-          "name": "⚽ [00:45 18/12] Excelsior '31 vs NEC (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMzk3OS56dW5kcml4bWVkaWFwaXBlbGluZS5jb20vbGl2ZS9jaGFubmVsMTMubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFgxMTsgTGludXggeDg2XzY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU2LjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cHM6Ly94bHouZG9tYWlua3F0LmNjLyJ9.m3u8?exp=1797559200000&sig=cb8D4u_-6ICaaJtJ8FNNiH",
-          "logo": "https://img.sofascore.com/api/v1/team/6478/image",
-          "competition": "KNVB Beker",
-          "group": "F4K Sport",
-          "match_key": "18/12_00:45_excelsior31_nec"
-        },
-        {
-          "name": "⚽ [00:45 18/12] Excelsior '31 vs NEC (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvTExMTEEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797559200000&sig=orrDl0tbxUt51Zi0w6GI31",
-          "logo": "https://img.sofascore.com/api/v1/team/6478/image",
-          "competition": "KNVB Beker",
-          "group": "F4K Sport",
-          "match_key": "18/12_00:45_excelsior31_nec"
-        },
-        {
           "name": "⚽ [01:00 18/12] Cádiz vs Sporting (SportzX TV+ HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI4MDMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797559200000&sig=JnTz9Nl7GlkLYCod_w7LGZ",
           "logo": "https://img.sofascore.com/api/v1/team/4488/image",
@@ -1565,6 +1543,79 @@
           "match_key": "18/12_02:00_asvel_dubai"
         },
         {
+          "name": "🏀 [02:45 18/12] Real Madrid vs Valencia (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvUzQ0NFFRUVFBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797559200000&sig=nOObNooDAJUWR4iFUYtrK1",
+          "logo": "https://img.sofascore.com/api/v1/team/3540/image",
+          "competition": "Euroleague",
+          "group": "F4K Sport",
+          "sport": "BASKETBALL",
+          "match_key": "18/12_02:45_realmadrid_valencia"
+        },
+        {
+          "name": "⚽ [00:45 18/12] Excelsior '31 vs NEC (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMzk3OS56dW5kcml4bWVkaWFwaXBlbGluZS5jb20vbGl2ZS9jaGFubmVsMTMubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFgxMTsgTGludXggeDg2XzY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU2LjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cHM6Ly94bHouZG9tYWlua3F0LmNjLyJ9.m3u8?exp=1797559200000&sig=cb8D4u_-6ICaaJtJ8FNNiH",
+          "logo": "https://img.sofascore.com/api/v1/team/6478/image",
+          "competition": "KNVB Beker",
+          "group": "F4K Sport",
+          "match_key": "18/12_00:45_excelsior31_nec"
+        },
+        {
+          "name": "⚽ [00:45 18/12] Excelsior '31 vs NEC (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvTExMTEEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797559200000&sig=orrDl0tbxUt51Zi0w6GI31",
+          "logo": "https://img.sofascore.com/api/v1/team/6478/image",
+          "competition": "KNVB Beker",
+          "group": "F4K Sport",
+          "match_key": "18/12_00:45_excelsior31_nec"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Real Ávila vs Real Madrid (PREMIER SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/77859/image",
+          "competition": "Copa Del Rey 🇪🇸",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_realavila_realmadrid"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Real Ávila vs Real Madrid (FANCODE FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/77859/image",
+          "competition": "Copa Del Rey 🇪🇸",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_realavila_realmadrid"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Real Ávila vs Real Madrid (DAZN DE FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gea9bdvff1/out/v1/270030ca5b2747078e0dcd8431b59a3f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/77859/image",
+          "competition": "Copa Del Rey 🇪🇸",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_realavila_realmadrid"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Real Ávila vs Real Madrid (ESPN DEPORTES FHD) - F4K Sport",
+          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/77859/image",
+          "competition": "Copa Del Rey 🇪🇸",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_realavila_realmadrid"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Real Ávila vs Real Madrid (SportzX TV+ HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI4MDQvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1797559200000&sig=MCJeeEiO4TPt4OhJl_7E46",
+          "logo": "https://img.sofascore.com/api/v1/team/77859/image",
+          "competition": "Copa Del Rey 🇪🇸",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_realavila_realmadrid"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Real Ávila vs Real Madrid (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41Ni9obHMvWklJSS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797559200000&sig=iJH1MYQ2nEvaMTBj3JN_Xr",
+          "logo": "https://img.sofascore.com/api/v1/team/77859/image",
+          "competition": "Copa Del Rey 🇪🇸",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_realavila_realmadrid"
+        },
+        {
           "name": "⚽ [03:00 18/12] Fleetwood vs Everton (beIN ENGLISH FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/23959/image",
@@ -1621,6 +1672,94 @@
           "match_key": "18/12_03:00_everton_fleetwoodtown"
         },
         {
+          "name": "⚽ [03:00 18/12] Granada vs Athletic Club (DAZN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hqlyhqimyo/out/v1/ea8db9aabaf6440e88fc46d3dab63689/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/33779/image",
+          "competition": "Copa Del Rey 🇪🇸",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_bilbao_granada"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Granada vs Athletic Club (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvVkREREQubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797559200000&sig=Rtuw7isKN86EeQ92Xw9VUu",
+          "logo": "https://img.sofascore.com/api/v1/team/33779/image",
+          "competition": "Copa Del Rey 🇪🇸",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_bilbao_granada"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Ajax vs Getafe (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xqu752nomk/out/v1/b39b765edaaa4d4d99e7dcb9eeff32f6/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2953/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_ajax_getafe"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Ajax vs Getafe (TNT SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2953/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_ajax_getafe"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Ajax vs Getafe (SportzX TV+ HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI4MDUvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1797559200000&sig=FA5PnEn2TzSUMI0_M0vDFP",
+          "logo": "https://img.sofascore.com/api/v1/team/2953/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_ajax_getafe"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Ajax vs Getafe (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvRkdHR0FBQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797559200000&sig=2mCnDNsbHuEL5xUErkhk--",
+          "logo": "https://img.sofascore.com/api/v1/team/2953/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_ajax_getafe"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Monaco vs Lincoln RI (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kvgteutj8p/out/v1/52578da1ec084aab828dd50b4358a514/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/1653/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_lincolnri_monaco"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Monaco vs Lincoln RI (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvRkdHR0FBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797559200000&sig=0m8wACiCnN8O8FvgbOGO9s",
+          "logo": "https://img.sofascore.com/api/v1/team/1653/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_lincolnri_monaco"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Atalanta vs Mjällby (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n4u0t9rkq3/out/v1/cfe9d99cde9b4ae19eb6185ead2ef681/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2686/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_atalanta_mjallbyaif"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Atalanta vs Mjällby (SPORT 1 CZ FHD) - F4K Sport",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2686/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_atalanta_mjallbyaif"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Atalanta vs Mjällby (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41MC9obHMvTEVFRVFRUS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797559200000&sig=mIMmQv27SbyuWUc2BkZQed",
+          "logo": "https://img.sofascore.com/api/v1/team/2686/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_atalanta_mjallbyaif"
+        },
+        {
           "name": "⚽ [03:00 18/12] Panathinaikos vs Brighton (TNT SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/3248/image",
@@ -1653,6 +1792,246 @@
           "match_key": "18/12_03:00_brighton_panathinaikos"
         },
         {
+          "name": "⚽ [03:00 18/12] Kauno Žalgiris vs Freiburg (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y3gqoz2lmx/out/v1/d0697904f0674514be7f68a0c3c948f4/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/80741/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_freiburg_kaunozalgiris"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Kauno Žalgiris vs Freiburg (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvVURERFEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797559200000&sig=sWxR2wEsaVVbAmCh68v-Jv",
+          "logo": "https://img.sofascore.com/api/v1/team/80741/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_freiburg_kaunozalgiris"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Crvena zvezda vs Trabzonspor (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kgeeqt1tfn/out/v1/5a46a6655d104813900a3ceb0e7b2db8/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/5149/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_crvenazvezda_trabzonspor"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Crvena zvezda vs Trabzonspor (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvS0lLSUtJUVEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797559200000&sig=qE1wqf15bLTchYuWi4rnl-",
+          "logo": "https://img.sofascore.com/api/v1/team/5149/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_crvenazvezda_trabzonspor"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Twente vs Kairat (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l9zborarfl/out/v1/cd71c2e6134448bd9442988ae1c57b05/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2955/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_kairat_twente"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Twente vs Kairat (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvS0lLSUtJUVFRLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797559200000&sig=bVJ235rZiRSO78CvKHxNVr",
+          "logo": "https://img.sofascore.com/api/v1/team/2955/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_kairat_twente"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Midtjylland vs Hajduk (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uuqgvhns5n/out/v1/2cb2f697388c426aaee50ab275d55f8f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/1289/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_hajduk_midtjylland"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Midtjylland vs Hajduk (SPORT 2 CZ FHD) - F4K Sport",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/1289/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_hajduk_midtjylland"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Midtjylland vs Hajduk (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvRkdHR0EubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797559200000&sig=SClxYjixB2m1Do5dYk-vyN",
+          "logo": "https://img.sofascore.com/api/v1/team/1289/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_hajduk_midtjylland"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Pafos vs Hearts (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/myaqkndcc8/out/v1/a585ac96ae964e9e9bb761e966edc96e/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/171626/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_hearts_pafos"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Pafos vs Hearts (TNT SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/171626/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_hearts_pafos"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Pafos vs Hearts (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvS0lLSUtJUVFRUS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797559200000&sig=b-_kInGih8OeMGQr8idicq",
+          "logo": "https://img.sofascore.com/api/v1/team/171626/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_hearts_pafos"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Braga vs Egnatia (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p8waj832cx/out/v1/fa4e0286eff54a1b89b7bd6426b944b0/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2999/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_braga_egnatia"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Braga vs Egnatia (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvS0lLSUtJUS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797559200000&sig=-136t2Tz9J3kMcxeyukbGU",
+          "logo": "https://img.sofascore.com/api/v1/team/2999/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_braga_egnatia"
+        },
+        {
+          "name": "⚽ [03:00 18/12] U. Craiova vs København (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/phkfsudg7w/out/v1/9a6d496d85864df4b019a3daafb5a6c5/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/116223/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_kbenhavn_ucraiova"
+        },
+        {
+          "name": "⚽ [03:00 18/12] U. Craiova vs København (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvVURERFFRUS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797559200000&sig=N9FRQl4P-QeAt8iHhYKVD8",
+          "logo": "https://img.sofascore.com/api/v1/team/116223/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_kbenhavn_ucraiova"
+        },
+        {
+          "name": "⚽ [03:00 18/12] CSKA Sofia vs Thun (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mwbksveqz4/out/v1/90528f65a7a74b7cbac588636b981a1a/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3275/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_cskasofia_thun"
+        },
+        {
+          "name": "⚽ [03:00 18/12] CSKA Sofia vs Thun (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvVURERC5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797559200000&sig=T6XK3iqci1QMYV3cx7JwKB",
+          "logo": "https://img.sofascore.com/api/v1/team/3275/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_cskasofia_thun"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Lugano vs Sint-Truiden (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rq7lsscou8/out/v1/789c784a752e40d88f9dd607328f53cb/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2443/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_lugano_sinttruiden"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Lugano vs Sint-Truiden (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41MC9obHMvTEVFRVEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797559200000&sig=2gAUek1cvCW6dXY0gtGQdV",
+          "logo": "https://img.sofascore.com/api/v1/team/2443/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_lugano_sinttruiden"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Nordsjælland vs KuPS (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vh86ceylyy/out/v1/1d8adb6d72464737a887a2e002f8f73f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/1292/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_kups_nordsjlland"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Nordsjælland vs KuPS (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvVURERFFRLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797559200000&sig=VbIJtUWhqykVxO9NOW4NFC",
+          "logo": "https://img.sofascore.com/api/v1/team/1292/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_kups_nordsjlland"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Borac vs Riga (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/43atxasnch/out/v1/63bc36d71e754c539d7edd9d9023980b/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/5235/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_borac_riga"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Borac vs Riga (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvS0lLSUtJLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797559200000&sig=0rpkWOFWLiSj1L2YVTKeqE",
+          "logo": "https://img.sofascore.com/api/v1/team/5235/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_borac_riga"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Jablonec vs Iberia (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zdzgjneupn/out/v1/aa0525201a644b278a9bf77f0420a281/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2205/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_iberia_jablonec"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Jablonec vs Iberia (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvRkdHRy5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797559200000&sig=KABuXn7q9JfcI1L3oaFxfE",
+          "logo": "https://img.sofascore.com/api/v1/team/2205/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_iberia_jablonec"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Inter vs AGF (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jhkvhzfw7q/out/v1/0635e661d27e418aa7ef056d046aaacb/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/37946/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_agf_intermilan"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Inter vs AGF (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41MC9obHMvTEVFRS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797559200000&sig=wX0SMx5zMOeOkk9AKORp2y",
+          "logo": "https://img.sofascore.com/api/v1/team/37946/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_agf_intermilan"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Gent vs Brann (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p1zsjsq0pb/out/v1/3c8fded9890d41dcbbe3e244116bd2fc/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2903/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_brann_gent"
+        },
+        {
+          "name": "⚽ [03:00 18/12] Gent vs Brann (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41MC9obHMvTEVFRVFRLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797559200000&sig=R0Rimi_9Ysd7WZQlIUPMde",
+          "logo": "https://img.sofascore.com/api/v1/team/2903/image",
+          "competition": "UEFA Conference",
+          "group": "F4K Sport",
+          "match_key": "18/12_03:00_brann_gent"
+        },
+        {
           "name": "⚽ [03:00 18/12] Crewe vs Salford (beIN ENGLISH FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/19/image",
@@ -1675,15 +2054,6 @@
           "competition": "Taça de Portugal",
           "group": "F4K Sport",
           "match_key": "18/12_03:45_benfica_tondela"
-        },
-        {
-          "name": "🏀 [02:45 18/12] Real Madrid vs Valencia (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvUzQ0NFFRUVFBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797559200000&sig=nOObNooDAJUWR4iFUYtrK1",
-          "logo": "https://img.sofascore.com/api/v1/team/3540/image",
-          "competition": "Euroleague",
-          "group": "F4K Sport",
-          "sport": "BASKETBALL",
-          "match_key": "18/12_02:45_realmadrid_valencia"
         },
         {
           "name": "🏆 [05:00 18/12] NZ-W vs BAN-W (TNT SPORTS FHD) - F4K Sport",
@@ -2303,7 +2673,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 18/12] Andorra CF vs Tenerife (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797539951-0-0-92cb504f14d3d1328601b574a37b0d88",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797540851-0-0-2096245d70d5c0eda74467e176afb313",
           "logo": "https://sta.vnres.co/file/common/20261209/76126c480190c287854ec57f7c77391d.jpg",
           "competition": "SPA Cup",
           "group": "🐿️ SocoLive",
@@ -2311,7 +2681,7 @@
         },
         {
           "name": "⚽ [LIVE 18/12] AS Monaco vs Lincoln Red Imps FC (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797539951-0-0-d21d73c5e3bab9206bf21b615475cf19",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797540851-0-0-9f63b65c1edebc41be1d50044589b693",
           "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
           "competition": "UEFA ECL",
           "group": "🐿️ SocoLive",
