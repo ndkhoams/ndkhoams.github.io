@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 18:12:47",
+  "updated_at": "2026-12-18 18:28:27",
   "live_events": [
     {
       "key": "18/12_19:15_england_viettel",
@@ -28,6 +28,17 @@
           "competition": "Vietnam National Champion League",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "18/12_19:15_england_viettel"
+        },
+        {
+          "name": "⚽ [19:00 18/12] Thể Công vs Viettel vs Hoàng Anh Gia Lai (TV360) - F4K Sport",
+          "url": "/tv360/m/10043/manifest.m3u8?exp=1797616800000&sig=mnPl5hoBRJQAYCmme_EP2t",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/12/11/17/1796984279885/183237207813_1280_720.jpg",
+          "competition": "",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "dash": false,
+          "clearKey": null,
           "match_key": "18/12_19:15_england_viettel"
         },
         {
@@ -129,6 +140,39 @@
       ],
       "displayTitle": "⚽ [19:15 18/12] The Cong Viettel vs England",
       "number": 1
+    },
+    {
+      "key": "18/12_20:00_khaicuocbundesliga_vong14",
+      "match_key": "18/12_20:00_khaicuocbundesliga_vong14",
+      "c_home": "khaicuocbundesliga",
+      "c_away": "vong14",
+      "homeTeam": "Khai Cuoc Bundesliga",
+      "awayTeam": "Vong 14",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "20:00",
+      "date": "18/12",
+      "timestamp": 1797598800000,
+      "league": "BUNDESLIGA",
+      "leagueName": "Bundesliga",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_bundesliga",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [20:00 18/12] Khai cuộc Bundesliga vs Vòng 14 (TV360) - F4K Sport",
+          "url": "/tv360/m/9965/manifest.m3u8?exp=1797616800000&sig=4-Q3b3vtu1Wx1B3F6GXDd_",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/12/18/09/179756270230/1fae9777c4e1_1280_720.jpg",
+          "competition": "",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "dash": false,
+          "clearKey": null,
+          "match_key": "18/12_20:00_khaicuocbundesliga_vong14"
+        }
+      ],
+      "displayTitle": "⚽ [20:00 18/12] Khai Cuoc Bundesliga vs Vong 14",
+      "number": 2
     },
     {
       "key": "19/12_00:30_frosinone_lazio",
@@ -239,7 +283,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 19/12] Frosinone vs Lazio",
-      "number": 2
+      "number": 3
     },
     {
       "key": "19/12_02:30_bayern_bremen",
@@ -268,6 +312,20 @@
           "competition": "Bundesliga",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "19/12_02:30_bayern_bremen"
+        },
+        {
+          "name": "⚽ [02:20 19/12] Bayern Munich vs Werder Bremen (TV360+ 4) - F4K Sport",
+          "url": "/tv360/m/2458/manifest.mpd?exp=1797616800000&sig=F_deHKQAgDTryXhQKNmbU4",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/12/15/13/1797317330927/5edaf10d580f_1280_720.png",
+          "competition": "",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "dash": true,
+          "clearKey": {
+            "keyId": "f6ae18fbe05a596da5c9ea312d3257e2",
+            "key": "9e1eda8e6c4405c3751300309eb5822c"
+          },
           "match_key": "19/12_02:30_bayern_bremen"
         },
         {
@@ -341,7 +399,7 @@
         }
       ],
       "displayTitle": "⚽ [02:30 19/12] Bayern Munich vs Werder Bremen",
-      "number": 3
+      "number": 4
     },
     {
       "key": "19/12_02:45_intermilan_lecce",
@@ -401,7 +459,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 19/12] Lecce vs Inter Milan",
-      "number": 4
+      "number": 5
     },
     {
       "key": "19/12_19:30_brentford_newcastle",
@@ -434,7 +492,7 @@
         }
       ],
       "displayTitle": "⚽ [19:30 19/12] Brentford vs Newcastle United",
-      "number": 5
+      "number": 6
     },
     {
       "key": "19/12_20:00_santander_sevilla",
@@ -467,7 +525,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 19/12] Sevilla vs Racing Santander",
-      "number": 6
+      "number": 7
     },
     {
       "key": "19/12_21:00_parma_sassuolo",
@@ -500,7 +558,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 19/12] Sassuolo vs Parma",
-      "number": 7
+      "number": 8
     },
     {
       "key": "19/12_21:30_frankfurt_leverkusen",
@@ -533,7 +591,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 19/12] Bayer Leverkusen vs Eintracht Frankfurt",
-      "number": 8
+      "number": 9
     },
     {
       "key": "19/12_21:30_1fsvmainz05_kln",
@@ -566,7 +624,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 19/12] 1 Fsv Mainz 05 vs Kln",
-      "number": 9
+      "number": 10
     },
     {
       "key": "19/12_22:00_bournemouth_coventrycity",
@@ -599,7 +657,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 19/12] Bournemouth vs Coventry City",
-      "number": 10
+      "number": 11
     },
     {
       "key": "19/12_22:00_fulham_leeds",
@@ -632,7 +690,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 19/12] Leeds United vs Fulham",
-      "number": 11
+      "number": 12
     },
     {
       "key": "19/12_22:00_hull_mancity",
@@ -665,7 +723,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 19/12] Manchester City vs Hull City",
-      "number": 12
+      "number": 13
     },
     {
       "key": "19/12_22:15_rcdespanyoldebarcelona_valencia",
@@ -698,7 +756,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 19/12] Valencia vs Rcd Espanyol De Barcelona",
-      "number": 13
+      "number": 14
     },
     {
       "key": "20/12_00:00_acmilan_como",
@@ -731,7 +789,7 @@
         }
       ],
       "displayTitle": "⚽ [00:00 20/12] AC Milan vs Como",
-      "number": 14
+      "number": 15
     },
     {
       "key": "20/12_00:30_liverpool_tottenham",
@@ -797,7 +855,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 20/12] Liverpool vs Tottenham Hotspur",
-      "number": 15
+      "number": 16
     },
     {
       "key": "20/12_00:30_osasuna_villarreal",
@@ -830,7 +888,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 20/12] Osasuna vs Villarreal",
-      "number": 16
+      "number": 17
     },
     {
       "key": "20/12_00:30_dortmund_leipzig",
@@ -863,7 +921,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 20/12] RB Leipzig vs Borussia Dortmund",
-      "number": 17
+      "number": 18
     },
     {
       "key": "20/12_03:00_barcelona_realsociedad",
@@ -896,7 +954,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 20/12] Barcelona vs Real Sociedad",
-      "number": 18
+      "number": 19
     },
     {
       "key": "20/12_18:30_bologna_fiorentina",
@@ -929,7 +987,7 @@
         }
       ],
       "displayTitle": "⚽ [18:30 20/12] Fiorentina vs Bologna",
-      "number": 19
+      "number": 20
     },
     {
       "key": "20/12_20:00_malaga_rayovallecano",
@@ -962,7 +1020,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 20/12] Rayo Vallecano vs Malaga",
-      "number": 20
+      "number": 21
     },
     {
       "key": "20/12_21:00_monza_venezia",
@@ -995,7 +1053,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 20/12] Venezia vs Monza",
-      "number": 21
+      "number": 22
     },
     {
       "key": "20/12_21:00_cagliari_torino",
@@ -1028,7 +1086,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 20/12] Torino vs Cagliari",
-      "number": 22
+      "number": 23
     },
     {
       "key": "20/12_21:30_freiburg_stuttgart",
@@ -1061,7 +1119,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 20/12] Sc Freiburg vs VfB Stuttgart",
-      "number": 23
+      "number": 24
     },
     {
       "key": "20/12_22:15_atleticomadrid_celtavigo",
@@ -1094,7 +1152,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 20/12] Celta Vigo vs Atletico Madrid",
-      "number": 24
+      "number": 25
     },
     {
       "key": "20/12_23:30_arsenal_manutd",
@@ -1127,7 +1185,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 20/12] Arsenal vs Manchester United",
-      "number": 25
+      "number": 26
     },
     {
       "key": "20/12_23:30_tsghoffenheim_unionberlin",
@@ -1160,7 +1218,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 20/12] Union Berlin vs Tsg Hoffenheim",
-      "number": 26
+      "number": 27
     }
   ],
   "source_groups": [
@@ -2058,6 +2116,209 @@
           "group": "F4K Sport",
           "sport": "OTHER_SPORT",
           "match_key": "19/12_15:30_ind_sl"
+        },
+        {
+          "name": "⚽ [19:00 18/12] Thể Công vs Viettel vs Hoàng Anh Gia Lai (TV360) - F4K Sport",
+          "url": "/tv360/m/10043/manifest.m3u8?exp=1797616800000&sig=mnPl5hoBRJQAYCmme_EP2t",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/12/11/17/1796984279885/183237207813_1280_720.jpg",
+          "competition": "",
+          "group": "F4K Sport",
+          "dash": false,
+          "clearKey": null,
+          "match_key": "18/12_19:15_england_viettel"
+        },
+        {
+          "name": "⚽ [20:10 18/12] Sự kiện: Chương trình nghệ thuật Ánh sao người lính, 20 giờ 10, ngày 18/12, kênh QPVN (TV360) - F4K Sport",
+          "url": "/tv360/m/19/manifest.m3u8?exp=1797616800000&sig=1bggcAilTcJWpZpEm0jbW7",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/12/15/16/1797325524932/a0a089948b7e_1280_720.jpg",
+          "competition": "",
+          "group": "F4K Sport",
+          "dash": false,
+          "clearKey": null
+        },
+        {
+          "name": "⚽ [20:00 18/12] Khai cuộc Bundesliga vs Vòng 14 (TV360) - F4K Sport",
+          "url": "/tv360/m/9965/manifest.m3u8?exp=1797616800000&sig=4-Q3b3vtu1Wx1B3F6GXDd_",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/12/18/09/179756270230/1fae9777c4e1_1280_720.jpg",
+          "competition": "",
+          "group": "F4K Sport",
+          "dash": false,
+          "clearKey": null,
+          "match_key": "18/12_20:00_khaicuocbundesliga_vong14"
+        },
+        {
+          "name": "⚽ [02:20 19/12] Bayern Munich vs Werder Bremen (TV360+ 4) - F4K Sport",
+          "url": "/tv360/m/2458/manifest.mpd?exp=1797616800000&sig=F_deHKQAgDTryXhQKNmbU4",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/12/15/13/1797317330927/5edaf10d580f_1280_720.png",
+          "competition": "",
+          "group": "F4K Sport",
+          "dash": true,
+          "clearKey": {
+            "keyId": "f6ae18fbe05a596da5c9ea312d3257e2",
+            "key": "9e1eda8e6c4405c3751300309eb5822c"
+          },
+          "match_key": "19/12_02:30_bayern_bremen"
+        },
+        {
+          "name": "📺 TV360+ 1 (Trực tiếp) - TV360",
+          "url": "/tv360/m/2554/manifest.mpd?exp=1797616800000&sig=z3RiuaAUN1_JLiHzcxLMxG",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776266760359/ba1ca843cd06_480_270.png",
+          "group": "F4K Sport",
+          "dash": true,
+          "clearKey": {
+            "keyId": "47404f622db3536c867b2545581aadb4",
+            "key": "9fbdc12cfe74564fd4329baa6a6d1968"
+          }
+        },
+        {
+          "name": "📺 TV360+ 2 (Trực tiếp) - TV360",
+          "url": "/tv360/m/1/manifest.mpd?exp=1797616800000&sig=JBHgLbrpbfV1P7gtnGF96z",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776266826697/9647033848f3_480_270.png",
+          "group": "F4K Sport",
+          "dash": true,
+          "clearKey": {
+            "keyId": "2c24f672f7715433a83953e74ae564b1",
+            "key": "10a63f9f2ccd81dfc4a05263c2fd1575"
+          }
+        },
+        {
+          "name": "📺 TV360+ 3 (Trực tiếp) - TV360",
+          "url": "/tv360/m/148/manifest.mpd?exp=1797616800000&sig=pXY19fthpDcCoy-t0yDoZ8",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776266894249/af82cd28fcda_480_270.png",
+          "group": "F4K Sport",
+          "dash": true,
+          "clearKey": {
+            "keyId": "32025feb5d1f50fc9b9d3a83b1176670",
+            "key": "75789b2624c58c07385b5a37682c9efc"
+          }
+        },
+        {
+          "name": "📺 TV360+ 5 (Trực tiếp) - TV360",
+          "url": "/tv360/m/9867/manifest.mpd?exp=1797616800000&sig=HTIoC441kK7zDIj0AgJs2-",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776267019948/634cdb439c75_480_270.png",
+          "group": "F4K Sport",
+          "dash": true,
+          "clearKey": {
+            "keyId": "6f6cb5f434e65191842939d8b65b2d47",
+            "key": "a277cb0496f7fb7a7f9e478076d0fb0d"
+          }
+        },
+        {
+          "name": "📺 TV360+ 6 (Trực tiếp) - TV360",
+          "url": "/tv360/m/9868/manifest.mpd?exp=1797616800000&sig=CULAy5tYzRegAuDykAVj2O",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776267080314/d06a99b5bd9c_480_270.png",
+          "group": "F4K Sport",
+          "dash": true,
+          "clearKey": {
+            "keyId": "e1389121e18651169badabee05aef5ba",
+            "key": "0b65b7091cd1474160e0de4ef106ac5d"
+          }
+        },
+        {
+          "name": "📺 TV360+ 7 (Trực tiếp) - TV360",
+          "url": "/tv360/m/9869/manifest.mpd?exp=1797616800000&sig=Qei21g6jbx0xctkqK42O9n",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/177626714329/4631db40bb03_480_270.png",
+          "group": "F4K Sport",
+          "dash": true,
+          "clearKey": {
+            "keyId": "23512a8a75505839aa810d79832de351",
+            "key": "9c07b3e707e330a77a4dbf5a63f9306f"
+          }
+        },
+        {
+          "name": "📺 TV360+ 8 (Trực tiếp) - TV360",
+          "url": "/tv360/m/9870/manifest.mpd?exp=1797616800000&sig=cGFPNOaCFsL9pLXXSxbrGn",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776267211780/516c4028c806_480_270.png",
+          "group": "F4K Sport",
+          "dash": true,
+          "clearKey": {
+            "keyId": "1a08bd3a8c565cdfa4e01a0273915f40",
+            "key": "d956d96ac3799d42441f582ec12f10df"
+          }
+        },
+        {
+          "name": "📺 TV360+ 9 (Trực tiếp) - TV360",
+          "url": "/tv360/m/9887/manifest.m3u8?exp=1797616800000&sig=ilHUYGsmvUkY38aOK0T3bN",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776267283364/c30a206da84a_480_270.png",
+          "group": "F4K Sport",
+          "dash": false,
+          "clearKey": null
+        },
+        {
+          "name": "📺 TV360+ 10 (Trực tiếp) - TV360",
+          "url": "/tv360/m/9957/manifest.m3u8?exp=1797616800000&sig=L_pWZ5kKzmeveBhs6Hb9lF",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776267388401/5f459b37721d_480_270.png",
+          "group": "F4K Sport",
+          "dash": false,
+          "clearKey": null
+        },
+        {
+          "name": "📺 TV360+ 11 (Trực tiếp) - TV360",
+          "url": "/tv360/m/9958/manifest.m3u8?exp=1797616800000&sig=941pR3jgnT7CBPVFxg2ly4",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776267558745/5fc303f5ba08_480_270.png",
+          "group": "F4K Sport",
+          "dash": false,
+          "clearKey": null
+        },
+        {
+          "name": "📺 TV360+ 12 (Trực tiếp) - TV360",
+          "url": "/tv360/m/10001/manifest.mpd?exp=1797616800000&sig=044txbL0m4cqNt13EIVaVO",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776267662370/76b4144bff34_480_270.png",
+          "group": "F4K Sport",
+          "dash": true,
+          "clearKey": {
+            "keyId": "6db5c5c963365f6fafa1a23b8a06bd67",
+            "key": "1a0727fcea62de4e4471ebb0aaaec628"
+          }
+        },
+        {
+          "name": "📺 TV360+ 13 (Trực tiếp) - TV360",
+          "url": "/tv360/m/10022/manifest.mpd?exp=1797616800000&sig=gnoiZ9jXB7A3qaZkvXvNWi",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/05/15/01/1778782670293/dd4067f28084_480_270.png",
+          "group": "F4K Sport",
+          "dash": true,
+          "clearKey": {
+            "keyId": "856f291af35a5db7b7d0c944b32993b9",
+            "key": "aa3547547f084fe4c9ea5206effb6b78"
+          }
+        },
+        {
+          "name": "📺 TV360+ 14 (Trực tiếp) - TV360",
+          "url": "/tv360/m/10023/manifest.mpd?exp=1797616800000&sig=PchwW-woypdXIhkOmy_8XG",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/05/15/01/177878325467/bbecb3ccb477_480_270.png",
+          "group": "F4K Sport",
+          "dash": true,
+          "clearKey": {
+            "keyId": "807890b3dba7517b90e568e8be4ddaa4",
+            "key": "bb89427403116b132f9fbb34cd616347"
+          }
+        },
+        {
+          "name": "📺 TV360+ 15 (Trực tiếp) - TV360",
+          "url": "/tv360/m/10024/manifest.mpd?exp=1797616800000&sig=xl-r5m7fWEuaKCi_mWYDgw",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/05/15/01/1778783528367/ddfa21d56253_480_270.png",
+          "group": "F4K Sport",
+          "dash": true,
+          "clearKey": {
+            "keyId": "c305b22dfd6d55e3998ab279cc98e0d3",
+            "key": "12998335c7da89877aa1b1d50f1ec174"
+          }
+        },
+        {
+          "name": "📺 TV360 (Trực tiếp) - TV360",
+          "url": "/tv360/m/9904/manifest.m3u8?exp=1797616800000&sig=JpP0Sou1p46VtcyCSdFjvv",
+          "logo": "https://img-evg1.tv360.vn/image1/2025/09/17/17/175810574912/a5f8181388ab_480_270.png",
+          "group": "F4K Sport",
+          "dash": false,
+          "clearKey": null
+        },
+        {
+          "name": "📺 Livestream 02 (Trực tiếp) - TV360",
+          "url": "/tv360/m/9888/manifest.m3u8?exp=1797616800000&sig=Frq4PE96Ct-Ip5TJd9rybR",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/12/01/10/1796097334370/5cf9da78ba7a_480_270.png",
+          "group": "F4K Sport",
+          "dash": false,
+          "clearKey": null
         }
       ]
     },
@@ -3393,52 +3654,68 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "⚽ [LIVE 18/12] Seoul Thunders vs Goyang Sono (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1797595871-0-0-1d5624c0deff12717c68358e6463def2",
-          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
-          "competition": "KBL",
-          "group": "🐿️ SocoLive",
-          "match_key": "18/12_LIVE_goyangsono_seoulthunders"
-        },
-        {
-          "name": "⚽ [LIVE 18/12] Seoul Thunders vs Goyang Sono (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797595931-0-0-0b33af300b60620511f4b4d9a0a91098",
-          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
-          "competition": "KBL",
-          "group": "🐿️ SocoLive",
-          "match_key": "18/12_LIVE_goyangsono_seoulthunders"
-        },
-        {
-          "name": "⚽ [LIVE 18/12] Samsung Blue Minx W vs Hana Bank W (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797595931-0-0-a6230215c12d2f5d42e5c2c906faa495",
-          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
-          "competition": "WKBL",
-          "group": "🐿️ SocoLive",
-          "match_key": "18/12_LIVE_hanabankw_samsungblueminxw"
-        },
-        {
-          "name": "⚽ [LIVE 18/12] Johor Darul Ta'zim FC vs Sabah FC (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797595931-0-0-5b9a86ae1c1139f59bf98a5ad89090fe",
-          "logo": "https://sta.vnres.co/file/common/20261215/508baf0a78e8837e2da382818ff8acb8.jpg",
-          "competition": "MAS SL",
-          "group": "🐿️ SocoLive",
-          "match_key": "18/12_LIVE_johordarultazim_sabah"
-        },
-        {
           "name": "⚽ [LIVE 18/12] Quy Nhon United vs Xuan Thien Phu Tho (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797595931-0-0-07bb70e88b7c063d2e076f1f172baa68",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797596831-0-0-4eeb49d5e7d6aa09e30d714ed3fb545a",
           "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "VIE D2",
           "group": "🐿️ SocoLive",
           "match_key": "18/12_18:00_quynhonunited_xuanthienphutho"
         },
         {
+          "name": "⚽ [LIVE 18/12] Johor Darul Ta'zim FC vs Sabah FC (BLV CACAO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797596831-0-0-f1c705185d9db81368721c749fef502e",
+          "logo": "https://sta.vnres.co/file/common/20261215/508baf0a78e8837e2da382818ff8acb8.jpg",
+          "competition": "MAS SL",
+          "group": "🐿️ SocoLive",
+          "match_key": "18/12_LIVE_johordarultazim_sabah"
+        },
+        {
+          "name": "⚽ [LIVE 18/12] Seoul Thunders vs Goyang Sono (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797596831-0-0-a2135ea4c3470f0d1e28011034dd466a",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "competition": "KBL",
+          "group": "🐿️ SocoLive",
+          "match_key": "18/12_LIVE_goyangsono_seoulthunders"
+        },
+        {
+          "name": "⚽ [LIVE 18/12] Seoul Thunders vs Goyang Sono (BLV HUNTER) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1797596831-0-0-4ad4938c1a0866cafcb283babab640dd",
+          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
+          "competition": "KBL",
+          "group": "🐿️ SocoLive",
+          "match_key": "18/12_LIVE_goyangsono_seoulthunders"
+        },
+        {
           "name": "⚽ [LIVE 18/12] Samsung Blue Minx W vs Hana Bank W (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797595931-0-0-c6099d4718059ffa941801f0107a09d6",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797596831-0-0-a22bed7718566948270a70a8e566abff",
           "logo": "https://sta.vnres.co/file/common/20261217/1b744cb49391add1fd0f59d33d527aee.jpg",
           "competition": "WKBL",
           "group": "🐿️ SocoLive",
           "match_key": "18/12_LIVE_hanabankw_samsungblueminxw"
+        },
+        {
+          "name": "⚽ [LIVE 18/12] Samsung Blue Minx W vs Hana Bank W (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797596831-0-0-89aa38d3eecd705c0392b9e262e941c8",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "WKBL",
+          "group": "🐿️ SocoLive",
+          "match_key": "18/12_LIVE_hanabankw_samsungblueminxw"
+        },
+        {
+          "name": "⚽ [LIVE 18/12] Shandong vs Guangzhou (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797596831-0-0-21b1c3c42a07b1af3274c888b7f299c9",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "competition": "CBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "18/12_LIVE_guangzhou_shandong"
+        },
+        {
+          "name": "⚽ [LIVE 18/12] Hapoel Jerusalem vs Hapoel Petah Tikva (BLV NHỊ CA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797596831-0-0-4fa20900b589c4a766a1eb21f7081554",
+          "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
+          "competition": "ISR D1",
+          "group": "🐿️ SocoLive",
+          "match_key": "18/12_LIVE_hapoeljerusalem_hapoelpetahtikva"
         }
       ]
     }
