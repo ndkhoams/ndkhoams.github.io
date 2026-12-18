@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-19 01:44:07",
+  "updated_at": "2026-12-19 01:59:04",
   "live_events": [
+    {
+      "key": "19/12_02:00_est_petrodeluanda",
+      "match_key": "19/12_02:00_est_petrodeluanda",
+      "c_home": "est",
+      "c_away": "petrodeluanda",
+      "homeTeam": "Est",
+      "awayTeam": "Petro De Luanda",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "02:00",
+      "date": "19/12",
+      "timestamp": 1797620400000,
+      "league": "UCL",
+      "leagueName": "Champions League",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [02:00 19/12] EST vs Petro de Luanda (beIN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/59628/image",
+          "competition": "CAF Champions League",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "19/12_02:00_est_petrodeluanda"
+        },
+        {
+          "name": "⚽ [02:00 19/12] EST vs Petro de Luanda (beIN ESPNAOL FHD) - F4K Sport",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/59628/image",
+          "competition": "CAF Champions League",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "19/12_02:00_est_petrodeluanda"
+        }
+      ],
+      "displayTitle": "🔴 [02:00 19/12] Est vs Petro De Luanda",
+      "number": 1
+    },
     {
       "key": "19/12_00:30_frosinone_lazio",
       "match_key": "19/12_00:30_frosinone_lazio",
@@ -182,46 +222,6 @@
         }
       ],
       "displayTitle": "🔴 [00:30 19/12] Frosinone vs Lazio",
-      "number": 1
-    },
-    {
-      "key": "19/12_02:00_est_petrodeluanda",
-      "match_key": "19/12_02:00_est_petrodeluanda",
-      "c_home": "est",
-      "c_away": "petrodeluanda",
-      "homeTeam": "Est",
-      "awayTeam": "Petro De Luanda",
-      "homeLogo": "",
-      "awayLogo": "",
-      "time": "02:00",
-      "date": "19/12",
-      "timestamp": 1797620400000,
-      "league": "UCL",
-      "leagueName": "Champions League",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
-      "isOngoing": false,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [02:00 19/12] EST vs Petro de Luanda (beIN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/59628/image",
-          "competition": "CAF Champions League",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "19/12_02:00_est_petrodeluanda"
-        },
-        {
-          "name": "⚽ [02:00 19/12] EST vs Petro de Luanda (beIN ESPNAOL FHD) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/59628/image",
-          "competition": "CAF Champions League",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "19/12_02:00_est_petrodeluanda"
-        }
-      ],
-      "displayTitle": "⚽ [02:00 19/12] Est vs Petro De Luanda",
       "number": 2
     },
     {
@@ -262,8 +262,8 @@
           "ref": "https://film4k.pl/",
           "dash": true,
           "clearKey": {
-            "keyId": "f6ae18fbe05a596da5c9ea312d3257e2",
-            "key": "9e1eda8e6c4405c3751300309eb5822c"
+            "keyId": "2a5ae655fdcf47248157bff353b6cbc7",
+            "key": "6fafb2110ff30d217b6d6d434ad7a412"
           },
           "match_key": "19/12_02:30_bayern_bremen"
         },
@@ -2376,6 +2376,14 @@
           "match_key": "19/12_01:30_olympiacos_partizanmozzart"
         },
         {
+          "name": "⚽ [02:00 19/12] Telstar vs Willem II (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41MC9obHMvSzg4ODhRUVFRLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797642000000&sig=9HE6PmxPSzJPXfH8hfs2Yj",
+          "logo": "https://img.sofascore.com/api/v1/team/2972/image",
+          "competition": "Eredivisie",
+          "group": "F4K Sport",
+          "match_key": "19/12_02:00_telstar_willemii"
+        },
+        {
           "name": "⚽ [02:00 19/12] EST vs Petro de Luanda (beIN SPORTS FHD) - F4K Sport",
           "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/59628/image",
@@ -2392,6 +2400,15 @@
           "match_key": "19/12_02:00_est_petrodeluanda"
         },
         {
+          "name": "🏀 [02:00 19/12] Bayern vs Panathinaikos (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvVk9PT0FBQUFRUVFRUS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797642000000&sig=h-HRgkqjcY9UfeL1A2NYCU",
+          "logo": "https://img.sofascore.com/api/v1/team/26071/image",
+          "competition": "Euroleague",
+          "group": "F4K Sport",
+          "sport": "BASKETBALL",
+          "match_key": "19/12_02:00_bayern_panathinaikos"
+        },
+        {
           "name": "🏆 [02:00 19/12] FL Atlantic vs Loyola Chicago (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI4NTkvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797642000000&sig=4PS0_Q-KvsEj-bGQUWK5PL",
           "logo": "https://img.sofascore.com/api/v1/team/86612/image",
@@ -2403,6 +2420,15 @@
         {
           "name": "🏆 [02:30 19/12] Alabama vs Cincinnati (TSN SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4312/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "19/12_02:30_alabama_cincinnati"
+        },
+        {
+          "name": "🏆 [02:30 19/12] Alabama vs Cincinnati (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI4NjEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797642000000&sig=8jgHemnJwLjinEcNR9ROoU",
           "logo": "https://img.sofascore.com/api/v1/team/4312/image",
           "competition": "NCAA",
           "group": "F4K Sport",
@@ -2678,8 +2704,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "f6ae18fbe05a596da5c9ea312d3257e2",
-            "key": "9e1eda8e6c4405c3751300309eb5822c"
+            "keyId": "2a5ae655fdcf47248157bff353b6cbc7",
+            "key": "6fafb2110ff30d217b6d6d434ad7a412"
           },
           "match_key": "19/12_02:30_bayern_bremen"
         },
@@ -2745,8 +2771,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "23512a8a75505839aa810d79832de351",
-            "key": "9c07b3e707e330a77a4dbf5a63f9306f"
+            "keyId": "10244b0b86e45b5fa4d8089b24b5f566",
+            "key": "b7bf64fad4622ec88e429409c2c9997d"
           }
         },
         {
@@ -3364,7 +3390,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 19/12] Energie Cottbus vs Holstein Kiel (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797622991-0-0-22875fd08039f7a54f8157b4f76e4ec2",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797623891-0-0-133780597fbbcd111c2d811533c17867",
           "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
           "competition": "GER D2",
           "group": "🐿️ SocoLive",
@@ -3372,7 +3398,7 @@
         },
         {
           "name": "⚽ [LIVE 19/12] Anadolu Efes vs Olimpia Milano (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1797622991-0-0-313a88ab6de481c4c1bd2cbb8368535f",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1797623891-0-0-aab3b25e18115f452cd1c4d9d615edd4",
           "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "EURO",
           "group": "🐿️ SocoLive",
@@ -3380,7 +3406,7 @@
         },
         {
           "name": "⚽ [LIVE 19/12] Anadolu Efes vs Olimpia Milano (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797622991-0-0-458ad5aaeb86ff944639a34a014c2e7b",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797623891-0-0-bbea00cce9f1f8f04b9e3574b6294f67",
           "logo": "https://sta.vnres.co/file/common/20261217/1b744cb49391add1fd0f59d33d527aee.jpg",
           "competition": "EURO",
           "group": "🐿️ SocoLive",
@@ -3493,11 +3519,11 @@
       "home_team": "Frosinone",
       "away_team": "Lazio",
       "home_score": "0",
-      "away_score": "3",
+      "away_score": "6",
       "league": "SERIE_A",
       "state": "in",
       "is_completed": false,
-      "detail": "54'",
+      "detail": "69'",
       "date": "2026-12-18T17:30Z"
     },
     {
