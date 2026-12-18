@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 22:28:45",
+  "updated_at": "2026-12-18 22:45:17",
   "live_events": [
     {
       "key": "18/12_23:00_alhilal_pyramids",
@@ -16,7 +16,7 @@
       "league": "UCL",
       "leagueName": "Champions League",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ucl",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -38,7 +38,7 @@
           "match_key": "18/12_23:00_alhilal_pyramids"
         }
       ],
-      "displayTitle": "⚽ [23:00 18/12] Pyramids vs Al Hilal",
+      "displayTitle": "🔴 [23:00 18/12] Pyramids vs Al Hilal",
       "number": 1
     },
     {
@@ -2139,58 +2139,14 @@
           }
         },
         {
-          "name": "📺 TV360+ 2 (Trực tiếp) - TV360",
-          "url": "/tv360/m/1/manifest.mpd?exp=1797631200000&sig=dNUwz2X6HvsmMW-Ixkb5f-",
-          "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776266826697/9647033848f3_480_270.png",
-          "group": "F4K Sport",
-          "dash": true,
-          "clearKey": {
-            "keyId": "c17f1b571e985f15817351163763bf64",
-            "key": "61951ba946496cbfeede334b54a182f8"
-          }
-        },
-        {
-          "name": "📺 TV360+ 3 (Trực tiếp) - TV360",
-          "url": "/tv360/m/148/manifest.mpd?exp=1797631200000&sig=ylmczdWGHeFCE6Vd_93jCQ",
-          "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776266894249/af82cd28fcda_480_270.png",
-          "group": "F4K Sport",
-          "dash": true,
-          "clearKey": {
-            "keyId": "32025feb5d1f50fc9b9d3a83b1176670",
-            "key": "75789b2624c58c07385b5a37682c9efc"
-          }
-        },
-        {
-          "name": "📺 TV360+ 5 (Trực tiếp) - TV360",
-          "url": "/tv360/m/9867/manifest.mpd?exp=1797631200000&sig=TJ1V0gIajmNB9Mupbk4ATx",
-          "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776267019948/634cdb439c75_480_270.png",
-          "group": "F4K Sport",
-          "dash": true,
-          "clearKey": {
-            "keyId": "6f6cb5f434e65191842939d8b65b2d47",
-            "key": "a277cb0496f7fb7a7f9e478076d0fb0d"
-          }
-        },
-        {
           "name": "📺 TV360+ 6 (Trực tiếp) - TV360",
           "url": "/tv360/m/9868/manifest.mpd?exp=1797631200000&sig=2pMgxHfJErW7M10hkFfllR",
           "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776267080314/d06a99b5bd9c_480_270.png",
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "e1389121e18651169badabee05aef5ba",
-            "key": "0b65b7091cd1474160e0de4ef106ac5d"
-          }
-        },
-        {
-          "name": "📺 TV360+ 7 (Trực tiếp) - TV360",
-          "url": "/tv360/m/9869/manifest.mpd?exp=1797631200000&sig=J3SZDtqIV158aQtASqOHQH",
-          "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/177626714329/4631db40bb03_480_270.png",
-          "group": "F4K Sport",
-          "dash": true,
-          "clearKey": {
-            "keyId": "23512a8a75505839aa810d79832de351",
-            "key": "9c07b3e707e330a77a4dbf5a63f9306f"
+            "keyId": "16ad8e2bda9c57e69e6eb115c92d7d0d",
+            "key": "b1e8e45770999a9207e2dbd69c71e653"
           }
         },
         {
@@ -2203,14 +2159,6 @@
             "keyId": "61ad3fc7fc925b7db48270e2b0165669",
             "key": "c397368031e9c215d86412fa0a14a565"
           }
-        },
-        {
-          "name": "📺 TV360+ 9 (Trực tiếp) - TV360",
-          "url": "/tv360/m/9887/manifest.m3u8?exp=1797631200000&sig=pEubkj5d20vPQu1kV5XhwC",
-          "logo": "https://img-evg1.tv360.vn/image1/2026/04/15/22/1776267283364/c30a206da84a_480_270.png",
-          "group": "F4K Sport",
-          "dash": false,
-          "clearKey": null
         },
         {
           "name": "📺 TV360+ 10 (Trực tiếp) - TV360",
@@ -2246,8 +2194,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "e57b008cedba5d12a192e66152bb61ca",
-            "key": "a4b58d543b1c042f8b399f268040b623"
+            "keyId": "807890b3dba7517b90e568e8be4ddaa4",
+            "key": "bb89427403116b132f9fbb34cd616347"
           }
         },
         {
@@ -2262,25 +2210,9 @@
           }
         },
         {
-          "name": "📺 TV360 (Trực tiếp) - TV360",
-          "url": "/tv360/m/9904/manifest.m3u8?exp=1797631200000&sig=182mXx_Aowl9M_c0rQI7iS",
-          "logo": "https://img-evg1.tv360.vn/image1/2025/09/17/17/175810574912/a5f8181388ab_480_270.png",
-          "group": "F4K Sport",
-          "dash": false,
-          "clearKey": null
-        },
-        {
           "name": "📺 Livestream 02 (Trực tiếp) - TV360",
           "url": "/tv360/m/9888/manifest.m3u8?exp=1797631200000&sig=8COK--vIKTO7EEILVQR5Ih",
           "logo": "https://img-evg1.tv360.vn/image1/2026/12/01/10/1796097334370/5cf9da78ba7a_480_270.png",
-          "group": "F4K Sport",
-          "dash": false,
-          "clearKey": null
-        },
-        {
-          "name": "📺 Livestream 01 (Trực tiếp) - TV360",
-          "url": "/tv360/m/9965/manifest.m3u8?exp=1797631200000&sig=Wa9LdePYmCH7rImQju-Dlx",
-          "logo": "https://img-evg1.tv360.vn/image1/2026/11/13/14/1794555156822/96350250891c_480_270.png",
           "group": "F4K Sport",
           "dash": false,
           "clearKey": null
@@ -3558,7 +3490,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 18/12] Al Taawoun vs Al Faisaly (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797611291-0-0-d4b5686e0fcda391fc1c40708dc00dd2",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797612251-0-0-3e6b30d756ca9b5813f4697cfc4684c5",
           "logo": "https://sta.vnres.co/file/common/20261209/76126c480190c287854ec57f7c77391d.jpg",
           "competition": "KSA PR",
           "group": "🐿️ SocoLive",
@@ -3566,7 +3498,7 @@
         },
         {
           "name": "⚽ [LIVE 18/12] Brno vs Plzen (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797611291-0-0-90584c59052eeb1489be30726caa21e7",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797612251-0-0-014d29c0749875841af97338f2cadf76",
           "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "CZBL",
           "group": "🐿️ SocoLive",
@@ -3574,7 +3506,7 @@
         },
         {
           "name": "⚽ [LIVE 18/12] Brno vs Plzen (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797611291-0-0-203233bed375f9e0c7780a73caa44d05",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797612251-0-0-09f4465aa82a6ec085b34058be71960a",
           "logo": "https://sta.vnres.co/file/common/20261217/1b744cb49391add1fd0f59d33d527aee.jpg",
           "competition": "CZBL",
           "group": "🐿️ SocoLive",
