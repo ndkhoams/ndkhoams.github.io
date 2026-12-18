@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 19:13:22",
+  "updated_at": "2026-12-18 19:28:09",
   "live_events": [
     {
       "key": "18/12_19:15_england_viettel",
@@ -323,8 +323,8 @@
           "ref": "https://film4k.pl/",
           "dash": true,
           "clearKey": {
-            "keyId": "2a5ae655fdcf47248157bff353b6cbc7",
-            "key": "6fafb2110ff30d217b6d6d434ad7a412"
+            "keyId": "f6ae18fbe05a596da5c9ea312d3257e2",
+            "key": "9e1eda8e6c4405c3751300309eb5822c"
           },
           "match_key": "19/12_02:30_bayern_bremen"
         },
@@ -957,6 +957,39 @@
       "number": 19
     },
     {
+      "key": "20/12_18:00_dongnai_slna",
+      "match_key": "20/12_18:00_dongnai_slna",
+      "c_home": "dongnai",
+      "c_away": "slna",
+      "homeTeam": "Dong Nai",
+      "awayTeam": "SLNA",
+      "homeLogo": "https://img.cltvap.cc/football/team/a9741c7972e214b1c312092c8b51acd8.png",
+      "awayLogo": "https://img.cltvap.cc/football/team/7f95b001711ce3978d498602e1d2c9fd.png",
+      "time": "18:00",
+      "date": "20/12",
+      "timestamp": 1797764400000,
+      "league": "VLEAGUE",
+      "leagueName": "V-League 1",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_vleague",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [18:00 20/12] Dong Nai Vs Song Lam Nghe An (BLV Gà Siêu Ngố) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/0402fbeb5c375de21ee74f868d2b5f0b.png",
+          "home_logo": "https://img.cltvap.cc/football/team/a9741c7972e214b1c312092c8b51acd8.png",
+          "away_logo": "https://img.cltvap.cc/football/team/7f95b001711ce3978d498602e1d2c9fd.png",
+          "competition": "Vietnam National Champion League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "20/12_18:00_dongnai_slna"
+        }
+      ],
+      "displayTitle": "⚽ [18:00 20/12] Dong Nai vs SLNA",
+      "number": 20
+    },
+    {
       "key": "20/12_18:30_bologna_fiorentina",
       "match_key": "20/12_18:30_bologna_fiorentina",
       "c_home": "fiorentina",
@@ -987,7 +1020,7 @@
         }
       ],
       "displayTitle": "⚽ [18:30 20/12] Fiorentina vs Bologna",
-      "number": 20
+      "number": 21
     },
     {
       "key": "20/12_20:00_malaga_rayovallecano",
@@ -1020,7 +1053,106 @@
         }
       ],
       "displayTitle": "⚽ [20:00 20/12] Rayo Vallecano vs Malaga",
-      "number": 21
+      "number": 22
+    },
+    {
+      "key": "20/12_21:00_brighton_ipswich",
+      "match_key": "20/12_21:00_brighton_ipswich",
+      "c_home": "brighton",
+      "c_away": "ipswich",
+      "homeTeam": "Brighton",
+      "awayTeam": "Ipswich Town",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+      "awayLogo": "https://img.cltvap.cc/football/team/08a5f0316b334cf59f2f76e2266e90c3.png",
+      "time": "21:00",
+      "date": "20/12",
+      "timestamp": 1797775200000,
+      "league": "EPL",
+      "leagueName": "EPL",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_epl",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [21:00 20/12] Brighton Hove Albion Vs Ipswich Town (BLV Gà Siêu Ngố) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
+          "home_logo": "https://img.cltvap.cc/football/team/29083e9b799845be80570fa263aa5be7.png",
+          "away_logo": "https://img.cltvap.cc/football/team/08a5f0316b334cf59f2f76e2266e90c3.png",
+          "competition": "English Premier League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "20/12_21:00_brighton_ipswich"
+        }
+      ],
+      "displayTitle": "⚽ [21:00 20/12] Brighton vs Ipswich Town",
+      "number": 23
+    },
+    {
+      "key": "20/12_21:00_crystalpalace_sunderland",
+      "match_key": "20/12_21:00_crystalpalace_sunderland",
+      "c_home": "sunderland",
+      "c_away": "crystalpalace",
+      "homeTeam": "Sunderland",
+      "awayTeam": "Crystal Palace",
+      "homeLogo": "https://img.cltvap.cc/football/team/9b111ad58ebc40b6bbcc47414b204d87.png",
+      "awayLogo": "https://img.cltvap.cc/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png",
+      "time": "21:00",
+      "date": "20/12",
+      "timestamp": 1797775200000,
+      "league": "EPL",
+      "leagueName": "EPL",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_epl",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [21:00 20/12] Sunderland Vs Crystal Palace (BLV Gà Siêu Son) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/306290.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
+          "home_logo": "https://img.cltvap.cc/football/team/9b111ad58ebc40b6bbcc47414b204d87.png",
+          "away_logo": "https://img.cltvap.cc/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png",
+          "competition": "English Premier League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "20/12_21:00_crystalpalace_sunderland"
+        }
+      ],
+      "displayTitle": "⚽ [21:00 20/12] Sunderland vs Crystal Palace",
+      "number": 24
+    },
+    {
+      "key": "20/12_21:00_everton_nottingham",
+      "match_key": "20/12_21:00_everton_nottingham",
+      "c_home": "nottingham",
+      "c_away": "everton",
+      "homeTeam": "Nottingham Forest",
+      "awayTeam": "Everton",
+      "homeLogo": "https://img.cltvap.cc/football/team/8f05da8e406345e0a12aa11ea8ce6506.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+      "time": "21:00",
+      "date": "20/12",
+      "timestamp": 1797775200000,
+      "league": "EPL",
+      "leagueName": "EPL",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_epl",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [21:00 20/12] Nottingham Forest Vs Everton (BLV Gà Siêu Gáy) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
+          "home_logo": "https://img.cltvap.cc/football/team/8f05da8e406345e0a12aa11ea8ce6506.png",
+          "away_logo": "https://img.cltvap.cc/football/team/fdcff36e72474aa59d3c9f20afce7649.png",
+          "competition": "English Premier League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "20/12_21:00_everton_nottingham"
+        }
+      ],
+      "displayTitle": "⚽ [21:00 20/12] Nottingham Forest vs Everton",
+      "number": 25
     },
     {
       "key": "20/12_21:00_monza_venezia",
@@ -1053,7 +1185,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 20/12] Venezia vs Monza",
-      "number": 22
+      "number": 26
     },
     {
       "key": "20/12_21:00_cagliari_torino",
@@ -1086,7 +1218,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 20/12] Torino vs Cagliari",
-      "number": 23
+      "number": 27
     },
     {
       "key": "20/12_21:30_freiburg_stuttgart",
@@ -1119,7 +1251,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 20/12] Sc Freiburg vs VfB Stuttgart",
-      "number": 24
+      "number": 28
     },
     {
       "key": "20/12_22:15_atleticomadrid_celtavigo",
@@ -1152,7 +1284,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 20/12] Celta Vigo vs Atletico Madrid",
-      "number": 25
+      "number": 29
     },
     {
       "key": "20/12_23:30_arsenal_manutd",
@@ -1185,7 +1317,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 20/12] Arsenal vs Manchester United",
-      "number": 26
+      "number": 30
     },
     {
       "key": "20/12_23:30_tsghoffenheim_unionberlin",
@@ -1218,7 +1350,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 20/12] Union Berlin vs Tsg Hoffenheim",
-      "number": 27
+      "number": 31
     }
   ],
   "source_groups": [
@@ -1885,22 +2017,6 @@
           "sport": "BASKETBALL"
         },
         {
-          "name": "🏆 [11:30 18/12] SL-W vs AUS-W (FANCODE FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187806/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [11:30 18/12] SL-W vs AUS-W (FANCODE (IND)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9pbi1tYy1wbGl2ZS5mYW5jb2RlLmNvbS9tdW1iYWkvNDI1MDk2MF9lbmdsaXNoX2hsc19mOTJjNmQ4NDlkMTI2MDhfMnRhLWRpX2gyNjQvMTA4MHAubTN1OD9oZG50bD1FeHBpcmVzPTE3OTc2NTQzODV-X0dPPUdlbmVyYXRlZH5hY2w9L211bWJhaS80MjUwOTYwX2VuZ2xpc2hfaGxzX2Y5MmM2ZDg0OWQxMjYwOF8ydGEtZGlfaDI2NC8qflNlc3Npb25JRD1iNDVkZjVkNy0zZmE3LTQxMWQtOTk0Ni03Zjg1Y2Q5NDNkZjlfamlvdHZfYzdkMzI2ZmEtN2MxZS00NH5TaWduYXR1cmU9QVdzdVRvMnhrV2Zqa2U1YVhDNFhQSEJrQVFfOFl1a2FaME1OOWJ2TWt2OFlYREs0eGhZMXJjTG52QVFibmlRWUlqYXFqYTU5aThmYjMwZUtjcHZtbDBYSG9Dc08ifQ.m3u8?exp=1797620400000&sig=tYMRiea4TzldH4R76vUhAw",
-          "logo": "https://img.sofascore.com/api/v1/team/187806/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
           "name": "🏆 [07:30 19/12] AUS vs NZ (WILLOW FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
@@ -2144,8 +2260,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "2a5ae655fdcf47248157bff353b6cbc7",
-            "key": "6fafb2110ff30d217b6d6d434ad7a412"
+            "keyId": "f6ae18fbe05a596da5c9ea312d3257e2",
+            "key": "9e1eda8e6c4405c3751300309eb5822c"
           },
           "match_key": "19/12_02:30_bayern_bremen"
         },
@@ -2156,8 +2272,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "ffb0e442ac9859889ba2d0b25998f4d0",
-            "key": "c00ed704a19ae3c04239ce03348f01f7"
+            "keyId": "47404f622db3536c867b2545581aadb4",
+            "key": "9fbdc12cfe74564fd4329baa6a6d1968"
           }
         },
         {
@@ -2189,8 +2305,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "edfa094d8ac55cf98f5867128a926aa7",
-            "key": "0e10fa6099105e2e0a7ce1e34e9c0230"
+            "keyId": "6f6cb5f434e65191842939d8b65b2d47",
+            "key": "a277cb0496f7fb7a7f9e478076d0fb0d"
           }
         },
         {
@@ -2211,8 +2327,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "10244b0b86e45b5fa4d8089b24b5f566",
-            "key": "b7bf64fad4622ec88e429409c2c9997d"
+            "keyId": "23512a8a75505839aa810d79832de351",
+            "key": "9c07b3e707e330a77a4dbf5a63f9306f"
           }
         },
         {
@@ -2268,8 +2384,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "e57b008cedba5d12a192e66152bb61ca",
-            "key": "a4b58d543b1c042f8b399f268040b623"
+            "keyId": "807890b3dba7517b90e568e8be4ddaa4",
+            "key": "bb89427403116b132f9fbb34cd616347"
           }
         },
         {
@@ -2582,8 +2698,7 @@
           "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8",
           "logo": "https://media.chuoichientv.net/media/20261022_090126_ee34d169.png",
           "competition": "",
-          "group": "⚡ Chuối Chiên TV",
-          "match_key": "18/12_17:00_binhminhsaigon_pvfcand"
+          "group": "⚡ Chuối Chiên TV"
         },
         {
           "name": "⚽ [19:15 18/12] Viettel vs Hoang Anh Gia Lai (BLV Chuối Già) [FHD] [hls] - Chuối Chiên TV",
@@ -2655,16 +2770,14 @@
           "url": "https://pzhgifbkllliv.vcdn.cloud/1797526118_hd/1797526118_hd@720p.m3u8",
           "logo": "https://images.keovip88.net/images/teams/dong-thap.png",
           "competition": "",
-          "group": "⚡ Giờ Vàng TV",
-          "match_key": "18/12_17:00_caosudongthap_pvfcand"
+          "group": "⚡ Giờ Vàng TV"
         },
         {
           "name": "🏀 [17:00 18/12] Seoul Samsung Thunders vs Goyang Orions (BLV Cận) [hls] - Giờ Vàng TV",
           "url": "https://pzhgifbkllliv.vcdn.cloud/1797577291_hd/1797577291_hd@720p.m3u8",
           "logo": "https://cdn.keobongvip.digital/images/basketball-teams/77da210054627a8fde62b8e6d76f3d74.png",
           "competition": "",
-          "group": "⚡ Giờ Vàng TV",
-          "match_key": "18/12_17:00_goyangorions_seoulsamsungthunders"
+          "group": "⚡ Giờ Vàng TV"
         },
         {
           "name": "🏐 [17:00 18/12] IBK Nữ vs Hyundai E&C Hillstate Nữ (BLV Sún) [hls] - Giờ Vàng TV",
@@ -2697,8 +2810,7 @@
           "url": "https://hls.lauthaitv.cc/live/aurora-pvf-vleague2/index.m3u8",
           "logo": "https://s8tvkc.top/wp-json/s8-image/79026896-66c9-4854-8398-f45c3c1f6d90",
           "competition": "",
-          "group": "⚡ S8 TV",
-          "match_key": "18/12_17:00_aurorasaigonunited_pvfcand"
+          "group": "⚡ S8 TV"
         },
         {
           "name": "⚽ [18:00 18/12] Quy Nhon United vs Xuan Thien Phu Tho (BLV NGƯỜI TRÂU) [hls] - S8 TV",
@@ -2881,8 +2993,7 @@
           "url": "https://live2.zktsva.app/live/303098.m3u8",
           "logo": "https://img.cltvap.cc/football/team/2dce805c680a74f98deb1da5577b9cfb.png",
           "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "18/12_17:00_binhminhsaigon_pvfcand"
+          "group": "⚡ Gà Vàng 33 TV"
         },
         {
           "name": "⚽ [18:00 18/12] Quy Nhon United vs Xuan Thien Phu Tho (BLV Gà Siêu Tốc) [hls] - Gà Vàng 33 TV",
@@ -2962,8 +3073,7 @@
           "url": "https://wtyi0525.edgemaxcdn.org/live/x1-hd-1111/playlist.m3u8",
           "logo": "https://static.flashscore.com/res/image/data/0hHYJo7k-ptPbuNMR.png",
           "competition": "",
-          "group": "⚡ Sao Kê TV",
-          "match_key": "18/12_17:00_aurorasaigonunited_pvfcand"
+          "group": "⚡ Sao Kê TV"
         },
         {
           "name": "⚽ [19:15 18/12] Viettel vs Gia Lai (BLV Nếp Cẩm) [hls] - Sao Kê TV",
@@ -3013,8 +3123,7 @@
           "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-15.m3u8",
           "logo": "https://global-cdn.cdnx.tech/football/team/aaf7ff777567dba636caf52a05a45c31.png",
           "competition": "",
-          "group": "⚡ Vua Sân Cỏ TV",
-          "match_key": "18/12_17:00_caosudongthap_pvfcand"
+          "group": "⚡ Vua Sân Cỏ TV"
         }
       ]
     },
@@ -3082,32 +3191,28 @@
           "url": "https://live05.wecile.app/live/87379114.m3u8",
           "logo": "https://img.cltvap.cc/football/team/aaf7ff777567dba636caf52a05a45c31.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "18/12_17:00_binhminhsaigon_pvfcand"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [17:00 18/12] Bình Minh Sài Gòn vs PVF CAND (BLV Cozy) [hls 2] - Cola TV",
           "url": "https://live05.yefpwmc.app/live/87379114_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/aaf7ff777567dba636caf52a05a45c31.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "18/12_17:00_binhminhsaigon_pvfcand"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "🏀 [17:00 18/12] Seoul Samsung Thunders vs Goyang Carrot Jumpers (BLV 247) [hls] - Cola TV",
           "url": "https://live05.wecile.app/live/90865415.m3u8",
           "logo": "https://img.cltvap.cc/basketball/team/9adc8e5768f7787b81ad366fed7b5edd.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "18/12_17:00_goyangcarrotjumpers_seoulsamsungthunders"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "🏀 [17:00 18/12] Seoul Samsung Thunders vs Goyang Carrot Jumpers (BLV 247) [hls 2] - Cola TV",
           "url": "https://live05.yefpwmc.app/live/90865415_tsc.m3u8",
           "logo": "https://img.cltvap.cc/basketball/team/9adc8e5768f7787b81ad366fed7b5edd.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "18/12_17:00_goyangcarrotjumpers_seoulsamsungthunders"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "🏀 [18:35 18/12] Shanxi Fenjiu vs Jiutai Rural Commercial Bank (BLV TARZAAN) [hls] - Cola TV",
@@ -3510,16 +3615,14 @@
           "url": "https://pull.digitalcdn.net/live/d04a44a5417d4618991c147c47e4ce55/index.m3u8",
           "logo": "https://sta.vnres.co/file/common/20261214/3edbaeb36a2d06acbe638dff0d88a772.png",
           "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "match_key": "18/12_17:00_binhminhsaigon_pvfcand"
+          "group": "⚡ Phá Làng TV"
         },
         {
           "name": "🏐 [17:00 18/12] IPM Bắc Ninh vs Đắk Lăk (BLV LÝ LẦY LỘI) [geo] - Phá Làng TV",
           "url": "https://pull.digitalcdn.net/live/578bb4d2339f4247a1e5d1c9f01d2584/index.m3u8",
           "logo": "https://volleybox.net/media/upload/teams/17592421670ivSx.png",
           "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "match_key": "18/12_17:00_daklak_ipmbacninh"
+          "group": "⚡ Phá Làng TV"
         },
         {
           "name": "⚽ [18:00 18/12] Bình Định vs Gia Định (BLV LÝ LẾU LỀU) [geo] - Phá Làng TV",
@@ -3629,24 +3732,24 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "⚽ [LIVE 18/12] Quy Nhon United vs Xuan Thien Phu Tho (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797599531-0-0-b2d82cba1821dcbbea48fe1d870e7b65",
-          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
-          "competition": "VIE D2",
-          "group": "🐿️ SocoLive",
-          "match_key": "18/12_18:00_quynhonunited_xuanthienphutho"
-        },
-        {
           "name": "⚽ [LIVE 18/12] Johor Darul Ta'zim FC vs Sabah FC (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797599531-0-0-84a629574a1c3fbc7a74a2f255a18c49",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797600450-0-0-33f09f30dd54f1686ede2b5adba39599",
           "logo": "https://sta.vnres.co/file/common/20261215/508baf0a78e8837e2da382818ff8acb8.jpg",
           "competition": "MAS SL",
           "group": "🐿️ SocoLive",
           "match_key": "18/12_LIVE_johordarultazim_sabah"
         },
         {
+          "name": "⚽ [LIVE 18/12] Quy Nhon United vs Xuan Thien Phu Tho (BLV TẠ BIÊN GIỚI) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797600431-0-0-1daf047f49f741e08066b02325d29dad",
+          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
+          "competition": "VIE D2",
+          "group": "🐿️ SocoLive",
+          "match_key": "18/12_18:00_quynhonunited_xuanthienphutho"
+        },
+        {
           "name": "⚽ [LIVE 18/12] Bali United vs PSIM Yogyakarta (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797599531-0-0-5b786b488cfb3a5d80b0729b5091558a",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797600431-0-0-fccd39cf9b42b82dbbae961831099c42",
           "logo": "https://sta.vnres.co/file/common/20261209/76126c480190c287854ec57f7c77391d.jpg",
           "competition": "IDN D1",
           "group": "🐿️ SocoLive",
@@ -3654,7 +3757,7 @@
         },
         {
           "name": "⚽ [LIVE 18/12] Shandong vs Guangzhou (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797599531-0-0-a544a6f432178ffcb42cc51effd06342",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797600431-0-0-cfb854550a8af799ae28b20b7c245fa5",
           "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "CBA",
           "group": "🐿️ SocoLive",
@@ -3662,23 +3765,15 @@
         },
         {
           "name": "⚽ [LIVE 18/12] Hapoel Jerusalem vs Hapoel Petah Tikva (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797599531-0-0-5419fa0444ef6971e4411ef44ab6cb87",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797600431-0-0-3467bf8bdbe987a8b9614f60d3a9ed6e",
           "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
           "competition": "ISR D1",
           "group": "🐿️ SocoLive",
           "match_key": "18/12_LIVE_hapoeljerusalem_hapoelpetahtikva"
         },
         {
-          "name": "⚽ [LIVE 18/12] Samsung Blue Minx W vs Hana Bank W (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797599531-0-0-d571d0f8809c6c5f8719a49478bbb68e",
-          "logo": "https://sta.vnres.co/file/common/20261217/1b744cb49391add1fd0f59d33d527aee.jpg",
-          "competition": "WKBL",
-          "group": "🐿️ SocoLive",
-          "match_key": "18/12_LIVE_hanabankw_samsungblueminxw"
-        },
-        {
           "name": "⚽ [LIVE 18/12] Xinjiang vs Ningbo Rockets (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1797599531-0-0-02a5fefb83e315a4aa7903dc566f9597",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1797600431-0-0-993af06c56ae5cceeee113e508bbb2c0",
           "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
           "competition": "CBA",
           "group": "🐿️ SocoLive",
@@ -3686,7 +3781,7 @@
         },
         {
           "name": "⚽ [LIVE 18/12] Xinjiang vs Ningbo Rockets (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797599531-0-0-fe46b253eb3ee00f4da3095653b17473",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797600431-0-0-77cbcae2a5db889543610dc0d00ae34e",
           "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
           "competition": "CBA",
           "group": "🐿️ SocoLive",
