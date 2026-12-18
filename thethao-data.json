@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 00:14:27",
+  "updated_at": "2026-12-19 00:29:30",
   "live_events": [
     {
       "key": "18/12_23:00_alhilal_pyramids",
@@ -56,7 +56,7 @@
       "league": "SERIE_A",
       "leagueName": "Serie A",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_seriea",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -176,7 +176,7 @@
           "match_key": "19/12_00:30_frosinone_lazio"
         }
       ],
-      "displayTitle": "⚽ [00:30 19/12] Frosinone vs Lazio",
+      "displayTitle": "🔴 [00:30 19/12] Frosinone vs Lazio",
       "number": 2
     },
     {
@@ -257,8 +257,8 @@
           "ref": "https://film4k.pl/",
           "dash": true,
           "clearKey": {
-            "keyId": "f6ae18fbe05a596da5c9ea312d3257e2",
-            "key": "9e1eda8e6c4405c3751300309eb5822c"
+            "keyId": "2a5ae655fdcf47248157bff353b6cbc7",
+            "key": "6fafb2110ff30d217b6d6d434ad7a412"
           },
           "match_key": "19/12_02:30_bayern_bremen"
         },
@@ -2110,6 +2110,14 @@
       "name": "F4K Sport",
       "channels": [
         {
+          "name": "⚽ [00:00 19/12] Nîmes vs Cannes (SportzX Live) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvc2QtMS00Njc1NTQyLm0zdTg_dHhTZWNyZXQ9OGQxYmM4ZjRhZTE5N2EyOTZkMGY3ZWMxYTM0N2UxM2YmdHhUaW1lPTZCMjU3RTczIiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1797638400000&sig=B_NLN6YQo8L4GuOUsmS0O2",
+          "logo": "https://img.sofascore.com/api/v1/team/1663/image",
+          "competition": "Coupe de France 🇫🇷",
+          "group": "F4K Sport",
+          "match_key": "19/12_00:00_cannes_nimes"
+        },
+        {
           "name": "⚽ [00:00 19/12] Nîmes vs Cannes (LOW QUALITY) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvSUVFRUFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797638400000&sig=F_ZvaYzw6UC1WUBzIJteYc",
           "logo": "https://img.sofascore.com/api/v1/team/1663/image",
@@ -2190,16 +2198,16 @@
           "match_key": "19/12_00:00_fenerbahce_kasmpasa"
         },
         {
-          "name": "⚽ [00:00 19/12] Kasımpaşa vs Fenerbahçe (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvSUVFRUFBQVFRUUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797638400000&sig=EJnAym2ksBqVn7O8I8sv0W",
+          "name": "⚽ [00:00 19/12] Kasımpaşa vs Fenerbahçe (SportzX Live) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvc2QtMS00NTgxNDA5Lm0zdTg_dHhTZWNyZXQ9MDU1ZWQxMTNlODE4OGNlZmNmN2M2MDI5NGJhYzE5OTMmdHhUaW1lPTZCMjU3QzAyIiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1797638400000&sig=srrqrkxqvgiaVoLpogAkXw",
           "logo": "https://img.sofascore.com/api/v1/team/6063/image",
           "competition": "Super Lig",
           "group": "F4K Sport",
           "match_key": "19/12_00:00_fenerbahce_kasmpasa"
         },
         {
-          "name": "⚽ [00:00 19/12] Kasımpaşa vs Fenerbahçe (SportzX Live) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLnZpdm8xNTUuY29tL2xpdmUvc2QtMS00NTgxNDA5Lm0zdTg_dHhTZWNyZXQ9MDU1ZWQxMTNlODE4OGNlZmNmN2M2MDI5NGJhYzE5OTMmdHhUaW1lPTZCMjU3QzAyIiwiciI6Imh0dHBzOi8vcGxheWVyLm9uOG9uOC5jb20vIn0.m3u8?exp=1797638400000&sig=srrqrkxqvgiaVoLpogAkXw",
+          "name": "⚽ [00:00 19/12] Kasımpaşa vs Fenerbahçe (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvSUVFRUFBQVFRUUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797638400000&sig=EJnAym2ksBqVn7O8I8sv0W",
           "logo": "https://img.sofascore.com/api/v1/team/6063/image",
           "competition": "Super Lig",
           "group": "F4K Sport",
@@ -2247,6 +2255,14 @@
           "match_key": "19/12_00:30_nurnberg_osnabruck"
         },
         {
+          "name": "⚽ [00:30 19/12] Cottbus vs Kiel (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMveW5ubnEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797638400000&sig=UEk9r-Cwkd4ju8OgiFNZiS",
+          "logo": "https://img.sofascore.com/api/v1/team/2532/image",
+          "competition": "2. Bundesliga",
+          "group": "F4K Sport",
+          "match_key": "19/12_00:30_energiecottbus_holsteinkiel"
+        },
+        {
           "name": "⚽ [02:00 19/12] EST vs Petro de Luanda (beIN SPORTS FHD) - F4K Sport",
           "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/59628/image",
@@ -2261,6 +2277,24 @@
           "competition": "CAF Champions League",
           "group": "F4K Sport",
           "match_key": "19/12_02:00_est_petrodeluanda"
+        },
+        {
+          "name": "🏀 [00:30 19/12] Anadolu Efes vs EA7 Milano (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMveW5ubnFxLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797638400000&sig=Xm7anqM1S_1qe2627T3IY8",
+          "logo": "https://img.sofascore.com/api/v1/team/3515/image",
+          "competition": "Euroleague",
+          "group": "F4K Sport",
+          "sport": "BASKETBALL",
+          "match_key": "19/12_00:30_anadoluefes_ea7milano"
+        },
+        {
+          "name": "🏒 [01:00 19/12] Senators vs Blackhawks (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI4NTgvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797638400000&sig=OKKVa8TJfgPs0M3FssHpji",
+          "logo": "https://img.sofascore.com/api/v1/team/3700/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "19/12_01:00_blackhawks_senators"
         },
         {
           "name": "🏆 [02:30 19/12] Alabama vs Cincinnati (TSN SPORTS FHD) - F4K Sport",
@@ -2540,8 +2574,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "f6ae18fbe05a596da5c9ea312d3257e2",
-            "key": "9e1eda8e6c4405c3751300309eb5822c"
+            "keyId": "2a5ae655fdcf47248157bff353b6cbc7",
+            "key": "6fafb2110ff30d217b6d6d434ad7a412"
           },
           "match_key": "19/12_02:30_bayern_bremen"
         },
@@ -2552,8 +2586,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "47404f622db3536c867b2545581aadb4",
-            "key": "9fbdc12cfe74564fd4329baa6a6d1968"
+            "keyId": "ffb0e442ac9859889ba2d0b25998f4d0",
+            "key": "c00ed704a19ae3c04239ce03348f01f7"
           }
         },
         {
@@ -2563,8 +2597,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "c17f1b571e985f15817351163763bf64",
-            "key": "61951ba946496cbfeede334b54a182f8"
+            "keyId": "2c24f672f7715433a83953e74ae564b1",
+            "key": "10a63f9f2ccd81dfc4a05263c2fd1575"
           }
         },
         {
@@ -2574,8 +2608,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "8405a15e96b35497bde131a29e7fb67e",
-            "key": "adb30d908915cf14760880240961a5ed"
+            "keyId": "32025feb5d1f50fc9b9d3a83b1176670",
+            "key": "75789b2624c58c07385b5a37682c9efc"
           }
         },
         {
@@ -2607,8 +2641,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "23512a8a75505839aa810d79832de351",
-            "key": "9c07b3e707e330a77a4dbf5a63f9306f"
+            "keyId": "10244b0b86e45b5fa4d8089b24b5f566",
+            "key": "b7bf64fad4622ec88e429409c2c9997d"
           }
         },
         {
@@ -2675,9 +2709,17 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "c305b22dfd6d55e3998ab279cc98e0d3",
-            "key": "12998335c7da89877aa1b1d50f1ec174"
+            "keyId": "fa4033841a70511c84a7fe7e0daf1a6a",
+            "key": "237d5bce065aa40fc4c8839cd8827cd2"
           }
+        },
+        {
+          "name": "📺 TV360 (Trực tiếp) - TV360",
+          "url": "/tv360/m/9904/manifest.m3u8?exp=1797638400000&sig=oq7ZDoKo3wqn8iPwOnHQs-",
+          "logo": "https://img-evg1.tv360.vn/image1/2025/09/17/17/175810574912/a5f8181388ab_480_270.png",
+          "group": "F4K Sport",
+          "dash": false,
+          "clearKey": null
         },
         {
           "name": "📺 Livestream 02 (Trực tiếp) - TV360",
@@ -3190,36 +3232,36 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "⚽ [LIVE 19/12] Brno vs Plzen (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797617591-0-0-b37705772d7b12da1d48390b30121a32",
-          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
-          "competition": "CZBL",
-          "group": "🐿️ SocoLive",
-          "match_key": "19/12_LIVE_brno_plzen"
-        },
-        {
           "name": "⚽ [LIVE 19/12] Brno vs Plzen (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797617591-0-0-f4213278c1669d4ef840b1b807e72a40",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797618491-0-0-dd811ee35d7e30f1f5bda0417e2e6254",
           "logo": "https://sta.vnres.co/file/common/20261217/1b744cb49391add1fd0f59d33d527aee.jpg",
           "competition": "CZBL",
           "group": "🐿️ SocoLive",
           "match_key": "19/12_LIVE_brno_plzen"
         },
         {
+          "name": "⚽ [LIVE 19/12] Energie Cottbus vs Holstein Kiel (BLV NHỊ CA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797618491-0-0-c69a559ed70414cc8cd358d5f9cfb6a5",
+          "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
+          "competition": "GER D2",
+          "group": "🐿️ SocoLive",
+          "match_key": "19/12_00:30_energiecottbus_holsteinkiel"
+        },
+        {
           "name": "⚽ [LIVE 19/12] Anadolu Efes vs Olimpia Milano (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1797617591-0-0-7f4579bafc5a63cb990eb44a0bf267fb",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1797618491-0-0-4a98d2348f7825c29c5559d0f03f857d",
           "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "EURO",
           "group": "🐿️ SocoLive",
           "match_key": "19/12_LIVE_anadoluefes_olimpiamilano"
         },
         {
-          "name": "⚽ [LIVE 19/12] Energie Cottbus vs Holstein Kiel (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797617591-0-0-d4faeb477c70d99456f9d881fe7d0dc8",
-          "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
-          "competition": "GER D2",
+          "name": "⚽ [LIVE 19/12] Brno vs Plzen (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797618491-0-0-bbcc0e739c0da41861684f79bde01081",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "competition": "CZBL",
           "group": "🐿️ SocoLive",
-          "match_key": "19/12_00:30_energiecottbus_holsteinkiel"
+          "match_key": "19/12_LIVE_brno_plzen"
         }
       ]
     }
