@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 14:45:45",
+  "updated_at": "2026-12-19 15:00:48",
   "live_events": [
     {
       "key": "19/12_19:30_brentford_newcastle",
@@ -375,8 +375,8 @@
           "ref": "https://film4k.pl/",
           "dash": true,
           "clearKey": {
-            "keyId": "f6ae18fbe05a596da5c9ea312d3257e2",
-            "key": "9e1eda8e6c4405c3751300309eb5822c"
+            "keyId": "2a5ae655fdcf47248157bff353b6cbc7",
+            "key": "6fafb2110ff30d217b6d6d434ad7a412"
           },
           "match_key": "19/12_21:30_frankfurt_leverkusen"
         },
@@ -445,6 +445,78 @@
       "number": 5
     },
     {
+      "key": "19/12_21:30_augsburg_paderborn",
+      "match_key": "19/12_21:30_augsburg_paderborn",
+      "c_home": "augsburg",
+      "c_away": "paderborn",
+      "homeTeam": "Augsburg",
+      "awayTeam": "Paderborn",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "21:30",
+      "date": "19/12",
+      "timestamp": 1797690600000,
+      "league": "BUNDESLIGA",
+      "leagueName": "Bundesliga",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_bundesliga",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [21:20 19/12] Augsburg vs Paderborn (TV360+ 5) - F4K Sport",
+          "url": "/tv360/m/9867/manifest.mpd?exp=1797688800000&sig=Hy4PLUGGw6IjTU6NdWbUDP",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/12/15/14/1797318828824/99e3ebce23e1_1280_720.png",
+          "competition": "",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "dash": true,
+          "clearKey": {
+            "keyId": "edfa094d8ac55cf98f5867128a926aa7",
+            "key": "0e10fa6099105e2e0a7ce1e34e9c0230"
+          },
+          "match_key": "19/12_21:30_augsburg_paderborn"
+        }
+      ],
+      "displayTitle": "⚽ [21:30 19/12] Augsburg vs Paderborn",
+      "number": 6
+    },
+    {
+      "key": "19/12_21:30_elversberg_hamburg",
+      "match_key": "19/12_21:30_elversberg_hamburg",
+      "c_home": "elversberg",
+      "c_away": "hamburg",
+      "homeTeam": "Elversberg",
+      "awayTeam": "Hamburger SV",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "21:30",
+      "date": "19/12",
+      "timestamp": 1797690600000,
+      "league": "BUNDESLIGA",
+      "leagueName": "Bundesliga",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_bundesliga",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [21:20 19/12] Elversberg vs Hamburg (TV360+ 7) - F4K Sport",
+          "url": "/tv360/m/9869/manifest.mpd?exp=1797688800000&sig=hkTspNzqEhGqqZHUqsQ1t1",
+          "logo": "https://img-evg1.tv360.vn/image1/2026/12/15/14/1797319440801/cd051b02067e_1280_720.png",
+          "competition": "",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "dash": true,
+          "clearKey": {
+            "keyId": "23512a8a75505839aa810d79832de351",
+            "key": "9c07b3e707e330a77a4dbf5a63f9306f"
+          },
+          "match_key": "19/12_21:30_elversberg_hamburg"
+        }
+      ],
+      "displayTitle": "⚽ [21:30 19/12] Elversberg vs Hamburger SV",
+      "number": 7
+    },
+    {
       "key": "19/12_21:30_1fsvmainz05_koln",
       "match_key": "19/12_21:30_1fsvmainz05_koln",
       "c_home": "1fsvmainz05",
@@ -482,7 +554,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 19/12] 1. Fsv Mainz 05 vs FC Koln",
-      "number": 6
+      "number": 8
     },
     {
       "key": "19/12_22:00_bournemouth_coventrycity",
@@ -542,7 +614,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 19/12] Bournemouth vs Coventry City",
-      "number": 7
+      "number": 9
     },
     {
       "key": "19/12_22:00_fulham_leeds",
@@ -602,7 +674,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 19/12] Leeds United vs Fulham",
-      "number": 8
+      "number": 10
     },
     {
       "key": "19/12_22:00_hull_mancity",
@@ -680,7 +752,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 19/12] Manchester City vs Hull City",
-      "number": 9
+      "number": 11
     },
     {
       "key": "19/12_22:15_rcdespanyoldebarcelona_valencia",
@@ -722,7 +794,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 19/12] Valencia vs Espanyol",
-      "number": 10
+      "number": 12
     },
     {
       "key": "20/12_00:00_acmilan_como",
@@ -782,7 +854,7 @@
         }
       ],
       "displayTitle": "⚽ [00:00 20/12] AC Milan vs Como",
-      "number": 11
+      "number": 13
     },
     {
       "key": "20/12_00:30_liverpool_tottenham",
@@ -893,7 +965,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 20/12] Liverpool vs Tottenham Hotspur",
-      "number": 12
+      "number": 14
     },
     {
       "key": "20/12_00:30_osasuna_villarreal",
@@ -944,7 +1016,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 20/12] Osasuna vs Villarreal",
-      "number": 13
+      "number": 15
     },
     {
       "key": "20/12_00:30_dortmund_leipzig",
@@ -1004,7 +1076,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 20/12] RB Leipzig vs Borussia Dortmund",
-      "number": 14
+      "number": 16
     },
     {
       "key": "20/12_02:45_juventus_roma",
@@ -1053,7 +1125,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 20/12] AS Roma vs Juventus",
-      "number": 15
+      "number": 17
     },
     {
       "key": "20/12_03:00_barcelona_realsociedad",
@@ -1131,7 +1203,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 20/12] Barcelona vs Real Sociedad",
-      "number": 16
+      "number": 18
     },
     {
       "key": "20/12_18:00_dongnai_slna",
@@ -1164,7 +1236,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 20/12] Dong Nai vs SLNA",
-      "number": 17
+      "number": 19
     },
     {
       "key": "20/12_18:30_bologna_fiorentina",
@@ -1197,7 +1269,7 @@
         }
       ],
       "displayTitle": "⚽ [18:30 20/12] Fiorentina vs Bologna",
-      "number": 18
+      "number": 20
     },
     {
       "key": "20/12_20:00_malaga_rayovallecano",
@@ -1230,7 +1302,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 20/12] Rayo Vallecano vs Malaga",
-      "number": 19
+      "number": 21
     },
     {
       "key": "20/12_21:00_brighton_ipswich",
@@ -1263,7 +1335,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 20/12] Brighton vs Ipswich Town",
-      "number": 20
+      "number": 22
     },
     {
       "key": "20/12_21:00_crystalpalace_sunderland",
@@ -1338,7 +1410,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 20/12] Sunderland vs Crystal Palace",
-      "number": 21
+      "number": 23
     },
     {
       "key": "20/12_21:00_everton_nottingham",
@@ -1413,7 +1485,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 20/12] Nottingham Forest vs Everton",
-      "number": 22
+      "number": 24
     },
     {
       "key": "20/12_21:00_monza_venezia",
@@ -1446,7 +1518,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 20/12] Venezia vs Monza",
-      "number": 23
+      "number": 25
     },
     {
       "key": "20/12_21:00_cagliari_torino",
@@ -1479,7 +1551,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 20/12] Torino vs Cagliari",
-      "number": 24
+      "number": 26
     },
     {
       "key": "20/12_21:30_freiburg_stuttgart",
@@ -1512,7 +1584,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 20/12] Sc Freiburg vs VfB Stuttgart",
-      "number": 25
+      "number": 27
     },
     {
       "key": "20/12_22:15_atleticomadrid_celtavigo",
@@ -1545,7 +1617,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 20/12] Celta Vigo vs Atletico Madrid",
-      "number": 26
+      "number": 28
     },
     {
       "key": "20/12_23:30_arsenal_manutd",
@@ -1578,7 +1650,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 20/12] Arsenal vs Manchester United",
-      "number": 27
+      "number": 29
     },
     {
       "key": "20/12_23:30_tsghoffenheim_unionberlin",
@@ -1611,7 +1683,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 20/12] Union Berlin vs Tsg Hoffenheim",
-      "number": 28
+      "number": 30
     }
   ],
   "source_groups": [
@@ -2327,7 +2399,7 @@
         },
         {
           "name": "🏆 [15:00 19/12] SA vs ENG (WILLOW FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2chqropqfi/out/v1/729d26467399413eb025fa1a339c48bb/cenc.mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ovsjjv8wm2/out/v1/0c4a71f3e4f645adb2ce50ae4723befe/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/187747/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -2336,7 +2408,7 @@
         },
         {
           "name": "🏆 [15:00 19/12] SA vs ENG (WILLOW ALT) - F4K Sport",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/2chqropqfi/out/v1/729d26467399413eb025fa1a339c48bb/cenc.mpd",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ovsjjv8wm2/out/v1/0c4a71f3e4f645adb2ce50ae4723befe/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/187747/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -2595,8 +2667,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "f6ae18fbe05a596da5c9ea312d3257e2",
-            "key": "9e1eda8e6c4405c3751300309eb5822c"
+            "keyId": "2a5ae655fdcf47248157bff353b6cbc7",
+            "key": "6fafb2110ff30d217b6d6d434ad7a412"
           },
           "match_key": "19/12_21:30_frankfurt_leverkusen"
         },
@@ -2611,7 +2683,7 @@
             "keyId": "edfa094d8ac55cf98f5867128a926aa7",
             "key": "0e10fa6099105e2e0a7ce1e34e9c0230"
           },
-          "match_key": "19/12_21:20_augsburg_paderborn"
+          "match_key": "19/12_21:30_augsburg_paderborn"
         },
         {
           "name": "⚽ [21:20 19/12] Elversberg vs Hamburg (TV360+ 7) - F4K Sport",
@@ -2624,7 +2696,7 @@
             "keyId": "23512a8a75505839aa810d79832de351",
             "key": "9c07b3e707e330a77a4dbf5a63f9306f"
           },
-          "match_key": "19/12_21:20_elversberg_hamburg"
+          "match_key": "19/12_21:30_elversberg_hamburg"
         },
         {
           "name": "📺 TV360+ 1 (Trực tiếp) - TV360",
@@ -2633,8 +2705,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "47404f622db3536c867b2545581aadb4",
-            "key": "9fbdc12cfe74564fd4329baa6a6d1968"
+            "keyId": "ffb0e442ac9859889ba2d0b25998f4d0",
+            "key": "c00ed704a19ae3c04239ce03348f01f7"
           }
         },
         {
@@ -2644,8 +2716,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "c17f1b571e985f15817351163763bf64",
-            "key": "61951ba946496cbfeede334b54a182f8"
+            "keyId": "2c24f672f7715433a83953e74ae564b1",
+            "key": "10a63f9f2ccd81dfc4a05263c2fd1575"
           }
         },
         {
@@ -2666,8 +2738,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "e1389121e18651169badabee05aef5ba",
-            "key": "0b65b7091cd1474160e0de4ef106ac5d"
+            "keyId": "16ad8e2bda9c57e69e6eb115c92d7d0d",
+            "key": "b1e8e45770999a9207e2dbd69c71e653"
           }
         },
         {
@@ -2707,18 +2779,18 @@
         },
         {
           "name": "📺 TV360+ 13 (Trực tiếp) - TV360",
-          "url": "/tv360/m/10022/manifest.mpd?exp=1797688800000&sig=Uj-PR6X7Got7YEQz9zGsoj",
+          "url": "/tv360/m/10022/manifest.mpd?exp=1797692400000&sig=_gu72e7mWKbCEWWn5EXd81",
           "logo": "https://img-evg1.tv360.vn/image1/2026/05/15/01/1778782670293/dd4067f28084_480_270.png",
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "41ce0eac12eb58f69607df0d2eaff649",
-            "key": "68c1d283bdd53500336f0db4900e2170"
+            "keyId": "856f291af35a5db7b7d0c944b32993b9",
+            "key": "aa3547547f084fe4c9ea5206effb6b78"
           }
         },
         {
           "name": "📺 TV360+ 14 (Trực tiếp) - TV360",
-          "url": "/tv360/m/10023/manifest.mpd?exp=1797688800000&sig=y6mlrAHr8qH6Kcf2P6_D3I",
+          "url": "/tv360/m/10023/manifest.mpd?exp=1797692400000&sig=j2unoixmHeAS4MLcPuk7oo",
           "logo": "https://img-evg1.tv360.vn/image1/2026/05/15/01/177878325467/bbecb3ccb477_480_270.png",
           "group": "F4K Sport",
           "dash": true,
@@ -2729,18 +2801,18 @@
         },
         {
           "name": "📺 TV360+ 15 (Trực tiếp) - TV360",
-          "url": "/tv360/m/10024/manifest.mpd?exp=1797688800000&sig=hxbfSv3JdsiSXev_dr7cro",
+          "url": "/tv360/m/10024/manifest.mpd?exp=1797692400000&sig=jJVFaBrVPOqPOaOJLIkY_Z",
           "logo": "https://img-evg1.tv360.vn/image1/2026/05/15/01/1778783528367/ddfa21d56253_480_270.png",
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "fa4033841a70511c84a7fe7e0daf1a6a",
-            "key": "237d5bce065aa40fc4c8839cd8827cd2"
+            "keyId": "c305b22dfd6d55e3998ab279cc98e0d3",
+            "key": "12998335c7da89877aa1b1d50f1ec174"
           }
         },
         {
           "name": "📺 TV360 (Trực tiếp) - TV360",
-          "url": "/tv360/m/9904/manifest.m3u8?exp=1797688800000&sig=N6-xuARwh1TXrUn8V7AwXr",
+          "url": "/tv360/m/9904/manifest.m3u8?exp=1797692400000&sig=OKgcN7K4VV5QWUuKN5VW4K",
           "logo": "https://img-evg1.tv360.vn/image1/2025/09/17/17/175810574912/a5f8181388ab_480_270.png",
           "group": "F4K Sport",
           "dash": false,
@@ -2748,7 +2820,7 @@
         },
         {
           "name": "📺 Livestream 02 (Trực tiếp) - TV360",
-          "url": "/tv360/m/9888/manifest.m3u8?exp=1797688800000&sig=hs57QoaYaZg8OeMF_SevPv",
+          "url": "/tv360/m/9888/manifest.m3u8?exp=1797692400000&sig=wEK4oZAH4GE1DvkjVVhoQ4",
           "logo": "https://img-evg1.tv360.vn/image1/2026/12/01/10/1796097334370/5cf9da78ba7a_480_270.png",
           "group": "F4K Sport",
           "dash": false,
@@ -3290,32 +3362,28 @@
           "url": "https://live05.wecile.app/live/18812304.m3u8",
           "logo": "https://img.cltvap.cc/football/team/bf0e2229b39b6cb6fd17e9d0f3fb747e.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "19/12_12:30_avispafukuoka_shimizuspulse"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [12:30 19/12] Avispa Fukuoka vs Shimizu S-Pulse (BLV AQUA) [hls 2] - Cola TV",
           "url": "https://live05.yefpwmc.app/live/18812304_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/bf0e2229b39b6cb6fd17e9d0f3fb747e.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "19/12_12:30_avispafukuoka_shimizuspulse"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [12:30 19/12] V Varen Nagasaki vs Urawa Reds (BLV SAMURAI) [hls] - Cola TV",
           "url": "https://live05.wecile.app/live/07808742.m3u8",
           "logo": "https://img.cltvap.cc/football/team/b28ace839956d8eacce11926ea5e43b3.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "19/12_12:30_urawareds_vvarennagasaki"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [12:30 19/12] V Varen Nagasaki vs Urawa Reds (BLV SAMURAI) [hls 2] - Cola TV",
           "url": "https://live05.yefpwmc.app/live/07808742_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/b28ace839956d8eacce11926ea5e43b3.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "19/12_12:30_urawareds_vvarennagasaki"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [14:00 19/12] Kawasaki Frontale vs Kashiwa Reysol (BLV RỒNG ĐỎ) [hls] - Cola TV",
@@ -3785,8 +3853,7 @@
           "url": "https://live2.zktsva.app/live/307240.m3u8",
           "logo": "https://img.cltvap.cc/football/team/b28ace839956d8eacce11926ea5e43b3.png",
           "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "19/12_12:30_urawareddiamonds33tv_vvarennagasaki"
+          "group": "⚡ Gà Vàng 33 TV"
         },
         {
           "name": "⚽ [13:00 19/12] Kashima Antlers vs Tokyo Verdy (BLV Gà Siêu Péo) [hls] - Gà Vàng 33 TV",
@@ -4243,23 +4310,15 @@
       "channels": [
         {
           "name": "⚽ [LIVE 19/12] Brisbane Roar vs Western Sydney Wanderers FC (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797669851-0-0-f160772f36c2f9bb851782a43a986087",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797670811-0-0-03342964f37e7cff7167f69750164af2",
           "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "AUS D1",
           "group": "🐿️ SocoLive",
           "match_key": "19/12_13:00_brisbaneroar_westernsydneywanderers"
         },
         {
-          "name": "⚽ [LIVE 19/12] Adelaide vs Brisbane Bullets (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797669851-0-0-aac55b1616b90e93bccffb0981fb2adb",
-          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
-          "competition": "NBL",
-          "group": "🐿️ SocoLive",
-          "match_key": "19/12_LIVE_adelaide_brisbanebullets"
-        },
-        {
           "name": "⚽ [LIVE 19/12] Adelaide vs Brisbane Bullets (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797669851-0-0-569c57c33ef2f19b9d199f4c171d8184",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797670811-0-0-bb48fcc0f77a17ca154e0c09a6c77eff",
           "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
           "competition": "NBL",
           "group": "🐿️ SocoLive",
@@ -4267,11 +4326,19 @@
         },
         {
           "name": "⚽ [LIVE 19/12] S-Birds W vs KB Stars W (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797669851-0-0-84b769be8697fab0eb049657c668ae33",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797670811-0-0-5a5c1290e168f7e027c6367039b99f13",
           "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
           "competition": "WKBL",
           "group": "🐿️ SocoLive",
           "match_key": "19/12_LIVE_kbstarsw_sbirdsw"
+        },
+        {
+          "name": "⚽ [LIVE 19/12] Adelaide vs Brisbane Bullets (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797670811-0-0-dd4487ca3c4641259dfcf0646e596364",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "competition": "NBL",
+          "group": "🐿️ SocoLive",
+          "match_key": "19/12_LIVE_adelaide_brisbanebullets"
         }
       ]
     }
@@ -4399,15 +4466,59 @@
       "date": "2026-12-18T19:45Z"
     },
     {
-      "home_team": "Bayern Munich",
-      "away_team": "Werder Bremen",
-      "home_score": "2",
+      "home_team": "Bayer Leverkusen",
+      "away_team": "Eintracht Frankfurt",
+      "home_score": "0",
       "away_score": "0",
       "league": "BUNDESLIGA",
-      "state": "post",
-      "is_completed": true,
-      "detail": "FT",
-      "date": "2026-12-18T19:30Z"
+      "state": "pre",
+      "is_completed": false,
+      "detail": "Scheduled",
+      "date": "2026-12-19T14:30Z"
+    },
+    {
+      "home_team": "FC Augsburg",
+      "away_team": "SC Paderborn 07",
+      "home_score": "0",
+      "away_score": "0",
+      "league": "BUNDESLIGA",
+      "state": "pre",
+      "is_completed": false,
+      "detail": "Scheduled",
+      "date": "2026-12-19T14:30Z"
+    },
+    {
+      "home_team": "Mainz",
+      "away_team": "FC Cologne",
+      "home_score": "0",
+      "away_score": "0",
+      "league": "BUNDESLIGA",
+      "state": "pre",
+      "is_completed": false,
+      "detail": "Scheduled",
+      "date": "2026-12-19T14:30Z"
+    },
+    {
+      "home_team": "SV Elversberg",
+      "away_team": "Hamburg SV",
+      "home_score": "0",
+      "away_score": "0",
+      "league": "BUNDESLIGA",
+      "state": "pre",
+      "is_completed": false,
+      "detail": "Scheduled",
+      "date": "2026-12-19T14:30Z"
+    },
+    {
+      "home_team": "RB Leipzig",
+      "away_team": "Borussia Dortmund",
+      "home_score": "0",
+      "away_score": "0",
+      "league": "BUNDESLIGA",
+      "state": "pre",
+      "is_completed": false,
+      "detail": "Scheduled",
+      "date": "2026-12-19T17:30Z"
     },
     {
       "home_team": "Lorient",
