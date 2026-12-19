@@ -1,540 +1,6 @@
 {
-  "updated_at": "2026-12-20 02:17:07",
+  "updated_at": "2026-12-20 02:32:17",
   "live_events": [
-    {
-      "key": "20/12_00:30_liverpool_tottenham",
-      "match_key": "20/12_00:30_liverpool_tottenham",
-      "c_home": "liverpool",
-      "c_away": "tottenham",
-      "homeTeam": "Liverpool",
-      "awayTeam": "Tottenham Hotspur",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-      "time": "00:30",
-      "date": "20/12",
-      "timestamp": 1797701400000,
-      "league": "EPL",
-      "leagueName": "EPL",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_epl",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [00:30 20/12] Liverpool Vs Tottenham Hotspur (BLV Gà Siêu Phệ + Gà Siêu Quỷ) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/126492.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
-          "home_logo": "https://img.cltvap.cc/football/team/b3df4496e857030cbd50532969bad9a6.png",
-          "away_logo": "https://img.cltvap.cc/football/team/25f7ecf7a7274adfad2f458d1cca63d2.png",
-          "competition": "English Premier League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Tottenham (FUBO SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6boqtolda9/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Tottenham (FUBO SPORTS ALT) - F4K Sport",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/6boqtolda9/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Tottenham (SKY SPORT PL FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Tottenham (SportzX TV+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI5MzAvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1797732000000&sig=8TNxae6c4eNiNhPR98L-Rh",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Tottenham (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvUTU1NTVBQVFRUS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797732000000&sig=b9wmFfr7Ee--n4X7FG4_Rl",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Tottenham (BLV Chuối Lửa) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_a24442be.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Tottenham (BLV Chuối Lửa) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_a24442be.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Tottenham (BLV Chuối Lửa) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_a24442be.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] 🟡 Liverpool vs Tottenham (BLV Chuối Lửa) [FHD] [hls] - Chuối Chiên TV",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "competition": "",
-          "group": "⚡ Chuối Chiên TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Tottenham Hotspur (BLV Đầu cầu cò: Trĩ + Tỵ) [hls] - Giờ Vàng TV",
-          "url": "https://pzhgifbkllliv.vcdn.cloud/1797541914_hd/1797541914_hd@720p.m3u8",
-          "logo": "https://images.keovip88.net/images/teams/liverpool.png",
-          "competition": "",
-          "group": "⚡ Giờ Vàng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] 🟡 Liverpool vs Tottenham Hotspur (BLV NEM NƯỚNG) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNDc6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Onp1a2ljN3pzam54MXZvN2ZheDVveWpmdA/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/liverpool-8",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] 🟡 Liverpool vs Tottenham Hotspur (BLV HÀU NƯỚNG) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNDc6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmp3am1nbTVjMWdmYTFscmNncnRjYXhzNg/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/liverpool-8",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] 🟡 Liverpool vs Tottenham Hotspur (BLV TIGER) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNDc6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OmVsanZkMGRxOG80dGhmbTBpaDZzb2U0ZA/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/liverpool-8",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Tottenham Hotspur (BLV Gà Siêu Phệ + Gà Siêu Quỷ) [hls] - Gà Vàng 33 TV",
-          "url": "https://live2.zktsva.app/live/126492.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/b3df4496e857030cbd50532969bad9a6.png",
-          "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] 🟡 Liverpool vs Tottenham (BLV Ricky) [hls] - Sao Kê TV",
-          "url": "https://wtyi0525.edgemaxcdn.org/live/x83-hd-1111/playlist.m3u8",
-          "logo": "https://static.flashscore.com/res/image/data/nBClzyne-KCp4zq5F.png",
-          "competition": "",
-          "group": "⚡ Sao Kê TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Câu lạc bộ Tottenham Hotspur (BLV REVIVE) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/33982309.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/1cb3d08adac0e2dc1c4f10429d055bfe.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Câu lạc bộ Tottenham Hotspur (BLV REVIVE) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/33982309_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/1cb3d08adac0e2dc1c4f10429d055bfe.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Câu lạc bộ Tottenham Hotspur (BLV C2) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/08552895.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/1cb3d08adac0e2dc1c4f10429d055bfe.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Câu lạc bộ Tottenham Hotspur (BLV C2) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/08552895_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/1cb3d08adac0e2dc1c4f10429d055bfe.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Tottenham (BLV LÝ LA LÀNG) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/6bf8289d3b4b4eea8374af0f606562da/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small",
-          "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [LIVE 20/12] Liverpool vs Tottenham Hotspur (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797711371-0-0-cc81b413d1809e634302ee4d6637c9db",
-          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
-          "competition": "ENG PR",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [LIVE 20/12] Liverpool vs Tottenham Hotspur (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1797711371-0-0-e6148f5b444dc004608155c7a65c9622",
-          "logo": "https://sta.vnres.co/file/common/20261220/c4ebd6d39f21ae16031e703552cef60c.png",
-          "competition": "ENG PR",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        }
-      ],
-      "displayTitle": "🔴 [00:30 20/12] Liverpool vs Tottenham Hotspur",
-      "number": 1
-    },
-    {
-      "key": "20/12_00:30_osasuna_villarreal",
-      "match_key": "20/12_00:30_osasuna_villarreal",
-      "c_home": "osasuna",
-      "c_away": "villarreal",
-      "homeTeam": "Osasuna",
-      "awayTeam": "Villarreal",
-      "homeLogo": "https://img.cltvap.cc/football/team/08bced4593f94f6fa92bb6fb509e1f1f.png",
-      "awayLogo": "https://img.cltvap.cc/football/team/c23f7906c95f439eafebb8575c30e7e3.png",
-      "time": "00:30",
-      "date": "20/12",
-      "timestamp": 1797701400000,
-      "league": "LALIGA",
-      "leagueName": "La Liga",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_laliga",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [00:30 20/12] Ca Osasuna Vs Villarreal Cf (BLV Gà Siêu Péo) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/303098.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/3f3a136c558e4aefa30f173ea58e8490.png",
-          "home_logo": "https://img.cltvap.cc/football/team/08bced4593f94f6fa92bb6fb509e1f1f.png",
-          "away_logo": "https://img.cltvap.cc/football/team/c23f7906c95f439eafebb8575c30e7e3.png",
-          "competition": "Spanish La Liga",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "20/12_00:30_osasuna_villarreal"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Osasuna vs Villarreal (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lrtso70cxv/out/v1/62d2954d62d341bcb412d0981097d2ee/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2820/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "20/12_00:30_osasuna_villarreal"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Osasuna vs Villarreal (PREMIER SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2820/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "20/12_00:30_osasuna_villarreal"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Osasuna vs Villarreal (FANCODE FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2820/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "20/12_00:30_osasuna_villarreal"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Osasuna vs Villarreal (D SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2820/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "20/12_00:30_osasuna_villarreal"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Osasuna vs Villarreal (ESPN DEPORTES FHD) - F4K Sport",
-          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2820/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "20/12_00:30_osasuna_villarreal"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Osasuna vs Villarreal (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvSTMzMy5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797732000000&sig=pXzpqHH0buV-UpvkWzWv2d",
-          "logo": "https://img.sofascore.com/api/v1/team/2820/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "20/12_00:30_osasuna_villarreal"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Osasuna vs Villarreal (SportzX TV+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI5MjkvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1797732000000&sig=r4IMVriLWFXOy97IvlP1a_",
-          "logo": "https://img.sofascore.com/api/v1/team/2820/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "20/12_00:30_osasuna_villarreal"
-        },
-        {
-          "name": "⚽ [00:30 20/12] 🟡 Osasuna vs Villarreal (BLV Tam Mao) [hls] - Khô Gà TV",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/7269_osasuna.jpg",
-          "competition": "",
-          "group": "⚡ Khô Gà TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "20/12_00:30_osasuna_villarreal"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Osasuna vs Villarreal (BLV Bee) [hls] - Giờ Vàng TV",
-          "url": "https://pzhgifbkllliv.vcdn.cloud/1797541888_hd/1797541888_hd@720p.m3u8",
-          "logo": "https://images.keovip88.net/images/teams/osasuna.png",
-          "competition": "",
-          "group": "⚡ Giờ Vàng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "20/12_00:30_osasuna_villarreal"
-        },
-        {
-          "name": "⚽ [00:30 20/12] 🟡 Osasuna vs Villarreal (BLV 333) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MzI1NzY6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OndxMnlkdGFvODR2NjFtNDMwbDV0am1lNQ/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/osasuna-459",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "20/12_00:30_osasuna_villarreal"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Osasuna vs Câu lạc bộ bóng đá Villarreal (BLV 7UP) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/78905744.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/c2050b940076df70b2ad0a6103c50df4.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "20/12_00:30_osasuna_villarreal"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Osasuna vs Câu lạc bộ bóng đá Villarreal (BLV 7UP) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/78905744_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/c2050b940076df70b2ad0a6103c50df4.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "20/12_00:30_osasuna_villarreal"
-        }
-      ],
-      "displayTitle": "🔴 [00:30 20/12] Osasuna vs Villarreal",
-      "number": 2
-    },
-    {
-      "key": "20/12_00:30_dortmund_leipzig",
-      "match_key": "20/12_00:30_dortmund_leipzig",
-      "c_home": "leipzig",
-      "c_away": "dortmund",
-      "homeTeam": "RB Leipzig",
-      "awayTeam": "Borussia Dortmund",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-      "time": "00:30",
-      "date": "20/12",
-      "timestamp": 1797701400000,
-      "league": "BUNDESLIGA",
-      "leagueName": "Bundesliga",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_bundesliga",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [00:30 20/12] Rb Leipzig Vs Borussia Dortmund (BLV Gà Siêu Mõm) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/300523.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/94e565f0182c459ab1d76bc2c67ba277.png",
-          "home_logo": "https://img.cltvap.cc/football/team/3a07a5889e62447bb427fbb7ae023619.png",
-          "away_logo": "https://img.cltvap.cc/football/team/7bdb9eee769c433798a9be5a4fc32792.png",
-          "competition": "Bundesliga",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "20/12_00:30_dortmund_leipzig"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Leipzig vs Dortmund (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/34q4io9woz/out/v1/d86412af37264afead1d71c9cfc21344/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/36360/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "20/12_00:30_dortmund_leipzig"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Leipzig vs Dortmund (SKY SPORT DE FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/voytp3p31f/out/v1/0865f52bcc8243f48d25d5f1e7b5fd37/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/36360/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "20/12_00:30_dortmund_leipzig"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Leipzig vs Dortmund (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvUTk5OUFBQUFBUS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797732000000&sig=_WnO3Mtmy02wayMU4pLH3k",
-          "logo": "https://img.sofascore.com/api/v1/team/36360/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "20/12_00:30_dortmund_leipzig"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Leipzig vs Dortmund (SportzX TV+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI5MjgvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1797732000000&sig=92_s9M1YzbAZStb2cHaxGJ",
-          "logo": "https://img.sofascore.com/api/v1/team/36360/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "20/12_00:30_dortmund_leipzig"
-        },
-        {
-          "name": "⚽ [00:30 20/12] RB Leipzig vs Borussia Dortmund (BLV Chuối Già) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125557_d38d0dff.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125557_d38d0dff.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125555_332e69fe.png",
-          "competition": "Bundesliga",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "20/12_00:30_dortmund_leipzig"
-        },
-        {
-          "name": "⚽ [00:30 20/12] RB Leipzig vs Borussia Dortmund (BLV Chuối Già) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125557_d38d0dff.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125557_d38d0dff.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125555_332e69fe.png",
-          "competition": "Bundesliga",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "20/12_00:30_dortmund_leipzig"
-        },
-        {
-          "name": "⚽ [00:30 20/12] RB Leipzig vs Borussia Dortmund (BLV Chuối Già) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125557_d38d0dff.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125557_d38d0dff.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125555_332e69fe.png",
-          "competition": "Bundesliga",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "20/12_00:30_dortmund_leipzig"
-        },
-        {
-          "name": "⚽ [00:30 20/12] RB Leipzig vs Borussia Dortmund (BLV Chuối Già) [FHD] [hls] - Chuối Chiên TV",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125557_d38d0dff.png",
-          "competition": "",
-          "group": "⚡ Chuối Chiên TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "20/12_00:30_dortmund_leipzig"
-        },
-        {
-          "name": "⚽ [00:30 20/12] 🟡 RB Leipzig vs Borussia Dortmund (BLV Lẩu Ếch) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MzUwNzk6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmlobWVxMmRsZGk1dTJpa3l3aWZtdWhuYg/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/rb-leipzig-277",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "20/12_00:30_dortmund_leipzig"
-        },
-        {
-          "name": "⚽ [00:30 20/12] RB Leipzig vs Borussia Dortmund (BLV Gà Siêu Mõm) [hls] - Gà Vàng 33 TV",
-          "url": "https://live2.zktsva.app/live/300523.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/3a07a5889e62447bb427fbb7ae023619.png",
-          "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "20/12_00:30_dortmund_leipzig"
-        },
-        {
-          "name": "⚽ [00:30 20/12] 🟡 RB Leipzig vs Dortmund (BLV Long Ruồi) [hls] - Sao Kê TV",
-          "url": "https://wtyi0525.edgemaxcdn.org/live/x1-hd-1111/playlist.m3u8",
-          "logo": "https://static.flashscore.com/res/image/data/fNS5fTmC-WvvSE8Dm.png",
-          "competition": "",
-          "group": "⚡ Sao Kê TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "20/12_00:30_dortmund_leipzig"
-        },
-        {
-          "name": "⚽ [00:30 20/12] RB Leipzig vs Dortmund (BLV LÝ LẾU LỀU) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/d7890305ee9e4f028b3740fc550fa9d3/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/z318q66hdleqo9j/image/small",
-          "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "20/12_00:30_dortmund_leipzig"
-        },
-        {
-          "name": "⚽ [LIVE 20/12] RB Leipzig vs Borussia Dortmund (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797711371-0-0-a6d7008b9caf1e2f8815e8e08a4be595",
-          "logo": "https://sta.vnres.co/file/common/20261220/60b9819561ac9878f4a14966dd558001.jpg",
-          "competition": "GER D1",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "20/12_00:30_dortmund_leipzig"
-        }
-      ],
-      "displayTitle": "🔴 [00:30 20/12] RB Leipzig vs Borussia Dortmund",
-      "number": 3
-    },
     {
       "key": "20/12_02:45_juventus_roma",
       "match_key": "20/12_02:45_juventus_roma",
@@ -550,9 +16,38 @@
       "league": "SERIE_A",
       "leagueName": "Serie A",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_seriea",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
+        {
+          "name": "⚽ [02:45 20/12] As Roma Vs Juventus (BLV Gà Siêu Gáy) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
+          "home_logo": "https://img.cltvap.cc/football/team/7a192686d30c1ad031d2fb605eaf2f2a.png",
+          "away_logo": "https://img.cltvap.cc/football/team/3b1eace38b5847ab87a09bbdd885f1c4.png",
+          "competition": "Italian Serie A",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "20/12_02:45_juventus_roma"
+        },
+        {
+          "name": "⚽ [02:45 20/12] Roma vs Juventus (beIN ENGLISH FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2702/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "20/12_02:45_juventus_roma"
+        },
+        {
+          "name": "⚽ [02:45 20/12] Roma vs Juventus (SPORT1 CZ FHD) - F4K Sport",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2702/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "20/12_02:45_juventus_roma"
+        },
         {
           "name": "⚽ [02:45 20/12] AS Roma vs Juventus (BLV Trốc Tru) [FHD] - Chuối Chiên",
           "url": "https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
@@ -614,8 +109,17 @@
           "match_key": "20/12_02:45_juventus_roma"
         },
         {
+          "name": "⚽ [LIVE 20/12] AS Roma vs Juventus (BLV CACAO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797712271-0-0-7ed00ae82a0202c503019b3ced3bfc9e",
+          "logo": "https://sta.vnres.co/file/common/20261220/1a5f61131a062b9601fa1d9a04a3121c.jpg",
+          "competition": "ITA D1",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "20/12_02:45_juventus_roma"
+        },
+        {
           "name": "⚽ [LIVE 20/12] AS Roma vs Juventus (BLV DỨA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-631373_lhd.m3u8?auth_key=1797711371-0-0-3fe8a6ee4f964b8abdaba59484da0a32",
+          "url": "https://pull.niues.live/live/stream-631373_lhd.m3u8?auth_key=1797712271-0-0-6588cceeb739e98465d52d41fc736f41",
           "logo": "https://sta.vnres.co/file/common/20261218/2c2c93c52eca37d7845516818c46ca1a.jpg",
           "competition": "ITA D1",
           "group": "🐿️ SocoLive",
@@ -623,8 +127,8 @@
           "match_key": "20/12_02:45_juventus_roma"
         }
       ],
-      "displayTitle": "⚽ [02:45 20/12] AS Roma vs Juventus",
-      "number": 4
+      "displayTitle": "🔴 [02:45 20/12] AS Roma vs Juventus",
+      "number": 1
     },
     {
       "key": "20/12_03:00_barcelona_realsociedad",
@@ -735,7 +239,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 20/12] Barcelona vs Real Sociedad",
-      "number": 5
+      "number": 2
     },
     {
       "key": "20/12_06:00_nba_blazers_nba_hornets",
@@ -756,6 +260,26 @@
       "isCompleted": false,
       "sources": [
         {
+          "name": "🏀 [06:00 20/12] Hornets vs Trail Blazers (SKY SPORTS MIX) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3430/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "20/12_06:00_nba_blazers_nba_hornets"
+        },
+        {
+          "name": "🏀 [06:00 20/12] Hornets vs Trail Blazers (SKY TOP EVENT) - F4K Sport",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3430/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "20/12_06:00_nba_blazers_nba_hornets"
+        },
+        {
           "name": "🏀 [06:00 20/12] Charlotte Hornets vs Portland Trail Blazers (BLV POCARI) [hls] - Cola TV",
           "url": "https://live05.wecile.app/live/19919577.m3u8",
           "logo": "https://img.cltvap.cc/basketball/team/e52f6ac53681289c91703501a960cb3c.png!w80",
@@ -775,7 +299,7 @@
         }
       ],
       "displayTitle": "🏀 [06:00 20/12] Charlotte Hornets vs Portland Trail Blazers",
-      "number": 6
+      "number": 3
     },
     {
       "key": "20/12_07:00_nba_hawks_nba_magic",
@@ -815,7 +339,7 @@
         }
       ],
       "displayTitle": "🏀 [07:00 20/12] Atlanta Hawks vs Orlando Magic",
-      "number": 7
+      "number": 4
     },
     {
       "key": "20/12_08:00_nba_bulls_nba_mavericks",
@@ -855,16 +379,48 @@
         }
       ],
       "displayTitle": "🏀 [08:00 20/12] Dallas Mavericks vs Chicago Bulls",
-      "number": 8
+      "number": 5
+    },
+    {
+      "key": "20/12_09:00_nba_lakers_nba_nuggets",
+      "match_key": "20/12_09:00_nba_lakers_nba_nuggets",
+      "c_home": "nba_nuggets",
+      "c_away": "nba_lakers",
+      "homeTeam": "Denver Nuggets",
+      "awayTeam": "Los Angeles Lakers",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+      "time": "09:00",
+      "date": "20/12",
+      "timestamp": 1797732000000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "🏀 [09:00 20/12] Nuggets vs Lakers (TSN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3417/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "20/12_09:00_nba_lakers_nba_nuggets"
+        }
+      ],
+      "displayTitle": "🏀 [09:00 20/12] Denver Nuggets vs Los Angeles Lakers",
+      "number": 6
     },
     {
       "key": "20/12_18:00_dongnai_slna",
       "match_key": "20/12_18:00_dongnai_slna",
       "c_home": "dongnai",
       "c_away": "slna",
-      "homeTeam": "Dong Nai",
+      "homeTeam": "Truong Tuoi Dong Nai",
       "awayTeam": "SLNA",
-      "homeLogo": "https://img.cltvap.cc/football/team/a9741c7972e214b1c312092c8b51acd8.png",
+      "homeLogo": "https://media.chuoichientv.net/media/20251121_155919_59876ece.png",
       "awayLogo": "https://img.cltvap.cc/football/team/7f95b001711ce3978d498602e1d2c9fd.png",
       "time": "18:00",
       "date": "20/12",
@@ -885,10 +441,43 @@
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
           "match_key": "20/12_18:00_dongnai_slna"
+        },
+        {
+          "name": "⚽ [18:00 20/12] Trường Tươi Đồng Nai vs Song Lam Nghe An (BLV Chuối Già) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/20251121_155919_59876ece.png",
+          "home_logo": "https://media.chuoichientv.net/media/20251121_155919_59876ece.png",
+          "away_logo": "https://media.chuoichientv.net/media/20250817_040514_e14149ab.png",
+          "competition": "V.League 1",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "20/12_18:00_dongnai_slna"
+        },
+        {
+          "name": "⚽ [18:00 20/12] Trường Tươi Đồng Nai vs Song Lam Nghe An (BLV Chuối Già) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/20251121_155919_59876ece.png",
+          "home_logo": "https://media.chuoichientv.net/media/20251121_155919_59876ece.png",
+          "away_logo": "https://media.chuoichientv.net/media/20250817_040514_e14149ab.png",
+          "competition": "V.League 1",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "20/12_18:00_dongnai_slna"
+        },
+        {
+          "name": "⚽ [18:00 20/12] Trường Tươi Đồng Nai vs Song Lam Nghe An (BLV Chuối Già) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/20251121_155919_59876ece.png",
+          "home_logo": "https://media.chuoichientv.net/media/20251121_155919_59876ece.png",
+          "away_logo": "https://media.chuoichientv.net/media/20250817_040514_e14149ab.png",
+          "competition": "V.League 1",
+          "group": "🍌 Chuối Chiên TV",
+          "ref": "https://live.chuoichien.tv/",
+          "match_key": "20/12_18:00_dongnai_slna"
         }
       ],
-      "displayTitle": "⚽ [18:00 20/12] Dong Nai vs SLNA",
-      "number": 9
+      "displayTitle": "⚽ [18:00 20/12] Truong Tuoi Dong Nai vs SLNA",
+      "number": 7
     },
     {
       "key": "20/12_18:30_bologna_fiorentina",
@@ -930,7 +519,7 @@
         }
       ],
       "displayTitle": "⚽ [18:30 20/12] Fiorentina vs Bologna",
-      "number": 10
+      "number": 8
     },
     {
       "key": "20/12_20:00_malaga_rayovallecano",
@@ -972,7 +561,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 20/12] Rayo Vallecano vs Malaga",
-      "number": 11
+      "number": 9
     },
     {
       "key": "20/12_21:00_brighton_ipswich",
@@ -1005,7 +594,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 20/12] Brighton vs Ipswich Town",
-      "number": 12
+      "number": 10
     },
     {
       "key": "20/12_21:00_crystalpalace_sunderland",
@@ -1080,7 +669,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 20/12] Sunderland vs Crystal Palace",
-      "number": 13
+      "number": 11
     },
     {
       "key": "20/12_21:00_everton_nottingham",
@@ -1155,7 +744,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 20/12] Nottingham Forest vs Everton",
-      "number": 14
+      "number": 12
     },
     {
       "key": "20/12_21:00_monza_venezia",
@@ -1188,7 +777,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 20/12] Venezia vs Monza",
-      "number": 15
+      "number": 13
     },
     {
       "key": "20/12_21:00_cagliari_torino",
@@ -1221,7 +810,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 20/12] Torino vs Cagliari",
-      "number": 16
+      "number": 14
     },
     {
       "key": "20/12_21:30_freiburg_stuttgart",
@@ -1254,7 +843,7 @@
         }
       ],
       "displayTitle": "⚽ [21:30 20/12] Sc Freiburg vs VfB Stuttgart",
-      "number": 17
+      "number": 15
     },
     {
       "key": "20/12_22:15_atleticomadrid_celtavigo",
@@ -1287,7 +876,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 20/12] Celta Vigo vs Atletico Madrid",
-      "number": 18
+      "number": 16
     },
     {
       "key": "20/12_23:30_arsenal_manutd",
@@ -1320,7 +909,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 20/12] Arsenal vs Manchester United",
-      "number": 19
+      "number": 17
     },
     {
       "key": "20/12_23:30_tsghoffenheim_unionberlin",
@@ -1353,7 +942,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 20/12] Union Berlin vs Tsg Hoffenheim",
-      "number": 20
+      "number": 18
     },
     {
       "key": "21/12_00:00_genoa_udinese",
@@ -1386,7 +975,7 @@
         }
       ],
       "displayTitle": "⚽ [00:00 21/12] Genoa vs Udinese",
-      "number": 21
+      "number": 19
     },
     {
       "key": "21/12_00:30_alaves_elche",
@@ -1419,7 +1008,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 21/12] Alaves vs Elche",
-      "number": 22
+      "number": 20
     },
     {
       "key": "21/12_00:30_getafe_levante",
@@ -1452,7 +1041,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 21/12] Getafe vs Levante",
-      "number": 23
+      "number": 21
     },
     {
       "key": "21/12_01:30_monchengladbach_schalke04",
@@ -1485,7 +1074,7 @@
         }
       ],
       "displayTitle": "⚽ [01:30 21/12] Schalke 04 vs Borussia Monchengladbach",
-      "number": 24
+      "number": 22
     },
     {
       "key": "21/12_02:45_atalanta_napoli",
@@ -1518,7 +1107,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 21/12] Atalanta vs Napoli",
-      "number": 25
+      "number": 23
     },
     {
       "key": "21/12_03:00_deportivo_realmadrid",
@@ -1551,7 +1140,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 21/12] Deportivo La Coruna vs Real Madrid",
-      "number": 26
+      "number": 24
     },
     {
       "key": "21/12_07:00_csdmunicipal_mancity",
@@ -1584,7 +1173,7 @@
         }
       ],
       "displayTitle": "⚽ [07:00 21/12] Csd Municipal vs Manchester City",
-      "number": 27
+      "number": 25
     },
     {
       "key": "21/12_18:00_bacninh_thanhhoa",
@@ -1617,7 +1206,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 21/12] Bac Ninh vs Thanh Hoa",
-      "number": 28
+      "number": 26
     },
     {
       "key": "21/12_18:00_cahn_danang",
@@ -1650,7 +1239,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 21/12] Da Nang vs CAHN",
-      "number": 29
+      "number": 27
     },
     {
       "key": "21/12_18:00_haiphong_tphcm",
@@ -1683,7 +1272,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 21/12] Hai Phong vs TP Ho Chi Minh",
-      "number": 30
+      "number": 28
     }
   ],
   "source_groups": [
@@ -1691,34 +1280,14 @@
       "name": "🐔 Gà Vàng / Tiếu Lâm",
       "channels": [
         {
-          "name": "⚽ [00:30 20/12] Liverpool Vs Tottenham Hotspur (BLV Gà Siêu Phệ + Gà Siêu Quỷ) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/126492.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
-          "home_logo": "https://img.cltvap.cc/football/team/b3df4496e857030cbd50532969bad9a6.png",
-          "away_logo": "https://img.cltvap.cc/football/team/25f7ecf7a7274adfad2f458d1cca63d2.png",
-          "competition": "English Premier League",
+          "name": "⚽ [02:45 20/12] As Roma Vs Juventus (BLV Gà Siêu Gáy) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
+          "home_logo": "https://img.cltvap.cc/football/team/7a192686d30c1ad031d2fb605eaf2f2a.png",
+          "away_logo": "https://img.cltvap.cc/football/team/3b1eace38b5847ab87a09bbdd885f1c4.png",
+          "competition": "Italian Serie A",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Ca Osasuna Vs Villarreal Cf (BLV Gà Siêu Péo) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/303098.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/3f3a136c558e4aefa30f173ea58e8490.png",
-          "home_logo": "https://img.cltvap.cc/football/team/08bced4593f94f6fa92bb6fb509e1f1f.png",
-          "away_logo": "https://img.cltvap.cc/football/team/c23f7906c95f439eafebb8575c30e7e3.png",
-          "competition": "Spanish La Liga",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "20/12_00:30_osasuna_villarreal"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Rb Leipzig Vs Borussia Dortmund (BLV Gà Siêu Mõm) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/300523.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/94e565f0182c459ab1d76bc2c67ba277.png",
-          "home_logo": "https://img.cltvap.cc/football/team/3a07a5889e62447bb427fbb7ae023619.png",
-          "away_logo": "https://img.cltvap.cc/football/team/7bdb9eee769c433798a9be5a4fc32792.png",
-          "competition": "Bundesliga",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "20/12_00:30_dortmund_leipzig"
+          "match_key": "20/12_02:45_juventus_roma"
         },
         {
           "name": "⚽ [01:00 20/12] Alverca Vs Gil Vicente (BLV Gà Siêu Nhí) - Gà Vàng",
@@ -2351,8 +1920,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3704/image",
           "competition": "NHL",
           "group": "F4K Sport",
-          "sport": "HOCKEY",
-          "match_key": "20/12_00:00_bruins_devils"
+          "sport": "HOCKEY"
         },
         {
           "name": "🏒 [00:00 20/12] Devils vs Bruins (SERVER 1 HD) - F4K Sport",
@@ -2360,8 +1928,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3704/image",
           "competition": "NHL",
           "group": "F4K Sport",
-          "sport": "HOCKEY",
-          "match_key": "20/12_00:00_bruins_devils"
+          "sport": "HOCKEY"
         },
         {
           "name": "🏒 [00:00 20/12] Devils vs Bruins (SERVER 2 HD) - F4K Sport",
@@ -2369,8 +1936,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3704/image",
           "competition": "NHL",
           "group": "F4K Sport",
-          "sport": "HOCKEY",
-          "match_key": "20/12_00:00_bruins_devils"
+          "sport": "HOCKEY"
         },
         {
           "name": "🏒 [00:00 20/12] Devils vs Bruins (LOW QUALITY) - F4K Sport",
@@ -2378,8 +1944,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3704/image",
           "competition": "NHL",
           "group": "F4K Sport",
-          "sport": "HOCKEY",
-          "match_key": "20/12_00:00_bruins_devils"
+          "sport": "HOCKEY"
         },
         {
           "name": "🏆 [00:00 20/12] Cortland Red Dragons vs Baldwin Wallace Yellow Jackets (SERVER 1 HD) - F4K Sport",
@@ -2387,8 +1952,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/453766/image",
           "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "20/12_00:00_baldwinwallaceyellowjackets_cortlandreddragons"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [00:00 20/12] Tennessee vs Iowa (SERVER 1 HD) - F4K Sport",
@@ -2396,8 +1960,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4328/image",
           "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "20/12_00:00_iowa_tennessee"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [00:00 20/12] Tennessee vs Iowa (SERVER 2 HD) - F4K Sport",
@@ -2405,8 +1968,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4328/image",
           "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "20/12_00:00_iowa_tennessee"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [00:00 20/12] Tennessee vs Iowa (SERVER 3 HD) - F4K Sport",
@@ -2414,8 +1976,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4328/image",
           "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "20/12_00:00_iowa_tennessee"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [00:00 20/12] Tennessee vs Iowa (LOW QUALITY) - F4K Sport",
@@ -2423,8 +1984,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4328/image",
           "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "20/12_00:00_iowa_tennessee"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [00:00 20/12] Georgetown vs Seton Hall (SERVER 1 HD) - F4K Sport",
@@ -2432,8 +1992,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/41211/image",
           "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "20/12_00:00_georgetown_setonhall"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [00:00 20/12] Ohio State vs Kansas (DAZN SPORTS FHD) - F4K Sport",
@@ -2441,8 +2000,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/34650/image",
           "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "20/12_00:00_kansas_ohiostate"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [00:00 20/12] Syracuse vs Providence (DAZN SPORTS FHD) - F4K Sport",
@@ -2450,136 +2008,56 @@
           "logo": "https://img.sofascore.com/api/v1/team/34630/image",
           "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "20/12_00:00_providence_syracuse"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Tottenham (FUBO SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6boqtolda9/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Tottenham (FUBO SPORTS ALT) - F4K Sport",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/6boqtolda9/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Tottenham (SKY SPORT PL FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Tottenham (SportzX TV+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI5MzAvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1797732000000&sig=8TNxae6c4eNiNhPR98L-Rh",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Tottenham (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvUTU1NTVBQVFRUS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797732000000&sig=b9wmFfr7Ee--n4X7FG4_Rl",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "20/12_00:30_liverpool_tottenham"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "⚽ [00:30 20/12] Osasuna vs Villarreal (DAZN SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lrtso70cxv/out/v1/62d2954d62d341bcb412d0981097d2ee/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2820/image",
           "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "20/12_00:30_osasuna_villarreal"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [00:30 20/12] Osasuna vs Villarreal (PREMIER SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2820/image",
           "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "20/12_00:30_osasuna_villarreal"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [00:30 20/12] Osasuna vs Villarreal (FANCODE FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2820/image",
           "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "20/12_00:30_osasuna_villarreal"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [00:30 20/12] Osasuna vs Villarreal (D SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2820/image",
           "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "20/12_00:30_osasuna_villarreal"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [00:30 20/12] Osasuna vs Villarreal (ESPN DEPORTES FHD) - F4K Sport",
           "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2820/image",
           "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "20/12_00:30_osasuna_villarreal"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [00:30 20/12] Osasuna vs Villarreal (LOW QUALITY) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvSTMzMy5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797732000000&sig=pXzpqHH0buV-UpvkWzWv2d",
           "logo": "https://img.sofascore.com/api/v1/team/2820/image",
           "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "20/12_00:30_osasuna_villarreal"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [00:30 20/12] Osasuna vs Villarreal (SportzX TV+ HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI5MjkvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1797732000000&sig=r4IMVriLWFXOy97IvlP1a_",
           "logo": "https://img.sofascore.com/api/v1/team/2820/image",
           "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "20/12_00:30_osasuna_villarreal"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Leipzig vs Dortmund (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/34q4io9woz/out/v1/d86412af37264afead1d71c9cfc21344/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/36360/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport",
-          "match_key": "20/12_00:30_dortmund_leipzig"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Leipzig vs Dortmund (SKY SPORT DE FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/voytp3p31f/out/v1/0865f52bcc8243f48d25d5f1e7b5fd37/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/36360/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport",
-          "match_key": "20/12_00:30_dortmund_leipzig"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Leipzig vs Dortmund (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvUTk5OUFBQUFBUS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797732000000&sig=_WnO3Mtmy02wayMU4pLH3k",
-          "logo": "https://img.sofascore.com/api/v1/team/36360/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport",
-          "match_key": "20/12_00:30_dortmund_leipzig"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Leipzig vs Dortmund (SportzX TV+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI5MjgvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1797732000000&sig=92_s9M1YzbAZStb2cHaxGJ",
-          "logo": "https://img.sofascore.com/api/v1/team/36360/image",
-          "competition": "Bundesliga 🇩🇪",
-          "group": "F4K Sport",
-          "match_key": "20/12_00:30_dortmund_leipzig"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [00:30 20/12] Burgos vs Girona (Laliga Hypermotion ES) - F4K Sport",
@@ -2659,48 +2137,6 @@
           "match_key": "20/12_01:00_maryland_southcarolina"
         },
         {
-          "name": "⚽ [00:00 20/12] Milan vs Como (DAZN Multi Commentary) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4whddcpkzi/out/v1/b728c6596b334031bf8286b3f220f1f4/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2692/image",
-          "competition": "Serie A 🇮🇹",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [00:00 20/12] Milan vs Como (PARAMOUNT+ FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y2isxunkp7/out/v1/f005cc588ed74556a9aa483a19f8140e/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2692/image",
-          "competition": "Serie A 🇮🇹",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [00:00 20/12] Milan vs Como (FUBO SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bbpdvk636f/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2692/image",
-          "competition": "Serie A 🇮🇹",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [00:00 20/12] Milan vs Como (SPORT1 CZ FHD) - F4K Sport",
-          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2692/image",
-          "competition": "Serie A 🇮🇹",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [00:00 20/12] Milan vs Como (SportzX TV+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI5MjMvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1797732000000&sig=NW_kXMLvICxm-DKZfknxyG",
-          "logo": "https://img.sofascore.com/api/v1/team/2692/image",
-          "competition": "Serie A 🇮🇹",
-          "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [00:00 20/12] Milan vs Como (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvTFdXV0FBQUFRUVFRLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797732000000&sig=FQ9ERN4tR5qsCvM1MnZT4t",
-          "logo": "https://img.sofascore.com/api/v1/team/2692/image",
-          "competition": "Serie A 🇮🇹",
-          "group": "F4K Sport"
-        },
-        {
           "name": "🤾 [02:30 20/12] Bochum vs Magdeburg (SKY TOP EVENT FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2542/image",
@@ -2708,6 +2144,31 @@
           "group": "F4K Sport",
           "sport": "HANDBALL",
           "match_key": "20/12_02:30_1magdeburg_vflbochum1848"
+        },
+        {
+          "name": "🏆 [02:30 20/12] Texas State vs TX Southern (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI5NDMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797732000000&sig=V4VBZiqoj88CNumwQIALnB",
+          "logo": "https://img.sofascore.com/api/v1/team/86644/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "20/12_02:30_texasstate_txsouthern"
+        },
+        {
+          "name": "⚽ [02:45 20/12] Roma vs Juventus (beIN ENGLISH FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2702/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "match_key": "20/12_02:45_juventus_roma"
+        },
+        {
+          "name": "⚽ [02:45 20/12] Roma vs Juventus (SPORT1 CZ FHD) - F4K Sport",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2702/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "match_key": "20/12_02:45_juventus_roma"
         },
         {
           "name": "⚽ [03:00 20/12] Saint-Pierre Milizac vs PSG (beIN SPORTS FHD) - F4K Sport",
@@ -2742,15 +2203,6 @@
           "match_key": "20/12_03:00_almeria_valladolid"
         },
         {
-          "name": "🏆 [02:30 20/12] Texas State vs TX Southern (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI5NDMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797732000000&sig=V4VBZiqoj88CNumwQIALnB",
-          "logo": "https://img.sofascore.com/api/v1/team/86644/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "20/12_02:30_texasstate_txsouthern"
-        },
-        {
           "name": "🏉 [02:45 20/12] Connacht vs Edinburgh (PREMIER SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/8083/image",
@@ -2767,6 +2219,33 @@
           "group": "F4K Sport",
           "sport": "RUGBY",
           "match_key": "20/12_03:00_paris_toulouse"
+        },
+        {
+          "name": "🏆 [03:00 20/12] Butler vs Georgia Tech (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjI5NDYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797732000000&sig=3srXZ-SRtN3gejO59NGA2h",
+          "logo": "https://img.sofascore.com/api/v1/team/34601/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "20/12_03:00_butler_georgia"
+        },
+        {
+          "name": "🏒 [03:30 20/12] Oilers vs Mammoth (SKY SPORTS MIX) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3686/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "20/12_03:30_mammoth_oilers"
+        },
+        {
+          "name": "🏒 [03:30 20/12] Oilers vs Mammoth (SKY TOP EVENT) - F4K Sport",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3686/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "20/12_03:30_mammoth_oilers"
         },
         {
           "name": "🏈 [05:00 20/12] Eagles vs Seahawks (TSN SPORTS FHD) - F4K Sport",
@@ -2794,6 +2273,33 @@
           "group": "F4K Sport",
           "sport": "NFL",
           "match_key": "20/12_05:00_eagles_seahawks"
+        },
+        {
+          "name": "🏀 [06:00 20/12] Hornets vs Trail Blazers (SKY SPORTS MIX) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3430/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "20/12_06:00_nba_blazers_nba_hornets"
+        },
+        {
+          "name": "🏀 [06:00 20/12] Hornets vs Trail Blazers (SKY TOP EVENT) - F4K Sport",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3430/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "20/12_06:00_nba_blazers_nba_hornets"
+        },
+        {
+          "name": "🏒 [07:00 20/12] Capitals vs Blues (PREMIER SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3691/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "20/12_07:00_blues_capitals"
         },
         {
           "name": "🏆 [07:30 20/12] AUS vs NZ (WILLOW FHD) - F4K Sport",
@@ -2893,6 +2399,15 @@
           "group": "F4K Sport",
           "sport": "NFL",
           "match_key": "20/12_08:20_bears_bills"
+        },
+        {
+          "name": "🏀 [09:00 20/12] Nuggets vs Lakers (TSN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3417/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "20/12_09:00_nba_lakers_nba_nuggets"
         },
         {
           "name": "🏆 [15:00 20/12] SA vs ENG (WILLOW FHD) - F4K Sport",
@@ -3047,8 +2562,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "c17f1b571e985f15817351163763bf64",
-            "key": "61951ba946496cbfeede334b54a182f8"
+            "keyId": "2c24f672f7715433a83953e74ae564b1",
+            "key": "10a63f9f2ccd81dfc4a05263c2fd1575"
           }
         },
         {
@@ -3058,8 +2573,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "32025feb5d1f50fc9b9d3a83b1176670",
-            "key": "75789b2624c58c07385b5a37682c9efc"
+            "keyId": "8405a15e96b35497bde131a29e7fb67e",
+            "key": "adb30d908915cf14760880240961a5ed"
           }
         },
         {
@@ -3069,8 +2584,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "f6ae18fbe05a596da5c9ea312d3257e2",
-            "key": "9e1eda8e6c4405c3751300309eb5822c"
+            "keyId": "2a5ae655fdcf47248157bff353b6cbc7",
+            "key": "6fafb2110ff30d217b6d6d434ad7a412"
           }
         },
         {
@@ -3091,8 +2606,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "16ad8e2bda9c57e69e6eb115c92d7d0d",
-            "key": "b1e8e45770999a9207e2dbd69c71e653"
+            "keyId": "e1389121e18651169badabee05aef5ba",
+            "key": "0b65b7091cd1474160e0de4ef106ac5d"
           }
         },
         {
@@ -3102,8 +2617,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "23512a8a75505839aa810d79832de351",
-            "key": "9c07b3e707e330a77a4dbf5a63f9306f"
+            "keyId": "10244b0b86e45b5fa4d8089b24b5f566",
+            "key": "b7bf64fad4622ec88e429409c2c9997d"
           }
         },
         {
@@ -3148,8 +2663,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "856f291af35a5db7b7d0c944b32993b9",
-            "key": "aa3547547f084fe4c9ea5206effb6b78"
+            "keyId": "41ce0eac12eb58f69607df0d2eaff649",
+            "key": "68c1d283bdd53500336f0db4900e2170"
           }
         },
         {
@@ -3170,8 +2685,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "c305b22dfd6d55e3998ab279cc98e0d3",
-            "key": "12998335c7da89877aa1b1d50f1ec174"
+            "keyId": "fa4033841a70511c84a7fe7e0daf1a6a",
+            "key": "237d5bce065aa40fc4c8839cd8827cd2"
           }
         },
         {
@@ -3203,66 +2718,6 @@
     {
       "name": "🍌 Chuối Chiên TV",
       "channels": [
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Tottenham (BLV Chuối Lửa) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_a24442be.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Tottenham (BLV Chuối Lửa) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_a24442be.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] Liverpool vs Tottenham (BLV Chuối Lửa) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_a24442be.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [00:30 20/12] RB Leipzig vs Borussia Dortmund (BLV Chuối Già) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125557_d38d0dff.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125557_d38d0dff.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125555_332e69fe.png",
-          "competition": "Bundesliga",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "20/12_00:30_dortmund_leipzig"
-        },
-        {
-          "name": "⚽ [00:30 20/12] RB Leipzig vs Borussia Dortmund (BLV Chuối Già) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125557_d38d0dff.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125557_d38d0dff.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125555_332e69fe.png",
-          "competition": "Bundesliga",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "20/12_00:30_dortmund_leipzig"
-        },
-        {
-          "name": "⚽ [00:30 20/12] RB Leipzig vs Borussia Dortmund (BLV Chuối Già) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125557_d38d0dff.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125557_d38d0dff.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125555_332e69fe.png",
-          "competition": "Bundesliga",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "20/12_00:30_dortmund_leipzig"
-        },
         {
           "name": "⚽ [02:45 20/12] AS Roma vs Juventus (BLV Trốc Tru) [FHD] - Chuối Chiên",
           "url": "https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
@@ -3411,6 +2866,66 @@
           "match_key": "20/12_15:00_adelaideunited_newcastle"
         },
         {
+          "name": "⚽ [15:30 20/12] Arema FC vs Persib Bandung (BLV Chuối Lửa) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134615_6b83f5fd.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134615_6b83f5fd.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_134451_f0892f53.png",
+          "competition": "VĐQG Indonesia",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "20/12_15:30_arema_persibbandung"
+        },
+        {
+          "name": "⚽ [15:30 20/12] Arema FC vs Persib Bandung (BLV Chuối Lửa) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134615_6b83f5fd.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134615_6b83f5fd.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_134451_f0892f53.png",
+          "competition": "VĐQG Indonesia",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "20/12_15:30_arema_persibbandung"
+        },
+        {
+          "name": "⚽ [15:30 20/12] Arema FC vs Persib Bandung (BLV Chuối Lửa) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_134615_6b83f5fd.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134615_6b83f5fd.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_134451_f0892f53.png",
+          "competition": "VĐQG Indonesia",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "20/12_15:30_arema_persibbandung"
+        },
+        {
+          "name": "⚽ [18:00 20/12] Trường Tươi Đồng Nai vs Song Lam Nghe An (BLV Chuối Già) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/20251121_155919_59876ece.png",
+          "home_logo": "https://media.chuoichientv.net/media/20251121_155919_59876ece.png",
+          "away_logo": "https://media.chuoichientv.net/media/20250817_040514_e14149ab.png",
+          "competition": "V.League 1",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "20/12_18:00_dongnai_slna"
+        },
+        {
+          "name": "⚽ [18:00 20/12] Trường Tươi Đồng Nai vs Song Lam Nghe An (BLV Chuối Già) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/20251121_155919_59876ece.png",
+          "home_logo": "https://media.chuoichientv.net/media/20251121_155919_59876ece.png",
+          "away_logo": "https://media.chuoichientv.net/media/20250817_040514_e14149ab.png",
+          "competition": "V.League 1",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "20/12_18:00_dongnai_slna"
+        },
+        {
+          "name": "⚽ [18:00 20/12] Trường Tươi Đồng Nai vs Song Lam Nghe An (BLV Chuối Già) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/20251121_155919_59876ece.png",
+          "home_logo": "https://media.chuoichientv.net/media/20251121_155919_59876ece.png",
+          "away_logo": "https://media.chuoichientv.net/media/20250817_040514_e14149ab.png",
+          "competition": "V.League 1",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "20/12_18:00_dongnai_slna"
+        },
+        {
           "name": "⚽ [21:00 20/12] Nottingham Forest vs Everton (BLV Chuối Tây) [FHD] - Chuối Chiên",
           "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
           "logo": "https://media.chuoichientv.net/media/uploads/20250623_125552_9c96cd68.png",
@@ -3487,8 +3002,7 @@
           "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
           "logo": "https://apiv3.apifootball.com/badges/7269_osasuna.jpg",
           "competition": "",
-          "group": "⚡ Khô Gà TV",
-          "match_key": "20/12_00:30_osasuna_villarreal"
+          "group": "⚡ Khô Gà TV"
         },
         {
           "name": "⚽ [20:00 20/12] Rayo Vallecano vs Malaga (BLV Khô Cay) [hls] - Khô Gà TV",
@@ -3515,16 +3029,14 @@
           "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8",
           "logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
           "competition": "",
-          "group": "⚡ Chuối Chiên TV",
-          "match_key": "20/12_00:30_liverpool_tottenham"
+          "group": "⚡ Chuối Chiên TV"
         },
         {
           "name": "⚽ [00:30 20/12] RB Leipzig vs Borussia Dortmund (BLV Chuối Già) [FHD] [hls] - Chuối Chiên TV",
           "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8",
           "logo": "https://media.chuoichientv.net/media/uploads/20250623_125557_d38d0dff.png",
           "competition": "",
-          "group": "⚡ Chuối Chiên TV",
-          "match_key": "20/12_00:30_dortmund_leipzig"
+          "group": "⚡ Chuối Chiên TV"
         },
         {
           "name": "⚽ [03:00 20/12] Barcelona vs Real Sociedad (BLV Chuối Chao) [FHD] [hls] - Chuối Chiên TV",
@@ -3583,16 +3095,14 @@
           "url": "https://pzhgifbkllliv.vcdn.cloud/1797541888_hd/1797541888_hd@720p.m3u8",
           "logo": "https://images.keovip88.net/images/teams/osasuna.png",
           "competition": "",
-          "group": "⚡ Giờ Vàng TV",
-          "match_key": "20/12_00:30_osasuna_villarreal"
+          "group": "⚡ Giờ Vàng TV"
         },
         {
           "name": "⚽ [00:30 20/12] Liverpool vs Tottenham Hotspur (BLV Đầu cầu cò: Trĩ + Tỵ) [hls] - Giờ Vàng TV",
           "url": "https://pzhgifbkllliv.vcdn.cloud/1797541914_hd/1797541914_hd@720p.m3u8",
           "logo": "https://images.keovip88.net/images/teams/liverpool.png",
           "competition": "",
-          "group": "⚡ Giờ Vàng TV",
-          "match_key": "20/12_00:30_liverpool_tottenham"
+          "group": "⚡ Giờ Vàng TV"
         }
       ]
     },
@@ -3611,40 +3121,35 @@
           "url": "https://cdnhls.xbdbotv.live/live/MTk3MzI1NzY6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OndxMnlkdGFvODR2NjFtNDMwbDV0am1lNQ/index.m3u8",
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/osasuna-459",
           "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "match_key": "20/12_00:30_osasuna_villarreal"
+          "group": "⚡ Bia Ôm TV"
         },
         {
           "name": "⚽ [00:30 20/12] 🟡 RB Leipzig vs Borussia Dortmund (BLV Lẩu Ếch) [hls] - Bia Ôm TV",
           "url": "https://cdnhls.xbdbotv.live/live/MTk3MzUwNzk6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmlobWVxMmRsZGk1dTJpa3l3aWZtdWhuYg/index.m3u8",
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/rb-leipzig-277",
           "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "match_key": "20/12_00:30_dortmund_leipzig"
+          "group": "⚡ Bia Ôm TV"
         },
         {
           "name": "⚽ [00:30 20/12] 🟡 Liverpool vs Tottenham Hotspur (BLV NEM NƯỚNG) [hls] - Bia Ôm TV",
           "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNDc6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Onp1a2ljN3pzam54MXZvN2ZheDVveWpmdA/index.m3u8",
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/liverpool-8",
           "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "match_key": "20/12_00:30_liverpool_tottenham"
+          "group": "⚡ Bia Ôm TV"
         },
         {
           "name": "⚽ [00:30 20/12] 🟡 Liverpool vs Tottenham Hotspur (BLV HÀU NƯỚNG) [hls] - Bia Ôm TV",
           "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNDc6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmp3am1nbTVjMWdmYTFscmNncnRjYXhzNg/index.m3u8",
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/liverpool-8",
           "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "match_key": "20/12_00:30_liverpool_tottenham"
+          "group": "⚡ Bia Ôm TV"
         },
         {
           "name": "⚽ [00:30 20/12] 🟡 Liverpool vs Tottenham Hotspur (BLV TIGER) [hls] - Bia Ôm TV",
           "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNDc6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OmVsanZkMGRxOG80dGhmbTBpaDZzb2U0ZA/index.m3u8",
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/liverpool-8",
           "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "match_key": "20/12_00:30_liverpool_tottenham"
+          "group": "⚡ Bia Ôm TV"
         },
         {
           "name": "⚽ [02:45 20/12] AS Roma vs Juventus (BLV Wasabi) [hls] - Bia Ôm TV",
@@ -3695,32 +3200,28 @@
           "url": "https://live2.zktsva.app/live/796315.m3u8",
           "logo": "https://img.cltvap.cc/football/team/42a0e8ac227c34fb606e275178db2a62.png",
           "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "20/12_00:00_brest_voltigeurschateaubriant"
+          "group": "⚡ Gà Vàng 33 TV"
         },
         {
           "name": "⚽ [00:00 20/12] Racing Club de France vs Havre Athletic Club (BLV Gà Siêu Bệu) [hls] - Gà Vàng 33 TV",
           "url": "https://live2.zktsva.app/live/289650.m3u8",
           "logo": "https://img.cltvap.cc/football/team/7abec8197855c562a3581fc277bae45e.png",
           "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "20/12_00:00_bilbao_france"
+          "group": "⚡ Gà Vàng 33 TV"
         },
         {
           "name": "⚽ [00:30 20/12] Liverpool vs Tottenham Hotspur (BLV Gà Siêu Phệ + Gà Siêu Quỷ) [hls] - Gà Vàng 33 TV",
           "url": "https://live2.zktsva.app/live/126492.m3u8",
           "logo": "https://img.cltvap.cc/football/team/b3df4496e857030cbd50532969bad9a6.png",
           "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "20/12_00:30_liverpool_tottenham"
+          "group": "⚡ Gà Vàng 33 TV"
         },
         {
           "name": "⚽ [00:30 20/12] RB Leipzig vs Borussia Dortmund (BLV Gà Siêu Mõm) [hls] - Gà Vàng 33 TV",
           "url": "https://live2.zktsva.app/live/300523.m3u8",
           "logo": "https://img.cltvap.cc/football/team/3a07a5889e62447bb427fbb7ae023619.png",
           "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "20/12_00:30_dortmund_leipzig"
+          "group": "⚡ Gà Vàng 33 TV"
         },
         {
           "name": "⚽ [03:00 20/12] Saint-Pierre Milizac vs Paris Saint Germain (BLV Gà Siêu Ngố) [hls] - Gà Vàng 33 TV",
@@ -3763,16 +3264,14 @@
           "url": "https://wtyi0525.edgemaxcdn.org/live/x83-hd-1111/playlist.m3u8",
           "logo": "https://static.flashscore.com/res/image/data/nBClzyne-KCp4zq5F.png",
           "competition": "",
-          "group": "⚡ Sao Kê TV",
-          "match_key": "20/12_00:30_liverpool_tottenham"
+          "group": "⚡ Sao Kê TV"
         },
         {
           "name": "⚽ [00:30 20/12] 🟡 RB Leipzig vs Dortmund (BLV Long Ruồi) [hls] - Sao Kê TV",
           "url": "https://wtyi0525.edgemaxcdn.org/live/x1-hd-1111/playlist.m3u8",
           "logo": "https://static.flashscore.com/res/image/data/fNS5fTmC-WvvSE8Dm.png",
           "competition": "",
-          "group": "⚡ Sao Kê TV",
-          "match_key": "20/12_00:30_dortmund_leipzig"
+          "group": "⚡ Sao Kê TV"
         },
         {
           "name": "⚽ [02:45 20/12] AS Roma vs Juventus (BLV Nếp Cẩm) [hls] - Sao Kê TV",
@@ -3808,8 +3307,7 @@
           "url": "https://wncdnhls-global.losartang.org/live/vsc-channel-7.m3u8",
           "logo": "https://global-cdn.cdnx.tech/football/team/bc74439d19c8bbaa17c57406b120b86d.png",
           "competition": "",
-          "group": "⚡ Vua Sân Cỏ TV",
-          "match_key": "20/12_00:00_alahli_alqadsiah"
+          "group": "⚡ Vua Sân Cỏ TV"
         }
       ]
     },
@@ -3835,80 +3333,70 @@
           "url": "https://live05.wecile.app/live/16226575.m3u8",
           "logo": "https://img.cltvap.cc/football/team/42a0e8ac227c34fb606e275178db2a62.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "20/12_00:00_brest_voltigeurschateaubriant"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [00:00 20/12] Chateaubriant vs Stade Brestois 29 (BLV FANTA) [hls 2] - Cola TV",
           "url": "https://live05.yefpwmc.app/live/16226575_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/42a0e8ac227c34fb606e275178db2a62.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "20/12_00:00_brest_voltigeurschateaubriant"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [00:00 20/12] Câu lạc bộ đua xe Pháp vs Le Havre (BLV SAMURAI) [hls] - Cola TV",
           "url": "https://live05.wecile.app/live/07808742.m3u8",
           "logo": "https://img.cltvap.cc/football/team/7abec8197855c562a3581fc277bae45e.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "20/12_00:00_france_lehavre"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [00:00 20/12] Câu lạc bộ đua xe Pháp vs Le Havre (BLV SAMURAI) [hls 2] - Cola TV",
           "url": "https://live05.yefpwmc.app/live/07808742_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/7abec8197855c562a3581fc277bae45e.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "20/12_00:00_france_lehavre"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [00:30 20/12] Liverpool vs Câu lạc bộ Tottenham Hotspur (BLV REVIVE) [hls] - Cola TV",
           "url": "https://live05.wecile.app/live/33982309.m3u8",
           "logo": "https://img.cltvap.cc/football/team/1cb3d08adac0e2dc1c4f10429d055bfe.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "20/12_00:30_liverpool_tottenham"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [00:30 20/12] Liverpool vs Câu lạc bộ Tottenham Hotspur (BLV REVIVE) [hls 2] - Cola TV",
           "url": "https://live05.yefpwmc.app/live/33982309_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/1cb3d08adac0e2dc1c4f10429d055bfe.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "20/12_00:30_liverpool_tottenham"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [00:30 20/12] Liverpool vs Câu lạc bộ Tottenham Hotspur (BLV C2) [hls] - Cola TV",
           "url": "https://live05.wecile.app/live/08552895.m3u8",
           "logo": "https://img.cltvap.cc/football/team/1cb3d08adac0e2dc1c4f10429d055bfe.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "20/12_00:30_liverpool_tottenham"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [00:30 20/12] Liverpool vs Câu lạc bộ Tottenham Hotspur (BLV C2) [hls 2] - Cola TV",
           "url": "https://live05.yefpwmc.app/live/08552895_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/1cb3d08adac0e2dc1c4f10429d055bfe.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "20/12_00:30_liverpool_tottenham"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [00:30 20/12] Osasuna vs Câu lạc bộ bóng đá Villarreal (BLV 7UP) [hls] - Cola TV",
           "url": "https://live05.wecile.app/live/78905744.m3u8",
           "logo": "https://img.cltvap.cc/football/team/c2050b940076df70b2ad0a6103c50df4.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "20/12_00:30_osasuna_villarreal"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [00:30 20/12] Osasuna vs Câu lạc bộ bóng đá Villarreal (BLV 7UP) [hls 2] - Cola TV",
           "url": "https://live05.yefpwmc.app/live/78905744_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/c2050b940076df70b2ad0a6103c50df4.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "20/12_00:30_osasuna_villarreal"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [00:30 20/12] Burgos CF vs CLB Girona (BLV RỒNG ĐỎ) [hls] - Cola TV",
@@ -4117,16 +3605,14 @@
           "url": "https://pull.digitalcdn.net/live/d7890305ee9e4f028b3740fc550fa9d3/index.m3u8",
           "logo": "https://imgts.sportpulseapiz.com/football/team/z318q66hdleqo9j/image/small",
           "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "match_key": "20/12_00:30_dortmund_leipzig"
+          "group": "⚡ Phá Làng TV"
         },
         {
           "name": "⚽ [00:30 20/12] Liverpool vs Tottenham (BLV LÝ LA LÀNG) [geo] - Phá Làng TV",
           "url": "https://pull.digitalcdn.net/live/6bf8289d3b4b4eea8374af0f606562da/index.m3u8",
           "logo": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small",
           "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "match_key": "20/12_00:30_liverpool_tottenham"
+          "group": "⚡ Phá Làng TV"
         },
         {
           "name": "⚽ [02:45 20/12] AS Roma vs Juventus (BLV LÝ LÈO) [geo] - Phá Làng TV",
@@ -4220,35 +3706,33 @@
       "channels": [
         {
           "name": "⚽ [LIVE 20/12] Liverpool vs Tottenham Hotspur (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797711371-0-0-cc81b413d1809e634302ee4d6637c9db",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797712271-0-0-174d6f1c02c121503a4bc1bde4db0f42",
           "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "ENG PR",
-          "group": "🐿️ SocoLive",
-          "match_key": "20/12_00:30_liverpool_tottenham"
+          "group": "🐿️ SocoLive"
         },
         {
-          "name": "⚽ [LIVE 20/12] Liverpool vs Tottenham Hotspur (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1797711371-0-0-e6148f5b444dc004608155c7a65c9622",
-          "logo": "https://sta.vnres.co/file/common/20261220/c4ebd6d39f21ae16031e703552cef60c.png",
-          "competition": "ENG PR",
+          "name": "⚽ [LIVE 20/12] AS Roma vs Juventus (BLV CACAO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797712271-0-0-7ed00ae82a0202c503019b3ced3bfc9e",
+          "logo": "https://sta.vnres.co/file/common/20261220/1a5f61131a062b9601fa1d9a04a3121c.jpg",
+          "competition": "ITA D1",
           "group": "🐿️ SocoLive",
-          "match_key": "20/12_00:30_liverpool_tottenham"
-        },
-        {
-          "name": "⚽ [LIVE 20/12] RB Leipzig vs Borussia Dortmund (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797711371-0-0-a6d7008b9caf1e2f8815e8e08a4be595",
-          "logo": "https://sta.vnres.co/file/common/20261220/60b9819561ac9878f4a14966dd558001.jpg",
-          "competition": "GER D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "20/12_00:30_dortmund_leipzig"
+          "match_key": "20/12_02:45_juventus_roma"
         },
         {
           "name": "⚽ [LIVE 20/12] AS Roma vs Juventus (BLV DỨA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-631373_lhd.m3u8?auth_key=1797711371-0-0-3fe8a6ee4f964b8abdaba59484da0a32",
+          "url": "https://pull.niues.live/live/stream-631373_lhd.m3u8?auth_key=1797712271-0-0-6588cceeb739e98465d52d41fc736f41",
           "logo": "https://sta.vnres.co/file/common/20261218/2c2c93c52eca37d7845516818c46ca1a.jpg",
           "competition": "ITA D1",
           "group": "🐿️ SocoLive",
           "match_key": "20/12_02:45_juventus_roma"
+        },
+        {
+          "name": "⚽ [LIVE 20/12] TEST LIVE (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797712271-0-0-b4ad0bbc9ecbb4858c08aa3ae8939231",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "competition": "",
+          "group": "🐿️ SocoLive"
         }
       ]
     }
@@ -4304,9 +3788,9 @@
       "home_score": "2",
       "away_score": "1",
       "league": "EPL",
-      "state": "in",
-      "is_completed": false,
-      "detail": "90'",
+      "state": "post",
+      "is_completed": true,
+      "detail": "FT",
       "date": "2026-12-19T17:30Z"
     },
     {
@@ -4337,9 +3821,9 @@
       "home_score": "1",
       "away_score": "3",
       "league": "LALIGA",
-      "state": "in",
-      "is_completed": false,
-      "detail": "83'",
+      "state": "post",
+      "is_completed": true,
+      "detail": "FT",
       "date": "2026-12-19T17:30Z"
     },
     {
@@ -4436,9 +3920,9 @@
       "home_score": "2",
       "away_score": "0",
       "league": "BUNDESLIGA",
-      "state": "in",
-      "is_completed": false,
-      "detail": "86'",
+      "state": "post",
+      "is_completed": true,
+      "detail": "FT",
       "date": "2026-12-19T17:30Z"
     },
     {
