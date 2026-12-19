@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 20:31:55",
+  "updated_at": "2026-12-19 20:46:46",
   "live_events": [
     {
       "key": "19/12_19:30_brentford_newcastle",
@@ -218,7 +218,7 @@
         },
         {
           "name": "⚽ [LIVE 19/12] Brentford vs Newcastle United (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797690611-0-0-9f0ab7ef463a879cae4bab2ed7361016",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797691511-0-0-8003847a3a712830ea22379ec0e9e9e8",
           "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
@@ -314,7 +314,7 @@
         },
         {
           "name": "⚽ [LIVE 19/12] Sevilla FC vs Racing Santander (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1797690611-0-0-5ef57ce7fba7db1a50edc2d7927a183d",
+          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1797691511-0-0-b903c967d21ceaf547b6ae512843cc6e",
           "logo": "https://sta.vnres.co/file/common/20261219/e77decf397a05e66869b83e1e7151f15.png",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
@@ -323,7 +323,7 @@
         },
         {
           "name": "⚽ [LIVE 19/12] Sevilla FC vs Racing Santander (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797690611-0-0-7eba57568be4a118c01362a63c07fdf2",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797691511-0-0-70448f597d725f49548f50ebffdf9897",
           "logo": "https://sta.vnres.co/file/common/20261209/76126c480190c287854ec57f7c77391d.jpg",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
@@ -425,7 +425,7 @@
       "league": "SERIE_A",
       "leagueName": "Serie A",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_seriea",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -437,6 +437,15 @@
           "competition": "Italian Serie A",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "19/12_21:00_parma_sassuolo"
+        },
+        {
+          "name": "⚽ [21:00 19/12] Sassuolo vs Parma (SPORT1 CZ FHD) - F4K Sport",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2793/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
           "match_key": "19/12_21:00_parma_sassuolo"
         },
         {
@@ -518,7 +527,7 @@
           "match_key": "19/12_21:00_parma_sassuolo"
         }
       ],
-      "displayTitle": "⚽ [21:00 19/12] Sassuolo vs Parma",
+      "displayTitle": "🔴 [21:00 19/12] Sassuolo vs Parma",
       "number": 4
     },
     {
@@ -559,8 +568,8 @@
           "ref": "https://film4k.pl/",
           "dash": true,
           "clearKey": {
-            "keyId": "2a5ae655fdcf47248157bff353b6cbc7",
-            "key": "6fafb2110ff30d217b6d6d434ad7a412"
+            "keyId": "f6ae18fbe05a596da5c9ea312d3257e2",
+            "key": "9e1eda8e6c4405c3751300309eb5822c"
           },
           "match_key": "19/12_21:30_frankfurt_leverkusen"
         },
@@ -3283,6 +3292,14 @@
           "match_key": "19/12_20:00_laspalmas_sabadell"
         },
         {
+          "name": "⚽ [21:00 19/12] Sassuolo vs Parma (SPORT1 CZ FHD) - F4K Sport",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2793/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "match_key": "19/12_21:00_parma_sassuolo"
+        },
+        {
           "name": "⚽ [22:30 19/12] Excelsior vs AZ (ESPN SPORTS FHD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kdWxvLmZvby9hcGkvbGl2ZS9zdHJlYW0_Y2hhbm5lbD1zdHJlYW1zcG9ydHMtLWVzcG4tMi1maGQtbmwmZW1iZWQ9dHJ1ZSJ9.m3u8?exp=1797710400000&sig=x182zdbef_Js5l7fnEmJPd",
           "logo": "https://img.sofascore.com/api/v1/team/2967/image",
@@ -3579,8 +3596,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "2a5ae655fdcf47248157bff353b6cbc7",
-            "key": "6fafb2110ff30d217b6d6d434ad7a412"
+            "keyId": "f6ae18fbe05a596da5c9ea312d3257e2",
+            "key": "9e1eda8e6c4405c3751300309eb5822c"
           },
           "match_key": "19/12_21:30_frankfurt_leverkusen"
         },
@@ -3617,8 +3634,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "47404f622db3536c867b2545581aadb4",
-            "key": "9fbdc12cfe74564fd4329baa6a6d1968"
+            "keyId": "ffb0e442ac9859889ba2d0b25998f4d0",
+            "key": "c00ed704a19ae3c04239ce03348f01f7"
           }
         },
         {
@@ -3650,8 +3667,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "e1389121e18651169badabee05aef5ba",
-            "key": "0b65b7091cd1474160e0de4ef106ac5d"
+            "keyId": "16ad8e2bda9c57e69e6eb115c92d7d0d",
+            "key": "b1e8e45770999a9207e2dbd69c71e653"
           }
         },
         {
@@ -3696,8 +3713,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "856f291af35a5db7b7d0c944b32993b9",
-            "key": "aa3547547f084fe4c9ea5206effb6b78"
+            "keyId": "41ce0eac12eb58f69607df0d2eaff649",
+            "key": "68c1d283bdd53500336f0db4900e2170"
           }
         },
         {
@@ -3707,8 +3724,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "e57b008cedba5d12a192e66152bb61ca",
-            "key": "a4b58d543b1c042f8b399f268040b623"
+            "keyId": "807890b3dba7517b90e568e8be4ddaa4",
+            "key": "bb89427403116b132f9fbb34cd616347"
           }
         },
         {
@@ -4943,7 +4960,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 19/12] Brentford vs Newcastle United (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797690611-0-0-9f0ab7ef463a879cae4bab2ed7361016",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797691511-0-0-8003847a3a712830ea22379ec0e9e9e8",
           "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
@@ -4951,7 +4968,7 @@
         },
         {
           "name": "⚽ [LIVE 19/12] Sevilla FC vs Racing Santander (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1797690611-0-0-5ef57ce7fba7db1a50edc2d7927a183d",
+          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1797691511-0-0-b903c967d21ceaf547b6ae512843cc6e",
           "logo": "https://sta.vnres.co/file/common/20261219/e77decf397a05e66869b83e1e7151f15.png",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
@@ -4959,7 +4976,7 @@
         },
         {
           "name": "⚽ [LIVE 19/12] Sevilla FC vs Racing Santander (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797690611-0-0-7eba57568be4a118c01362a63c07fdf2",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797691511-0-0-70448f597d725f49548f50ebffdf9897",
           "logo": "https://sta.vnres.co/file/common/20261209/76126c480190c287854ec57f7c77391d.jpg",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
@@ -4967,19 +4984,11 @@
         },
         {
           "name": "⚽ [LIVE 19/12] FC St. Pauli vs Hertha Berlin (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797690611-0-0-ff6c1901957312609315758dcfaa03f4",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797691511-0-0-5bb0a1ddb6b5288d563545f68ae50b41",
           "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
           "competition": "GER D2",
           "group": "🐿️ SocoLive",
           "match_key": "19/12_19:00_herthaberlin_stpauli"
-        },
-        {
-          "name": "⚽ [LIVE 19/12] Guangdong vs Beijing Royal Fighters (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797690611-0-0-adb9d83325fb1ba1cfee436fb1d83195",
-          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
-          "competition": "CBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "19/12_LIVE_beijingroyalfighters_guangdong"
         }
       ]
     }
@@ -4989,11 +4998,11 @@
       "home_team": "Brentford",
       "away_team": "Newcastle United",
       "home_score": "1",
-      "away_score": "1",
+      "away_score": "3",
       "league": "EPL",
       "state": "in",
       "is_completed": false,
-      "detail": "HT",
+      "detail": "56'",
       "date": "2026-12-19T12:30Z"
     },
     {
@@ -5043,12 +5052,12 @@
     {
       "home_team": "Sevilla",
       "away_team": "Racing Santander",
-      "home_score": "1",
+      "home_score": "2",
       "away_score": "0",
       "league": "LALIGA",
       "state": "in",
       "is_completed": false,
-      "detail": "29'",
+      "detail": "44'",
       "date": "2026-12-19T13:00Z"
     },
     {
