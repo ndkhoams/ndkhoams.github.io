@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 17:34:00",
+  "updated_at": "2026-12-20 17:48:41",
   "live_events": [
     {
       "key": "20/12_18:00_dongnai_slna",
@@ -16,7 +16,7 @@
       "league": "VLEAGUE",
       "leagueName": "V-League 1",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_vleague",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -111,7 +111,7 @@
           "match_key": "20/12_18:00_dongnai_slna"
         }
       ],
-      "displayTitle": "⚽ [18:00 20/12] Dong Nai vs SLNA",
+      "displayTitle": "🔴 [18:00 20/12] Dong Nai vs SLNA",
       "number": 1
     },
     {
@@ -764,8 +764,8 @@
           "ref": "https://film4k.pl/",
           "dash": true,
           "clearKey": {
-            "keyId": "f6ae18fbe05a596da5c9ea312d3257e2",
-            "key": "9e1eda8e6c4405c3751300309eb5822c"
+            "keyId": "2a5ae655fdcf47248157bff353b6cbc7",
+            "key": "6fafb2110ff30d217b6d6d434ad7a412"
           },
           "match_key": "20/12_21:30_freiburg_stuttgart"
         },
@@ -1110,8 +1110,8 @@
           "ref": "https://film4k.pl/",
           "dash": true,
           "clearKey": {
-            "keyId": "f6ae18fbe05a596da5c9ea312d3257e2",
-            "key": "9e1eda8e6c4405c3751300309eb5822c"
+            "keyId": "2a5ae655fdcf47248157bff353b6cbc7",
+            "key": "6fafb2110ff30d217b6d6d434ad7a412"
           },
           "match_key": "21/12_01:30_monchengladbach_schalke04"
         },
@@ -1496,16 +1496,6 @@
           "competition": "Turkish Super League",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "20/12_17:30_corum_genclerbirligisk"
-        },
-        {
-          "name": "⚽ [15:45 20/12] Kuching City Fc Vs Selangor Fc (BLV Gà Siêu Péo) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/303098.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/70dd3b1e69708842440893f5a8b46632.png",
-          "home_logo": "https://img.cltvap.cc/football/team/81f5727743f8759ae7a99b8d7f2557e3.png",
-          "away_logo": "https://img.cltvap.cc/football/team/585f46e1975ca0a4cce84365f5290111.png",
-          "competition": "Malaysian Super League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "20/12_15:45_kuchingcity_selangor"
         },
         {
           "name": "⚽ [18:00 20/12] Dong Nai Vs Song Lam Nghe An (BLV Gà Siêu Ngố) - Gà Vàng",
@@ -2023,22 +2013,6 @@
       "name": "F4K Sport",
       "channels": [
         {
-          "name": "🏆 [10:15 20/12] Italy vs Jersey (ICC TV - FHD) - F4K Sport",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797764453~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=327aba50eceea46c2d13a533e930da897ef1b600c339240d57346120c3efb8f1/manifest.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/417772/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [10:15 20/12] Namibia vs United Arab Emirates (ICC TV FHD) - F4K Sport",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797764452~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=96045ba4767ec68eb7f34416929bd633c21206ebc52ab8cd16b01fe0f21ff31f/manifest.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/199275/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
           "name": "🏆 [15:00 20/12] SA vs ENG (WILLOW FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yji8r9sfp5/out/v1/05d6caac07ed4883ae33402c98207f66/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/187747/image",
@@ -2100,8 +2074,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187735/image",
           "competition": "BBL",
           "group": "F4K Sport",
-          "sport": "BASKETBALL",
-          "match_key": "20/12_15:15_hur_sco"
+          "sport": "BASKETBALL"
         },
         {
           "name": "🏀 [15:15 20/12] SCO vs HUR (WILLOW ALT) - F4K Sport",
@@ -2109,8 +2082,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187735/image",
           "competition": "BBL",
           "group": "F4K Sport",
-          "sport": "BASKETBALL",
-          "match_key": "20/12_15:15_hur_sco"
+          "sport": "BASKETBALL"
         },
         {
           "name": "🏀 [15:15 20/12] SCO vs HUR (TEN SPORTS HD) - F4K Sport",
@@ -2118,8 +2090,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187735/image",
           "competition": "BBL",
           "group": "F4K Sport",
-          "sport": "BASKETBALL",
-          "match_key": "20/12_15:15_hur_sco"
+          "sport": "BASKETBALL"
         },
         {
           "name": "🏀 [15:15 20/12] SCO vs HUR (PTV SPORTS HD) - F4K Sport",
@@ -2127,8 +2098,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187735/image",
           "competition": "BBL",
           "group": "F4K Sport",
-          "sport": "BASKETBALL",
-          "match_key": "20/12_15:15_hur_sco"
+          "sport": "BASKETBALL"
         },
         {
           "name": "🏀 [15:15 20/12] SCO vs HUR (TAPMAD FHD) - F4K Sport",
@@ -2136,8 +2106,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187735/image",
           "competition": "BBL",
           "group": "F4K Sport",
-          "sport": "BASKETBALL",
-          "match_key": "20/12_15:15_hur_sco"
+          "sport": "BASKETBALL"
         },
         {
           "name": "🏀 [15:15 20/12] SCO vs HUR (LOW QUALITY) - F4K Sport",
@@ -2145,8 +2114,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187735/image",
           "competition": "BBL",
           "group": "F4K Sport",
-          "sport": "BASKETBALL",
-          "match_key": "20/12_15:15_hur_sco"
+          "sport": "BASKETBALL"
         },
         {
           "name": "⚽ [17:30 20/12] Gençlerbirliği vs Çorum (LOW QUALITY) - F4K Sport",
@@ -2195,6 +2163,22 @@
           "competition": "Saudi Super Cup",
           "group": "F4K Sport",
           "match_key": "20/12_23:00_alkholood_alnassr"
+        },
+        {
+          "name": "🏆 [10:15 20/12] Italy vs Jersey (ICC TV - FHD) - F4K Sport",
+          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797764453~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=327aba50eceea46c2d13a533e930da897ef1b600c339240d57346120c3efb8f1/manifest.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/417772/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT"
+        },
+        {
+          "name": "🏆 [10:15 20/12] Namibia vs United Arab Emirates (ICC TV FHD) - F4K Sport",
+          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797764452~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=96045ba4767ec68eb7f34416929bd633c21206ebc52ab8cd16b01fe0f21ff31f/manifest.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/199275/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏈 [00:55 21/12] NFL vs REDZONE (RedZone - Week 14) - F4K Sport",
@@ -2377,8 +2361,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "f6ae18fbe05a596da5c9ea312d3257e2",
-            "key": "9e1eda8e6c4405c3751300309eb5822c"
+            "keyId": "2a5ae655fdcf47248157bff353b6cbc7",
+            "key": "6fafb2110ff30d217b6d6d434ad7a412"
           },
           "match_key": "20/12_21:30_freiburg_stuttgart"
         },
@@ -2403,8 +2387,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "f6ae18fbe05a596da5c9ea312d3257e2",
-            "key": "9e1eda8e6c4405c3751300309eb5822c"
+            "keyId": "2a5ae655fdcf47248157bff353b6cbc7",
+            "key": "6fafb2110ff30d217b6d6d434ad7a412"
           },
           "match_key": "21/12_01:30_monchengladbach_schalke04"
         },
@@ -2415,8 +2399,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "ffb0e442ac9859889ba2d0b25998f4d0",
-            "key": "c00ed704a19ae3c04239ce03348f01f7"
+            "keyId": "47404f622db3536c867b2545581aadb4",
+            "key": "9fbdc12cfe74564fd4329baa6a6d1968"
           }
         },
         {
@@ -2426,8 +2410,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "2c24f672f7715433a83953e74ae564b1",
-            "key": "10a63f9f2ccd81dfc4a05263c2fd1575"
+            "keyId": "c17f1b571e985f15817351163763bf64",
+            "key": "61951ba946496cbfeede334b54a182f8"
           }
         },
         {
@@ -2437,8 +2421,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "8405a15e96b35497bde131a29e7fb67e",
-            "key": "adb30d908915cf14760880240961a5ed"
+            "keyId": "32025feb5d1f50fc9b9d3a83b1176670",
+            "key": "75789b2624c58c07385b5a37682c9efc"
           }
         },
         {
@@ -2459,8 +2443,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "23512a8a75505839aa810d79832de351",
-            "key": "9c07b3e707e330a77a4dbf5a63f9306f"
+            "keyId": "10244b0b86e45b5fa4d8089b24b5f566",
+            "key": "b7bf64fad4622ec88e429409c2c9997d"
           }
         },
         {
@@ -2519,8 +2503,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "fa4033841a70511c84a7fe7e0daf1a6a",
-            "key": "237d5bce065aa40fc4c8839cd8827cd2"
+            "keyId": "c305b22dfd6d55e3998ab279cc98e0d3",
+            "key": "12998335c7da89877aa1b1d50f1ec174"
           }
         },
         {
@@ -3294,7 +3278,7 @@
           "logo": "https://img.cltvap.cc/football/team/81f5727743f8759ae7a99b8d7f2557e3.png",
           "competition": "",
           "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "20/12_15:45_kuchingcity_selangor"
+          "match_key": "20/12_15:45_kuchingcity_selangor33tv"
         },
         {
           "name": "⚽ [17:30 20/12] Genclerbirligi S.K. vs Corum FK (BLV Gà Siêu Quỷ) [hls] - Gà Vàng 33 TV",
@@ -3596,7 +3580,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 20/12] Tofas vs Cayirova (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797766391-0-0-49291f4509b59f3db9a47974586c8d68",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797767231-0-0-95fc1e1321bbc3b74c4ccc52edf06aed",
           "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "Super Ligi",
           "group": "🐿️ SocoLive",
@@ -3604,7 +3588,7 @@
         },
         {
           "name": "⚽ [LIVE 20/12] Buriram United vs Lamphun Warriors (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797766391-0-0-082807f57016fda022e7d35eca80d649",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797767231-0-0-1fee0db5340fd3556b2f83a96e9f8b84",
           "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
           "competition": "THA PR",
           "group": "🐿️ SocoLive",
@@ -3612,8 +3596,16 @@
         },
         {
           "name": "⚽ [LIVE 20/12] Uralmash Ekaterinburg vs Unics Kazan (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797766391-0-0-db255f8bd13d4c235527d1ed509567dc",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797767231-0-0-51245f3c85667aa70bfb35d31160490a",
           "logo": "https://sta.vnres.co/file/common/20261220/6c0c36305614e4b70c83e58ba925c1d9.jpg",
+          "competition": "VTBUL",
+          "group": "🐿️ SocoLive",
+          "match_key": "20/12_LIVE_unicskazan_uralmashekaterinburg"
+        },
+        {
+          "name": "⚽ [LIVE 20/12] Uralmash Ekaterinburg vs Unics Kazan (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797767231-0-0-553ed72224efcad3675e1ffe96686c06",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
           "competition": "VTBUL",
           "group": "🐿️ SocoLive",
           "match_key": "20/12_LIVE_unicskazan_uralmashekaterinburg"
