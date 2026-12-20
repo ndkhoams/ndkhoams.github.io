@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 02:05:10",
+  "updated_at": "2026-12-21 02:20:12",
   "live_events": [
     {
       "key": "21/12_00:30_alaves_elche",
@@ -86,7 +86,7 @@
         },
         {
           "name": "⚽ [LIVE 21/12] Deportivo Alavés vs Elche CF (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797797051-0-0-27de5faa98a20ad943be9927a829ae6a",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797797951-0-0-00034729cf4620f00aa45e237e04380b",
           "logo": "https://sta.vnres.co/file/common/20261209/76126c480190c287854ec57f7c77391d.jpg",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
@@ -137,7 +137,7 @@
         },
         {
           "name": "⚽ [LIVE 21/12] Getafe vs Levante (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797797051-0-0-9ff63dabf2da9dca4b0cd0ad0e644f49",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797797951-0-0-f1ea33eaa4819aff10275067d32766a2",
           "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
@@ -289,7 +289,7 @@
         },
         {
           "name": "⚽ [LIVE 21/12] Schalke 04 vs Borussia Monchengladbach (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797797051-0-0-0c5572e77d42899c1a9cca542b2dcc39",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797797951-0-0-48b355d4e4be0ae45c9455745fb68833",
           "logo": "https://sta.vnres.co/file/common/20261220/1a5f61131a062b9601fa1d9a04a3121c.jpg",
           "competition": "GER D1",
           "group": "🐿️ SocoLive",
@@ -541,8 +541,28 @@
       "isCompleted": false,
       "sources": [
         {
+          "name": "🏀 [03:00 21/12] Nets vs Wizards (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMwODUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797818400000&sig=PjRbm42J_IZRyyA-2kXiDu",
+          "logo": "https://img.sofascore.com/api/v1/team/3436/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "21/12_03:00_nba_nets_nba_wizards"
+        },
+        {
           "name": "🏀 [03:00 21/12] Nets vs Wizards (NETS (IN ARENA - FHD)) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX180SlByZ1p5SHJLUHRoeVlhWHRGZkdkU0dnNWpEL3JlcC9wbGF5b3V0L2RlZmF1bHQvaGxzLWNsZWFyL3BsYXlsaXN0Lm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNDkuMC4wLjAgU2FmYXJpLzUzNy4zNiJ9.m3u8?exp=1797818400000&sig=chF1ngmrk7kGL1CqCeoYNO",
+          "logo": "https://img.sofascore.com/api/v1/team/3436/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "21/12_03:00_nba_nets_nba_wizards"
+        },
+        {
+          "name": "🏀 [03:00 21/12] Nets vs Wizards (WIZARDS (IN ARENA - FHD)) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX18yMkpSa3dRdkprNUZKMW53cWVpcHc1YTlCQ2lEL3JlcC9wbGF5b3V0L2RlZmF1bHQvaGxzLWNsZWFyL3BsYXlsaXN0Lm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNDkuMC4wLjAgU2FmYXJpLzUzNy4zNiJ9.m3u8?exp=1797818400000&sig=uv9qIvB-VejKL1zzb25bqv",
           "logo": "https://img.sofascore.com/api/v1/team/3436/image",
           "competition": "NBA",
           "group": "F4K Sport",
@@ -553,6 +573,58 @@
       ],
       "displayTitle": "🏀 [03:00 21/12] Brooklyn Nets vs Washington Wizards",
       "number": 6
+    },
+    {
+      "key": "21/12_03:30_nba_raptors_nba_rockets",
+      "match_key": "21/12_03:30_nba_raptors_nba_rockets",
+      "c_home": "nba_raptors",
+      "c_away": "nba_rockets",
+      "homeTeam": "Toronto Raptors",
+      "awayTeam": "Houston Rockets",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+      "time": "03:30",
+      "date": "21/12",
+      "timestamp": 1797798600000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "🏀 [03:30 21/12] Raptors vs Rockets (TSN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "21/12_03:30_nba_raptors_nba_rockets"
+        },
+        {
+          "name": "🏀 [03:30 21/12] Raptors vs Rockets (RAPTORS (IN ARENA - FHD)) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX18zRml5cUVSOFpNNW5HdGVubWZtMVMzb3BYWEtyL3JlcC9wbGF5b3V0L2RlZmF1bHQvaGxzLWNsZWFyL3BsYXlsaXN0Lm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNDkuMC4wLjAgU2FmYXJpLzUzNy4zNiJ9.m3u8?exp=1797818400000&sig=srYE1WSp5k4gaF6LAA3ukW",
+          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "21/12_03:30_nba_raptors_nba_rockets"
+        },
+        {
+          "name": "🏀 [03:30 21/12] Raptors vs Rockets (ROCKETS (IN ARENA - FHD)) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX180OVRwak5LVGt1TE1adUJaWmJra3lhaVdWUHpHL3JlcC9wbGF5b3V0L2RlZmF1bHQvaGxzLWNsZWFyL3BsYXlsaXN0Lm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNDkuMC4wLjAgU2FmYXJpLzUzNy4zNiJ9.m3u8?exp=1797818400000&sig=yIo2NcArdA-5FJmcpIX9nq",
+          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "21/12_03:30_nba_raptors_nba_rockets"
+        }
+      ],
+      "displayTitle": "🏀 [03:30 21/12] Toronto Raptors vs Houston Rockets",
+      "number": 7
     },
     {
       "key": "21/12_06:00_nba_heat_nba_kings",
@@ -592,7 +664,7 @@
         }
       ],
       "displayTitle": "🏀 [06:00 21/12] Miami Heat vs Sacramento Kings",
-      "number": 7
+      "number": 8
     },
     {
       "key": "21/12_07:00_csdmunicipal_mancity",
@@ -625,7 +697,7 @@
         }
       ],
       "displayTitle": "⚽ [07:00 21/12] Csd Municipal vs Manchester City",
-      "number": 8
+      "number": 9
     },
     {
       "key": "21/12_18:00_bacninh_thanhhoa",
@@ -658,7 +730,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 21/12] Bac Ninh vs Thanh Hoa",
-      "number": 9
+      "number": 10
     },
     {
       "key": "21/12_18:00_cahn_danang",
@@ -724,7 +796,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 21/12] Da Nang vs CAHN",
-      "number": 10
+      "number": 11
     },
     {
       "key": "21/12_18:00_haiphong_tphcm",
@@ -790,7 +862,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 21/12] Hai Phong vs TP Ho Chi Minh",
-      "number": 11
+      "number": 12
     },
     {
       "key": "22/12_03:00_astonvilla_chelsea",
@@ -823,7 +895,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 22/12] Chelsea vs Aston Villa",
-      "number": 12
+      "number": 13
     },
     {
       "key": "22/12_03:00_betis_bilbao",
@@ -856,7 +928,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 22/12] Athletic Bilbao vs Real Betis",
-      "number": 13
+      "number": 14
     },
     {
       "key": "22/12_17:00_england_hatinh",
@@ -889,7 +961,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 22/12] England vs Ha Tinh",
-      "number": 14
+      "number": 15
     },
     {
       "key": "22/12_18:00_ninhbinh_viettel",
@@ -922,7 +994,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 22/12] Ninh Binh vs The Cong Viettel",
-      "number": 15
+      "number": 16
     }
   ],
   "source_groups": [
@@ -958,15 +1030,6 @@
           "competition": "Bundesliga",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "21/12_01:30_monchengladbach_schalke04"
-        },
-        {
-          "name": "⚽ [00:00 21/12] Genoa Vs Udinese (BLV Gà Ô Long) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/432017.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
-          "home_logo": "https://img.cltvap.cc/football/team/0bb9d6f52ebc48018824c0e63bd5479d.png",
-          "away_logo": "https://img.cltvap.cc/football/team/facf1e6e177848b3ac6a9405f2493c33.png",
-          "competition": "Italian Serie A",
-          "group": "🐔 Gà Vàng / Tiếu Lâm"
         },
         {
           "name": "⚽ [02:00 21/12] Psv Eindhoven Vs Pec Zwolle (BLV Gà Siêu Péo) - Gà Vàng",
@@ -1569,6 +1632,16 @@
           "match_key": "22/12_22:00_adana01_amedspor"
         },
         {
+          "name": "⚽ [22:10 22/12] Al Msnaa Vs Al Seeb Sc (BLV Gà Siêu Péo) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/303098.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/3f173748c6130443ceb3c19524947811.png",
+          "home_logo": "https://img.cltvap.cc/football/team/74a13034134b190dfef193586e921a52.png",
+          "away_logo": "https://img.cltvap.cc/football/team/99436fc30d359790afbd11fe602a5a45.png",
+          "competition": "Oman Professional League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "22/12_22:10_almsnaa_alseeb"
+        },
+        {
           "name": "⚽ [22:25 22/12] Jeddah Sports Club Vs Al Anwar Club (BLV Gà Siêu Son) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/306290.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/21d45d61bedc9b55780ced7ac5284099.png",
@@ -1577,16 +1650,6 @@
           "competition": "Saudi Arabia Division 1",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "22/12_22:25_alanwarclub_jeddahsportsclub"
-        },
-        {
-          "name": "⚽ [22:30 22/12] Al Msnaa Vs Al Seeb Sc (BLV Gà Siêu Péo) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/303098.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/3f173748c6130443ceb3c19524947811.png",
-          "home_logo": "https://img.cltvap.cc/football/team/74a13034134b190dfef193586e921a52.png",
-          "away_logo": "https://img.cltvap.cc/football/team/99436fc30d359790afbd11fe602a5a45.png",
-          "competition": "Oman Professional League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "22/12_22:30_almsnaa_alseeb"
         },
         {
           "name": "⚽ [22:30 22/12] Istanbul Baakehir Fk Vs Bursaspor (BLV Gà Siêu Tồ) - Gà Vàng",
@@ -1604,20 +1667,12 @@
       "name": "F4K Sport",
       "channels": [
         {
-          "name": "⚽ [00:00 21/12] Genoa vs Udinese (CBS SPORTS FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9vdHRlLmNhY2hlLmFpdi1jZG4ubmV0L2lhZC1uaXRyby9saXZlL2NsaWVudHMvZGFzaC9lbmMvNXF6OHdtZG9tZS9vdXQvdjEvYjkzMjNlODUzZGNlNDI3ZWFjMjE0Yjc3YmQ0OGEyMDQvY2VuYy5tcGQiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTAuMC4wLjAgU2FmYXJpLzUzNy4zNiBFZGcvMTUwLjAuMC4wIiwibyI6Imh0dHBzOi8vYW1hem9uLmNvbSJ9.mpd?exp=1797818400000&sig=VF3Wt0zFxiYDNwG-JL3uDG",
-          "logo": "https://img.sofascore.com/api/v1/team/2713/image",
-          "competition": "Serie A 🇮🇹",
-          "group": "F4K Sport"
-        },
-        {
           "name": "🏆 [00:00 21/12] Colgate vs Siena (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMwNTIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797818400000&sig=VxCRnuKvTbzd7UCiDp4vUN",
           "logo": "https://img.sofascore.com/api/v1/team/89116/image",
           "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "21/12_00:00_colgate_siena"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [00:00 21/12] Rutgers vs Army (SERVER 1 HD) - F4K Sport",
@@ -1625,8 +1680,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/86666/image",
           "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "21/12_00:00_army_rutgers"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "⚽ [00:30 21/12] Alavés vs Elche (DAZN SPORTS FHD) - F4K Sport",
@@ -2381,6 +2435,40 @@
           "match_key": "21/12_03:00_lens_reipertswiller"
         },
         {
+          "name": "⚽ [03:00 21/12] Castellón vs Granada (Laliga Hypermotion ES) - F4K Sport",
+          "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/5067/image",
+          "competition": "LaLiga 2",
+          "group": "F4K Sport",
+          "match_key": "21/12_03:00_castellon_granada"
+        },
+        {
+          "name": "⚽ [03:30 21/12] Santa Clara vs Vitória (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40OC9obHMvVVlZWUFBQVFRQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797818400000&sig=KYK1Hdnf6ztDfCr38Mth6v",
+          "logo": "https://img.sofascore.com/api/v1/team/3011/image",
+          "competition": "Liga Portugal",
+          "group": "F4K Sport",
+          "match_key": "21/12_03:30_santaclara_vitoria"
+        },
+        {
+          "name": "🏆 [03:00 21/12] UConn vs Virginia (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMwODYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797818400000&sig=K5DSDf2_sYHKEvwkwaPui9",
+          "logo": "https://img.sofascore.com/api/v1/team/34598/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "21/12_03:00_uconn_virginia"
+        },
+        {
+          "name": "🏀 [03:00 21/12] Nets vs Wizards (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMwODUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797818400000&sig=PjRbm42J_IZRyyA-2kXiDu",
+          "logo": "https://img.sofascore.com/api/v1/team/3436/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "21/12_03:00_nba_nets_nba_wizards"
+        },
+        {
           "name": "🏀 [03:00 21/12] Nets vs Wizards (NETS (IN ARENA - FHD)) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX180SlByZ1p5SHJLUHRoeVlhWHRGZkdkU0dnNWpEL3JlcC9wbGF5b3V0L2RlZmF1bHQvaGxzLWNsZWFyL3BsYXlsaXN0Lm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNDkuMC4wLjAgU2FmYXJpLzUzNy4zNiJ9.m3u8?exp=1797818400000&sig=chF1ngmrk7kGL1CqCeoYNO",
           "logo": "https://img.sofascore.com/api/v1/team/3436/image",
@@ -2388,6 +2476,69 @@
           "group": "F4K Sport",
           "sport": "NBA",
           "match_key": "21/12_03:00_nba_nets_nba_wizards"
+        },
+        {
+          "name": "🏀 [03:00 21/12] Nets vs Wizards (WIZARDS (IN ARENA - FHD)) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX18yMkpSa3dRdkprNUZKMW53cWVpcHc1YTlCQ2lEL3JlcC9wbGF5b3V0L2RlZmF1bHQvaGxzLWNsZWFyL3BsYXlsaXN0Lm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNDkuMC4wLjAgU2FmYXJpLzUzNy4zNiJ9.m3u8?exp=1797818400000&sig=uv9qIvB-VejKL1zzb25bqv",
+          "logo": "https://img.sofascore.com/api/v1/team/3436/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "21/12_03:00_nba_nets_nba_wizards"
+        },
+        {
+          "name": "🏀 [03:30 21/12] Raptors vs Rockets (TSN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "21/12_03:30_nba_raptors_nba_rockets"
+        },
+        {
+          "name": "🏀 [03:30 21/12] Raptors vs Rockets (RAPTORS (IN ARENA - FHD)) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX18zRml5cUVSOFpNNW5HdGVubWZtMVMzb3BYWEtyL3JlcC9wbGF5b3V0L2RlZmF1bHQvaGxzLWNsZWFyL3BsYXlsaXN0Lm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNDkuMC4wLjAgU2FmYXJpLzUzNy4zNiJ9.m3u8?exp=1797818400000&sig=srYE1WSp5k4gaF6LAA3ukW",
+          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "21/12_03:30_nba_raptors_nba_rockets"
+        },
+        {
+          "name": "🏀 [03:30 21/12] Raptors vs Rockets (ROCKETS (IN ARENA - FHD)) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX180OVRwak5LVGt1TE1adUJaWmJra3lhaVdWUHpHL3JlcC9wbGF5b3V0L2RlZmF1bHQvaGxzLWNsZWFyL3BsYXlsaXN0Lm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNDkuMC4wLjAgU2FmYXJpLzUzNy4zNiJ9.m3u8?exp=1797818400000&sig=yIo2NcArdA-5FJmcpIX9nq",
+          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "21/12_03:30_nba_raptors_nba_rockets"
+        },
+        {
+          "name": "🏈 [04:25 21/12] Raiders vs Broncos (TSN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4390/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "21/12_04:25_broncos_raiders"
+        },
+        {
+          "name": "🏒 [05:00 21/12] Red Wings vs Lightning (PREMIER SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3685/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "21/12_05:00_lightning_redwings"
+        },
+        {
+          "name": "🏒 [07:00 21/12] Oilers vs Ducks (PREMIER SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3686/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "21/12_07:00_ducks_oilers"
         },
         {
           "name": "🏆 [07:30 21/12] AUS vs NZ (WILLOW FHD) - F4K Sport",
@@ -2471,6 +2622,15 @@
           "match_key": "21/12_08:20_lions_vikings"
         },
         {
+          "name": "🏈 [08:20 21/12] Vikings vs Lions (NBC SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4423/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "21/12_08:20_lions_vikings"
+        },
+        {
           "name": "🏈 [08:20 21/12] Vikings vs Lions (TSN 3 SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/4423/image",
@@ -2482,6 +2642,24 @@
         {
           "name": "🏈 [08:20 21/12] Vikings vs Lions (TSN 4 SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4423/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "21/12_08:20_lions_vikings"
+        },
+        {
+          "name": "🏈 [08:20 21/12] Vikings vs Lions (SporTV BR FHD) - F4K Sport",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4423/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "21/12_08:20_lions_vikings"
+        },
+        {
+          "name": "🏈 [08:20 21/12] Vikings vs Lions (SKY TOP EVENT) - F4K Sport",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/4423/image",
           "competition": "NFL",
           "group": "F4K Sport",
@@ -2552,8 +2730,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "e1389121e18651169badabee05aef5ba",
-            "key": "0b65b7091cd1474160e0de4ef106ac5d"
+            "keyId": "16ad8e2bda9c57e69e6eb115c92d7d0d",
+            "key": "b1e8e45770999a9207e2dbd69c71e653"
           }
         },
         {
@@ -2631,8 +2809,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "c305b22dfd6d55e3998ab279cc98e0d3",
-            "key": "12998335c7da89877aa1b1d50f1ec174"
+            "keyId": "fa4033841a70511c84a7fe7e0daf1a6a",
+            "key": "237d5bce065aa40fc4c8839cd8827cd2"
           }
         },
         {
@@ -3055,7 +3233,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 21/12] Schalke 04 vs Borussia Monchengladbach (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797797051-0-0-0c5572e77d42899c1a9cca542b2dcc39",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797797951-0-0-48b355d4e4be0ae45c9455745fb68833",
           "logo": "https://sta.vnres.co/file/common/20261220/1a5f61131a062b9601fa1d9a04a3121c.jpg",
           "competition": "GER D1",
           "group": "🐿️ SocoLive",
@@ -3063,7 +3241,7 @@
         },
         {
           "name": "⚽ [LIVE 21/12] Deportivo Alavés vs Elche CF (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797797051-0-0-27de5faa98a20ad943be9927a829ae6a",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797797951-0-0-00034729cf4620f00aa45e237e04380b",
           "logo": "https://sta.vnres.co/file/common/20261209/76126c480190c287854ec57f7c77391d.jpg",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
@@ -3071,7 +3249,7 @@
         },
         {
           "name": "⚽ [LIVE 21/12] Getafe vs Levante (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797797051-0-0-9ff63dabf2da9dca4b0cd0ad0e644f49",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797797951-0-0-f1ea33eaa4819aff10275067d32766a2",
           "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
           "competition": "SPA D1",
           "group": "🐿️ SocoLive",
@@ -3155,7 +3333,7 @@
       "league": "LALIGA",
       "state": "in",
       "is_completed": false,
-      "detail": "77'",
+      "detail": "90'+1'",
       "date": "2026-12-20T17:30Z"
     },
     {
@@ -3166,7 +3344,7 @@
       "league": "LALIGA",
       "state": "in",
       "is_completed": false,
-      "detail": "74'",
+      "detail": "89'",
       "date": "2026-12-20T17:30Z"
     },
     {
@@ -3265,7 +3443,7 @@
       "league": "BUNDESLIGA",
       "state": "in",
       "is_completed": false,
-      "detail": "34'",
+      "detail": "HT",
       "date": "2026-12-20T18:30Z"
     },
     {
