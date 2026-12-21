@@ -1,153 +1,6 @@
 {
-  "updated_at": "2026-12-22 05:02:23",
+  "updated_at": "2026-12-22 05:17:24",
   "live_events": [
-    {
-      "key": "22/12_03:00_betis_bilbao",
-      "match_key": "22/12_03:00_betis_bilbao",
-      "c_home": "bilbao",
-      "c_away": "betis",
-      "homeTeam": "Athletic Bilbao",
-      "awayTeam": "Real Betis",
-      "homeLogo": "https://media.chuoichientv.net/media/uploads/20250623_125622_e607f942.png",
-      "awayLogo": "https://media.chuoichientv.net/media/uploads/20250623_125626_d7a3c828.png",
-      "time": "03:00",
-      "date": "22/12",
-      "timestamp": 1797883200000,
-      "league": "LALIGA",
-      "leagueName": "La Liga",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_laliga",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [03:00 22/12] Athletic Club Vs Real Betis (BLV Gà Siêu Péo) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/303098.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/3f3a136c558e4aefa30f173ea58e8490.png",
-          "home_logo": "https://img.cltvap.cc/football/team/42d190d177fc45e18272cffb515a86da.png",
-          "away_logo": "https://img.cltvap.cc/football/team/79d543e6fcea4e8083e30af82380a747.png",
-          "competition": "Spanish La Liga",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "22/12_03:00_betis_bilbao"
-        },
-        {
-          "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (DAZN (Multi-Audio)) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pzxzsmkdxs/out/v1/ac51a6d16a804570ac12012bb950df89/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2825/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "22/12_03:00_betis_bilbao"
-        },
-        {
-          "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (PREMIER SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2825/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "22/12_03:00_betis_bilbao"
-        },
-        {
-          "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (beIN ENGLISH FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2825/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "22/12_03:00_betis_bilbao"
-        },
-        {
-          "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (FANCODE FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2825/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "22/12_03:00_betis_bilbao"
-        },
-        {
-          "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (D SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2825/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "22/12_03:00_betis_bilbao"
-        },
-        {
-          "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (TAPMAD - FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YWJiY2ZmMzFlYTU0MGE4MWMyYjQxYjc2MC8wMWExNGFiYzA2NDIxNTY3ZWU5MzFlMTA5ZmE1NzcvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8iLCJvIjoiaHR0cHM6Ly90YXBtYWQuY29tIn0.m3u8?exp=1797915600000&sig=8e6OszJrZP6roqGSnUCUFy",
-          "logo": "https://img.sofascore.com/api/v1/team/2825/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "22/12_03:00_betis_bilbao"
-        },
-        {
-          "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (SportzX TV+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxNjQvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1797915600000&sig=5fmuZqGGFnRhIZ7I4puTRx",
-          "logo": "https://img.sofascore.com/api/v1/team/2825/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "22/12_03:00_betis_bilbao"
-        },
-        {
-          "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9wdWxsYWwtaWJvLm5qeWc1Ni5jb20vbGl2ZS9zZC02TXdlYUd5eEI4Unh1WDhOQUoubTN1OD9hdXRoX2tleT0xNzk4MjI4NDYwLTAtMC1lNzcxNzA4OWFjZGYyMmQ3NzVjNTI1MjU1NjI5NTAyNCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797915600000&sig=VduhTZb2OVi1kQo5AUE_hT",
-          "logo": "https://img.sofascore.com/api/v1/team/2825/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "22/12_03:00_betis_bilbao"
-        },
-        {
-          "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvS0VSUlJBQVFRUVEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797915600000&sig=OLPdDYQ1PJuvMugbQuksL8",
-          "logo": "https://img.sofascore.com/api/v1/team/2825/image",
-          "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "22/12_03:00_betis_bilbao"
-        },
-        {
-          "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (BLV Chuối Lá) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_e607f942.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_e607f942.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125626_d7a3c828.png",
-          "competition": "La Liga",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "22/12_03:00_betis_bilbao"
-        },
-        {
-          "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (BLV Chuối Lá) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_e607f942.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_e607f942.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125626_d7a3c828.png",
-          "competition": "La Liga",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "22/12_03:00_betis_bilbao"
-        },
-        {
-          "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (BLV Chuối Lá) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_e607f942.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_e607f942.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125626_d7a3c828.png",
-          "competition": "La Liga",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "22/12_03:00_betis_bilbao"
-        }
-      ],
-      "displayTitle": "🔴 [03:00 22/12] Athletic Bilbao vs Real Betis",
-      "number": 1
-    },
     {
       "key": "22/12_07:00_nba_cavaliers_nba_knicks",
       "match_key": "22/12_07:00_nba_cavaliers_nba_knicks",
@@ -178,7 +31,7 @@
         }
       ],
       "displayTitle": "🏀 [07:00 22/12] Cleveland Cavaliers vs New York Knicks",
-      "number": 2
+      "number": 1
     },
     {
       "key": "22/12_17:00_england_hatinh",
@@ -211,7 +64,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 22/12] England vs Ha Tinh",
-      "number": 3
+      "number": 2
     },
     {
       "key": "22/12_18:00_ninhbinh_viettel",
@@ -244,7 +97,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 22/12] Ninh Binh vs The Cong Viettel",
-      "number": 4
+      "number": 3
     },
     {
       "key": "23/12_03:00_intermilan_lazio",
@@ -277,7 +130,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 23/12] Inter Milan vs Lazio",
-      "number": 5
+      "number": 4
     }
   ],
   "source_groups": [
@@ -300,8 +153,7 @@
           "home_logo": "https://img.cltvap.cc/football/team/42d190d177fc45e18272cffb515a86da.png",
           "away_logo": "https://img.cltvap.cc/football/team/79d543e6fcea4e8083e30af82380a747.png",
           "competition": "Spanish La Liga",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "22/12_03:00_betis_bilbao"
+          "group": "🐔 Gà Vàng / Tiếu Lâm"
         },
         {
           "name": "⚽ [03:45 22/12] Fc Famalicao Vs Fc Porto (BLV Gà Siêu Kiêu) - Gà Vàng",
@@ -923,76 +775,125 @@
           "sport": "OTHER_SPORT"
         },
         {
+          "name": "⚽ [03:45 22/12] Famalicão vs Porto (beIN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/49531/image",
+          "competition": "Liga Portugal",
+          "group": "F4K Sport",
+          "match_key": "22/12_03:45_famalicao_porto"
+        },
+        {
+          "name": "⚽ [03:45 22/12] Famalicão vs Porto (D SPORTS FHD) - F4K Sport",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/49531/image",
+          "competition": "Liga Portugal",
+          "group": "F4K Sport",
+          "match_key": "22/12_03:45_famalicao_porto"
+        },
+        {
+          "name": "⚽ [03:45 22/12] Famalicão vs Porto (SportDigital Fussball) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/49531/image",
+          "competition": "Liga Portugal",
+          "group": "F4K Sport",
+          "match_key": "22/12_03:45_famalicao_porto"
+        },
+        {
+          "name": "⚽ [03:45 22/12] Famalicão vs Porto (beIN ESPNAOL FHD) - F4K Sport",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/49531/image",
+          "competition": "Liga Portugal",
+          "group": "F4K Sport",
+          "match_key": "22/12_03:45_famalicao_porto"
+        },
+        {
+          "name": "⚽ [03:45 22/12] Famalicão vs Porto (beIN SPORTS 3 FHD) - F4K Sport",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/49531/image",
+          "competition": "Liga Portugal",
+          "group": "F4K Sport",
+          "match_key": "22/12_03:45_famalicao_porto"
+        },
+        {
+          "name": "🏆 [04:00 22/12] Michigan vs Detroit (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxNzEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797915600000&sig=t7uVjwOccr7G9D76U4S52W",
+          "logo": "https://img.sofascore.com/api/v1/team/34615/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "22/12_04:00_detroit_michigan"
+        },
+        {
+          "name": "🏆 [04:00 22/12] San Francisco vs Tulsa (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxNzIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797915600000&sig=MJDxixNVm9QZ9Y_i0GozoL",
+          "logo": "https://img.sofascore.com/api/v1/team/86608/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "22/12_04:00_sanfrancisco_tulsa"
+        },
+        {
           "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (DAZN (Multi-Audio)) - F4K Sport",
           "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pzxzsmkdxs/out/v1/ac51a6d16a804570ac12012bb950df89/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2825/image",
           "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "22/12_03:00_betis_bilbao"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (PREMIER SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2825/image",
           "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "22/12_03:00_betis_bilbao"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (beIN ENGLISH FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2825/image",
           "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "22/12_03:00_betis_bilbao"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (FANCODE FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2825/image",
           "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "22/12_03:00_betis_bilbao"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (D SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2825/image",
           "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "22/12_03:00_betis_bilbao"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (TAPMAD - FHD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YWJiY2ZmMzFlYTU0MGE4MWMyYjQxYjc2MC8wMWExNGFiYzA2NDIxNTY3ZWU5MzFlMTA5ZmE1NzcvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8iLCJvIjoiaHR0cHM6Ly90YXBtYWQuY29tIn0.m3u8?exp=1797915600000&sig=8e6OszJrZP6roqGSnUCUFy",
           "logo": "https://img.sofascore.com/api/v1/team/2825/image",
           "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "22/12_03:00_betis_bilbao"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (SportzX TV+ HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxNjQvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1797915600000&sig=5fmuZqGGFnRhIZ7I4puTRx",
           "logo": "https://img.sofascore.com/api/v1/team/2825/image",
           "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "22/12_03:00_betis_bilbao"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (HD QUALITY) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9wdWxsYWwtaWJvLm5qeWc1Ni5jb20vbGl2ZS9zZC02TXdlYUd5eEI4Unh1WDhOQUoubTN1OD9hdXRoX2tleT0xNzk4MjI4NDYwLTAtMC1lNzcxNzA4OWFjZGYyMmQ3NzVjNTI1MjU1NjI5NTAyNCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797915600000&sig=VduhTZb2OVi1kQo5AUE_hT",
           "logo": "https://img.sofascore.com/api/v1/team/2825/image",
           "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "22/12_03:00_betis_bilbao"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (LOW QUALITY) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvS0VSUlJBQVFRUVEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797915600000&sig=OLPdDYQ1PJuvMugbQuksL8",
           "logo": "https://img.sofascore.com/api/v1/team/2825/image",
           "competition": "LaLiga 🇪🇸",
-          "group": "F4K Sport",
-          "match_key": "22/12_03:00_betis_bilbao"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [03:00 22/12] Chelsea vs Aston Villa (FUBO SPORTS FHD) - F4K Sport",
@@ -1077,104 +978,6 @@
           "logo": "https://img.sofascore.com/api/v1/team/38/image",
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport"
-        },
-        {
-          "name": "⚽ [03:45 22/12] Famalicão vs Porto (beIN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/49531/image",
-          "competition": "Liga Portugal",
-          "group": "F4K Sport",
-          "match_key": "22/12_03:45_famalicao_porto"
-        },
-        {
-          "name": "⚽ [03:45 22/12] Famalicão vs Porto (D SPORTS FHD) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/49531/image",
-          "competition": "Liga Portugal",
-          "group": "F4K Sport",
-          "match_key": "22/12_03:45_famalicao_porto"
-        },
-        {
-          "name": "⚽ [03:45 22/12] Famalicão vs Porto (SportDigital Fussball) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/49531/image",
-          "competition": "Liga Portugal",
-          "group": "F4K Sport",
-          "match_key": "22/12_03:45_famalicao_porto"
-        },
-        {
-          "name": "⚽ [03:45 22/12] Famalicão vs Porto (beIN ESPNAOL FHD) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/49531/image",
-          "competition": "Liga Portugal",
-          "group": "F4K Sport",
-          "match_key": "22/12_03:45_famalicao_porto"
-        },
-        {
-          "name": "⚽ [03:45 22/12] Famalicão vs Porto (beIN SPORTS 3 FHD) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/49531/image",
-          "competition": "Liga Portugal",
-          "group": "F4K Sport",
-          "match_key": "22/12_03:45_famalicao_porto"
-        },
-        {
-          "name": "🏆 [04:00 22/12] Michigan vs Detroit (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxNzEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797915600000&sig=t7uVjwOccr7G9D76U4S52W",
-          "logo": "https://img.sofascore.com/api/v1/team/34615/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "22/12_04:00_detroit_michigan"
-        },
-        {
-          "name": "🏆 [04:00 22/12] San Francisco vs Tulsa (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxNzIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797915600000&sig=MJDxixNVm9QZ9Y_i0GozoL",
-          "logo": "https://img.sofascore.com/api/v1/team/86608/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "22/12_04:00_sanfrancisco_tulsa"
-        },
-        {
-          "name": "🏒 [02:00 22/12] Maple Leafs vs Capitals (PREMIER SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/3693/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
-          "name": "🏒 [02:00 22/12] Maple Leafs vs Capitals (SKY SPORTS MIX) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/3693/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
-          "name": "🏒 [02:00 22/12] Maple Leafs vs Capitals (SKY TOP EVENT) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/3693/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
-          "name": "🏒 [02:00 22/12] Maple Leafs vs Capitals (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxNDMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797915600000&sig=scxxwygAmX6_CE6sKYDR5T",
-          "logo": "https://img.sofascore.com/api/v1/team/3693/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
-          "name": "🏒 [02:00 22/12] Maple Leafs vs Capitals (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS9jZTRhM2FmMC02NzJjLTQyYWYtOWJkZS04OTE3MjY2YWRiYjgvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797915600000&sig=G8x_h4MIq_eCSICPssoFZk",
-          "logo": "https://img.sofascore.com/api/v1/team/3693/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
         },
         {
           "name": "🏀 [07:00 22/12] Cavaliers vs Knicks (TSN SPORTS FHD) - F4K Sport",
@@ -1344,36 +1147,6 @@
       "name": "🍌 Chuối Chiên TV",
       "channels": [
         {
-          "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (BLV Chuối Lá) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_e607f942.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_e607f942.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125626_d7a3c828.png",
-          "competition": "La Liga",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "22/12_03:00_betis_bilbao"
-        },
-        {
-          "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (BLV Chuối Lá) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_e607f942.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_e607f942.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125626_d7a3c828.png",
-          "competition": "La Liga",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "22/12_03:00_betis_bilbao"
-        },
-        {
-          "name": "⚽ [03:00 22/12] Athletic Club vs Real Betis (BLV Chuối Lá) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_e607f942.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_e607f942.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125626_d7a3c828.png",
-          "competition": "La Liga",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "22/12_03:00_betis_bilbao"
-        },
-        {
           "name": "⚽ [03:45 22/12] Famalicao vs FC Porto (BLV Trốc Tru) [FHD] - Chuối Chiên",
           "url": "https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
           "logo": "https://media.chuoichientv.net/media/uploads/20250623_125619_cf155708.png",
@@ -1424,9 +1197,9 @@
       "home_score": "2",
       "away_score": "1",
       "league": "LALIGA",
-      "state": "in",
-      "is_completed": false,
-      "detail": "90'+8'",
+      "state": "post",
+      "is_completed": true,
+      "detail": "FT",
       "date": "2026-12-21T20:00Z"
     },
     {
