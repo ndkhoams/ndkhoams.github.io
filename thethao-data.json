@@ -1,114 +1,6 @@
 {
-  "updated_at": "2026-12-21 12:36:51",
+  "updated_at": "2026-12-21 12:51:53",
   "live_events": [
-    {
-      "key": "21/12_10:00_nba_clippers_nba_pacers",
-      "match_key": "21/12_10:00_nba_clippers_nba_pacers",
-      "c_home": "nba_clippers",
-      "c_away": "nba_pacers",
-      "homeTeam": "LA Clippers",
-      "awayTeam": "Indiana Pacers",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-      "time": "10:00",
-      "date": "21/12",
-      "timestamp": 1797822000000,
-      "league": "NBA",
-      "leagueName": "NBA",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "🏀 [10:00 21/12] Clippers vs Pacers (CLIPPERS (IN-ARENA)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX18yQlJtMVRjd2U4b2tkbWU0Y1VLeGs3RVZlWWd1L3JlcC9wbGF5b3V0L2RlZmF1bHQvaGxzLWNsZWFyL3BsYXlsaXN0Lm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNDkuMC4wLjAgU2FmYXJpLzUzNy4zNiJ9.m3u8?exp=1797854400000&sig=mFYlmUtI2ngaDWMYtEPBrZ",
-          "logo": "https://img.sofascore.com/api/v1/team/3425/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "21/12_10:00_nba_clippers_nba_pacers"
-        },
-        {
-          "name": "🏀 [10:00 21/12] Clippers vs Pacers (PACERS (IN-ARENA)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX19CS0c3UzJnaVpUeXZmVkE4cnNDUW1yeHpUSm4vcmVwL3BsYXlvdXQvZGVmYXVsdC9obHMtY2xlYXIvcGxheWxpc3QubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE0OS4wLjAuMCBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1797854400000&sig=OP-RUvh2tbCvEueQIVCpur",
-          "logo": "https://img.sofascore.com/api/v1/team/3425/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "21/12_10:00_nba_clippers_nba_pacers"
-        },
-        {
-          "name": "🏀 [10:00 21/12] Clippers vs Pacers (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxNDEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797854400000&sig=DP9yuMtwMktlwmYyGGayyS",
-          "logo": "https://img.sofascore.com/api/v1/team/3425/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "21/12_10:00_nba_clippers_nba_pacers"
-        },
-        {
-          "name": "🏀 [10:00 21/12] Clippers vs Pacers (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS83MzFlYjNlOS1lZjY5LTRlYWUtOTNlZi0zMjFmMjNmMzZiMDYvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797854400000&sig=qnyGFQxGxQHZror10GmUYn",
-          "logo": "https://img.sofascore.com/api/v1/team/3425/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "21/12_10:00_nba_clippers_nba_pacers"
-        },
-        {
-          "name": "🏀 [10:00 21/12] Clippers vs Pacers (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvSUxMTEFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797854400000&sig=oaolfEo0-WzKIjdDJ9GgbW",
-          "logo": "https://img.sofascore.com/api/v1/team/3425/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "21/12_10:00_nba_clippers_nba_pacers"
-        },
-        {
-          "name": "🏀 [LIVE 21/12] Los Angeles Clippers vs Indiana Pacers (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797834911-0-0-a198896d304600138bb5daef56fdc151",
-          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "21/12_10:00_nba_clippers_nba_pacers"
-        },
-        {
-          "name": "🏀 [LIVE 21/12] Los Angeles Clippers vs Indiana Pacers (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797834911-0-0-19b4189e3480100c5a8e099c37df0328",
-          "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "21/12_10:00_nba_clippers_nba_pacers"
-        },
-        {
-          "name": "🏀 [LIVE 21/12] Los Angeles Clippers vs Indiana Pacers (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797834911-0-0-5dfb69280667afa3d4a7bf610f82eec5",
-          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "21/12_10:00_nba_clippers_nba_pacers"
-        },
-        {
-          "name": "🏀 [LIVE 21/12] Los Angeles Clippers vs Indiana Pacers (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797834911-0-0-7684d09bf07378003d11498c64b33358",
-          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "21/12_10:00_nba_clippers_nba_pacers"
-        }
-      ],
-      "displayTitle": "🏀 [10:00 21/12] LA Clippers vs Indiana Pacers",
-      "number": 1
-    },
     {
       "key": "21/12_18:00_bacninh_thanhhoa",
       "match_key": "21/12_18:00_bacninh_thanhhoa",
@@ -184,7 +76,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 21/12] Bac Ninh vs Thanh Hoa",
-      "number": 2
+      "number": 1
     },
     {
       "key": "21/12_18:00_cahn_danang",
@@ -261,7 +153,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 21/12] Da Nang vs CAHN",
-      "number": 3
+      "number": 2
     },
     {
       "key": "21/12_18:00_haiphong_tphcm",
@@ -327,7 +219,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 21/12] Hai Phong vs TP Ho Chi Minh",
-      "number": 4
+      "number": 3
     },
     {
       "key": "21/12_19:05_hanoi_namdinh",
@@ -393,7 +285,7 @@
         }
       ],
       "displayTitle": "⚽ [19:05 21/12] Hanoi FC vs Nam Dinh",
-      "number": 5
+      "number": 4
     },
     {
       "key": "22/12_03:00_astonvilla_chelsea",
@@ -426,7 +318,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 22/12] Chelsea vs Aston Villa",
-      "number": 6
+      "number": 5
     },
     {
       "key": "22/12_03:00_betis_bilbao",
@@ -459,7 +351,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 22/12] Athletic Bilbao vs Real Betis",
-      "number": 7
+      "number": 6
     },
     {
       "key": "22/12_17:00_england_hatinh",
@@ -492,7 +384,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 22/12] England vs Ha Tinh",
-      "number": 8
+      "number": 7
     },
     {
       "key": "22/12_18:00_ninhbinh_viettel",
@@ -525,7 +417,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 22/12] Ninh Binh vs The Cong Viettel",
-      "number": 9
+      "number": 8
     },
     {
       "key": "23/12_03:00_intermilan_lazio",
@@ -558,7 +450,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 23/12] Inter Milan vs Lazio",
-      "number": 10
+      "number": 9
     }
   ],
   "source_groups": [
@@ -1210,8 +1102,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3425/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "21/12_10:00_nba_clippers_nba_pacers"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [10:00 21/12] Clippers vs Pacers (PACERS (IN-ARENA)) - F4K Sport",
@@ -1219,8 +1110,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3425/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "21/12_10:00_nba_clippers_nba_pacers"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [10:00 21/12] Clippers vs Pacers (SERVER 1 HD) - F4K Sport",
@@ -1228,8 +1118,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3425/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "21/12_10:00_nba_clippers_nba_pacers"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [10:00 21/12] Clippers vs Pacers (HD QUALITY) - F4K Sport",
@@ -1237,8 +1126,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3425/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "21/12_10:00_nba_clippers_nba_pacers"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [10:00 21/12] Clippers vs Pacers (LOW QUALITY) - F4K Sport",
@@ -1246,8 +1134,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3425/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "21/12_10:00_nba_clippers_nba_pacers"
+          "sport": "NBA"
         },
         {
           "name": "🏆 [10:15 21/12] Nepal vs Kuwait (ICC TV ENG - FHD) - F4K Sport",
@@ -1274,12 +1161,121 @@
           "sport": "OTHER_SPORT"
         },
         {
-          "name": "🏆 [05:00 21/12] NZ-W vs BAN-W (TNT SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/213115/image",
-          "competition": "Cricket",
+          "name": "🏈 [08:15 22/12] Chiefs vs Patriots (TSN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4422/image",
+          "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
+          "sport": "NFL",
+          "match_key": "22/12_08:15_chiefs_patriots"
+        },
+        {
+          "name": "🏈 [08:15 22/12] Chiefs vs Patriots (NBC SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4422/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "22/12_08:15_chiefs_patriots"
+        },
+        {
+          "name": "🏈 [08:15 22/12] Chiefs vs Patriots (TSN 3 SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4422/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "22/12_08:15_chiefs_patriots"
+        },
+        {
+          "name": "🏈 [08:15 22/12] Chiefs vs Patriots (TSN 4 SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4422/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "22/12_08:15_chiefs_patriots"
+        },
+        {
+          "name": "🏈 [08:15 22/12] Chiefs vs Patriots (SporTV BR FHD) - F4K Sport",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4422/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "22/12_08:15_chiefs_patriots"
+        },
+        {
+          "name": "🏈 [08:15 22/12] Chiefs vs Patriots (SKY TOP EVENT) - F4K Sport",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4422/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "22/12_08:15_chiefs_patriots"
+        },
+        {
+          "name": "🏈 [08:15 22/12] Chiefs vs Patriots (MAIN EVENT FHD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9hZG1pbjIuZm9ybWF0dXJhbWF4aS5jb20uYnIvYWJiaWVjYWRhYnJpLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwczovL3JveGllc3RyZWFtcy5pbmZvLyIsIm8iOiJodHRwczovL3JveGllc3RyZWFtcy5pbmZvIn0.m3u8?exp=1797854400000&sig=_Q8u5Aczh_5X6LXneZqTNU",
+          "logo": "https://img.sofascore.com/api/v1/team/4422/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "22/12_08:15_chiefs_patriots"
+        },
+        {
+          "name": "🏈 [08:15 22/12] Chiefs vs Patriots (SportzX NFL HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxMzUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797854400000&sig=WJmDoYkT4cyWe6soL7jzAw",
+          "logo": "https://img.sofascore.com/api/v1/team/4422/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "22/12_08:15_chiefs_patriots"
+        },
+        {
+          "name": "🏈 [08:15 22/12] Chiefs vs Patriots (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxMzIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797854400000&sig=w9mcT0YIUPNWGnVSTaUzjQ",
+          "logo": "https://img.sofascore.com/api/v1/team/4422/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "22/12_08:15_chiefs_patriots"
+        },
+        {
+          "name": "🏈 [08:15 22/12] Chiefs vs Patriots (SERVER 2 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxMzMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797854400000&sig=Pw0zLTYFrvdyuV9sSGfagn",
+          "logo": "https://img.sofascore.com/api/v1/team/4422/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "22/12_08:15_chiefs_patriots"
+        },
+        {
+          "name": "🏈 [08:15 22/12] Chiefs vs Patriots (SERVER 3 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxMzQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797854400000&sig=5NXZ5oNECR5KkOak19shzQ",
+          "logo": "https://img.sofascore.com/api/v1/team/4422/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "22/12_08:15_chiefs_patriots"
+        },
+        {
+          "name": "🏈 [08:15 22/12] Chiefs vs Patriots (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvTVBNUE1QQUFBQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797854400000&sig=2kuKKKDWSRU3rWwpAN__cG",
+          "logo": "https://img.sofascore.com/api/v1/team/4422/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "22/12_08:15_chiefs_patriots"
+        },
+        {
+          "name": "🏈 [08:15 22/12] Chiefs vs Patriots (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvTVBNUE1QQUFBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797854400000&sig=SPqBdnCWzeAQIMCmulWm1u",
+          "logo": "https://img.sofascore.com/api/v1/team/4422/image",
+          "competition": "NFL",
+          "group": "F4K Sport",
+          "sport": "NFL",
+          "match_key": "22/12_08:15_chiefs_patriots"
         },
         {
           "name": "⚽ [17:50 21/12] Bắc Ninh vs Thanh Hóa (TV360+ 11) - F4K Sport",
@@ -1318,8 +1314,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "47404f622db3536c867b2545581aadb4",
-            "key": "9fbdc12cfe74564fd4329baa6a6d1968"
+            "keyId": "ffb0e442ac9859889ba2d0b25998f4d0",
+            "key": "c00ed704a19ae3c04239ce03348f01f7"
           }
         },
         {
@@ -1329,8 +1325,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "c17f1b571e985f15817351163763bf64",
-            "key": "61951ba946496cbfeede334b54a182f8"
+            "keyId": "2c24f672f7715433a83953e74ae564b1",
+            "key": "10a63f9f2ccd81dfc4a05263c2fd1575"
           }
         },
         {
@@ -1340,8 +1336,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "32025feb5d1f50fc9b9d3a83b1176670",
-            "key": "75789b2624c58c07385b5a37682c9efc"
+            "keyId": "8405a15e96b35497bde131a29e7fb67e",
+            "key": "adb30d908915cf14760880240961a5ed"
           }
         },
         {
@@ -1362,8 +1358,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "6f6cb5f434e65191842939d8b65b2d47",
-            "key": "a277cb0496f7fb7a7f9e478076d0fb0d"
+            "keyId": "edfa094d8ac55cf98f5867128a926aa7",
+            "key": "0e10fa6099105e2e0a7ce1e34e9c0230"
           }
         },
         {
@@ -1384,8 +1380,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "23512a8a75505839aa810d79832de351",
-            "key": "9c07b3e707e330a77a4dbf5a63f9306f"
+            "keyId": "10244b0b86e45b5fa4d8089b24b5f566",
+            "key": "b7bf64fad4622ec88e429409c2c9997d"
           }
         },
         {
@@ -1395,8 +1391,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "61ad3fc7fc925b7db48270e2b0165669",
-            "key": "c397368031e9c215d86412fa0a14a565"
+            "keyId": "1a08bd3a8c565cdfa4e01a0273915f40",
+            "key": "d956d96ac3799d42441f582ec12f10df"
           }
         },
         {
@@ -1406,8 +1402,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "856f291af35a5db7b7d0c944b32993b9",
-            "key": "aa3547547f084fe4c9ea5206effb6b78"
+            "keyId": "41ce0eac12eb58f69607df0d2eaff649",
+            "key": "68c1d283bdd53500336f0db4900e2170"
           }
         },
         {
@@ -1417,8 +1413,8 @@
           "group": "F4K Sport",
           "dash": true,
           "clearKey": {
-            "keyId": "e57b008cedba5d12a192e66152bb61ca",
-            "key": "a4b58d543b1c042f8b399f268040b623"
+            "keyId": "807890b3dba7517b90e568e8be4ddaa4",
+            "key": "bb89427403116b132f9fbb34cd616347"
           }
         },
         {
@@ -1842,35 +1838,10 @@
       "channels": [
         {
           "name": "🏀 [LIVE 21/12] Los Angeles Clippers vs Indiana Pacers (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797834911-0-0-a198896d304600138bb5daef56fdc151",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797835811-0-0-063fba492f9164f338aba67a2b1bd75e",
           "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "21/12_10:00_nba_clippers_nba_pacers"
-        },
-        {
-          "name": "🏀 [LIVE 21/12] Los Angeles Clippers vs Indiana Pacers (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797834911-0-0-19b4189e3480100c5a8e099c37df0328",
-          "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "21/12_10:00_nba_clippers_nba_pacers"
-        },
-        {
-          "name": "🏀 [LIVE 21/12] Los Angeles Clippers vs Indiana Pacers (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797834911-0-0-5dfb69280667afa3d4a7bf610f82eec5",
-          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "21/12_10:00_nba_clippers_nba_pacers"
-        },
-        {
-          "name": "🏀 [LIVE 21/12] Los Angeles Clippers vs Indiana Pacers (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797834911-0-0-7684d09bf07378003d11498c64b33358",
-          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "21/12_10:00_nba_clippers_nba_pacers"
+          "group": "🐿️ SocoLive"
         }
       ]
     }
@@ -2318,11 +2289,11 @@
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
       "home_score": "124",
-      "away_score": "130",
+      "away_score": "132",
       "league": "NBA",
-      "state": "in",
-      "is_completed": false,
-      "detail": "21.0 - 4th",
+      "state": "post",
+      "is_completed": true,
+      "detail": "Final",
       "date": "2026-12-21T03:00Z"
     }
   ]
