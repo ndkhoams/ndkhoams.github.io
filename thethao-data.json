@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 18:52:03",
+  "updated_at": "2026-12-21 19:07:04",
   "live_events": [
     {
       "key": "21/12_18:00_cahn_danang",
@@ -214,7 +214,7 @@
       "league": "VLEAGUE",
       "leagueName": "V-League 1",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_vleague",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -262,7 +262,7 @@
           "match_key": "21/12_19:15_hanoi_namdinh"
         }
       ],
-      "displayTitle": "⚽ [19:15 21/12] Hanoi FC vs Nam Dinh",
+      "displayTitle": "🔴 [19:15 21/12] Hanoi FC vs Nam Dinh",
       "number": 4
     },
     {
@@ -436,6 +436,16 @@
       "name": "🐔 Gà Vàng / Tiếu Lâm",
       "channels": [
         {
+          "name": "⚽ [19:15 21/12] Hanoi Fc Vs Thep Xanh Nam Dinh Fc (BLV Gà Siêu Gáy) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/0402fbeb5c375de21ee74f868d2b5f0b.png",
+          "home_logo": "https://img.cltvap.cc/football/team/7146224d9ef4e5d2eb712b4e71bdfaa4.png",
+          "away_logo": "https://img.cltvap.cc/football/team/bc5db4dd418cb566a4475649876b55bb.png",
+          "competition": "Vietnam National Champion League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "21/12_19:15_hanoi_namdinh"
+        },
+        {
           "name": "⚽ [18:00 21/12] Shb Da Nang Vs Cong An Ha Noi Fc (BLV Gà Siêu Son) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/306290.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/0402fbeb5c375de21ee74f868d2b5f0b.png",
@@ -484,16 +494,6 @@
           "competition": "Saudi Arabia Division 1",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "21/12_19:00_albukayriyah_aljeel"
-        },
-        {
-          "name": "⚽ [19:15 21/12] Hanoi Fc Vs Thep Xanh Nam Dinh Fc (BLV Gà Siêu Gáy) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/0402fbeb5c375de21ee74f868d2b5f0b.png",
-          "home_logo": "https://img.cltvap.cc/football/team/7146224d9ef4e5d2eb712b4e71bdfaa4.png",
-          "away_logo": "https://img.cltvap.cc/football/team/bc5db4dd418cb566a4475649876b55bb.png",
-          "competition": "Vietnam National Champion League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "21/12_19:15_hanoi_namdinh"
         },
         {
           "name": "⚽ [19:25 21/12] Al Orobah Fc Vs Al Wehda Mecca (BLV Gà Siêu Péo) - Gà Vàng",
@@ -971,62 +971,6 @@
       "name": "F4K Sport",
       "channels": [
         {
-          "name": "🏀 [15:15 21/12] STA vs HEA (WILLOW FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rfdnkkirbc/out/v1/eec7c7ea0b5a40ae8c15562a1579b5f3/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187762/image",
-          "competition": "BBL",
-          "group": "F4K Sport",
-          "sport": "BASKETBALL"
-        },
-        {
-          "name": "🏀 [15:15 21/12] STA vs HEA (WILLOW ALT) - F4K Sport",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rfdnkkirbc/out/v1/eec7c7ea0b5a40ae8c15562a1579b5f3/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187762/image",
-          "competition": "BBL",
-          "group": "F4K Sport",
-          "sport": "BASKETBALL"
-        },
-        {
-          "name": "🏀 [15:15 21/12] STA vs HEA (SKY CRICKET FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS83YzEzYTUxNTc2YjlmZjI2MDFmMDhmNWQ1N2RkNTE2OS9pbmRleC5tM3U4P3M9dWlYRVMyZVB0N3hUcFFuYkp4bjdEZyZlPTIwNzQ2ODQ0NzQmc2NoZW1lPWh0dHBzIiwidWEiOiJNb3ppbGxhIn0.m3u8?exp=1797876000000&sig=L_NdldLCvtx-U7TtVtvIGN",
-          "logo": "https://img.sofascore.com/api/v1/team/187762/image",
-          "competition": "BBL",
-          "group": "F4K Sport",
-          "sport": "BASKETBALL"
-        },
-        {
-          "name": "🏀 [15:15 21/12] STA vs HEA (TEN SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3Rlbi1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1797876000000&sig=IIfBp2MFZSvEgazOmk7iJD",
-          "logo": "https://img.sofascore.com/api/v1/team/187762/image",
-          "competition": "BBL",
-          "group": "F4K Sport",
-          "sport": "BASKETBALL"
-        },
-        {
-          "name": "🏀 [15:15 21/12] STA vs HEA (PTV SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3B0di1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1797876000000&sig=yfzMaH3f2fR5i2M_acoZRi",
-          "logo": "https://img.sofascore.com/api/v1/team/187762/image",
-          "competition": "BBL",
-          "group": "F4K Sport",
-          "sport": "BASKETBALL"
-        },
-        {
-          "name": "🏀 [15:15 21/12] STA vs HEA (TAPMAD FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YWI4YWY4OTE1ZmM2MDBiMWUzZTk2ODNmMC8wMWExNGFiOTUzZGQxZWE1NDBhODFjMmI0MWI3NWYvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8ifQ.m3u8?exp=1797876000000&sig=MaxaD-KX2MFHHUiQc1MZb6",
-          "logo": "https://img.sofascore.com/api/v1/team/187762/image",
-          "competition": "BBL",
-          "group": "F4K Sport",
-          "sport": "BASKETBALL"
-        },
-        {
-          "name": "🏀 [15:15 21/12] STA vs HEA (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvSUlJSUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797876000000&sig=OgyV-o421OfQJPJG7ZZPF-",
-          "logo": "https://img.sofascore.com/api/v1/team/187762/image",
-          "competition": "BBL",
-          "group": "F4K Sport",
-          "sport": "BASKETBALL"
-        },
-        {
           "name": "🏈 [08:15 22/12] Chiefs vs Patriots (TSN SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/4422/image",
@@ -1082,7 +1026,7 @@
         },
         {
           "name": "🏈 [08:15 22/12] Chiefs vs Patriots (MAIN EVENT FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9hZG1pbjIuZm9ybWF0dXJhbWF4aS5jb20uYnIvYWJiaWVjYWRhYnJpLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwczovL3JveGllc3RyZWFtcy5pbmZvLyIsIm8iOiJodHRwczovL3JveGllc3RyZWFtcy5pbmZvIn0.m3u8?exp=1797876000000&sig=hKkij9cqKbiuGXIyB6rdoP",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9hZG1pbjIuZm9ybWF0dXJhbWF4aS5jb20uYnIvYWJiaWVjYWRhYnJpLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwczovL3JveGllc3RyZWFtcy5pbmZvLyIsIm8iOiJodHRwczovL3JveGllc3RyZWFtcy5pbmZvIn0.m3u8?exp=1797879600000&sig=WguMn3DblnuZmKWAs3Iy4i",
           "logo": "https://img.sofascore.com/api/v1/team/4422/image",
           "competition": "NFL",
           "group": "F4K Sport",
@@ -1091,7 +1035,7 @@
         },
         {
           "name": "🏈 [08:15 22/12] Chiefs vs Patriots (SportzX NFL HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxMzUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797876000000&sig=vnj9H3VNPobs-c7ekWqfTa",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxMzUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797879600000&sig=ev1_VQMnkRMg2Rqr-5OOYO",
           "logo": "https://img.sofascore.com/api/v1/team/4422/image",
           "competition": "NFL",
           "group": "F4K Sport",
@@ -1100,7 +1044,7 @@
         },
         {
           "name": "🏈 [08:15 22/12] Chiefs vs Patriots (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxMzIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797876000000&sig=CTAIINkjCocEZgPm5r_n2F",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxMzIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797879600000&sig=nBIwe3Sre93A4xiluHRXvJ",
           "logo": "https://img.sofascore.com/api/v1/team/4422/image",
           "competition": "NFL",
           "group": "F4K Sport",
@@ -1109,7 +1053,7 @@
         },
         {
           "name": "🏈 [08:15 22/12] Chiefs vs Patriots (SERVER 2 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxMzMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797876000000&sig=KZYRUtlESxQC1ohUU_kUZa",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxMzMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797879600000&sig=4d5p8Z14c26Yuqhnci-FqV",
           "logo": "https://img.sofascore.com/api/v1/team/4422/image",
           "competition": "NFL",
           "group": "F4K Sport",
@@ -1118,7 +1062,7 @@
         },
         {
           "name": "🏈 [08:15 22/12] Chiefs vs Patriots (SERVER 3 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxMzQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797876000000&sig=x6Jzjyn7-6b1oSbb0Fw6ca",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxMzQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797879600000&sig=CnVWg8yJRppPtpeEZby5o-",
           "logo": "https://img.sofascore.com/api/v1/team/4422/image",
           "competition": "NFL",
           "group": "F4K Sport",
@@ -1127,7 +1071,7 @@
         },
         {
           "name": "🏈 [08:15 22/12] Chiefs vs Patriots (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvTVBNUE1QQUFBQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797876000000&sig=0fCM98rH1LRmIMJq4cyZ63",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvTVBNUE1QQUFBQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1797879600000&sig=qNC6b2bQI9wuM5XuxLGrQt",
           "logo": "https://img.sofascore.com/api/v1/team/4422/image",
           "competition": "NFL",
           "group": "F4K Sport",
@@ -1136,12 +1080,39 @@
         },
         {
           "name": "🏈 [08:15 22/12] Chiefs vs Patriots (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvTVBNUE1QQUFBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797876000000&sig=rKanHyL1sv0tPKeX7pwB2n",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvTVBNUE1QQUFBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797879600000&sig=kE3Ut2hyjacsB27fqSmaEC",
           "logo": "https://img.sofascore.com/api/v1/team/4422/image",
           "competition": "NFL",
           "group": "F4K Sport",
           "sport": "NFL",
           "match_key": "22/12_08:15_chiefs_patriots"
+        },
+        {
+          "name": "🏆 [19:00 22/12] SA-W vs IND-W (WILLOW FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iy9x7xrriz/out/v1/cba0daec4b7c42cd89ff6ecf35d13b66/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/213118/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "22/12_19:00_indw_saw"
+        },
+        {
+          "name": "🏆 [19:00 22/12] SA-W vs IND-W (WILLOW ALT) - F4K Sport",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/iy9x7xrriz/out/v1/cba0daec4b7c42cd89ff6ecf35d13b66/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/213118/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "22/12_19:00_indw_saw"
+        },
+        {
+          "name": "🏆 [19:00 22/12] SA-W vs IND-W (HOTSTAR (IND)) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZldHYuaG90c3Rhci5jb20vbXAxL2dlYy1pbmRpYS0xNTQwMDY1NzgyL2ZjZTk1ODA5OWNhODRmYzNiOTgwZTY1MWE0YTY2OGE4L2luZGV4Lm1wZCIsInIiOiJodHRwczovL3d3dy5ob3RzdGFyLmNvbS8iLCJvIjoiaHR0cHM6Ly93d3cuaG90c3Rhci5jb20iLCJjIjoiaGRudGw9ZXhwPTE3OTY4ODg4NjR-YWNsPSUyZip-aWQ9NGQzYjdkZTA4OGVlYWVjMjIwN2JiZDk5M2M0NGRkOWF-ZGF0YT1oZG50bH5obWFjPWUzZTE1ODBiMDg3YzE1M2ZlZTZhNDcwNzc4MWQwOWMwNWI0MzBhNjdiZDlmZWNjY2Y4YmExZDYyNWQwNDAwZjgifQ.mpd?exp=1797879600000&sig=rccPPS7X7mBDs4QPP1Up_2",
+          "logo": "https://img.sofascore.com/api/v1/team/213118/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "22/12_19:00_indw_saw"
         }
       ]
     },
@@ -1499,7 +1470,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 21/12] KCC Egis vs LG Sakers (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797857471-0-0-296c887e1d322c18e4bf5dc11787495f",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797858371-0-0-cefb684befac4839871c2b749ce3fdf6",
           "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
           "competition": "KBL",
           "group": "🐿️ SocoLive",
@@ -1507,7 +1478,7 @@
         },
         {
           "name": "⚽ [LIVE 21/12] Fujian vs Nanjing Tongxi (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797857471-0-0-54adfc93b976acc25bec5a5b06856fdd",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797858371-0-0-7c4ef849ab8e311f7b07c8e91868cd6c",
           "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
           "competition": "CBA",
           "group": "🐿️ SocoLive",
@@ -1515,7 +1486,7 @@
         },
         {
           "name": "⚽ [LIVE 21/12] Al Jeel vs Al Bukayriyah (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797857471-0-0-f8c94c33b9f7838f1ba534285bda95f6",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797858371-0-0-b6ee1e2f586dc86f69309c310018063a",
           "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
           "competition": "KSA D1",
           "group": "🐿️ SocoLive",
