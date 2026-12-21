@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 06:32:26",
+  "updated_at": "2026-12-22 06:47:33",
   "live_events": [
     {
       "key": "22/12_07:00_nba_76ers_nba_hornets",
@@ -16,7 +16,7 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -27,6 +27,24 @@
           "group": "F4K Sport",
           "ref": "https://film4k.pl/",
           "sport": "NBA",
+          "match_key": "22/12_07:00_nba_76ers_nba_hornets"
+        },
+        {
+          "name": "🏀 [LIVE 22/12] Charlotte Hornets vs Philadelphia 76ers (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797900371-0-0-335e1a30e0678176d7cb6ba381768220",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "22/12_07:00_nba_76ers_nba_hornets"
+        },
+        {
+          "name": "🏀 [LIVE 22/12] Charlotte Hornets vs Philadelphia 76ers (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797900371-0-0-f8dd9c40ea3f7cf4a0941ba2222e6e4a",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
           "match_key": "22/12_07:00_nba_76ers_nba_hornets"
         }
       ],
@@ -48,7 +66,7 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -80,10 +98,51 @@
           "ref": "https://film4k.pl/",
           "sport": "NBA",
           "match_key": "22/12_07:00_nba_cavaliers_nba_knicks"
+        },
+        {
+          "name": "🏀 [LIVE 22/12] Cleveland Cavaliers vs New York Knicks (BLV ZERO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797900371-0-0-2c65692a7d96715e1055db05dc376f57",
+          "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "22/12_07:00_nba_cavaliers_nba_knicks"
         }
       ],
       "displayTitle": "🏀 [07:00 22/12] Cleveland Cavaliers vs New York Knicks",
       "number": 2
+    },
+    {
+      "key": "22/12_07:00_nba_kings_nba_magic",
+      "match_key": "22/12_07:00_nba_kings_nba_magic",
+      "c_home": "nba_magic",
+      "c_away": "nba_kings",
+      "homeTeam": "Orlando Magic",
+      "awayTeam": "Sacramento Kings",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+      "time": "07:00",
+      "date": "22/12",
+      "timestamp": 1797897600000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "🏀 [07:00 22/12] Magic vs Kings (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxODkvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797919200000&sig=MYRRFKmmCrg3bRVFKZtw4A",
+          "logo": "https://img.sofascore.com/api/v1/team/3437/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "22/12_07:00_nba_kings_nba_magic"
+        }
+      ],
+      "displayTitle": "🏀 [07:00 22/12] Orlando Magic vs Sacramento Kings",
+      "number": 3
     },
     {
       "key": "22/12_17:00_england_hatinh",
@@ -116,7 +175,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 22/12] England vs Ha Tinh",
-      "number": 3
+      "number": 4
     },
     {
       "key": "22/12_18:00_ninhbinh_viettel",
@@ -149,7 +208,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 22/12] Ninh Binh vs The Cong Viettel",
-      "number": 4
+      "number": 5
     },
     {
       "key": "23/12_03:00_intermilan_lazio",
@@ -182,7 +241,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 23/12] Inter Milan vs Lazio",
-      "number": 5
+      "number": 6
     }
   ],
   "source_groups": [
@@ -845,6 +904,15 @@
           "match_key": "22/12_07:00_nba_cavaliers_nba_knicks"
         },
         {
+          "name": "🏀 [07:00 22/12] Magic vs Kings (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxODkvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797919200000&sig=MYRRFKmmCrg3bRVFKZtw4A",
+          "logo": "https://img.sofascore.com/api/v1/team/3437/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "22/12_07:00_nba_kings_nba_magic"
+        },
+        {
           "name": "🏆 [07:00 22/12] Florida vs Florida A&M (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxODYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797919200000&sig=wbFYaOX1HTIVuQA_G-KmvG",
           "logo": "https://img.sofascore.com/api/v1/team/41197/image",
@@ -883,6 +951,15 @@
         {
           "name": "🏒 [07:00 22/12] Flyers vs Blue Jackets (SERVER 2 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxOTYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797919200000&sig=UKH5eIyXt4_VdVvcM9AMqO",
+          "logo": "https://img.sofascore.com/api/v1/team/3699/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "22/12_07:00_bluejackets_flyers"
+        },
+        {
+          "name": "🏒 [07:00 22/12] Flyers vs Blue Jackets (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS84MGQwOGFlZS02ZjQ3LTRlN2UtYjdlMS0xNjVmZTFhNzQyOWMvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1797919200000&sig=S4RX0kE691BcsWgxWB4i0D",
           "logo": "https://img.sofascore.com/api/v1/team/3699/image",
           "competition": "NHL",
           "group": "F4K Sport",
@@ -1032,6 +1109,35 @@
           "group": "F4K Sport",
           "sport": "OTHER_SPORT",
           "match_key": "22/12_20:30_ind_sl"
+        }
+      ]
+    },
+    {
+      "name": "🐿️ SocoLive",
+      "channels": [
+        {
+          "name": "🏀 [LIVE 22/12] Charlotte Hornets vs Philadelphia 76ers (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797900371-0-0-335e1a30e0678176d7cb6ba381768220",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "22/12_07:00_nba_76ers_nba_hornets"
+        },
+        {
+          "name": "🏀 [LIVE 22/12] Cleveland Cavaliers vs New York Knicks (BLV ZERO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797900371-0-0-2c65692a7d96715e1055db05dc376f57",
+          "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "22/12_07:00_nba_cavaliers_nba_knicks"
+        },
+        {
+          "name": "🏀 [LIVE 22/12] Charlotte Hornets vs Philadelphia 76ers (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797900371-0-0-f8dd9c40ea3f7cf4a0941ba2222e6e4a",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "22/12_07:00_nba_76ers_nba_hornets"
         }
       ]
     }
