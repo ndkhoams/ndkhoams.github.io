@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-22 06:17:21",
+  "updated_at": "2026-12-22 06:32:26",
   "live_events": [
+    {
+      "key": "22/12_07:00_nba_76ers_nba_hornets",
+      "match_key": "22/12_07:00_nba_76ers_nba_hornets",
+      "c_home": "nba_hornets",
+      "c_away": "nba_76ers",
+      "homeTeam": "Charlotte Hornets",
+      "awayTeam": "Philadelphia 76ers",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+      "time": "07:00",
+      "date": "22/12",
+      "timestamp": 1797897600000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "🏀 [07:00 22/12] Hornets vs 76ers (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxOTgvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797919200000&sig=6C0lhjMg42DkHf8YShItFh",
+          "logo": "https://img.sofascore.com/api/v1/team/3430/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "22/12_07:00_nba_76ers_nba_hornets"
+        }
+      ],
+      "displayTitle": "🏀 [07:00 22/12] Charlotte Hornets vs Philadelphia 76ers",
+      "number": 1
+    },
     {
       "key": "22/12_07:00_nba_cavaliers_nba_knicks",
       "match_key": "22/12_07:00_nba_cavaliers_nba_knicks",
@@ -28,10 +60,30 @@
           "ref": "https://film4k.pl/",
           "sport": "NBA",
           "match_key": "22/12_07:00_nba_cavaliers_nba_knicks"
+        },
+        {
+          "name": "🏀 [07:00 22/12] Cavaliers vs Knicks (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMyMDAvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797919200000&sig=tH46ZOrVy_mbeK603Tkfgm",
+          "logo": "https://img.sofascore.com/api/v1/team/3432/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "22/12_07:00_nba_cavaliers_nba_knicks"
+        },
+        {
+          "name": "🏀 [07:00 22/12] Cavaliers vs Knicks (SERVER 2 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxOTUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797919200000&sig=2kXtO0FPTy8An2vXHMFTWF",
+          "logo": "https://img.sofascore.com/api/v1/team/3432/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "22/12_07:00_nba_cavaliers_nba_knicks"
         }
       ],
       "displayTitle": "🏀 [07:00 22/12] Cleveland Cavaliers vs New York Knicks",
-      "number": 1
+      "number": 2
     },
     {
       "key": "22/12_17:00_england_hatinh",
@@ -64,7 +116,7 @@
         }
       ],
       "displayTitle": "⚽ [17:00 22/12] England vs Ha Tinh",
-      "number": 2
+      "number": 3
     },
     {
       "key": "22/12_18:00_ninhbinh_viettel",
@@ -97,7 +149,7 @@
         }
       ],
       "displayTitle": "⚽ [18:00 22/12] Ninh Binh vs The Cong Viettel",
-      "number": 3
+      "number": 4
     },
     {
       "key": "23/12_03:00_intermilan_lazio",
@@ -130,7 +182,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 23/12] Inter Milan vs Lazio",
-      "number": 4
+      "number": 5
     }
   ],
   "source_groups": [
@@ -728,8 +780,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/34615/image",
           "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "22/12_04:00_detroit_michigan"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [04:00 22/12] San Francisco vs Tulsa (SERVER 1 HD) - F4K Sport",
@@ -737,8 +788,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/86608/image",
           "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "22/12_04:00_sanfrancisco_tulsa"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [06:00 22/12] Purdue vs California Baptist (SERVER 1 HD) - F4K Sport",
@@ -759,6 +809,15 @@
           "match_key": "22/12_06:30_gwashington_utahstate"
         },
         {
+          "name": "🏀 [07:00 22/12] Hornets vs 76ers (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxOTgvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797919200000&sig=6C0lhjMg42DkHf8YShItFh",
+          "logo": "https://img.sofascore.com/api/v1/team/3430/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "22/12_07:00_nba_76ers_nba_hornets"
+        },
+        {
           "name": "🏀 [07:00 22/12] Cavaliers vs Knicks (TSN SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/3432/image",
@@ -768,6 +827,33 @@
           "match_key": "22/12_07:00_nba_cavaliers_nba_knicks"
         },
         {
+          "name": "🏀 [07:00 22/12] Cavaliers vs Knicks (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMyMDAvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797919200000&sig=tH46ZOrVy_mbeK603Tkfgm",
+          "logo": "https://img.sofascore.com/api/v1/team/3432/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "22/12_07:00_nba_cavaliers_nba_knicks"
+        },
+        {
+          "name": "🏀 [07:00 22/12] Cavaliers vs Knicks (SERVER 2 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxOTUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797919200000&sig=2kXtO0FPTy8An2vXHMFTWF",
+          "logo": "https://img.sofascore.com/api/v1/team/3432/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "22/12_07:00_nba_cavaliers_nba_knicks"
+        },
+        {
+          "name": "🏆 [07:00 22/12] Florida vs Florida A&M (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxODYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797919200000&sig=wbFYaOX1HTIVuQA_G-KmvG",
+          "logo": "https://img.sofascore.com/api/v1/team/41197/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "22/12_07:00_florida_floridaam"
+        },
+        {
           "name": "🏒 [07:00 22/12] Panthers vs Blues (PREMIER SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/3687/image",
@@ -775,6 +861,33 @@
           "group": "F4K Sport",
           "sport": "HOCKEY",
           "match_key": "22/12_07:00_blues_panthers"
+        },
+        {
+          "name": "🏒 [07:00 22/12] Panthers vs Blues (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxOTQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797919200000&sig=VyrBMDOB7FAou9PwRoplol",
+          "logo": "https://img.sofascore.com/api/v1/team/3687/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "22/12_07:00_blues_panthers"
+        },
+        {
+          "name": "🏒 [07:00 22/12] Flyers vs Blue Jackets (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxOTcvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797919200000&sig=1Hml7ODzzIuCCNotttoFYQ",
+          "logo": "https://img.sofascore.com/api/v1/team/3699/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "22/12_07:00_bluejackets_flyers"
+        },
+        {
+          "name": "🏒 [07:00 22/12] Flyers vs Blue Jackets (SERVER 2 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMxOTYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797919200000&sig=UKH5eIyXt4_VdVvcM9AMqO",
+          "logo": "https://img.sofascore.com/api/v1/team/3699/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "22/12_07:00_bluejackets_flyers"
         },
         {
           "name": "🏈 [08:15 22/12] Chiefs vs Patriots (TSN SPORTS FHD) - F4K Sport",
