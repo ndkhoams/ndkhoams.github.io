@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 17:33:54",
+  "updated_at": "2026-12-22 17:48:55",
   "live_events": [
     {
       "key": "22/12_17:00_england_hatinh",
@@ -82,7 +82,7 @@
       "league": "VLEAGUE",
       "leagueName": "V-League 1",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_vleague",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -130,7 +130,7 @@
           "match_key": "22/12_18:00_ninhbinh_viettel"
         }
       ],
-      "displayTitle": "⚽ [18:00 22/12] Ninh Binh vs The Cong Viettel",
+      "displayTitle": "🔴 [18:00 22/12] Ninh Binh vs The Cong Viettel",
       "number": 2
     },
     {
@@ -180,36 +180,6 @@
           "competition": "Vietnam National Champion League",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "22/12_17:00_england_hatinh"
-        },
-        {
-          "name": "⚽ [15:30 22/12] Java United Fc Vs Pss Sleman (BLV Gà Siêu Kiêu) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/741294.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/b1e228ad69b6a2c235047e0a13ceb391.png",
-          "home_logo": "https://img.cltvap.cc/football/team/ea7dbf964cabadda453a005b21ba87b5.png",
-          "away_logo": "https://img.cltvap.cc/football/team/20bf90d9a55ef5dc4a503754db3f8b49.png",
-          "competition": "Indonesian Super League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "22/12_15:30_javaunited_psssleman"
-        },
-        {
-          "name": "⚽ [15:30 22/12] Dewa United Fc Vs Bali United (BLV Gà Siêu Tồ) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/b1e228ad69b6a2c235047e0a13ceb391.png",
-          "home_logo": "https://img.cltvap.cc/football/team/76db1148a0e8a7c8e98ab05814cab691.png",
-          "away_logo": "https://img.cltvap.cc/football/team/09fe2ecf88f68970da755f8655d5da8a.png",
-          "competition": "Indonesian Super League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "22/12_15:30_baliunited_dewaunited"
-        },
-        {
-          "name": "⚽ [15:30 22/12] Psim Yogyakarta Vs Garudayaksa Fc (BLV Gà Siêu Son) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/306290.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/b1e228ad69b6a2c235047e0a13ceb391.png",
-          "home_logo": "https://img.cltvap.cc/football/team/1a64731cd883e9d734e29a83301ea849.png",
-          "away_logo": "https://img.cltvap.cc/football/team/015df51660b2918c97305936453e454c.png",
-          "competition": "Indonesian Super League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "22/12_15:30_garudayaksa_psimyogyakarta"
         },
         {
           "name": "⚽ [18:00 22/12] Rayong Fc Vs Sisaket United (BLV Gà Ô Long) - Gà Vàng",
@@ -762,8 +732,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187764/image",
           "competition": "BBL",
           "group": "F4K Sport",
-          "sport": "BASKETBALL",
-          "match_key": "22/12_15:15_ren_six"
+          "sport": "BASKETBALL"
         },
         {
           "name": "🏀 [15:15 22/12] SIX vs REN (WILLOW ALT) - F4K Sport",
@@ -771,8 +740,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187764/image",
           "competition": "BBL",
           "group": "F4K Sport",
-          "sport": "BASKETBALL",
-          "match_key": "22/12_15:15_ren_six"
+          "sport": "BASKETBALL"
         },
         {
           "name": "🏀 [15:15 22/12] SIX vs REN (SKY CRICKET FHD) - F4K Sport",
@@ -780,8 +748,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187764/image",
           "competition": "BBL",
           "group": "F4K Sport",
-          "sport": "BASKETBALL",
-          "match_key": "22/12_15:15_ren_six"
+          "sport": "BASKETBALL"
         },
         {
           "name": "🏀 [15:15 22/12] SIX vs REN (TEN SPORTS HD) - F4K Sport",
@@ -789,8 +756,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187764/image",
           "competition": "BBL",
           "group": "F4K Sport",
-          "sport": "BASKETBALL",
-          "match_key": "22/12_15:15_ren_six"
+          "sport": "BASKETBALL"
         },
         {
           "name": "🏀 [15:15 22/12] SIX vs REN (PTV SPORTS HD) - F4K Sport",
@@ -798,8 +764,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187764/image",
           "competition": "BBL",
           "group": "F4K Sport",
-          "sport": "BASKETBALL",
-          "match_key": "22/12_15:15_ren_six"
+          "sport": "BASKETBALL"
         },
         {
           "name": "🏀 [15:15 22/12] SIX vs REN (TAPMAD FHD) - F4K Sport",
@@ -807,8 +772,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187764/image",
           "competition": "BBL",
           "group": "F4K Sport",
-          "sport": "BASKETBALL",
-          "match_key": "22/12_15:15_ren_six"
+          "sport": "BASKETBALL"
         },
         {
           "name": "🏀 [15:15 22/12] SIX vs REN (SandBrix HD) - F4K Sport",
@@ -816,8 +780,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187764/image",
           "competition": "BBL",
           "group": "F4K Sport",
-          "sport": "BASKETBALL",
-          "match_key": "22/12_15:15_ren_six"
+          "sport": "BASKETBALL"
         },
         {
           "name": "🏆 [19:00 22/12] SA-W vs IND-W (WILLOW FHD) - F4K Sport",
@@ -1124,16 +1087,16 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "⚽ [LIVE 22/12] Dewa United FC vs Bali United (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797939191-0-0-ab67c98de0ab785483e18e6b4db8ad0f",
+          "name": "⚽ [LIVE 22/12] Braga U23 vs Estrela FC U23 (BLV TẠ BIÊN GIỚI) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797940091-0-0-033839a110da68ccae563b4a6659feab",
           "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
-          "competition": "IDN D1",
+          "competition": "POR LRU23",
           "group": "🐿️ SocoLive",
-          "match_key": "22/12_15:30_baliunited_dewaunited"
+          "match_key": "22/12_LIVE_bragau23_youth_estrelau23_youth"
         },
         {
           "name": "⚽ [LIVE 22/12] Seoul Thunders vs Mobis Phoebus (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1797939191-0-0-a0a961deab3db3255f06c6d326633b70",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1797940091-0-0-43af91461d9472867cc98d629e737f3f",
           "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "KBL",
           "group": "🐿️ SocoLive",
@@ -1141,7 +1104,7 @@
         },
         {
           "name": "⚽ [LIVE 22/12] Seoul Thunders vs Mobis Phoebus (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797939191-0-0-9ad8886ff15006ad68e9d84147dfc0fb",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797940091-0-0-8ce8b8e8eb61361a4c9154be129f4027",
           "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
           "competition": "KBL",
           "group": "🐿️ SocoLive",
