@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 06:34:48",
+  "updated_at": "2026-12-23 06:49:48",
   "live_events": [
     {
       "key": "23/12_07:00_nba_raptors_nba_wizards",
@@ -16,12 +16,22 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
           "name": "🏀 [07:00 23/12] Wizards vs Raptors (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMyODUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798005600000&sig=TfJJGQBdiiFhVS4k3ZyuvL",
+          "logo": "https://img.sofascore.com/api/v1/team/3431/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "23/12_07:00_nba_raptors_nba_wizards"
+        },
+        {
+          "name": "🏀 [07:00 23/12] Wizards vs Raptors (SERVER 2 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzMDcvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798005600000&sig=lUeeI4Aacjj5Hh98HlN_WE",
           "logo": "https://img.sofascore.com/api/v1/team/3431/image",
           "competition": "NBA",
           "group": "F4K Sport",
@@ -45,6 +55,33 @@
           "competition": "",
           "group": "⚡ Cola TV",
           "ref": "https://tqm-mos.com/",
+          "match_key": "23/12_07:00_nba_raptors_nba_wizards"
+        },
+        {
+          "name": "🏀 [LIVE 23/12] Washington Wizards vs Toronto Raptors (BLV HUNTER) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1797986951-0-0-bac5b73e5d91adcd03c875bdfb774ff5",
+          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "23/12_07:00_nba_raptors_nba_wizards"
+        },
+        {
+          "name": "🏀 [LIVE 23/12] Washington Wizards vs Toronto Raptors (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797986951-0-0-5a751b2b0c573a4f15ce8faefca02765",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "23/12_07:00_nba_raptors_nba_wizards"
+        },
+        {
+          "name": "🏀 [LIVE 23/12] Washington Wizards vs Toronto Raptors (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797986951-0-0-5fa2bd49a741026fe8339cdf1246790c",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
           "match_key": "23/12_07:00_nba_raptors_nba_wizards"
         }
       ],
@@ -776,6 +813,15 @@
         {
           "name": "🏀 [07:00 23/12] Wizards vs Raptors (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMyODUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798005600000&sig=TfJJGQBdiiFhVS4k3ZyuvL",
+          "logo": "https://img.sofascore.com/api/v1/team/3431/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "23/12_07:00_nba_raptors_nba_wizards"
+        },
+        {
+          "name": "🏀 [07:00 23/12] Wizards vs Raptors (SERVER 2 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzMDcvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798005600000&sig=lUeeI4Aacjj5Hh98HlN_WE",
           "logo": "https://img.sofascore.com/api/v1/team/3431/image",
           "competition": "NBA",
           "group": "F4K Sport",
@@ -1577,6 +1623,35 @@
           "competition": "",
           "group": "⚡ Vua Sân Cỏ TV",
           "match_key": "23/12_22:35_ajman_alwasl"
+        }
+      ]
+    },
+    {
+      "name": "🐿️ SocoLive",
+      "channels": [
+        {
+          "name": "🏀 [LIVE 23/12] Washington Wizards vs Toronto Raptors (BLV HUNTER) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1797986951-0-0-bac5b73e5d91adcd03c875bdfb774ff5",
+          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "23/12_07:00_nba_raptors_nba_wizards"
+        },
+        {
+          "name": "🏀 [LIVE 23/12] Washington Wizards vs Toronto Raptors (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797986951-0-0-5a751b2b0c573a4f15ce8faefca02765",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "23/12_07:00_nba_raptors_nba_wizards"
+        },
+        {
+          "name": "🏀 [LIVE 23/12] Washington Wizards vs Toronto Raptors (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797986951-0-0-5fa2bd49a741026fe8339cdf1246790c",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "23/12_07:00_nba_raptors_nba_wizards"
         }
       ]
     }
