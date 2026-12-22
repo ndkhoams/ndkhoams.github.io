@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 02:34:41",
+  "updated_at": "2026-12-23 02:49:40",
   "live_events": [
     {
       "key": "23/12_03:00_intermilan_lazio",
@@ -16,7 +16,7 @@
       "league": "SERIE_A",
       "leagueName": "Serie A",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_seriea",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -32,7 +32,7 @@
         },
         {
           "name": "⚽ [03:00 23/12] Inter vs Lazio (PREMIER SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2697/image",
           "competition": "Supercoppa Italiana",
           "group": "F4K Sport",
@@ -42,6 +42,24 @@
         {
           "name": "⚽ [03:00 23/12] Inter vs Lazio (D SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2697/image",
+          "competition": "Supercoppa Italiana",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "23/12_03:00_intermilan_lazio"
+        },
+        {
+          "name": "⚽ [03:00 23/12] Inter vs Lazio (ITALIA1 SPORTS FHD) - F4K Sport",
+          "url": "https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2697/image",
+          "competition": "Supercoppa Italiana",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "23/12_03:00_intermilan_lazio"
+        },
+        {
+          "name": "⚽ [03:00 23/12] Inter vs Lazio (SPORT1 CZ FHD) - F4K Sport",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2697/image",
           "competition": "Supercoppa Italiana",
           "group": "F4K Sport",
@@ -155,7 +173,7 @@
         },
         {
           "name": "⚽ [LIVE 23/12] Inter Milan vs Lazio (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797971651-0-0-7d0c56004135eb9108e1be1ab824e932",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797972491-0-0-c79a0b84b65537d803248667961e1f46",
           "logo": "https://sta.vnres.co/file/common/20261220/1a5f61131a062b9601fa1d9a04a3121c.jpg",
           "competition": "ITA SC",
           "group": "🐿️ SocoLive",
@@ -163,7 +181,7 @@
           "match_key": "23/12_03:00_intermilan_lazio"
         }
       ],
-      "displayTitle": "⚽ [03:00 23/12] Inter Milan vs Lazio",
+      "displayTitle": "🔴 [03:00 23/12] Inter Milan vs Lazio",
       "number": 1
     },
     {
@@ -362,14 +380,14 @@
       "name": "🐔 Gà Vàng / Tiếu Lâm",
       "channels": [
         {
-          "name": "⚽ [00:30 23/12] Fenerbahce Vs Erzincanspor (BLV Gà Siêu Quậy) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/931452.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/df788219029240c7d067b3e9c69cc56e.png",
-          "home_logo": "https://img.cltvap.cc/football/team/dff00f1fd4a7dd2feac000b462416867.png",
-          "away_logo": "https://img.cltvap.cc/football/team/f247ead91b0cc77ee8027ee7771d3e26.png",
-          "competition": "Turkish Cup",
+          "name": "⚽ [03:00 23/12] Inter Milan Vs Lazio (BLV Gà Siêu Ngố) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/a9ee6c3bd224a7be9d7d117167e3c0e4.png",
+          "home_logo": "https://img.cltvap.cc/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png",
+          "away_logo": "https://img.cltvap.cc/football/team/a7d8df44da2f4c73a00009220fcd94a4.png",
+          "competition": "EA SPORTS FC Supercup",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "23/12_00:30_erzincanspor_fenerbahce"
+          "match_key": "23/12_03:00_intermilan_lazio"
         },
         {
           "name": "⚽ [01:45 23/12] Sporting Braga Vs Viseu (BLV Gà Siêu Kiêu) - Gà Vàng",
@@ -410,16 +428,6 @@
           "competition": "Egyptian Premier League",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "23/12_01:00_bankelahly_olympicelqanal"
-        },
-        {
-          "name": "⚽ [03:00 23/12] Inter Milan Vs Lazio (BLV Gà Siêu Ngố) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/a9ee6c3bd224a7be9d7d117167e3c0e4.png",
-          "home_logo": "https://img.cltvap.cc/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png",
-          "away_logo": "https://img.cltvap.cc/football/team/a7d8df44da2f4c73a00009220fcd94a4.png",
-          "competition": "EA SPORTS FC Supercup",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "23/12_03:00_intermilan_lazio"
         },
         {
           "name": "⚽ [03:45 23/12] Sporting Cp Vs Estoril (BLV Gà Siêu Bệu) - Gà Vàng",
@@ -945,22 +953,6 @@
           "sport": "OTHER_SPORT"
         },
         {
-          "name": "⚽ [00:30 23/12] Fenerbahçe vs 24 Erzincanspor (SportDigital Fussball) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/3052/image",
-          "competition": "Türkiye Kupası",
-          "group": "F4K Sport",
-          "match_key": "23/12_00:30_erzincanspor_fenerbahce"
-        },
-        {
-          "name": "⚽ [00:30 23/12] Fenerbahçe vs 24 Erzincanspor (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvRlRUVEFBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797991200000&sig=34DThF8hfEaijA0ulTwbd3",
-          "logo": "https://img.sofascore.com/api/v1/team/3052/image",
-          "competition": "Türkiye Kupası",
-          "group": "F4K Sport",
-          "match_key": "23/12_00:30_erzincanspor_fenerbahce"
-        },
-        {
           "name": "🏆 [01:00 23/12] New Hampshire vs Fairfield (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMyMzkvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1797991200000&sig=-GdEYjrc9_LOd8wNNenaIq",
           "logo": "https://img.sofascore.com/api/v1/team/101911/image",
@@ -1227,8 +1219,24 @@
           "match_key": "23/12_02:45_leytonorient_mansfield"
         },
         {
+          "name": "⚽ [00:30 23/12] Fenerbahçe vs 24 Erzincanspor (SportDigital Fussball) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3052/image",
+          "competition": "Türkiye Kupası",
+          "group": "F4K Sport",
+          "match_key": "23/12_00:30_24erzincanspor_fenerbahce"
+        },
+        {
+          "name": "⚽ [00:30 23/12] Fenerbahçe vs 24 Erzincanspor (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvRlRUVEFBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1797991200000&sig=34DThF8hfEaijA0ulTwbd3",
+          "logo": "https://img.sofascore.com/api/v1/team/3052/image",
+          "competition": "Türkiye Kupası",
+          "group": "F4K Sport",
+          "match_key": "23/12_00:30_24erzincanspor_fenerbahce"
+        },
+        {
           "name": "⚽ [03:00 23/12] Inter vs Lazio (PREMIER SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2697/image",
           "competition": "Supercoppa Italiana",
           "group": "F4K Sport",
@@ -1237,6 +1245,22 @@
         {
           "name": "⚽ [03:00 23/12] Inter vs Lazio (D SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2697/image",
+          "competition": "Supercoppa Italiana",
+          "group": "F4K Sport",
+          "match_key": "23/12_03:00_intermilan_lazio"
+        },
+        {
+          "name": "⚽ [03:00 23/12] Inter vs Lazio (ITALIA1 SPORTS FHD) - F4K Sport",
+          "url": "https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2697/image",
+          "competition": "Supercoppa Italiana",
+          "group": "F4K Sport",
+          "match_key": "23/12_03:00_intermilan_lazio"
+        },
+        {
+          "name": "⚽ [03:00 23/12] Inter vs Lazio (SPORT1 CZ FHD) - F4K Sport",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2697/image",
           "competition": "Supercoppa Italiana",
           "group": "F4K Sport",
@@ -1663,7 +1687,7 @@
           "logo": "https://media.chuoichientv.net/media/uploads/20250623_125650_26561183.png",
           "competition": "",
           "group": "⚡ Chuối Chiên TV",
-          "match_key": "23/12_00:30_erzincanspor_fenerbahce"
+          "match_key": "23/12_00:30_24erzincanspor_fenerbahce"
         },
         {
           "name": "⚽ [01:45 23/12] SC Braga vs Academico Viseu (BLV Chuối Già) [FHD] [hls] - Chuối Chiên TV",
@@ -1692,7 +1716,7 @@
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/fenerbahce-88",
           "competition": "",
           "group": "⚡ Bia Ôm TV",
-          "match_key": "23/12_00:30_erzincanspor_fenerbahce"
+          "match_key": "23/12_00:30_24erzincanspor_fenerbahce"
         },
         {
           "name": "⚽ [00:30 23/12] Fenerbahçe vs 24 Erzincanspor (BLV Lẩu Ếch) [hls] - Bia Ôm TV",
@@ -1700,7 +1724,7 @@
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/fenerbahce-88",
           "competition": "",
           "group": "⚡ Bia Ôm TV",
-          "match_key": "23/12_00:30_erzincanspor_fenerbahce"
+          "match_key": "23/12_00:30_24erzincanspor_fenerbahce"
         },
         {
           "name": "⚽ [00:30 23/12] Fenerbahçe vs 24 Erzincanspor (BLV TÔM CHIÊN) [hls] - Bia Ôm TV",
@@ -1708,7 +1732,7 @@
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/fenerbahce-88",
           "competition": "",
           "group": "⚡ Bia Ôm TV",
-          "match_key": "23/12_00:30_erzincanspor_fenerbahce"
+          "match_key": "23/12_00:30_24erzincanspor_fenerbahce"
         },
         {
           "name": "⚽ [01:45 23/12] Sporting Braga vs Academico Viseu (BLV Vịt Nướng) [hls] - Bia Ôm TV",
@@ -1753,7 +1777,7 @@
           "logo": "https://s8tvkc.top/wp-json/s8-image/c1bf2ee0-9054-4b1f-91cc-c747f71854d1",
           "competition": "",
           "group": "⚡ S8 TV",
-          "match_key": "23/12_00:30_erzincanspor_fenerbahce"
+          "match_key": "23/12_00:30_24erzincanspor_fenerbahce"
         },
         {
           "name": "⚽ [01:00 23/12] Fc Porto B vs Sporting CP B (BLV NGƯỜI THỎ) [hls] - S8 TV",
@@ -1821,7 +1845,7 @@
           "logo": "https://static.flashscore.com/res/image/data/drRgiLlC-llnQ8REs.png",
           "competition": "",
           "group": "⚡ Sao Kê TV",
-          "match_key": "23/12_00:30_erzincanspor_fenerbahce"
+          "match_key": "23/12_00:30_24erzincanspor_fenerbahce"
         },
         {
           "name": "⚽ [01:45 23/12] Braga vs Academico Viseu (BLV Ricky) [hls] - Sao Kê TV",
@@ -1858,7 +1882,7 @@
           "logo": "https://imgts.sportpulseapiz.com/football/team/56ypq3nhdpymd7o/image/small",
           "competition": "",
           "group": "⚡ Phá Làng TV",
-          "match_key": "23/12_00:30_erzincanspor_fenerbahce"
+          "match_key": "23/12_00:30_24erzincanspor_fenerbahce"
         },
         {
           "name": "⚽ [01:45 23/12] Sporting Braga vs Viseu (BLV LÝ LẠNH LÙNG) [geo] - Phá Làng TV",
@@ -2197,7 +2221,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 23/12] Inter Milan vs Lazio (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797971651-0-0-7d0c56004135eb9108e1be1ab824e932",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797972491-0-0-c79a0b84b65537d803248667961e1f46",
           "logo": "https://sta.vnres.co/file/common/20261220/1a5f61131a062b9601fa1d9a04a3121c.jpg",
           "competition": "ITA SC",
           "group": "🐿️ SocoLive",
