@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 20:34:12",
+  "updated_at": "2026-12-22 20:49:10",
   "live_events": [
     {
       "key": "23/12_03:00_intermilan_lazio",
@@ -33,6 +33,70 @@
       ],
       "displayTitle": "⚽ [03:00 23/12] Inter Milan vs Lazio",
       "number": 1
+    },
+    {
+      "key": "23/12_08:00_nba_pistons_nba_thunder",
+      "match_key": "23/12_08:00_nba_pistons_nba_thunder",
+      "c_home": "nba_thunder",
+      "c_away": "nba_pistons",
+      "homeTeam": "Oklahoma City Thunder",
+      "awayTeam": "Detroit Pistons",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+      "time": "08:00",
+      "date": "23/12",
+      "timestamp": 1797987600000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "🏀 [08:00 23/12] Thunder vs Pistons (TSN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3418/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "23/12_08:00_nba_pistons_nba_thunder"
+        }
+      ],
+      "displayTitle": "🏀 [08:00 23/12] Oklahoma City Thunder vs Detroit Pistons",
+      "number": 2
+    },
+    {
+      "key": "23/12_10:30_nba_mavericks_nba_warriors",
+      "match_key": "23/12_10:30_nba_mavericks_nba_warriors",
+      "c_home": "nba_warriors",
+      "c_away": "nba_mavericks",
+      "homeTeam": "Golden State Warriors",
+      "awayTeam": "Dallas Mavericks",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+      "time": "10:30",
+      "date": "23/12",
+      "timestamp": 1797996600000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "🏀 [10:30 23/12] Warriors vs Mavericks (TSN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3428/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
+        }
+      ],
+      "displayTitle": "🏀 [10:30 23/12] Golden State Warriors vs Dallas Mavericks",
+      "number": 3
     }
   ],
   "source_groups": [
@@ -650,6 +714,60 @@
           "group": "F4K Sport",
           "sport": "OTHER_SPORT",
           "match_key": "22/12_20:30_ind_sl"
+        },
+        {
+          "name": "🏆 [01:30 23/12] Miami Ohio vs Delaware (TSN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4311/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "23/12_01:30_delaware_miamiohio"
+        },
+        {
+          "name": "🏆 [05:00 23/12] Georgia Southern vs Toledo (TSN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/46394/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "23/12_05:00_georgia_toledo"
+        },
+        {
+          "name": "🏀 [08:00 23/12] Thunder vs Pistons (TSN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3418/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "23/12_08:00_nba_pistons_nba_thunder"
+        },
+        {
+          "name": "🏆 [08:30 23/12] Washington vs Arizona St. (TSN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4370/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "23/12_08:30_arizonast_washington"
+        },
+        {
+          "name": "🏆 [08:30 23/12] Washington vs Arizona St. (TSN 5 SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4370/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "23/12_08:30_arizonast_washington"
+        },
+        {
+          "name": "🏀 [10:30 23/12] Warriors vs Mavericks (TSN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3428/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
         }
       ]
     },
@@ -903,7 +1021,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 22/12] True Bangkok United vs Singha Chiangrai United (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797949991-0-0-a7dc6763f8991de397f7b1c458367ee8",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1797950891-0-0-eae441981a28312fafbcda08bbcd7d58",
           "logo": "https://sta.vnres.co/file/common/20261209/76126c480190c287854ec57f7c77391d.jpg",
           "competition": "THA PR",
           "group": "🐿️ SocoLive",
