@@ -1,201 +1,6 @@
 {
-  "updated_at": "2026-12-23 11:35:42",
-  "live_events": [
-    {
-      "key": "23/12_10:30_nba_mavericks_nba_warriors",
-      "match_key": "23/12_10:30_nba_mavericks_nba_warriors",
-      "c_home": "nba_warriors",
-      "c_away": "nba_mavericks",
-      "homeTeam": "Golden State Warriors",
-      "awayTeam": "Dallas Mavericks",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-      "time": "10:30",
-      "date": "23/12",
-      "timestamp": 1797996600000,
-      "league": "NBA",
-      "leagueName": "NBA",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "🏀 [10:30 23/12] Warriors vs Mavericks (TSN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/3428/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
-        },
-        {
-          "name": "🏀 [10:30 23/12] Warriors vs Mavericks (NBC SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/3428/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
-        },
-        {
-          "name": "🏀 [10:30 23/12] Warriors vs Mavericks (SKY SPORTS MIX) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/3428/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
-        },
-        {
-          "name": "🏀 [10:30 23/12] Warriors vs Mavericks (SKY TOP EVENT) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/3428/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
-        },
-        {
-          "name": "🏀 [10:30 23/12] Warriors vs Mavericks (MAVERICKS (IN-ARENA FHD)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX18yM0VUYTJRU3dUM01qU21tOWlKRlhXcGRXNkxKL3JlcC9wbGF5b3V0L2RlZmF1bHQvaGxzLWNsZWFyL3BsYXlsaXN0Lm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiJ9.m3u8?exp=1798023600000&sig=fPpn3zWwEDMjEuxEb0l5Aj",
-          "logo": "https://img.sofascore.com/api/v1/team/3428/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
-        },
-        {
-          "name": "🏀 [10:30 23/12] Warriors vs Mavericks (WARRIORS (IN-ARENA FHD)) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX18yeHB4ZlFDUlRtWmdQVm1lZlZSeTFNOUp4WG92L3JlcC9wbGF5b3V0L2RlZmF1bHQvaGxzLWNsZWFyL3BsYXlsaXN0Lm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiJ9.m3u8?exp=1798023600000&sig=sPIovph6bdps_yboYNlDYZ",
-          "logo": "https://img.sofascore.com/api/v1/team/3428/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
-        },
-        {
-          "name": "🏀 [10:30 23/12] Warriors vs Mavericks (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzMzYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798023600000&sig=GgRGNgvchaNPprRX-9h3WE",
-          "logo": "https://img.sofascore.com/api/v1/team/3428/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
-        },
-        {
-          "name": "🏀 [10:30 23/12] Warriors vs Mavericks (SERVER 2 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzMzUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798023600000&sig=gVuWYcexE1WoXEGLqQBr6R",
-          "logo": "https://img.sofascore.com/api/v1/team/3428/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
-        },
-        {
-          "name": "🏀 [10:30 23/12] Warriors vs Mavericks (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS9iNjkzMTJiOC0wNjA0LTQxZWEtYTQ4MS1lZGY5ZjEzMjRkZWIvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798023600000&sig=p3hVoZZUAFa_Lei5qF5h_B",
-          "logo": "https://img.sofascore.com/api/v1/team/3428/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
-        },
-        {
-          "name": "🏀 [10:30 23/12] Warriors vs Mavericks (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvQkREREEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1798023600000&sig=HjbNQQ2BrLYulk7LjHvXz6",
-          "logo": "https://img.sofascore.com/api/v1/team/3428/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
-        },
-        {
-          "name": "🏀 [10:30 23/12] Golden State Warriors vs Dallas Mavericks (BLV Cozy) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/87379114.m3u8",
-          "logo": "https://img.cltvap.cc/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
-        },
-        {
-          "name": "🏀 [10:30 23/12] Golden State Warriors vs Dallas Mavericks (BLV Cozy) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/87379114_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
-        },
-        {
-          "name": "🏀 [LIVE 23/12] Golden State Warriors vs Dallas Mavericks (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798004111-0-0-f72818c85a25581aa6a792e28859ada7",
-          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
-        },
-        {
-          "name": "🏀 [LIVE 23/12] Golden State Warriors vs Dallas Mavericks (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798004111-0-0-001eb4c987b058df62f81b64846f3466",
-          "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
-        },
-        {
-          "name": "🏀 [LIVE 23/12] Golden State Warriors vs Dallas Mavericks (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798004111-0-0-8c0c9f3b86258db6cc6545cd48203d0d",
-          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
-        },
-        {
-          "name": "🏀 [LIVE 23/12] Golden State Warriors vs Dallas Mavericks (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798004111-0-0-50fd9c123dd867811ce4258a72c96dec",
-          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
-        },
-        {
-          "name": "🏀 [LIVE 23/12] Golden State Warriors vs Dallas Mavericks (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798004111-0-0-6b7c33ff74cc659c64258c2c1e3656b6",
-          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
-        },
-        {
-          "name": "🏀 [LIVE 23/12] Golden State Warriors vs Dallas Mavericks (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798004111-0-0-54a34bfae381853584ac588effc9c0cd",
-          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
-        }
-      ],
-      "displayTitle": "🏀 [10:30 23/12] Golden State Warriors vs Dallas Mavericks",
-      "number": 1
-    }
-  ],
+  "updated_at": "2026-12-23 11:50:43",
+  "live_events": [],
   "source_groups": [
     {
       "name": "🐔 Gà Vàng / Tiếu Lâm",
@@ -631,6 +436,16 @@
           "match_key": "24/12_19:50_alnasrdubai_khorfakkanssc"
         },
         {
+          "name": "⚽ [20:00 24/12] Olympique De Beja Vs Cs Sfaxien (BLV Gà Siêu Bệu) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/289650.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/80aaf16223e2a65117713ef4fcfb5842.png",
+          "home_logo": "https://img.cltvap.cc/football/team/41c77ffca92885bc3f98f8a76f4698b3.png",
+          "away_logo": "https://img.cltvap.cc/football/team/419779fb131ca2e6f4db1e8cb81fbbbb.png",
+          "competition": "Tunisian Professional League 1",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "24/12_20:00_cssfaxien_debeja"
+        },
+        {
           "name": "⚽ [20:00 24/12] Al Kahraba Club Vs Mosul Fc (BLV Gà Siêu Tốc) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/307240.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/0504b24f98f8c083439816864fcf485c.png",
@@ -706,21 +521,12 @@
       "name": "F4K Sport",
       "channels": [
         {
-          "name": "🏆 [05:00 23/12] NZ-W vs BAN-W (TNT SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/213115/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
           "name": "🏒 [09:30 23/12] Ducks vs Golden Knights (PREMIER SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/3675/image",
           "competition": "NHL",
           "group": "F4K Sport",
-          "sport": "HOCKEY",
-          "match_key": "23/12_09:30_ducks_goldenknights"
+          "sport": "HOCKEY"
         },
         {
           "name": "🏒 [09:30 23/12] Ducks vs Golden Knights (SportzX NHL HD) - F4K Sport",
@@ -728,8 +534,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3675/image",
           "competition": "NHL",
           "group": "F4K Sport",
-          "sport": "HOCKEY",
-          "match_key": "23/12_09:30_ducks_goldenknights"
+          "sport": "HOCKEY"
         },
         {
           "name": "🏒 [09:30 23/12] Ducks vs Golden Knights (SERVER 1 HD) - F4K Sport",
@@ -737,8 +542,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3675/image",
           "competition": "NHL",
           "group": "F4K Sport",
-          "sport": "HOCKEY",
-          "match_key": "23/12_09:30_ducks_goldenknights"
+          "sport": "HOCKEY"
         },
         {
           "name": "🏒 [09:30 23/12] Ducks vs Golden Knights (FHD QUALITY) - F4K Sport",
@@ -746,8 +550,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3675/image",
           "competition": "NHL",
           "group": "F4K Sport",
-          "sport": "HOCKEY",
-          "match_key": "23/12_09:30_ducks_goldenknights"
+          "sport": "HOCKEY"
         },
         {
           "name": "🏒 [09:40 23/12] Kraken vs Sharks (SportzX NHL HD) - F4K Sport",
@@ -791,8 +594,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3428/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [10:30 23/12] Warriors vs Mavericks (NBC SPORTS FHD) - F4K Sport",
@@ -800,8 +602,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3428/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [10:30 23/12] Warriors vs Mavericks (SKY SPORTS MIX) - F4K Sport",
@@ -809,8 +610,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3428/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [10:30 23/12] Warriors vs Mavericks (SKY TOP EVENT) - F4K Sport",
@@ -818,8 +618,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3428/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [10:30 23/12] Warriors vs Mavericks (MAVERICKS (IN-ARENA FHD)) - F4K Sport",
@@ -827,8 +626,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3428/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [10:30 23/12] Warriors vs Mavericks (WARRIORS (IN-ARENA FHD)) - F4K Sport",
@@ -836,8 +634,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3428/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [10:30 23/12] Warriors vs Mavericks (SERVER 1 HD) - F4K Sport",
@@ -845,8 +642,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3428/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [10:30 23/12] Warriors vs Mavericks (SERVER 2 HD) - F4K Sport",
@@ -854,8 +650,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3428/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [10:30 23/12] Warriors vs Mavericks (HD QUALITY) - F4K Sport",
@@ -863,8 +658,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3428/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [10:30 23/12] Warriors vs Mavericks (LOW QUALITY) - F4K Sport",
@@ -872,48 +666,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3428/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
-        },
-        {
-          "name": "🏆 [08:30 23/12] Washington vs Arizona St. (TSN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/4370/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [08:30 23/12] Washington vs Arizona St. (TSN 5 SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/4370/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [08:30 23/12] Washington vs Arizona St. (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzMjIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798023600000&sig=rR9WOtf8lB6L2CLahkPKPf",
-          "logo": "https://img.sofascore.com/api/v1/team/4370/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [08:30 23/12] Washington vs Arizona St. (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvc3Nzc3NhLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798023600000&sig=2gUi8kZuUAyFNd1ooYi_0A",
-          "logo": "https://img.sofascore.com/api/v1/team/4370/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [08:30 23/12] Xavier vs Creighton (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzMjEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798023600000&sig=kt_FiQ1tCmNk1HlkUSASKy",
-          "logo": "https://img.sofascore.com/api/v1/team/34648/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
+          "sport": "NBA"
         },
         {
           "name": "🏆 [20:30 23/12] IND vs SL (WILLOW FHD) - F4K Sport",
@@ -1644,16 +1397,14 @@
           "url": "https://live05.wecile.app/live/87379114.m3u8",
           "logo": "https://img.cltvap.cc/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "🏀 [10:30 23/12] Golden State Warriors vs Dallas Mavericks (BLV Cozy) [hls 2] - Cola TV",
           "url": "https://live05.yefpwmc.app/live/87379114_tsc.m3u8",
           "logo": "https://img.cltvap.cc/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
+          "group": "⚡ Cola TV"
         }
       ]
     },
@@ -1754,52 +1505,46 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "🏀 [LIVE 23/12] Golden State Warriors vs Dallas Mavericks (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798004111-0-0-f72818c85a25581aa6a792e28859ada7",
-          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
-        },
-        {
           "name": "🏀 [LIVE 23/12] Golden State Warriors vs Dallas Mavericks (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798004111-0-0-001eb4c987b058df62f81b64846f3466",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798005011-0-0-e1eb4fd2d820e543314df0a4ab0dcfc1",
           "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
           "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
+          "group": "🐿️ SocoLive"
         },
         {
-          "name": "🏀 [LIVE 23/12] Golden State Warriors vs Dallas Mavericks (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798004111-0-0-8c0c9f3b86258db6cc6545cd48203d0d",
-          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "name": "🏀 [LIVE 23/12] Golden State Warriors vs Dallas Mavericks (BLV HENRY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798005011-0-0-b6193bfce5e68d9c7ceab9c223951493",
+          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
-        },
-        {
-          "name": "🏀 [LIVE 23/12] Golden State Warriors vs Dallas Mavericks (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798004111-0-0-50fd9c123dd867811ce4258a72c96dec",
-          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
+          "group": "🐿️ SocoLive"
         },
         {
           "name": "🏀 [LIVE 23/12] Golden State Warriors vs Dallas Mavericks (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798004111-0-0-6b7c33ff74cc659c64258c2c1e3656b6",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798005011-0-0-10c4fed6c519246341e3dd0b85f47e69",
           "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
           "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
+          "group": "🐿️ SocoLive"
+        },
+        {
+          "name": "🏀 [LIVE 23/12] Golden State Warriors vs Dallas Mavericks (BLV HUNTER) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798005011-0-0-d8a5b8d7774a46a0865607225e27cd77",
+          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive"
         },
         {
           "name": "🏀 [LIVE 23/12] Golden State Warriors vs Dallas Mavericks (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798004111-0-0-54a34bfae381853584ac588effc9c0cd",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798005011-0-0-fd6761d29cd5e2b24d9604e4b7c4c6b4",
           "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
           "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "23/12_10:30_nba_mavericks_nba_warriors"
+          "group": "🐿️ SocoLive"
+        },
+        {
+          "name": "🏀 [LIVE 23/12] Golden State Warriors vs Dallas Mavericks (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798005011-0-0-cac1eb314f8e501762f71128e1d1ad8c",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive"
         }
       ]
     }
@@ -2078,12 +1823,12 @@
       "away_team": "Dallas Mavericks",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-      "home_score": "48",
-      "away_score": "57",
+      "home_score": "58",
+      "away_score": "66",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "2:43 - 2nd",
+      "detail": "Halftime",
       "date": "2026-12-23T03:30Z"
     }
   ]
