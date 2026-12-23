@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 18:06:51",
+  "updated_at": "2026-12-23 18:21:54",
   "live_events": [],
   "source_groups": [
     {
@@ -580,8 +580,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3608/image",
           "competition": "NBL",
           "group": "F4K Sport",
-          "sport": "BASKETBALL",
-          "match_key": "23/12_16:00_cairns_melbourne"
+          "sport": "BASKETBALL"
         },
         {
           "name": "🏆 [20:30 23/12] IND vs SL (WILLOW FHD) - F4K Sport",
@@ -1445,19 +1444,27 @@
       "channels": [
         {
           "name": "⚽ [LIVE 23/12] Sanfrecce Hiroshima vs Gamba Osaka (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1798027571-0-0-4ec8625abdbbd5fdbde5ebd484ed3243",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1798028471-0-0-ce69f5892de66e743b36ba29157e75a3",
           "logo": "https://sta.vnres.co/file/common/20261209/76126c480190c287854ec57f7c77391d.jpg",
           "competition": "JE Cup",
           "group": "🐿️ SocoLive",
           "match_key": "23/12_16:30_gambaosaka_sanfreccehiroshima"
         },
         {
-          "name": "⚽ [LIVE 23/12] Melbourne United vs Cairns Taipans (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798027571-0-0-20c329de8e673fc354f22bf81ed8127a",
-          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
-          "competition": "NBL",
+          "name": "⚽ [LIVE 23/12] Liaoning vs Fujian (BLV HUNTER) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798028472-0-0-ac0dcc7af1dedfb682b0c1d4eae44b2b",
+          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
+          "competition": "CBA",
           "group": "🐿️ SocoLive",
-          "match_key": "23/12_16:00_cairns_melbourne"
+          "match_key": "23/12_LIVE_fujian_liaoning"
+        },
+        {
+          "name": "⚽ [LIVE 23/12] Sivasspor vs Samsunspor (BLV NHỊ CA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1798028472-0-0-a58073c3edf3804071baed55ecb07c26",
+          "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
+          "competition": "TUR Cup",
+          "group": "🐿️ SocoLive",
+          "match_key": "23/12_19:00_samsunspor_sivasspor"
         }
       ]
     }
