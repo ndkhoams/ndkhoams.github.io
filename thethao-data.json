@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 06:23:26",
+  "updated_at": "2026-12-24 06:38:28",
   "live_events": [
     {
       "key": "24/12_07:00_nba_hawks_nba_pistons",
@@ -20,6 +20,16 @@
       "isCompleted": false,
       "sources": [
         {
+          "name": "🏀 [07:00 24/12] Hawks vs Pistons (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzNTcvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798092000000&sig=i0VSFwjbVBtcr5MsPocQUY",
+          "logo": "https://img.sofascore.com/api/v1/team/3423/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "24/12_07:00_nba_hawks_nba_pistons"
+        },
+        {
           "name": "🏀 [07:00 24/12] Atlanta Hawks vs Detroit Pistons (BLV POCARI) [hls] - Cola TV",
           "url": "https://live05.wecile.app/live/19919577.m3u8",
           "logo": "https://img.cltvap.cc/basketball/team/4e67b14905a05af9e1bd04406bf8690f.png!w80",
@@ -36,10 +46,83 @@
           "group": "⚡ Cola TV",
           "ref": "https://tqm-mos.com/",
           "match_key": "24/12_07:00_nba_hawks_nba_pistons"
+        },
+        {
+          "name": "🏀 [LIVE 24/12] Atlanta Hawks vs Detroit Pistons (BLV ZERO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798072631-0-0-6eb06164140489e3a3a5b42cf792c80c",
+          "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "24/12_07:00_nba_hawks_nba_pistons"
         }
       ],
       "displayTitle": "🏀 [07:00 24/12] Atlanta Hawks vs Detroit Pistons",
       "number": 1
+    },
+    {
+      "key": "24/12_07:00_nba_hornets_nba_magic",
+      "match_key": "24/12_07:00_nba_hornets_nba_magic",
+      "c_home": "nba_magic",
+      "c_away": "nba_hornets",
+      "homeTeam": "Orlando Magic",
+      "awayTeam": "Charlotte Hornets",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+      "time": "07:00",
+      "date": "24/12",
+      "timestamp": 1798070400000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "🏀 [07:00 24/12] Magic vs Hornets (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzNTUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798092000000&sig=H-EN0tN727FJSLtoD9MaiH",
+          "logo": "https://img.sofascore.com/api/v1/team/3437/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "24/12_07:00_nba_hornets_nba_magic"
+        }
+      ],
+      "displayTitle": "🏀 [07:00 24/12] Orlando Magic vs Charlotte Hornets",
+      "number": 2
+    },
+    {
+      "key": "24/12_07:00_nba_cavaliers_nba_wizards",
+      "match_key": "24/12_07:00_nba_cavaliers_nba_wizards",
+      "c_home": "nba_wizards",
+      "c_away": "nba_cavaliers",
+      "homeTeam": "Washington Wizards",
+      "awayTeam": "Cleveland Cavaliers",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+      "time": "07:00",
+      "date": "24/12",
+      "timestamp": 1798070400000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "🏀 [07:00 24/12] Wizards vs Cavaliers (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzNTYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798092000000&sig=P2Kz4RazODNtPnE0eRxq-F",
+          "logo": "https://img.sofascore.com/api/v1/team/3431/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "24/12_07:00_nba_cavaliers_nba_wizards"
+        }
+      ],
+      "displayTitle": "🏀 [07:00 24/12] Washington Wizards vs Cleveland Cavaliers",
+      "number": 3
     },
     {
       "key": "24/12_07:30_nba_blazers_nba_celtics",
@@ -79,7 +162,7 @@
         }
       ],
       "displayTitle": "🏀 [07:30 24/12] Boston Celtics vs Portland Trail Blazers",
-      "number": 2
+      "number": 4
     },
     {
       "key": "24/12_08:00_nba_pelicans_nba_thunder",
@@ -119,7 +202,7 @@
         }
       ],
       "displayTitle": "🏀 [08:00 24/12] New Orleans Pelicans vs Oklahoma City Thunder",
-      "number": 3
+      "number": 5
     },
     {
       "key": "24/12_08:00_nba_bucks_nba_timberwolves",
@@ -159,7 +242,7 @@
         }
       ],
       "displayTitle": "🏀 [08:00 24/12] Milwaukee Bucks vs Minnesota Timberwolves",
-      "number": 4
+      "number": 6
     },
     {
       "key": "25/12_19:15_bacninh_cahn",
@@ -192,7 +275,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 25/12] CAHN vs Bac Ninh",
-      "number": 5
+      "number": 7
     },
     {
       "key": "26/12_19:15_dongnai_tphcm",
@@ -225,7 +308,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 26/12] TP Ho Chi Minh vs Dong Nai",
-      "number": 6
+      "number": 8
     },
     {
       "key": "26/12_19:30_astonvilla_leeds",
@@ -258,7 +341,7 @@
         }
       ],
       "displayTitle": "⚽ [19:30 26/12] Aston Villa vs Leeds United",
-      "number": 7
+      "number": 9
     },
     {
       "key": "26/12_22:00_everton_sunderland",
@@ -291,7 +374,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 26/12] Everton vs Sunderland",
-      "number": 8
+      "number": 10
     },
     {
       "key": "26/12_22:00_brentford_ipswich",
@@ -324,7 +407,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 26/12] Ipswich Town vs Brentford",
-      "number": 9
+      "number": 11
     },
     {
       "key": "26/12_22:00_bournemouth_tottenham",
@@ -357,7 +440,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 26/12] Tottenham Hotspur vs Bournemouth",
-      "number": 10
+      "number": 12
     },
     {
       "key": "26/12_22:00_brighton_fulham",
@@ -390,7 +473,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 26/12] Fulham vs Brighton",
-      "number": 11
+      "number": 13
     }
   ],
   "source_groups": [
@@ -803,14 +886,6 @@
       "name": "F4K Sport",
       "channels": [
         {
-          "name": "🏆 [03:30 24/12] New Mexico vs Boise State (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzNDcvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798092000000&sig=s2wUedJMJi62fRi0TND1Md",
-          "logo": "https://img.sofascore.com/api/v1/team/41214/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
           "name": "🏆 [05:30 24/12] Air Force vs UTSA (TSN SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/4334/image",
@@ -863,6 +938,59 @@
           "group": "F4K Sport",
           "sport": "OTHER_SPORT",
           "match_key": "24/12_06:00_butler_marquette"
+        },
+        {
+          "name": "🏆 [03:30 24/12] New Mexico vs Boise State (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzNDcvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798092000000&sig=s2wUedJMJi62fRi0TND1Md",
+          "logo": "https://img.sofascore.com/api/v1/team/41214/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT"
+        },
+        {
+          "name": "🏀 [07:00 24/12] Hawks vs Pistons (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzNTcvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798092000000&sig=i0VSFwjbVBtcr5MsPocQUY",
+          "logo": "https://img.sofascore.com/api/v1/team/3423/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "24/12_07:00_nba_hawks_nba_pistons"
+        },
+        {
+          "name": "🏀 [07:00 24/12] Magic vs Hornets (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzNTUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798092000000&sig=H-EN0tN727FJSLtoD9MaiH",
+          "logo": "https://img.sofascore.com/api/v1/team/3437/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "24/12_07:00_nba_hornets_nba_magic"
+        },
+        {
+          "name": "🏀 [07:00 24/12] Wizards vs Cavaliers (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzNTYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798092000000&sig=P2Kz4RazODNtPnE0eRxq-F",
+          "logo": "https://img.sofascore.com/api/v1/team/3431/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "24/12_07:00_nba_cavaliers_nba_wizards"
+        },
+        {
+          "name": "🏆 [07:00 24/12] Dayton vs SE Louisiana (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzNTQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798092000000&sig=4hLYd8PVdLXH4qGOfPoLD-",
+          "logo": "https://img.sofascore.com/api/v1/team/34643/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "24/12_07:00_dayton_selouisiana"
+        },
+        {
+          "name": "🏆 [07:00 24/12] Marshall vs WVU Tech (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzNTMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798092000000&sig=FfspduZYdwW797QOsoQ690",
+          "logo": "https://img.sofascore.com/api/v1/team/87340/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "24/12_07:00_marshall_wvutech"
         },
         {
           "name": "🏆 [08:00 24/12] Seton Hall vs St. John's (FOX SPORTS FHD) - F4K Sport",
@@ -1594,6 +1722,19 @@
           "competition": "",
           "group": "⚡ Sao Kê TV",
           "match_key": "24/12_15:30_arema_borneosamarinda"
+        }
+      ]
+    },
+    {
+      "name": "🐿️ SocoLive",
+      "channels": [
+        {
+          "name": "🏀 [LIVE 24/12] Atlanta Hawks vs Detroit Pistons (BLV ZERO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798072631-0-0-6eb06164140489e3a3a5b42cf792c80c",
+          "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "24/12_07:00_nba_hawks_nba_pistons"
         }
       ]
     }
