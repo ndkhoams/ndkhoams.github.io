@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 07:08:33",
+  "updated_at": "2026-12-24 07:23:35",
   "live_events": [
     {
       "key": "24/12_07:00_nba_hawks_nba_pistons",
@@ -59,7 +59,7 @@
         },
         {
           "name": "🏀 [LIVE 24/12] Atlanta Hawks vs Detroit Pistons (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798074431-0-0-e63ed2e4ceb88d0c212ec07acc5ba3ae",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798075331-0-0-1e9f1343db25ba99bcbcbca2ee973a6f",
           "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -169,12 +169,32 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
           "name": "🏀 [07:30 24/12] Celtics vs Trail Blazers (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzNTkvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798095600000&sig=PxhPK_TS2zjBu2QlMRJhaJ",
+          "logo": "https://img.sofascore.com/api/v1/team/3422/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "24/12_07:30_nba_blazers_nba_celtics"
+        },
+        {
+          "name": "🏀 [07:30 24/12] Celtics vs Trail Blazers (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS84M2ZiYzAwNS1lYTZmLTQ2MjItOTk5YS0yN2UyMjQwNWJhNjIvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798095600000&sig=RfBDIM8_Jz_QOiI-w6K1he",
+          "logo": "https://img.sofascore.com/api/v1/team/3422/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "24/12_07:30_nba_blazers_nba_celtics"
+        },
+        {
+          "name": "🏀 [07:30 24/12] Celtics vs Trail Blazers (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41MC9obHMvUE9QT1BPLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798095600000&sig=3zRGs3hubfHHBHoHEHm4zP",
           "logo": "https://img.sofascore.com/api/v1/team/3422/image",
           "competition": "NBA",
           "group": "F4K Sport",
@@ -202,8 +222,17 @@
         },
         {
           "name": "🏀 [LIVE 24/12] Boston Celtics vs Portland Trail Blazers (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798074431-0-0-7ac444340c167646cb2b32c7239d90ad",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798075331-0-0-451a6c0ed2f872e425749c1d2a0240d8",
           "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "24/12_07:30_nba_blazers_nba_celtics"
+        },
+        {
+          "name": "🏀 [LIVE 24/12] Boston Celtics vs Portland Trail Blazers (BLV HENRY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798075331-0-0-4680076dee5f76b74b845cfe03427ee3",
+          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
@@ -228,7 +257,7 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -270,7 +299,7 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -281,6 +310,15 @@
           "group": "F4K Sport",
           "ref": "https://film4k.pl/",
           "sport": "NBA",
+          "match_key": "24/12_07:30_nba_bulls_nba_heat"
+        },
+        {
+          "name": "🏀 [LIVE 24/12] Miami Heat vs Chicago Bulls (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798075331-0-0-bdb870eb610cd0eb18935a348bf317bf",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
           "match_key": "24/12_07:30_nba_bulls_nba_heat"
         }
       ],
@@ -302,7 +340,7 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -344,7 +382,7 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -368,18 +406,18 @@
           "match_key": "24/12_07:30_nba_76ers_nba_rockets"
         },
         {
-          "name": "🏀 [LIVE 24/12] Philadelphia 76ers vs Houston Rockets (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798074431-0-0-b495e3809b1c17a9e3b1af3e87c5accb",
-          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "name": "🏀 [LIVE 24/12] Philadelphia 76ers vs Houston Rockets (BLV HUNTER) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798075331-0-0-7e37a2a56443eacd71beaa4026bff835",
+          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
           "match_key": "24/12_07:30_nba_76ers_nba_rockets"
         },
         {
-          "name": "🏀 [LIVE 24/12] Philadelphia 76ers vs Houston Rockets (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798074431-0-0-5b076dfe7ec25a6b0a741f52ddcbc820",
-          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
+          "name": "🏀 [LIVE 24/12] Philadelphia 76ers vs Houston Rockets (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798075331-0-0-4f8146deecea83a8fd8013966321e380",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
@@ -390,14 +428,14 @@
       "number": 8
     },
     {
-      "key": "24/12_08:00_nba_pelicans_nba_thunder",
-      "match_key": "24/12_08:00_nba_pelicans_nba_thunder",
-      "c_home": "nba_pelicans",
-      "c_away": "nba_thunder",
-      "homeTeam": "New Orleans Pelicans",
-      "awayTeam": "Oklahoma City Thunder",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+      "key": "24/12_08:00_nba_grizzlies_nba_raptors",
+      "match_key": "24/12_08:00_nba_grizzlies_nba_raptors",
+      "c_home": "nba_grizzlies",
+      "c_away": "nba_raptors",
+      "homeTeam": "Memphis Grizzlies",
+      "awayTeam": "Toronto Raptors",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
       "time": "08:00",
       "date": "24/12",
       "timestamp": 1798074000000,
@@ -408,25 +446,17 @@
       "isCompleted": false,
       "sources": [
         {
-          "name": "🏀 [08:00 24/12] New Orleans Pelicans vs Oklahoma City Thunder (BLV ROCKSTAR) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/82054853.m3u8",
-          "logo": "https://img.cltvap.cc/basketball/team/2602b893bb3f8d381a5b0d978fad74e1.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "24/12_08:00_nba_pelicans_nba_thunder"
-        },
-        {
-          "name": "🏀 [08:00 24/12] New Orleans Pelicans vs Oklahoma City Thunder (BLV ROCKSTAR) [hls 2] - Cola TV",
-          "url": "https://live05.yefpwmc.app/live/82054853_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/basketball/team/2602b893bb3f8d381a5b0d978fad74e1.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "24/12_08:00_nba_pelicans_nba_thunder"
+          "name": "🏀 [08:00 24/12] Grizzlies vs Raptors (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzNzEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798095600000&sig=BBWi5oGUkfMGzzi5jAUfVY",
+          "logo": "https://img.sofascore.com/api/v1/team/3415/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "24/12_08:00_nba_grizzlies_nba_raptors"
         }
       ],
-      "displayTitle": "🏀 [08:00 24/12] New Orleans Pelicans vs Oklahoma City Thunder",
+      "displayTitle": "🏀 [08:00 24/12] Memphis Grizzlies vs Toronto Raptors",
       "number": 9
     },
     {
@@ -448,6 +478,16 @@
       "isCompleted": false,
       "sources": [
         {
+          "name": "🏀 [08:00 24/12] Bucks vs Timberwolves (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzNzAvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798095600000&sig=M7d7YWfJc7SsRO5KJ6QJRN",
+          "logo": "https://img.sofascore.com/api/v1/team/3410/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "24/12_08:00_nba_bucks_nba_timberwolves"
+        },
+        {
           "name": "🏀 [08:00 24/12] Milwaukee Bucks vs Minnesota Timberwolves (BLV  KHÔNG ĐỘ) [hls] - Cola TV",
           "url": "https://live05.wecile.app/live/41943555.m3u8",
           "logo": "https://img.cltvap.cc/basketball/team/172138a954c51bb257ac1ebaa52f01a1.png!w80",
@@ -468,6 +508,56 @@
       ],
       "displayTitle": "🏀 [08:00 24/12] Milwaukee Bucks vs Minnesota Timberwolves",
       "number": 10
+    },
+    {
+      "key": "24/12_08:00_nba_pelicans_nba_thunder",
+      "match_key": "24/12_08:00_nba_pelicans_nba_thunder",
+      "c_home": "nba_pelicans",
+      "c_away": "nba_thunder",
+      "homeTeam": "New Orleans Pelicans",
+      "awayTeam": "Oklahoma City Thunder",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+      "time": "08:00",
+      "date": "24/12",
+      "timestamp": 1798074000000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "🏀 [08:00 24/12] Pelicans vs Thunder (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzNjgvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798095600000&sig=Xo97uckHoTBMnhz2bg3YSY",
+          "logo": "https://img.sofascore.com/api/v1/team/5539/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "24/12_08:00_nba_pelicans_nba_thunder"
+        },
+        {
+          "name": "🏀 [08:00 24/12] New Orleans Pelicans vs Oklahoma City Thunder (BLV ROCKSTAR) [hls] - Cola TV",
+          "url": "https://live05.wecile.app/live/82054853.m3u8",
+          "logo": "https://img.cltvap.cc/basketball/team/2602b893bb3f8d381a5b0d978fad74e1.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "24/12_08:00_nba_pelicans_nba_thunder"
+        },
+        {
+          "name": "🏀 [08:00 24/12] New Orleans Pelicans vs Oklahoma City Thunder (BLV ROCKSTAR) [hls 2] - Cola TV",
+          "url": "https://live05.yefpwmc.app/live/82054853_tsc.m3u8",
+          "logo": "https://img.cltvap.cc/basketball/team/2602b893bb3f8d381a5b0d978fad74e1.png!w80",
+          "competition": "",
+          "group": "⚡ Cola TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "24/12_08:00_nba_pelicans_nba_thunder"
+        }
+      ],
+      "displayTitle": "🏀 [08:00 24/12] New Orleans Pelicans vs Oklahoma City Thunder",
+      "number": 11
     },
     {
       "key": "25/12_19:15_bacninh_cahn",
@@ -500,7 +590,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 25/12] CAHN vs Bac Ninh",
-      "number": 11
+      "number": 12
     },
     {
       "key": "26/12_19:15_dongnai_tphcm",
@@ -533,7 +623,7 @@
         }
       ],
       "displayTitle": "⚽ [19:15 26/12] TP Ho Chi Minh vs Dong Nai",
-      "number": 12
+      "number": 13
     },
     {
       "key": "26/12_19:30_astonvilla_leeds",
@@ -566,7 +656,7 @@
         }
       ],
       "displayTitle": "⚽ [19:30 26/12] Aston Villa vs Leeds United",
-      "number": 13
+      "number": 14
     },
     {
       "key": "26/12_22:00_everton_sunderland",
@@ -599,7 +689,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 26/12] Everton vs Sunderland",
-      "number": 14
+      "number": 15
     },
     {
       "key": "26/12_22:00_brentford_ipswich",
@@ -632,7 +722,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 26/12] Ipswich Town vs Brentford",
-      "number": 15
+      "number": 16
     },
     {
       "key": "26/12_22:00_bournemouth_tottenham",
@@ -665,7 +755,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 26/12] Tottenham Hotspur vs Bournemouth",
-      "number": 16
+      "number": 17
     },
     {
       "key": "26/12_22:00_brighton_fulham",
@@ -698,7 +788,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 26/12] Fulham vs Brighton",
-      "number": 17
+      "number": 18
     }
   ],
   "source_groups": [
@@ -1246,8 +1336,35 @@
           "match_key": "24/12_07:30_oregonstate_stanford"
         },
         {
+          "name": "🏆 [07:30 24/12] Oregon State vs Stanford (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvTlJSUi5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798095600000&sig=Uwtw4UKnsYg-LMamlhN9Te",
+          "logo": "https://img.sofascore.com/api/v1/team/4299/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "24/12_07:30_oregonstate_stanford"
+        },
+        {
           "name": "🏀 [07:30 24/12] Celtics vs Trail Blazers (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzNTkvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798095600000&sig=PxhPK_TS2zjBu2QlMRJhaJ",
+          "logo": "https://img.sofascore.com/api/v1/team/3422/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "24/12_07:30_nba_blazers_nba_celtics"
+        },
+        {
+          "name": "🏀 [07:30 24/12] Celtics vs Trail Blazers (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS84M2ZiYzAwNS1lYTZmLTQ2MjItOTk5YS0yN2UyMjQwNWJhNjIvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798095600000&sig=RfBDIM8_Jz_QOiI-w6K1he",
+          "logo": "https://img.sofascore.com/api/v1/team/3422/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "24/12_07:30_nba_blazers_nba_celtics"
+        },
+        {
+          "name": "🏀 [07:30 24/12] Celtics vs Trail Blazers (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41MC9obHMvUE9QT1BPLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798095600000&sig=3zRGs3hubfHHBHoHEHm4zP",
           "logo": "https://img.sofascore.com/api/v1/team/3422/image",
           "competition": "NBA",
           "group": "F4K Sport",
@@ -1334,6 +1451,51 @@
           "group": "F4K Sport",
           "sport": "OTHER_SPORT",
           "match_key": "24/12_08:00_setonhall_stjohns"
+        },
+        {
+          "name": "🏆 [08:00 24/12] Seton Hall vs St. John's (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzNzIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798095600000&sig=qgWtvIkZRDaMYzURX44V4W",
+          "logo": "https://img.sofascore.com/api/v1/team/87338/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "24/12_08:00_setonhall_stjohns"
+        },
+        {
+          "name": "🏀 [08:00 24/12] Grizzlies vs Raptors (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzNzEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798095600000&sig=BBWi5oGUkfMGzzi5jAUfVY",
+          "logo": "https://img.sofascore.com/api/v1/team/3415/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "24/12_08:00_nba_grizzlies_nba_raptors"
+        },
+        {
+          "name": "🏀 [08:00 24/12] Bucks vs Timberwolves (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzNzAvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798095600000&sig=M7d7YWfJc7SsRO5KJ6QJRN",
+          "logo": "https://img.sofascore.com/api/v1/team/3410/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "24/12_08:00_nba_bucks_nba_timberwolves"
+        },
+        {
+          "name": "🏀 [08:00 24/12] Pelicans vs Thunder (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzNjgvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798095600000&sig=Xo97uckHoTBMnhz2bg3YSY",
+          "logo": "https://img.sofascore.com/api/v1/team/5539/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "24/12_08:00_nba_pelicans_nba_thunder"
+        },
+        {
+          "name": "🏆 [08:00 24/12] Arizona State vs Idaho (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzNjkvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798095600000&sig=uGVjwzHOUjYaYGZ9MK4YKA",
+          "logo": "https://img.sofascore.com/api/v1/team/34654/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "24/12_08:00_arizonastate_idaho"
         },
         {
           "name": "🏆 [09:00 24/12] New Mexico vs Liberty Flames (TSN SPORTS FHD) - F4K Sport",
@@ -2055,35 +2217,51 @@
       "channels": [
         {
           "name": "🏀 [LIVE 24/12] Boston Celtics vs Portland Trail Blazers (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798074431-0-0-7ac444340c167646cb2b32c7239d90ad",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798075331-0-0-451a6c0ed2f872e425749c1d2a0240d8",
           "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "24/12_07:30_nba_blazers_nba_celtics"
         },
         {
-          "name": "🏀 [LIVE 24/12] Philadelphia 76ers vs Houston Rockets (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798074431-0-0-b495e3809b1c17a9e3b1af3e87c5accb",
-          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "name": "🏀 [LIVE 24/12] Atlanta Hawks vs Detroit Pistons (BLV ZERO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798075331-0-0-1e9f1343db25ba99bcbcbca2ee973a6f",
+          "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
-          "match_key": "24/12_07:30_nba_76ers_nba_rockets"
+          "match_key": "24/12_07:00_nba_hawks_nba_pistons"
+        },
+        {
+          "name": "🏀 [LIVE 24/12] Boston Celtics vs Portland Trail Blazers (BLV HENRY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798075331-0-0-4680076dee5f76b74b845cfe03427ee3",
+          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "24/12_07:30_nba_blazers_nba_celtics"
         },
         {
           "name": "🏀 [LIVE 24/12] Philadelphia 76ers vs Houston Rockets (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798074431-0-0-5b076dfe7ec25a6b0a741f52ddcbc820",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798075331-0-0-7e37a2a56443eacd71beaa4026bff835",
           "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "24/12_07:30_nba_76ers_nba_rockets"
         },
         {
-          "name": "🏀 [LIVE 24/12] Atlanta Hawks vs Detroit Pistons (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798074431-0-0-e63ed2e4ceb88d0c212ec07acc5ba3ae",
-          "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
+          "name": "🏀 [LIVE 24/12] Philadelphia 76ers vs Houston Rockets (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798075331-0-0-4f8146deecea83a8fd8013966321e380",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
-          "match_key": "24/12_07:00_nba_hawks_nba_pistons"
+          "match_key": "24/12_07:30_nba_76ers_nba_rockets"
+        },
+        {
+          "name": "🏀 [LIVE 24/12] Miami Heat vs Chicago Bulls (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798075331-0-0-bdb870eb610cd0eb18935a348bf317bf",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "24/12_07:30_nba_bulls_nba_heat"
         }
       ]
     }
@@ -2424,12 +2602,12 @@
       "away_team": "Detroit Pistons",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "25",
+      "away_score": "17",
       "league": "NBA",
-      "state": "pre",
+      "state": "in",
       "is_completed": false,
-      "detail": "12/23 - 7:00 PM EST",
+      "detail": "5:18 - 1st",
       "date": "2026-12-24T00:00Z"
     },
     {
@@ -2437,12 +2615,12 @@
       "away_team": "Charlotte Hornets",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "12",
+      "away_score": "16",
       "league": "NBA",
-      "state": "pre",
+      "state": "in",
       "is_completed": false,
-      "detail": "12/23 - 7:00 PM EST",
+      "detail": "6:27 - 1st",
       "date": "2026-12-24T00:00Z"
     },
     {
@@ -2450,12 +2628,12 @@
       "away_team": "Cleveland Cavaliers",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "10",
+      "away_score": "24",
       "league": "NBA",
-      "state": "pre",
+      "state": "in",
       "is_completed": false,
-      "detail": "12/23 - 7:00 PM EST",
+      "detail": "6:06 - 1st",
       "date": "2026-12-24T00:00Z"
     },
     {
