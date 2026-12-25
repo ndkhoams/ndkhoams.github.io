@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 04:44:21",
+  "updated_at": "2026-12-26 04:59:22",
   "live_events": [
     {
       "key": "26/12_02:30_nba_celtics_nba_heat",
@@ -108,7 +108,7 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -172,6 +172,26 @@
           "match_key": "26/12_05:00_nba_76ers_nba_lakers"
         },
         {
+          "name": "🏀 [05:00 26/12] Lakers vs 76ers (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS81YmNhYWQ1Mi0zODQyLTQ0NGMtYmY3Yy01NzY5NDQzNmVkNjUvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798257600000&sig=CNWOMXFha7jokgxDgQqmy2",
+          "logo": "https://img.sofascore.com/api/v1/team/3427/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "26/12_05:00_nba_76ers_nba_lakers"
+        },
+        {
+          "name": "🏀 [05:00 26/12] Lakers vs 76ers (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvQ0NDQy5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798257600000&sig=ZtJFZhRZD2TvEJQTXGhwBY",
+          "logo": "https://img.sofascore.com/api/v1/team/3427/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "26/12_05:00_nba_76ers_nba_lakers"
+        },
+        {
           "name": "🏀 [05:00 26/12] Los Angeles Lakers vs Philadelphia 76ers (BLV 247) [hls] - Cola TV",
           "url": "https://live05.wecile.app/live/90865415.m3u8",
           "logo": "https://img.cltvap.cc/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png!w80",
@@ -191,7 +211,7 @@
         },
         {
           "name": "🏀 [LIVE 26/12] Los Angeles Lakers vs Philadelphia 76ers (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798238592-0-0-38679d9d676c7707d0cdd266df47ab79",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798239492-0-0-1ae7ad0523fe388b416993509d3d63eb",
           "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -200,7 +220,7 @@
         },
         {
           "name": "🏀 [LIVE 26/12] Los Angeles Lakers vs Philadelphia 76ers (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798238592-0-0-4b34313a5802f9693ab78963ae63c63e",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798239492-0-0-df1c2df3e0f855776537ad4acd997ead",
           "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -1317,78 +1337,6 @@
           "match_key": "26/12_04:30_bills_broncos"
         },
         {
-          "name": "🏈 [01:00 26/12] Bears vs Packers (NETFLIX (Multi-Audio)) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/s8igg3pjuy/out/v1/e01f2f486b7449dfa71dc88fc11aef92/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/4391/image",
-          "competition": "NFL",
-          "group": "F4K Sport",
-          "sport": "NFL"
-        },
-        {
-          "name": "🏈 [01:00 26/12] Bears vs Packers (NETFLIX (SPANISH)) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xlbird9clo/out/v1/9a2f3185534c484b8db3582d777b2efb/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/4391/image",
-          "competition": "NFL",
-          "group": "F4K Sport",
-          "sport": "NFL"
-        },
-        {
-          "name": "🏈 [01:00 26/12] Bears vs Packers (TSN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/4391/image",
-          "competition": "NFL",
-          "group": "F4K Sport",
-          "sport": "NFL"
-        },
-        {
-          "name": "🏈 [01:00 26/12] Bears vs Packers (TSN 3 SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/4391/image",
-          "competition": "NFL",
-          "group": "F4K Sport",
-          "sport": "NFL"
-        },
-        {
-          "name": "🏈 [01:00 26/12] Bears vs Packers (SportzX NFL HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzOTcvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798257600000&sig=1yx1e48DcVJK13meTyZ9c3",
-          "logo": "https://img.sofascore.com/api/v1/team/4391/image",
-          "competition": "NFL",
-          "group": "F4K Sport",
-          "sport": "NFL"
-        },
-        {
-          "name": "🏈 [01:00 26/12] Bears vs Packers (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzOTQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798257600000&sig=de2-rIf2FXLp4IXjtJmaBy",
-          "logo": "https://img.sofascore.com/api/v1/team/4391/image",
-          "competition": "NFL",
-          "group": "F4K Sport",
-          "sport": "NFL"
-        },
-        {
-          "name": "🏈 [01:00 26/12] Bears vs Packers (SERVER 2 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzOTMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798257600000&sig=8YcXWMQ4bdwHjZROXcYYYC",
-          "logo": "https://img.sofascore.com/api/v1/team/4391/image",
-          "competition": "NFL",
-          "group": "F4K Sport",
-          "sport": "NFL"
-        },
-        {
-          "name": "🏈 [01:00 26/12] Bears vs Packers (SERVER 3 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjMzOTUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798257600000&sig=vh7alzJZB4SZnZRkgLo5oC",
-          "logo": "https://img.sofascore.com/api/v1/team/4391/image",
-          "competition": "NFL",
-          "group": "F4K Sport",
-          "sport": "NFL"
-        },
-        {
-          "name": "🏈 [01:00 26/12] Bears vs Packers (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41MC9obHMvTDAwMC5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798257600000&sig=xXlf1ABUiqOxVG-veEiv3t",
-          "logo": "https://img.sofascore.com/api/v1/team/4391/image",
-          "competition": "NFL",
-          "group": "F4K Sport",
-          "sport": "NFL"
-        },
-        {
           "name": "🏀 [05:00 26/12] Lakers vs 76ers (TSN SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/3427/image",
@@ -1436,6 +1384,24 @@
         {
           "name": "🏀 [05:00 26/12] Lakers vs 76ers (SERVER 4 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM0MDcvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798257600000&sig=A-R9PzmZPxF7wznftmYjZ1",
+          "logo": "https://img.sofascore.com/api/v1/team/3427/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "26/12_05:00_nba_76ers_nba_lakers"
+        },
+        {
+          "name": "🏀 [05:00 26/12] Lakers vs 76ers (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS81YmNhYWQ1Mi0zODQyLTQ0NGMtYmY3Yy01NzY5NDQzNmVkNjUvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798257600000&sig=CNWOMXFha7jokgxDgQqmy2",
+          "logo": "https://img.sofascore.com/api/v1/team/3427/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "26/12_05:00_nba_76ers_nba_lakers"
+        },
+        {
+          "name": "🏀 [05:00 26/12] Lakers vs 76ers (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvQ0NDQy5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798257600000&sig=ZtJFZhRZD2TvEJQTXGhwBY",
           "logo": "https://img.sofascore.com/api/v1/team/3427/image",
           "competition": "NBA",
           "group": "F4K Sport",
@@ -1846,7 +1812,7 @@
       "channels": [
         {
           "name": "🏀 [LIVE 26/12] Los Angeles Lakers vs Philadelphia 76ers (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798238592-0-0-38679d9d676c7707d0cdd266df47ab79",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798239492-0-0-1ae7ad0523fe388b416993509d3d63eb",
           "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -1854,7 +1820,7 @@
         },
         {
           "name": "🏀 [LIVE 26/12] Los Angeles Lakers vs Philadelphia 76ers (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798238592-0-0-4b34313a5802f9693ab78963ae63c63e",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798239492-0-0-df1c2df3e0f855776537ad4acd997ead",
           "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -2212,12 +2178,12 @@
       "away_team": "Miami Heat",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-      "home_score": "108",
-      "away_score": "69",
+      "home_score": "126",
+      "away_score": "79",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "8:13 - 4th",
+      "detail": "2:35 - 4th",
       "date": "2026-12-25T19:30Z"
     },
     {
