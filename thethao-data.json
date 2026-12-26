@@ -1,223 +1,86 @@
 {
-  "updated_at": "2026-12-27 02:17:25",
+  "updated_at": "2026-12-27 02:32:28",
   "live_events": [
     {
-      "key": "27/12_00:30_hull_liverpool",
-      "match_key": "27/12_00:30_hull_liverpool",
-      "c_home": "hull",
-      "c_away": "liverpool",
-      "homeTeam": "Hull City",
-      "awayTeam": "Liverpool",
-      "homeLogo": "https://media.chuoichientv.net/media/uploads/20250623_130851_e5825be5.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-      "time": "00:30",
+      "key": "27/12_01:00_nba_blazers_nba_wizards",
+      "match_key": "27/12_01:00_nba_blazers_nba_wizards",
+      "c_home": "nba_wizards",
+      "c_away": "nba_blazers",
+      "homeTeam": "Washington Wizards",
+      "awayTeam": "Portland Trail Blazers",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+      "time": "01:00",
       "date": "27/12",
-      "timestamp": 1798306200000,
-      "league": "EPL",
-      "leagueName": "EPL",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_epl",
+      "timestamp": 1798308000000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
       "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
-          "name": "⚽ [00:30 27/12] Hull City Vs Liverpool (BLV Gà Siêu Gáy) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
-          "home_logo": "https://img.cltvap.cc/football/team/3ea224dc0d114b898a52b6bf2c525d29.png",
-          "away_logo": "https://img.cltvap.cc/football/team/b3df4496e857030cbd50532969bad9a6.png",
-          "competition": "English Premier League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "27/12_00:30_hull_liverpool"
-        },
-        {
-          "name": "⚽ [00:30 27/12] Hull vs Liverpool (PEACOCK TV FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ifehrc2frr/out/v1/eef733db54a04501bfb1553242bb4fb1/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/96/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "name": "🏀 [01:00 27/12] Wizards vs Trail Blazers (TRAIL BLAZERS (IN-ARENA FHD)) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX196WVZwd2VGUTQ4WlhyVlNOSFJ5cG1hb0xIUFgvcmVwL3BsYXlvdXQvZGVmYXVsdC9obHMtY2xlYXIvcGxheWxpc3QubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE0OS4wLjAuMCBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1798336800000&sig=W8r0sBIGe7Zu9cpHBTYSSI",
+          "logo": "https://img.sofascore.com/api/v1/team/3431/image",
+          "competition": "NBA",
           "group": "F4K Sport",
           "ref": "https://film4k.pl/",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "sport": "NBA",
+          "match_key": "27/12_01:00_nba_blazers_nba_wizards"
         },
         {
-          "name": "⚽ [00:30 27/12] Hull vs Liverpool (FUBO SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ws1cfg2j3a/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/96/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "name": "🏀 [01:00 27/12] Wizards vs Trail Blazers (WIZARDS (IN-ARENA FHD)) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX18yUnJNRVF3V1dqa01wSDJpQTNVZXc0c1lNVEFtL3JlcC9wbGF5b3V0L2RlZmF1bHQvaGxzLWNsZWFyL3BsYXlsaXN0Lm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNDkuMC4wLjAgU2FmYXJpLzUzNy4zNiJ9.m3u8?exp=1798336800000&sig=iSfAWZYRDIW6ozv7QwI_77",
+          "logo": "https://img.sofascore.com/api/v1/team/3431/image",
+          "competition": "NBA",
           "group": "F4K Sport",
           "ref": "https://film4k.pl/",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "sport": "NBA",
+          "match_key": "27/12_01:00_nba_blazers_nba_wizards"
         },
         {
-          "name": "⚽ [00:30 27/12] Hull vs Liverpool (NBC SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/96/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "name": "🏀 [01:00 27/12] Wizards vs Trail Blazers (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM0MjUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798336800000&sig=oAt6z4nJEJ3ICasPzJQObF",
+          "logo": "https://img.sofascore.com/api/v1/team/3431/image",
+          "competition": "NBA",
           "group": "F4K Sport",
           "ref": "https://film4k.pl/",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "sport": "NBA",
+          "match_key": "27/12_01:00_nba_blazers_nba_wizards"
         },
         {
-          "name": "⚽ [00:30 27/12] Hull vs Liverpool (SKY SPORT PL FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/96/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "name": "🏀 [01:00 27/12] Wizards vs Trail Blazers (SERVER 2 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM0MjYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798336800000&sig=sD_y5zZe1n1zrIayHIa9f0",
+          "logo": "https://img.sofascore.com/api/v1/team/3431/image",
+          "competition": "NBA",
           "group": "F4K Sport",
           "ref": "https://film4k.pl/",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "sport": "NBA",
+          "match_key": "27/12_01:00_nba_blazers_nba_wizards"
         },
         {
-          "name": "⚽ [00:30 27/12] Hull vs Liverpool (SKY TOP EVENT) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/96/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "name": "🏀 [01:00 27/12] Wizards vs Trail Blazers (FHD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS80YTZkOTQ2My1iOTUxLTQ3MWEtODA1Mi02NjE5ZmRkYWI1M2EvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798336800000&sig=Wgwg9TGKmbbrAWE3Xs8TvS",
+          "logo": "https://img.sofascore.com/api/v1/team/3431/image",
+          "competition": "NBA",
           "group": "F4K Sport",
           "ref": "https://film4k.pl/",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "sport": "NBA",
+          "match_key": "27/12_01:00_nba_blazers_nba_wizards"
         },
         {
-          "name": "⚽ [00:30 27/12] Hull vs Liverpool (SKY SPORTS EPL) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS9lNWJhY2FjM2I4ZTczMDc5MWQ0Y2FiMjBhZTgxY2Q4Zi9pbmRleC5tM3U4P3M9OVh1RGpORUVwaTJPVlBqT3ZhbkdzZyZlPTIwOTgzMDYxOTUmc2NoZW1lPWh0dHBzIiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTQxLjAuMC4wIFNhZmFyaS81MzcuMzYgRWRnLzE0MS4wLjAuMCJ9.m3u8?exp=1798336800000&sig=6VZHYfuZHIvIZnkG3txnlT",
-          "logo": "https://img.sofascore.com/api/v1/team/96/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "name": "🏀 [01:00 27/12] Wizards vs Trail Blazers (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvQ1paWi5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798336800000&sig=a6uIoeixkGngWjEbce86qv",
+          "logo": "https://img.sofascore.com/api/v1/team/3431/image",
+          "competition": "NBA",
           "group": "F4K Sport",
           "ref": "https://film4k.pl/",
-          "match_key": "27/12_00:30_hull_liverpool"
-        },
-        {
-          "name": "⚽ [00:30 27/12] Hull vs Liverpool (PEACOCK TV HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM0MjQvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1798336800000&sig=dSySzpPxvu6MgJt8FvCcXs",
-          "logo": "https://img.sofascore.com/api/v1/team/96/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "27/12_00:30_hull_liverpool"
-        },
-        {
-          "name": "⚽ [00:30 27/12] Hull vs Liverpool (SKY SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM0MjcvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1798336800000&sig=vYsYcBwqSrNGTAu7IHvJT1",
-          "logo": "https://img.sofascore.com/api/v1/team/96/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "27/12_00:30_hull_liverpool"
-        },
-        {
-          "name": "⚽ [00:30 27/12] Hull vs Liverpool (BeIN Arabic HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jZG4ueWxwa29vcmFsaXZlLm9ubGluZS9saXZlMS9tYXN0ZXIubTN1OCJ9.m3u8?exp=1798336800000&sig=uBN-9YNG6I-GuMhKtD0gux",
-          "logo": "https://img.sofascore.com/api/v1/team/96/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "27/12_00:30_hull_liverpool"
-        },
-        {
-          "name": "⚽ [00:30 27/12] Hull vs Liverpool (Arabia HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9lei5yb21lcmEuc2l0ZS93d3dlcjEvaW5kZXgubTN1OCJ9.m3u8?exp=1798336800000&sig=ObxC0XuJ6gspkJqN4oDRz_",
-          "logo": "https://img.sofascore.com/api/v1/team/96/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "27/12_00:30_hull_liverpool"
-        },
-        {
-          "name": "⚽ [00:30 27/12] Hull vs Liverpool (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ycnR5LXNvdW5kLmh1bmJpYWQuY24vcnJ0eS9oZC16aC0xLTQ1NTg3MTBfZ3F6bS5tM3U4P2F1dGhfa2V5PTE3OTgzMDkxMjMtMC0wLWI1M2I1MTQwMzU3ODE4MjYzNzY1NWUyYjM0ZDMwODFjJnRva2VuPWQyODlkNWUyYzE5ZjJkNTMmZGV2aWNlPTQmcGxhdGZvcm09cnJ0eSJ9.m3u8?exp=1798336800000&sig=UWgzpkASWZG8DNbHpAbyqE",
-          "logo": "https://img.sofascore.com/api/v1/team/96/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "27/12_00:30_hull_liverpool"
-        },
-        {
-          "name": "⚽ [00:30 27/12] Hull vs Liverpool (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvSEpKSi5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798336800000&sig=70ZtmsskTHC32hLyUducjx",
-          "logo": "https://img.sofascore.com/api/v1/team/96/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "27/12_00:30_hull_liverpool"
-        },
-        {
-          "name": "⚽ [00:30 27/12] Hull City vs Liverpool (BLV Chuối Lửa) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_130851_e5825be5.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130851_e5825be5.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "27/12_00:30_hull_liverpool"
-        },
-        {
-          "name": "⚽ [00:30 27/12] Hull City vs Liverpool (BLV Chuối Lửa) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_130851_e5825be5.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130851_e5825be5.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "27/12_00:30_hull_liverpool"
-        },
-        {
-          "name": "⚽ [00:30 27/12] Hull City vs Liverpool (BLV Chuối Lửa) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_130851_e5825be5.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130851_e5825be5.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "27/12_00:30_hull_liverpool"
-        },
-        {
-          "name": "⚽ [00:30 27/12] Hull City vs Liverpool (BLV ASAHI) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwMzg6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Om40M3VmbXhpcW1tcGVhcDd0eGtyYTdjdQ/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/hull-city-22",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "27/12_00:30_hull_liverpool"
-        },
-        {
-          "name": "⚽ [00:30 27/12] Hull City vs Liverpool (BLV NGƯỜI LỬNG) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/hul-liv-prem/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/a7452da0-6ab9-4da6-8cfb-3f4ac9a8c9b4",
-          "competition": "",
-          "group": "⚡ S8 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "27/12_00:30_hull_liverpool"
-        },
-        {
-          "name": "⚽ [00:30 27/12] Hull City vs Liverpool (BLV LÝ LA LÀNG) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/e5ec2f5ecbbf4d66aeceb3b00ca3a150/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/jednm9wh4d9ryox/image/small",
-          "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "27/12_00:30_hull_liverpool"
-        },
-        {
-          "name": "⚽ [LIVE 27/12] Hull City vs Liverpool (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=19e40554abdf529f7cb1654787d408fb&txTime=6b3066dc",
-          "logo": "https://sta.vnres.co/file/common/20261227/2eafafd74682a614436c9bfbfe26c5df.png",
-          "competition": "ENG PR",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "27/12_00:30_hull_liverpool"
-        },
-        {
-          "name": "⚽ [LIVE 27/12] Hull City vs Liverpool (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798316172-0-0-8b9af4d26058372c1ce6bf3208e423ce",
-          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
-          "competition": "ENG PR",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "sport": "NBA",
+          "match_key": "27/12_01:00_nba_blazers_nba_wizards"
         }
       ],
-      "displayTitle": "🔴 [00:30 27/12] Hull City vs Liverpool",
+      "displayTitle": "🏀 [01:00 27/12] Washington Wizards vs Portland Trail Blazers",
       "number": 1
     },
     {
@@ -361,6 +224,24 @@
           "competition": "",
           "group": "⚡ Phá Làng TV",
           "ref": "https://tqm-mos.com/",
+          "match_key": "27/12_03:00_mancity_newcastle"
+        },
+        {
+          "name": "⚽ [LIVE 27/12] Newcastle United vs Manchester City (BLV CR Bưởi) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1798317072-0-0-03915907d06b588e041668c0d5543466",
+          "logo": "https://sta.vnres.co/file/common/20261227/46cfb512544bea861c704b7a2f083ce1.png",
+          "competition": "ENG PR",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "27/12_03:00_mancity_newcastle"
+        },
+        {
+          "name": "⚽ [LIVE 27/12] Newcastle United vs Manchester City (BLV CACAO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1798317072-0-0-601b170d36c2fadfd456de7c33f516d4",
+          "logo": "https://sta.vnres.co/file/common/20261220/1a5f61131a062b9601fa1d9a04a3121c.jpg",
+          "competition": "ENG PR",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
           "match_key": "27/12_03:00_mancity_newcastle"
         }
       ],
@@ -577,8 +458,7 @@
           "home_logo": "https://img.cltvap.cc/football/team/3ea224dc0d114b898a52b6bf2c525d29.png",
           "away_logo": "https://img.cltvap.cc/football/team/b3df4496e857030cbd50532969bad9a6.png",
           "competition": "English Premier League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "group": "🐔 Gà Vàng / Tiếu Lâm"
         },
         {
           "name": "⚽ [00:45 27/12] Kilmarnock Fc Vs Rangers Fc (BLV Gà Siêu Đô) - Gà Vàng",
@@ -911,8 +791,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4366/image",
           "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "27/12_00:00_northwestern_virginia"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [00:00 27/12] Northwestern vs Virginia (SERVER 1 HD) - F4K Sport",
@@ -920,8 +799,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4366/image",
           "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "27/12_00:00_northwestern_virginia"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [00:00 27/12] Northwestern vs Virginia (SERVER 2 HD) - F4K Sport",
@@ -929,8 +807,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4366/image",
           "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "27/12_00:00_northwestern_virginia"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [00:00 27/12] Northwestern vs Virginia (LOW QUALITY) - F4K Sport",
@@ -938,104 +815,91 @@
           "logo": "https://img.sofascore.com/api/v1/team/4366/image",
           "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "27/12_00:00_northwestern_virginia"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "⚽ [00:30 27/12] Hull vs Liverpool (PEACOCK TV FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ifehrc2frr/out/v1/eef733db54a04501bfb1553242bb4fb1/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/96/image",
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [00:30 27/12] Hull vs Liverpool (FUBO SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ws1cfg2j3a/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/96/image",
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [00:30 27/12] Hull vs Liverpool (NBC SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/96/image",
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [00:30 27/12] Hull vs Liverpool (SKY SPORT PL FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/96/image",
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [00:30 27/12] Hull vs Liverpool (SKY TOP EVENT) - F4K Sport",
           "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/96/image",
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [00:30 27/12] Hull vs Liverpool (SKY SPORTS EPL) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS9lNWJhY2FjM2I4ZTczMDc5MWQ0Y2FiMjBhZTgxY2Q4Zi9pbmRleC5tM3U4P3M9OVh1RGpORUVwaTJPVlBqT3ZhbkdzZyZlPTIwOTgzMDYxOTUmc2NoZW1lPWh0dHBzIiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTQxLjAuMC4wIFNhZmFyaS81MzcuMzYgRWRnLzE0MS4wLjAuMCJ9.m3u8?exp=1798336800000&sig=6VZHYfuZHIvIZnkG3txnlT",
           "logo": "https://img.sofascore.com/api/v1/team/96/image",
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [00:30 27/12] Hull vs Liverpool (PEACOCK TV HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM0MjQvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1798336800000&sig=dSySzpPxvu6MgJt8FvCcXs",
           "logo": "https://img.sofascore.com/api/v1/team/96/image",
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [00:30 27/12] Hull vs Liverpool (SKY SPORTS HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM0MjcvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1798336800000&sig=vYsYcBwqSrNGTAu7IHvJT1",
           "logo": "https://img.sofascore.com/api/v1/team/96/image",
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [00:30 27/12] Hull vs Liverpool (BeIN Arabic HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jZG4ueWxwa29vcmFsaXZlLm9ubGluZS9saXZlMS9tYXN0ZXIubTN1OCJ9.m3u8?exp=1798336800000&sig=uBN-9YNG6I-GuMhKtD0gux",
           "logo": "https://img.sofascore.com/api/v1/team/96/image",
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [00:30 27/12] Hull vs Liverpool (Arabia HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9lei5yb21lcmEuc2l0ZS93d3dlcjEvaW5kZXgubTN1OCJ9.m3u8?exp=1798336800000&sig=ObxC0XuJ6gspkJqN4oDRz_",
           "logo": "https://img.sofascore.com/api/v1/team/96/image",
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [00:30 27/12] Hull vs Liverpool (HD QUALITY) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ycnR5LXNvdW5kLmh1bmJpYWQuY24vcnJ0eS9oZC16aC0xLTQ1NTg3MTBfZ3F6bS5tM3U4P2F1dGhfa2V5PTE3OTgzMDkxMjMtMC0wLWI1M2I1MTQwMzU3ODE4MjYzNzY1NWUyYjM0ZDMwODFjJnRva2VuPWQyODlkNWUyYzE5ZjJkNTMmZGV2aWNlPTQmcGxhdGZvcm09cnJ0eSJ9.m3u8?exp=1798336800000&sig=UWgzpkASWZG8DNbHpAbyqE",
           "logo": "https://img.sofascore.com/api/v1/team/96/image",
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [00:30 27/12] Hull vs Liverpool (LOW QUALITY) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvSEpKSi5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798336800000&sig=70ZtmsskTHC32hLyUducjx",
           "logo": "https://img.sofascore.com/api/v1/team/96/image",
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "group": "F4K Sport"
         },
         {
           "name": "🏉 [00:30 27/12] Sale Sharks vs Gloucester Rugby (TNT SPORTS FHD) - F4K Sport",
@@ -1146,7 +1010,8 @@
           "logo": "https://img.sofascore.com/api/v1/team/3431/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA"
+          "sport": "NBA",
+          "match_key": "27/12_01:00_nba_blazers_nba_wizards"
         },
         {
           "name": "🏀 [01:00 27/12] Wizards vs Trail Blazers (WIZARDS (IN-ARENA FHD)) - F4K Sport",
@@ -1154,7 +1019,8 @@
           "logo": "https://img.sofascore.com/api/v1/team/3431/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA"
+          "sport": "NBA",
+          "match_key": "27/12_01:00_nba_blazers_nba_wizards"
         },
         {
           "name": "🏀 [01:00 27/12] Wizards vs Trail Blazers (SERVER 1 HD) - F4K Sport",
@@ -1162,7 +1028,8 @@
           "logo": "https://img.sofascore.com/api/v1/team/3431/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA"
+          "sport": "NBA",
+          "match_key": "27/12_01:00_nba_blazers_nba_wizards"
         },
         {
           "name": "🏀 [01:00 27/12] Wizards vs Trail Blazers (SERVER 2 HD) - F4K Sport",
@@ -1170,7 +1037,8 @@
           "logo": "https://img.sofascore.com/api/v1/team/3431/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA"
+          "sport": "NBA",
+          "match_key": "27/12_01:00_nba_blazers_nba_wizards"
         },
         {
           "name": "🏀 [01:00 27/12] Wizards vs Trail Blazers (FHD QUALITY) - F4K Sport",
@@ -1178,7 +1046,8 @@
           "logo": "https://img.sofascore.com/api/v1/team/3431/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA"
+          "sport": "NBA",
+          "match_key": "27/12_01:00_nba_blazers_nba_wizards"
         },
         {
           "name": "🏀 [01:00 27/12] Wizards vs Trail Blazers (LOW QUALITY) - F4K Sport",
@@ -1186,7 +1055,8 @@
           "logo": "https://img.sofascore.com/api/v1/team/3431/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA"
+          "sport": "NBA",
+          "match_key": "27/12_01:00_nba_blazers_nba_wizards"
         },
         {
           "name": "🏆 [02:00 27/12] Pittsburgh vs James Madison (SERVER 1 HD) - F4K Sport",
@@ -1614,36 +1484,6 @@
       "name": "🍌 Chuối Chiên TV",
       "channels": [
         {
-          "name": "⚽ [00:30 27/12] Hull City vs Liverpool (BLV Chuối Lửa) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_130851_e5825be5.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130851_e5825be5.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "27/12_00:30_hull_liverpool"
-        },
-        {
-          "name": "⚽ [00:30 27/12] Hull City vs Liverpool (BLV Chuối Lửa) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_130851_e5825be5.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130851_e5825be5.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "27/12_00:30_hull_liverpool"
-        },
-        {
-          "name": "⚽ [00:30 27/12] Hull City vs Liverpool (BLV Chuối Lửa) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_130851_e5825be5.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130851_e5825be5.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "27/12_00:30_hull_liverpool"
-        },
-        {
           "name": "⚽ [03:00 27/12] Newcastle vs Manchester City (BLV Chuối Chao) [FHD] - Chuối Chiên",
           "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
           "logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_2cdfd5d4.png",
@@ -1786,6 +1626,36 @@
           "competition": "VĐQG Indonesia",
           "group": "🍌 Chuối Chiên TV",
           "match_key": "27/12_15:30_bhayangkara_persikkediri"
+        },
+        {
+          "name": "⚽ [16:00 27/12] Adelaide United vs Central Coast Mariners (BLV Chuối Lửa) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_130442_7beb7455.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130442_7beb7455.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130439_20e4bfd2.png",
+          "competition": "A-League",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "27/12_16:00_adelaideunited_centralcoastmariners"
+        },
+        {
+          "name": "⚽ [16:00 27/12] Adelaide United vs Central Coast Mariners (BLV Chuối Lửa) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_130442_7beb7455.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130442_7beb7455.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130439_20e4bfd2.png",
+          "competition": "A-League",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "27/12_16:00_adelaideunited_centralcoastmariners"
+        },
+        {
+          "name": "⚽ [16:00 27/12] Adelaide United vs Central Coast Mariners (BLV Chuối Lửa) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_130442_7beb7455.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130442_7beb7455.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130439_20e4bfd2.png",
+          "competition": "A-League",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "27/12_16:00_adelaideunited_centralcoastmariners"
         }
       ]
     },
@@ -1805,8 +1675,7 @@
           "url": "https://hls.lauthaitv.cc/live/hul-liv-prem/index.m3u8",
           "logo": "https://s8tvkc.top/wp-json/s8-image/a7452da0-6ab9-4da6-8cfb-3f4ac9a8c9b4",
           "competition": "",
-          "group": "⚡ S8 TV",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "group": "⚡ S8 TV"
         },
         {
           "name": "⚽ [02:45 27/12] RAAL La Louvière vs SK Beveren (BLV NGƯỜI CÁO) [hls] - S8 TV",
@@ -1903,8 +1772,7 @@
           "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwMzg6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Om40M3VmbXhpcW1tcGVhcDd0eGtyYTdjdQ/index.m3u8",
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/hull-city-22",
           "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "group": "⚡ Bia Ôm TV"
         },
         {
           "name": "⚽ [03:00 27/12] Newcastle United vs Manchester City (BLV HÀU NƯỚNG) [hls] - Bia Ôm TV",
@@ -1940,8 +1808,7 @@
           "url": "https://pull.digitalcdn.net/live/e5ec2f5ecbbf4d66aeceb3b00ca3a150/index.m3u8",
           "logo": "https://imgts.sportpulseapiz.com/football/team/jednm9wh4d9ryox/image/small",
           "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "group": "⚡ Phá Làng TV"
         },
         {
           "name": "⚽ [03:00 27/12] Newcastle vs Man City (BLV LÝ LONG) [geo] - Phá Làng TV",
@@ -2026,24 +1893,24 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "⚽ [LIVE 27/12] Hull City vs Liverpool (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=19e40554abdf529f7cb1654787d408fb&txTime=6b3066dc",
-          "logo": "https://sta.vnres.co/file/common/20261227/2eafafd74682a614436c9bfbfe26c5df.png",
+          "name": "⚽ [LIVE 27/12] Newcastle United vs Manchester City (BLV CR Bưởi) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1798317072-0-0-03915907d06b588e041668c0d5543466",
+          "logo": "https://sta.vnres.co/file/common/20261227/46cfb512544bea861c704b7a2f083ce1.png",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "match_key": "27/12_03:00_mancity_newcastle"
         },
         {
-          "name": "⚽ [LIVE 27/12] Hull City vs Liverpool (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798316172-0-0-8b9af4d26058372c1ce6bf3208e423ce",
-          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
+          "name": "⚽ [LIVE 27/12] Newcastle United vs Manchester City (BLV CACAO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1798317072-0-0-601b170d36c2fadfd456de7c33f516d4",
+          "logo": "https://sta.vnres.co/file/common/20261220/1a5f61131a062b9601fa1d9a04a3121c.jpg",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
-          "match_key": "27/12_00:30_hull_liverpool"
+          "match_key": "27/12_03:00_mancity_newcastle"
         },
         {
           "name": "⚽ [LIVE 27/12] Standard Liege vs Union Saint-Gilloise (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1798316172-0-0-cacbbc50dec8465231b980661bed054a",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1798317072-0-0-7e776cd4249d5488c2c9f386e618908b",
           "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
           "competition": "BEL D1",
           "group": "🐿️ SocoLive",
@@ -2114,9 +1981,9 @@
       "home_score": "1",
       "away_score": "1",
       "league": "EPL",
-      "state": "in",
-      "is_completed": false,
-      "detail": "89'",
+      "state": "post",
+      "is_completed": true,
+      "detail": "FT",
       "date": "2026-12-26T17:30Z"
     },
     {
@@ -2388,12 +2255,12 @@
       "away_team": "Portland Trail Blazers",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-      "home_score": "64",
-      "away_score": "56",
+      "home_score": "66",
+      "away_score": "60",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "Halftime",
+      "detail": "10:55 - 3rd",
       "date": "2026-12-26T18:00Z"
     },
     {
