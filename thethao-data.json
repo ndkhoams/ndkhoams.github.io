@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 06:33:11",
+  "updated_at": "2026-12-27 06:48:08",
   "live_events": [
     {
       "key": "27/12_05:00_nba_jazz_nba_pacers",
@@ -120,18 +120,18 @@
           "match_key": "27/12_06:00_nba_nets_nba_pelicans"
         },
         {
-          "name": "🏀 [LIVE 27/12] Brooklyn Nets vs New Orleans Pelicans (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798331532-0-0-c76addf9dff2d1f93080882ba48e66be",
-          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
+          "name": "🏀 [LIVE 27/12] Brooklyn Nets vs New Orleans Pelicans (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798332432-0-0-50c4c9f2416cf46c98445ad599df1809",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
           "match_key": "27/12_06:00_nba_nets_nba_pelicans"
         },
         {
-          "name": "🏀 [LIVE 27/12] Brooklyn Nets vs New Orleans Pelicans (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798331532-0-0-e92960a0c134f73a56a4a9c118b80798",
-          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "name": "🏀 [LIVE 27/12] Brooklyn Nets vs New Orleans Pelicans (BLV HENRY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798332432-0-0-15a5311e9bd2a86ec36ff1c98a2069a9",
+          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
@@ -156,7 +156,7 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -1017,15 +1017,6 @@
           "match_key": "27/12_06:00_lightning_panthers"
         },
         {
-          "name": "🏆 [06:30 27/12] AUS vs NZ (WILLOW FHD) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z4p1lrfpcw/out/v1/656b3f4961274ec9b40c16453c256f8c/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "27/12_06:30_aus_nz"
-        },
-        {
           "name": "🏆 [06:30 27/12] AUS vs NZ (TNT SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
@@ -1037,6 +1028,15 @@
         {
           "name": "🏆 [06:30 27/12] AUS vs NZ (FANCODE FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "27/12_06:30_aus_nz"
+        },
+        {
+          "name": "🏆 [06:30 27/12] AUS vs NZ (WILLOW FHD) - F4K Sport",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z4p1lrfpcw/out/v1/656b3f4961274ec9b40c16453c256f8c/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1089,38 +1089,6 @@
           "match_key": "27/12_06:30_aus_nz"
         },
         {
-          "name": "🏀 [03:30 27/12] Hawks vs Hornets (SKY SPORTS MIX) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/3423/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "sport": "NBA"
-        },
-        {
-          "name": "🏀 [03:30 27/12] Hawks vs Hornets (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM0MzUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798351200000&sig=Gzk_so_U2nuE55iDEGsGn2",
-          "logo": "https://img.sofascore.com/api/v1/team/3423/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "sport": "NBA"
-        },
-        {
-          "name": "🏀 [03:30 27/12] Hawks vs Hornets (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS81MTJjYWE4Ny0xYWRiLTRkZGQtYTY4ZC1iMGY5MzI2ZTkwMGUvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798351200000&sig=IswVkttbpHgwQnYRlibfXO",
-          "logo": "https://img.sofascore.com/api/v1/team/3423/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "sport": "NBA"
-        },
-        {
-          "name": "🏀 [03:30 27/12] Hawks vs Hornets (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvQ1paWkFBUVFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798351200000&sig=lROPVzegjpjtjU0YL-2GgM",
-          "logo": "https://img.sofascore.com/api/v1/team/3423/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "sport": "NBA"
-        },
-        {
           "name": "🏀 [07:00 27/12] Magic vs Raptors (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM0NDgvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798351200000&sig=BkDUfaRE5TnQO56S-v5PaL",
           "logo": "https://img.sofascore.com/api/v1/team/3437/image",
@@ -1166,6 +1134,15 @@
           "match_key": "27/12_07:00_hurricanes_penguins"
         },
         {
+          "name": "🏒 [07:00 27/12] Hurricanes vs Penguins (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS82YTA4Mzc0My05OGUzLTQwMjUtYjAwMy0wN2VlNzgwMDQ5OTkvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798351200000&sig=xhttiTF9jfSQn4UFyrDmYV",
+          "logo": "https://img.sofascore.com/api/v1/team/3680/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "27/12_07:00_hurricanes_penguins"
+        },
+        {
           "name": "🏒 [07:00 27/12] Wild vs Jets (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM0NDYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798351200000&sig=f8KEAxs1RVjNz_wnEI6hj_",
           "logo": "https://img.sofascore.com/api/v1/team/3689/image",
@@ -1193,6 +1170,24 @@
           "match_key": "27/12_07:00_canadiens_mapleleafs"
         },
         {
+          "name": "🏒 [07:00 27/12] Predators vs Red Wings (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM0NTEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798351200000&sig=yS-PKQaYIdMBuAL-virmji",
+          "logo": "https://img.sofascore.com/api/v1/team/3705/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "27/12_07:00_predators_redwings"
+        },
+        {
+          "name": "🏒 [07:00 27/12] Predators vs Red Wings (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS9mNTU1NjI2Zi01YWFlLTQyNmMtOTMzYy0wNTc3YmI4ZGFiYjcvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798351200000&sig=yhCxHArzT0F1S1pJmbi766",
+          "logo": "https://img.sofascore.com/api/v1/team/3705/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "27/12_07:00_predators_redwings"
+        },
+        {
           "name": "🏆 [07:30 27/12] UCF vs Minnesota (TSN SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/4309/image",
@@ -1218,6 +1213,60 @@
           "group": "F4K Sport",
           "sport": "HOCKEY",
           "match_key": "27/12_10:00_canucks_flames"
+        },
+        {
+          "name": "🏆 [15:00 27/12] SA vs ENG (WILLOW FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4661twuxkd/out/v1/de5ff57ba6704b69a4da5335b3d8c8ad/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/187747/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "27/12_15:00_eng_sa"
+        },
+        {
+          "name": "🏆 [15:00 27/12] SA vs ENG (WILLOW ALT) - F4K Sport",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/4661twuxkd/out/v1/de5ff57ba6704b69a4da5335b3d8c8ad/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/187747/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "27/12_15:00_eng_sa"
+        },
+        {
+          "name": "🏆 [15:00 27/12] SA vs ENG (FANCODE FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/187747/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "27/12_15:00_eng_sa"
+        },
+        {
+          "name": "🏆 [15:00 27/12] SA vs ENG (SKY CRICKET FHD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS83YzEzYTUxNTc2YjlmZjI2MDFmMDhmNWQ1N2RkNTE2OS9pbmRleC5tM3U4P3M9dWlYRVMyZVB0N3hUcFFuYkp4bjdEZyZlPTIwNzQ2ODQ0NzQmc2NoZW1lPWh0dHBzIiwidWEiOiJNb3ppbGxhIn0.m3u8?exp=1798351200000&sig=C9VpFkrKpThNiKqqmzB_2K",
+          "logo": "https://img.sofascore.com/api/v1/team/187747/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "27/12_15:00_eng_sa"
+        },
+        {
+          "name": "🏆 [15:00 27/12] SA vs ENG (TAPMAD FHD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YWI4YWY4OTE1ZmM2MDBiMWUzZTk2ODNmMC8wMWExNGFiOTUzZGQxZWE1NDBhODFjMmI0MWI3NWYvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8ifQ.m3u8?exp=1798351200000&sig=vIKMJZ0VDc8tafDBP-IgCi",
+          "logo": "https://img.sofascore.com/api/v1/team/187747/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "27/12_15:00_eng_sa"
+        },
+        {
+          "name": "🏆 [15:00 27/12] SA vs ENG (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvRlJGUkZSYS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798351200000&sig=OmBNQ_4V-L2nRHZODhT84I",
+          "logo": "https://img.sofascore.com/api/v1/team/187747/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "27/12_15:00_eng_sa"
         },
         {
           "name": "🏀 [15:15 27/12] THU vs REN (WILLOW FHD) - F4K Sport",
@@ -2526,17 +2575,17 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "🏀 [LIVE 27/12] Brooklyn Nets vs New Orleans Pelicans (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798331532-0-0-c76addf9dff2d1f93080882ba48e66be",
-          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
+          "name": "🏀 [LIVE 27/12] Brooklyn Nets vs New Orleans Pelicans (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798332432-0-0-50c4c9f2416cf46c98445ad599df1809",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "27/12_06:00_nba_nets_nba_pelicans"
         },
         {
-          "name": "🏀 [LIVE 27/12] Brooklyn Nets vs New Orleans Pelicans (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798331532-0-0-e92960a0c134f73a56a4a9c118b80798",
-          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "name": "🏀 [LIVE 27/12] Brooklyn Nets vs New Orleans Pelicans (BLV HENRY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798332432-0-0-15a5311e9bd2a86ec36ff1c98a2069a9",
+          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "27/12_06:00_nba_nets_nba_pelicans"
@@ -2906,12 +2955,12 @@
       "away_team": "Indiana Pacers",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-      "home_score": "59",
-      "away_score": "76",
+      "home_score": "73",
+      "away_score": "87",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "8:02 - 3rd",
+      "detail": "2:38 - 3rd",
       "date": "2026-12-26T22:00Z"
     },
     {
@@ -2919,12 +2968,12 @@
       "away_team": "New Orleans Pelicans",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-      "home_score": "23",
-      "away_score": "23",
+      "home_score": "36",
+      "away_score": "34",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "1:12 - 1st",
+      "detail": "7:41 - 2nd",
       "date": "2026-12-26T23:00Z"
     },
     {
