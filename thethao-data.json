@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-26 22:32:05",
+  "updated_at": "2026-12-26 22:47:06",
   "live_events": [
+    {
+      "key": "26/12_21:55_goalrush_goalsrush",
+      "match_key": "26/12_21:55_goalrush_goalsrush",
+      "c_home": "goalsrush",
+      "c_away": "goalrush",
+      "homeTeam": "Goals Rush",
+      "awayTeam": "Goal Rush",
+      "homeLogo": "",
+      "awayLogo": "",
+      "time": "21:55",
+      "date": "26/12",
+      "timestamp": 1798296900000,
+      "league": "EPL",
+      "leagueName": "EPL",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_epl",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [21:55 26/12] Goals Rush vs Goal Rush (PEACOCK TV FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/iptsk7swve/out/v1/bd2b0463f7ef4d37bd116983cbedd2b8/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "26/12_21:55_goalrush_goalsrush"
+        }
+      ],
+      "displayTitle": "🔴 [21:55 26/12] Goals Rush vs Goal Rush",
+      "number": 1
+    },
     {
       "key": "26/12_22:00_bournemouth_tottenham",
       "match_key": "26/12_22:00_bournemouth_tottenham",
@@ -173,7 +204,7 @@
         }
       ],
       "displayTitle": "🔴 [22:00 26/12] Tottenham Hotspur vs Bournemouth",
-      "number": 1
+      "number": 2
     },
     {
       "key": "26/12_22:00_brighton_fulham",
@@ -310,18 +341,18 @@
           "match_key": "26/12_22:00_brighton_fulham"
         },
         {
-          "name": "⚽ [LIVE 26/12] Fulham vs Brighton Hove Albion (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798302672-0-0-b0c48cdd560873d296f946eb8354a981",
-          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
+          "name": "⚽ [LIVE 26/12] Fulham vs Brighton Hove Albion (BLV CR Bưởi) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1798303572-0-0-fb53a376b87ae47fd340fa10fa3d5395",
+          "logo": "https://sta.vnres.co/file/common/20261226/c600aeb8c21bfdf03a807c12bce3a52f.png",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
           "match_key": "26/12_22:00_brighton_fulham"
         },
         {
-          "name": "⚽ [LIVE 26/12] Fulham vs Brighton Hove Albion (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1798302672-0-0-c9acc4dbbd8fadcb200e0557087f917e",
-          "logo": "https://sta.vnres.co/file/common/20261226/c600aeb8c21bfdf03a807c12bce3a52f.png",
+          "name": "⚽ [LIVE 26/12] Fulham vs Brighton Hove Albion (BLV TẠ BIÊN GIỚI) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798303572-0-0-0f250a6221dca588431e76e0f4a32bf6",
+          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
@@ -329,7 +360,7 @@
         }
       ],
       "displayTitle": "🔴 [22:00 26/12] Fulham vs Brighton",
-      "number": 2
+      "number": 3
     },
     {
       "key": "26/12_22:00_everton_sunderland",
@@ -485,7 +516,7 @@
         }
       ],
       "displayTitle": "🔴 [22:00 26/12] Everton vs Sunderland",
-      "number": 3
+      "number": 4
     },
     {
       "key": "26/12_22:00_brentford_ipswich",
@@ -599,7 +630,7 @@
         }
       ],
       "displayTitle": "🔴 [22:00 26/12] Ipswich Town vs Brentford",
-      "number": 4
+      "number": 5
     },
     {
       "key": "27/12_00:30_hull_liverpool",
@@ -692,7 +723,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 27/12] Hull City vs Liverpool",
-      "number": 5
+      "number": 6
     },
     {
       "key": "27/12_03:00_mancity_newcastle",
@@ -812,7 +843,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 27/12] Newcastle United vs Manchester City",
-      "number": 6
+      "number": 7
     },
     {
       "key": "27/12_03:30_nba_hawks_nba_hornets",
@@ -852,7 +883,7 @@
         }
       ],
       "displayTitle": "🏀 [03:30 27/12] Atlanta Hawks vs Charlotte Hornets",
-      "number": 7
+      "number": 8
     },
     {
       "key": "27/12_08:00_nba_bulls_nba_pistons",
@@ -892,7 +923,7 @@
         }
       ],
       "displayTitle": "🏀 [08:00 27/12] Chicago Bulls vs Detroit Pistons",
-      "number": 8
+      "number": 9
     },
     {
       "key": "27/12_21:00_chelsea_coventrycity",
@@ -934,7 +965,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 27/12] Coventry City vs Chelsea",
-      "number": 9
+      "number": 10
     },
     {
       "key": "27/12_23:00_alnassr_alwasl",
@@ -967,7 +998,7 @@
         }
       ],
       "displayTitle": "⚽ [23:00 27/12] Al Nassr vs Al Wasl Sc",
-      "number": 10
+      "number": 11
     },
     {
       "key": "27/12_23:30_manutd_nottingham",
@@ -1000,7 +1031,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 27/12] Manchester United vs Nottingham Forest",
-      "number": 11
+      "number": 12
     }
   ],
   "source_groups": [
@@ -1491,6 +1522,14 @@
           "sport": "OTHER_SPORT"
         },
         {
+          "name": "⚽ [21:55 26/12] Goals Rush vs Goal Rush (PEACOCK TV FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/iptsk7swve/out/v1/bd2b0463f7ef4d37bd116983cbedd2b8/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "group": "F4K Sport",
+          "match_key": "26/12_21:55_goalrush_goalsrush"
+        },
+        {
           "name": "⚽ [22:00 26/12] Everton vs Sunderland (FUBO SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gmtva6tka0/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/48/image",
@@ -1955,7 +1994,7 @@
         },
         {
           "name": "🏆 [23:00 26/12] SA-W vs IND-W (WILLOW FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cx5fvsiqgj/out/v1/48740b476227444f88924c8301670b5f/cenc.mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/213118/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -1964,16 +2003,7 @@
         },
         {
           "name": "🏆 [23:00 26/12] SA-W vs IND-W (WILLOW ALT) - F4K Sport",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/cx5fvsiqgj/out/v1/48740b476227444f88924c8301670b5f/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/213118/image",
-          "competition": "Cricket",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "26/12_23:00_indw_saw"
-        },
-        {
-          "name": "🏆 [23:00 26/12] SA-W vs IND-W (A SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L2Etc3BvcnRzL21hc3Rlci5tM3U4In0.m3u8?exp=1798322400000&sig=kOwZzjm6lyBxC0t2VApp6G",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/213118/image",
           "competition": "Cricket",
           "group": "F4K Sport",
@@ -3665,17 +3695,17 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "⚽ [LIVE 26/12] Fulham vs Brighton Hove Albion (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798302672-0-0-b0c48cdd560873d296f946eb8354a981",
-          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
+          "name": "⚽ [LIVE 26/12] Fulham vs Brighton Hove Albion (BLV CR Bưởi) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1798303572-0-0-fb53a376b87ae47fd340fa10fa3d5395",
+          "logo": "https://sta.vnres.co/file/common/20261226/c600aeb8c21bfdf03a807c12bce3a52f.png",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
           "match_key": "26/12_22:00_brighton_fulham"
         },
         {
-          "name": "⚽ [LIVE 26/12] Fulham vs Brighton Hove Albion (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1798302672-0-0-c9acc4dbbd8fadcb200e0557087f917e",
-          "logo": "https://sta.vnres.co/file/common/20261226/c600aeb8c21bfdf03a807c12bce3a52f.png",
+          "name": "⚽ [LIVE 26/12] Fulham vs Brighton Hove Albion (BLV TẠ BIÊN GIỚI) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798303572-0-0-0f250a6221dca588431e76e0f4a32bf6",
+          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
           "match_key": "26/12_22:00_brighton_fulham"
@@ -3699,11 +3729,11 @@
       "home_team": "Everton",
       "away_team": "Sunderland",
       "home_score": "0",
-      "away_score": "0",
+      "away_score": "1",
       "league": "EPL",
       "state": "in",
       "is_completed": false,
-      "detail": "31'",
+      "detail": "45'+1'",
       "date": "2026-12-26T15:00Z"
     },
     {
@@ -3714,7 +3744,7 @@
       "league": "EPL",
       "state": "in",
       "is_completed": false,
-      "detail": "31'",
+      "detail": "45'+1'",
       "date": "2026-12-26T15:00Z"
     },
     {
@@ -3725,7 +3755,7 @@
       "league": "EPL",
       "state": "in",
       "is_completed": false,
-      "detail": "32'",
+      "detail": "45'+1'",
       "date": "2026-12-26T15:00Z"
     },
     {
@@ -3736,7 +3766,7 @@
       "league": "EPL",
       "state": "in",
       "is_completed": false,
-      "detail": "31'",
+      "detail": "45'+1'",
       "date": "2026-12-26T15:00Z"
     },
     {
