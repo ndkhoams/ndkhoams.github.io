@@ -1,424 +1,253 @@
 {
-  "updated_at": "2026-12-26 21:16:55",
+  "updated_at": "2026-12-26 21:31:52",
   "live_events": [
     {
-      "key": "26/12_19:30_astonvilla_leeds",
-      "match_key": "26/12_19:30_astonvilla_leeds",
-      "c_home": "astonvilla",
-      "c_away": "leeds",
-      "homeTeam": "Aston Villa",
-      "awayTeam": "Leeds United",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-      "awayLogo": "https://media.chuoichientv.net/media/uploads/20250623_130851_9f58f9f7.png",
-      "time": "19:30",
+      "key": "26/12_22:00_bournemouth_tottenham",
+      "match_key": "26/12_22:00_bournemouth_tottenham",
+      "c_home": "tottenham",
+      "c_away": "bournemouth",
+      "homeTeam": "Tottenham Hotspur",
+      "awayTeam": "Bournemouth",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+      "awayLogo": "https://media.chuoichientv.net/media/uploads/20250623_125545_e668d998.png",
+      "time": "22:00",
       "date": "26/12",
-      "timestamp": 1798288200000,
+      "timestamp": 1798297200000,
       "league": "EPL",
       "leagueName": "EPL",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_epl",
-      "isOngoing": true,
+      "isOngoing": false,
       "isCompleted": false,
       "sources": [
         {
-          "name": "⚽ [19:30 26/12] Aston Villa Vs Leeds United (BLV Gà Siêu Gáy) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "name": "⚽ [22:00 26/12] Tottenham Hotspur Vs Bournemouth Afc (BLV Gà Siêu Phệ + Gà Siêu Quỷ) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/126492.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
-          "home_logo": "https://img.cltvap.cc/football/team/42703a6d65494454a252c12de6606767.png",
-          "away_logo": "https://img.cltvap.cc/football/team/4aa578d66de64e7cb0d61073529bcb07.png",
+          "home_logo": "https://img.cltvap.cc/football/team/25f7ecf7a7274adfad2f458d1cca63d2.png",
+          "away_logo": "https://img.cltvap.cc/football/team/932f872b378d4c9280f2f898b8c42905.png",
           "competition": "English Premier League",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "match_key": "26/12_22:00_bournemouth_tottenham"
         },
         {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (FUBO SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/40/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
-        },
-        {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (TNT SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/40/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
-        },
-        {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (SKY SPORT PL DE) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/40/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
-        },
-        {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (SKY SPORTS FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS9lNWJhY2FjM2I4ZTczMDc5MWQ0Y2FiMjBhZTgxY2Q4Zi9pbmRleC5tM3U4P3M9RHh4MTNTM2RsT2phdmJSRnFSdFE2ZyZlPTIwNzUyODU2MzAmc2NoZW1lPSIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE0MS4wLjAuMCBTYWZhcmkvNTM3LjM2IEVkZy8xNDEuMC4wLjAifQ.m3u8?exp=1798318800000&sig=1lHJO5An8jrEhw9bzQ6pxC",
-          "logo": "https://img.sofascore.com/api/v1/team/40/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
-        },
-        {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (USA NETWORK HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM0MTkvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1798318800000&sig=0OnpheWDMK6yTsvMoJvmAa",
-          "logo": "https://img.sofascore.com/api/v1/team/40/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
-        },
-        {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ycnR5LXNvdW5kLmh1bmJpYWQuY24vcnJ0eS9oZC16aC0xLTQ1NTg2OTRfZ3F6bS5tM3U4P2F1dGhfa2V5PTE3OTgyOTA0NTMtMC0wLTlhNzMxOTk2MjU2MTAyNzJmMzk4MDlkNDYwMmQzOWMwJnRva2VuPWYzZDJmOTZiMGY2NzE5MDMmZGV2aWNlPTQmcGxhdGZvcm09cnJ0eSJ9.m3u8?exp=1798318800000&sig=vkzEz0Di90DJeJDEappQ41",
-          "logo": "https://img.sofascore.com/api/v1/team/40/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
-        },
-        {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvTjMzMy5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798318800000&sig=EchQ3jG9FKkvicj2OILnNc",
-          "logo": "https://img.sofascore.com/api/v1/team/40/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
-        },
-        {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (BLV Chuối Nhỏ) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130851_9f58f9f7.png",
+          "name": "⚽ [22:00 26/12] Tottenham vs Bournemouth (BLV Chuối Lá) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_a24442be.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_a24442be.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_e668d998.png",
           "competition": "Ngoại Hạng Anh",
           "group": "🍌 Chuối Chiên TV",
           "ref": "https://live.chuoichien.tv/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "match_key": "26/12_22:00_bournemouth_tottenham"
         },
         {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (BLV Chuối Nhỏ) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130851_9f58f9f7.png",
+          "name": "⚽ [22:00 26/12] Tottenham vs Bournemouth (BLV Chuối Lá) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_a24442be.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_a24442be.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_e668d998.png",
           "competition": "Ngoại Hạng Anh",
           "group": "🍌 Chuối Chiên TV",
           "ref": "https://live.chuoichien.tv/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "match_key": "26/12_22:00_bournemouth_tottenham"
         },
         {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (BLV Chuối Nhỏ) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130851_9f58f9f7.png",
+          "name": "⚽ [22:00 26/12] Tottenham vs Bournemouth (BLV Chuối Lá) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_a24442be.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_a24442be.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_e668d998.png",
           "competition": "Ngoại Hạng Anh",
           "group": "🍌 Chuối Chiên TV",
           "ref": "https://live.chuoichien.tv/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "match_key": "26/12_22:00_bournemouth_tottenham"
         },
         {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (BLV Khô Cóc) [hls] - Khô Gà TV",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
-          "logo": "https://apiv3.apifootball.com/badges/3088_aston-villa.jpg",
+          "name": "⚽ [22:00 26/12] Tottenham vs Bournemouth (BLV Khầy Lương Khô) [hls] - Khô Gà TV",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/164_tottenham-hotspur.jpg",
           "competition": "",
           "group": "⚡ Khô Gà TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "match_key": "26/12_22:00_bournemouth_tottenham"
         },
         {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (BLV Chuối Nhỏ) [FHD] [hls] - Chuối Chiên TV",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png",
-          "competition": "",
-          "group": "⚡ Chuối Chiên TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
-        },
-        {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds United (BLV Súp) [hls] - Giờ Vàng TV",
-          "url": "https://pzhgifbkllliv.vcdn.cloud/1798050692_hd/1798050692_hd@720p.m3u8",
-          "logo": "https://images.keovip88.net/images/teams/aston-villa.png",
-          "competition": "",
-          "group": "⚡ Giờ Vàng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
-        },
-        {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds United (BLV Lẩu Ếch) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNDM6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnZjN2kwOHh4d3ptazNhcndtMm5vM21nMQ/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/aston-villa-15",
+          "name": "⚽ [22:00 26/12] Tottenham Hotspur vs AFC Bournemouth (BLV 333) [hls] - Bia Ôm TV",
+          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwMzQ6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OmMybGk0cmN1OGN5cDh6aDRlbWlwNDM5ZQ/index.m3u8",
+          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/tottenham-hotspur-6",
           "competition": "",
           "group": "⚡ Bia Ôm TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "match_key": "26/12_22:00_bournemouth_tottenham"
         },
         {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds United (BLV SAPPORO) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNDM6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmQ3bTJlenJieDc1NjA1dXJleTV6ZDl1cw/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/aston-villa-15",
+          "name": "⚽ [22:00 26/12] Tottenham Hotspur vs AFC Bournemouth (BLV SAPPORO) [hls] - Bia Ôm TV",
+          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwMzQ6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnNueDZqZjR4MXh3cmd2N3lkMjd0NmhrZA/index.m3u8",
+          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/tottenham-hotspur-6",
           "competition": "",
           "group": "⚡ Bia Ôm TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "match_key": "26/12_22:00_bournemouth_tottenham"
         },
         {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds United (BLV Vịt Nướng) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNDM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOm5qNjJpYW16b3FjMDN0YmU2YnY3dTd5MQ/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/aston-villa-15",
+          "name": "⚽ [22:00 26/12] Tottenham Hotspur vs AFC Bournemouth (BLV Vịt Nướng) [hls] - Bia Ôm TV",
+          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwMzQ6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmF6NzZrM24wZHIxd2twdzhyZmJ3NmV2MA/index.m3u8",
+          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/tottenham-hotspur-6",
           "competition": "",
           "group": "⚡ Bia Ôm TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "match_key": "26/12_22:00_bournemouth_tottenham"
         },
         {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds United (BLV NGƯỜI KHỈ) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/ast-lee-prem/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/f948a5ef-2e04-4b4e-b10b-2ad36a918cc0",
+          "name": "⚽ [22:00 26/12] Tottenham Hotspur vs Bournemouth AFC (BLV NGƯỜI KHỈ) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/tot-bou-prem/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/96b16dc0-cc76-42f4-aee4-b84e42bf4bfc",
           "competition": "",
           "group": "⚡ S8 TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "match_key": "26/12_22:00_bournemouth_tottenham"
         },
         {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds United (BLV Gà Siêu Gáy) [hls] - Gà Vàng 33 TV",
-          "url": "https://live2.zktsva.app/live/294335.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/42703a6d65494454a252c12de6606767.png",
+          "name": "⚽ [22:00 26/12] Tottenham Hotspur vs Bournemouth AFC (BLV Gà Siêu Phệ + Gà Siêu Quỷ) [hls] - Gà Vàng 33 TV",
+          "url": "https://live2.zktsva.app/live/126492.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/25f7ecf7a7274adfad2f458d1cca63d2.png",
           "competition": "",
           "group": "⚡ Gà Vàng 33 TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "match_key": "26/12_22:00_bournemouth_tottenham"
         },
         {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (BLV Ricky) [hls] - Sao Kê TV",
-          "url": "https://wtyi0525.edgemaxcdn.org/live/x83-hd-1111/playlist.m3u8",
-          "logo": "https://static.flashscore.com/res/image/data/UHchCEVH-jwz95gs0.png",
+          "name": "⚽ [22:00 26/12] Tottenham vs Bournemouth (BLV Kai) [hls] - Sao Kê TV",
+          "url": "https://wtyi0525.edgemaxcdn.org/live/x00-hd-1111/playlist.m3u8",
+          "logo": "https://static.flashscore.com/res/image/data/v3SzDxVH-Ig5FKJZ5.png",
           "competition": "",
           "group": "⚡ Sao Kê TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "match_key": "26/12_22:00_bournemouth_tottenham"
         },
         {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds United (BLV Lưu Bang) - Vua Sân Cỏ TV",
-          "url": "https://wncdnhls-global01.losartang.org/live/vsc-channel-7.m3u8",
-          "logo": "https://global-cdn.cdnx.tech/football/team/a3c32d6a906083118cac2cb796edaab3.png",
-          "competition": "",
-          "group": "⚡ Vua Sân Cỏ TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
-        },
-        {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds United (BLV REVIVE) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/33982309.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/a3c32d6a906083118cac2cb796edaab3.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
-        },
-        {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds United (BLV REVIVE) [hls 2] - Cola TV",
-          "url": "https://live05.gdidnxi.app/live/33982309_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/a3c32d6a906083118cac2cb796edaab3.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
-        },
-        {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds United (BLV C2) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/08552895.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/a3c32d6a906083118cac2cb796edaab3.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
-        },
-        {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds United (BLV C2) [hls 2] - Cola TV",
-          "url": "https://live05.gdidnxi.app/live/08552895_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/a3c32d6a906083118cac2cb796edaab3.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
-        },
-        {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds United (BLV LÝ LONG) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/49a44901a9234382afa85f7969d8c803/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small",
+          "name": "⚽ [22:00 26/12] Tottenham vs AFC Bournemouth (BLV LÝ LONG) [geo] - Phá Làng TV",
+          "url": "https://pull.digitalcdn.net/live/d5b924b74fb748a1bd5f352c93341df9/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/l965mkyh90gr1ge/image/small",
           "competition": "",
           "group": "⚡ Phá Làng TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
-        },
-        {
-          "name": "⚽ [LIVE 26/12] Aston Villa vs Leeds United (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798298172-0-0-0dccd35393dff14af4f44fcb6d3e5e55",
-          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
-          "competition": "ENG PR",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "match_key": "26/12_22:00_bournemouth_tottenham"
         }
       ],
-      "displayTitle": "🔴 [19:30 26/12] Aston Villa vs Leeds United",
+      "displayTitle": "⚽ [22:00 26/12] Tottenham Hotspur vs Bournemouth",
       "number": 1
     },
     {
-      "key": "26/12_19:15_dongnai_tphcm",
-      "match_key": "26/12_19:15_dongnai_tphcm",
-      "c_home": "tphcm",
-      "c_away": "dongnai",
-      "homeTeam": "TP Ho Chi Minh",
-      "awayTeam": "Dong Nai",
-      "homeLogo": "https://assets.football-logos.cc/logos/vietnam/700x700/tp-ho-chi-minh.6a41e4cf.png",
-      "awayLogo": "https://media.chuoichientv.net/media/20251121_155919_59876ece.png",
-      "time": "19:15",
+      "key": "26/12_22:00_brighton_fulham",
+      "match_key": "26/12_22:00_brighton_fulham",
+      "c_home": "fulham",
+      "c_away": "brighton",
+      "homeTeam": "Fulham",
+      "awayTeam": "Brighton",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+      "time": "22:00",
       "date": "26/12",
-      "timestamp": 1798287300000,
-      "league": "VLEAGUE",
-      "leagueName": "V-League 1",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_vleague",
-      "isOngoing": true,
+      "timestamp": 1798297200000,
+      "league": "EPL",
+      "leagueName": "EPL",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_epl",
+      "isOngoing": false,
       "isCompleted": false,
       "sources": [
         {
-          "name": "⚽ [19:15 26/12] Cong An Ho Chi Minh City Vs Dong Nai (BLV Gà Siêu Ngố) - Gà Vàng",
+          "name": "⚽ [22:00 26/12] Fulham Vs Brighton Hove Albion (BLV Gà Siêu Ngố) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/0402fbeb5c375de21ee74f868d2b5f0b.png",
-          "home_logo": "https://img.cltvap.cc/football/team/99dd3ac7267c0e3870d9ad785e6f9661.png",
-          "away_logo": "https://img.cltvap.cc/football/team/a9741c7972e214b1c312092c8b51acd8.png",
-          "competition": "Vietnam National Champion League",
+          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
+          "home_logo": "https://img.cltvap.cc/football/team/01ac732387904b048bc6982a4f45670f.png",
+          "away_logo": "https://img.cltvap.cc/football/team/29083e9b799845be80570fa263aa5be7.png",
+          "competition": "English Premier League",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "26/12_19:15_dongnai_tphcm"
+          "match_key": "26/12_22:00_brighton_fulham"
         },
         {
-          "name": "⚽ [19:15 26/12] TP. Hồ Chí Minh vs Trường Tươi Đồng Nai (BLV Chuối Tây) [FHD] - Chuối Chiên",
+          "name": "⚽ [22:00 26/12] Fulham vs Brighton (BLV Chuối Tây) [FHD] - Chuối Chiên",
           "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/20260417_091125_e069e829.png",
-          "home_logo": "https://media.chuoichientv.net/media/20260417_091125_e069e829.png",
-          "away_logo": "https://media.chuoichientv.net/media/20251121_155919_59876ece.png",
-          "competition": "V.League 1",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_3735bd31.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_3735bd31.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_d9b536ef.png",
+          "competition": "Ngoại Hạng Anh",
           "group": "🍌 Chuối Chiên TV",
           "ref": "https://live.chuoichien.tv/",
-          "match_key": "26/12_19:15_dongnai_tphcm"
+          "match_key": "26/12_22:00_brighton_fulham"
         },
         {
-          "name": "⚽ [19:15 26/12] TP. Hồ Chí Minh vs Trường Tươi Đồng Nai (BLV Chuối Tây) [HD1] - Chuối Chiên",
+          "name": "⚽ [22:00 26/12] Fulham vs Brighton (BLV Chuối Tây) [HD1] - Chuối Chiên",
           "url": "https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/20260417_091125_e069e829.png",
-          "home_logo": "https://media.chuoichientv.net/media/20260417_091125_e069e829.png",
-          "away_logo": "https://media.chuoichientv.net/media/20251121_155919_59876ece.png",
-          "competition": "V.League 1",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_3735bd31.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_3735bd31.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_d9b536ef.png",
+          "competition": "Ngoại Hạng Anh",
           "group": "🍌 Chuối Chiên TV",
           "ref": "https://live.chuoichien.tv/",
-          "match_key": "26/12_19:15_dongnai_tphcm"
+          "match_key": "26/12_22:00_brighton_fulham"
         },
         {
-          "name": "⚽ [19:15 26/12] TP. Hồ Chí Minh vs Trường Tươi Đồng Nai (BLV Chuối Tây) [HD2] - Chuối Chiên",
+          "name": "⚽ [22:00 26/12] Fulham vs Brighton (BLV Chuối Tây) [HD2] - Chuối Chiên",
           "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/20260417_091125_e069e829.png",
-          "home_logo": "https://media.chuoichientv.net/media/20260417_091125_e069e829.png",
-          "away_logo": "https://media.chuoichientv.net/media/20251121_155919_59876ece.png",
-          "competition": "V.League 1",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_3735bd31.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_3735bd31.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_d9b536ef.png",
+          "competition": "Ngoại Hạng Anh",
           "group": "🍌 Chuối Chiên TV",
           "ref": "https://live.chuoichien.tv/",
-          "match_key": "26/12_19:15_dongnai_tphcm"
+          "match_key": "26/12_22:00_brighton_fulham"
         },
         {
-          "name": "⚽ [19:15 26/12] Ho Chi Minh vs Truong Tuoi Dong Nai (BLV Khô Cá) [hls] - Khô Gà TV",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/438_cong-an-h-chi-minh.jpg",
-          "competition": "",
-          "group": "⚡ Khô Gà TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:15_dongnai_tphcm"
-        },
-        {
-          "name": "⚽ [19:15 26/12] TP. Hồ Chí Minh vs Trường Tươi Đồng Nai (BLV Chuối Tây) [FHD] [hls] - Chuối Chiên TV",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8",
-          "logo": "https://media.chuoichientv.net/media/20260417_091125_e069e829.png",
-          "competition": "",
-          "group": "⚡ Chuối Chiên TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:15_dongnai_tphcm"
-        },
-        {
-          "name": "⚽ [19:15 26/12] TP Hồ Chí Minh vs Trường Tươi Đồng Nai (BLV Cận) [hls] - Giờ Vàng TV",
-          "url": "https://pzhgifbkllliv.vcdn.cloud/1798189651_hd/1798189651_hd@720p.m3u8",
-          "logo": "https://static.flashscore.com/res/image/data/Cf2X2OAr-pnSvBhcE.png",
-          "competition": "",
-          "group": "⚡ Giờ Vàng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:15_dongnai_tphcm"
-        },
-        {
-          "name": "⚽ [19:15 26/12] Công an TP.Hồ Chí Minh vs Trường Tươi Đồng Nai (BLV TÔM CHIÊN) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk4NzI5Nzg6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnFweXFjb2FkbDg4aG5laXI1cnZ2aGsyag/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/cong-an-tpho-chi-minh-13369",
+          "name": "⚽ [22:00 26/12] Fulham vs Brighton & Hove Albion (BLV ASAHI) [hls] - Bia Ôm TV",
+          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwMzk6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Omo0MWFsbGxvZ2RqNmxqbHd0Z284cnEyZA/index.m3u8",
+          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/fulham-11",
           "competition": "",
           "group": "⚡ Bia Ôm TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:15_dongnai_tphcm"
+          "match_key": "26/12_22:00_brighton_fulham"
         },
         {
-          "name": "⚽ [19:15 26/12] Cong An Ho Chi Minh FC vs Truong Tuoi Dong Nai (BLV NGƯỜI CAT) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/cahcm-ttdn-vleague/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/77a85d93-97a0-4994-9997-809d505e5ae5",
+          "name": "⚽ [22:00 26/12] Fulham vs Brighton Hove Albion (BLV NGƯỜI CAT) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/ful-bha-prem/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/52662b47-4826-4aed-b9ca-e28d3f142c88",
           "competition": "",
           "group": "⚡ S8 TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:15_dongnai_tphcm"
+          "match_key": "26/12_22:00_brighton_fulham"
         },
         {
-          "name": "⚽ [19:15 26/12] Cong An Ho Chi Minh City vs Dong Nai (BLV Gà Siêu Ngố) [hls] - Gà Vàng 33 TV",
-          "url": "https://live2.zktsva.app/live/301238.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/99dd3ac7267c0e3870d9ad785e6f9661.png",
-          "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:15_dongnai_tphcm"
-        },
-        {
-          "name": "⚽ [19:15 26/12] Ho Chi Minh vs Truong Tuoi Dong Nai (BLV Nếp Cẩm) [hls] - Sao Kê TV",
-          "url": "https://wtyi0525.edgemaxcdn.org/live/x4-hd-1111/playlist.m3u8",
-          "logo": "https://static.flashscore.com/res/image/data/fDAcQI86-pnSvBhcE.png",
+          "name": "⚽ [22:00 26/12] Fulham vs Brighton (BLV Bút Chì) [hls] - Sao Kê TV",
+          "url": "https://wtyi0525.edgemaxcdn.org/live/x22-hd-1111/playlist.m3u8",
+          "logo": "https://static.flashscore.com/res/image/data/fkbYUWme-ImMEe0UF.png",
           "competition": "",
           "group": "⚡ Sao Kê TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:15_dongnai_tphcm"
+          "match_key": "26/12_22:00_brighton_fulham"
         },
         {
-          "name": "⚽ [19:15 26/12] CA TP Hồ Chí Minh vs Đồng Nai (BLV HỔ VẰN) [hls] - Cola TV",
-          "url": "https://live05.wecile.app/live/07428422.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/99dd3ac7267c0e3870d9ad785e6f9661.png!w80",
+          "name": "⚽ [22:00 26/12] Fulham vs Brighton (BLV LÃM LÀNG) [geo] - Phá Làng TV",
+          "url": "https://pull.digitalcdn.net/live/08218c9d3c034ecd9890044e908230c9/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehz23r510/image/small",
           "competition": "",
-          "group": "⚡ Cola TV",
+          "group": "⚡ Phá Làng TV",
           "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:15_dongnai_tphcm"
+          "match_key": "26/12_22:00_brighton_fulham"
         },
         {
-          "name": "⚽ [19:15 26/12] CA TP Hồ Chí Minh vs Đồng Nai (BLV HỔ VẰN) [hls 2] - Cola TV",
-          "url": "https://live05.gdidnxi.app/live/07428422_tsc.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/99dd3ac7267c0e3870d9ad785e6f9661.png!w80",
-          "competition": "",
-          "group": "⚡ Cola TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_19:15_dongnai_tphcm"
+          "name": "⚽ [LIVE 26/12] Fulham vs Brighton Hove Albion (BLV CR Bưởi) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1798299072-0-0-e9c2ec1b68e372dbbeccdb98d1d264a1",
+          "logo": "https://sta.vnres.co/file/common/20261226/c600aeb8c21bfdf03a807c12bce3a52f.png",
+          "competition": "ENG PR",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "26/12_22:00_brighton_fulham"
         }
       ],
-      "displayTitle": "🔴 [19:15 26/12] TP Ho Chi Minh vs Dong Nai",
+      "displayTitle": "⚽ [22:00 26/12] Fulham vs Brighton",
       "number": 2
     },
     {
@@ -611,222 +440,6 @@
       "number": 4
     },
     {
-      "key": "26/12_22:00_bournemouth_tottenham",
-      "match_key": "26/12_22:00_bournemouth_tottenham",
-      "c_home": "tottenham",
-      "c_away": "bournemouth",
-      "homeTeam": "Tottenham Hotspur",
-      "awayTeam": "Bournemouth",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-      "awayLogo": "https://media.chuoichientv.net/media/uploads/20250623_125545_e668d998.png",
-      "time": "22:00",
-      "date": "26/12",
-      "timestamp": 1798297200000,
-      "league": "EPL",
-      "leagueName": "EPL",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_epl",
-      "isOngoing": false,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [22:00 26/12] Tottenham Hotspur Vs Bournemouth Afc (BLV Gà Siêu Phệ + Gà Siêu Quỷ) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/126492.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
-          "home_logo": "https://img.cltvap.cc/football/team/25f7ecf7a7274adfad2f458d1cca63d2.png",
-          "away_logo": "https://img.cltvap.cc/football/team/932f872b378d4c9280f2f898b8c42905.png",
-          "competition": "English Premier League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "26/12_22:00_bournemouth_tottenham"
-        },
-        {
-          "name": "⚽ [22:00 26/12] Tottenham vs Bournemouth (BLV Chuối Lá) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_a24442be.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_a24442be.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_e668d998.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "26/12_22:00_bournemouth_tottenham"
-        },
-        {
-          "name": "⚽ [22:00 26/12] Tottenham vs Bournemouth (BLV Chuối Lá) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_a24442be.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_a24442be.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_e668d998.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "26/12_22:00_bournemouth_tottenham"
-        },
-        {
-          "name": "⚽ [22:00 26/12] Tottenham vs Bournemouth (BLV Chuối Lá) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_a24442be.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_a24442be.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_e668d998.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "ref": "https://live.chuoichien.tv/",
-          "match_key": "26/12_22:00_bournemouth_tottenham"
-        },
-        {
-          "name": "⚽ [22:00 26/12] Tottenham vs Bournemouth (BLV Khầy Lương Khô) [hls] - Khô Gà TV",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/164_tottenham-hotspur.jpg",
-          "competition": "",
-          "group": "⚡ Khô Gà TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_22:00_bournemouth_tottenham"
-        },
-        {
-          "name": "⚽ [22:00 26/12] Tottenham Hotspur vs AFC Bournemouth (BLV 333) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwMzQ6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OmMybGk0cmN1OGN5cDh6aDRlbWlwNDM5ZQ/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/tottenham-hotspur-6",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_22:00_bournemouth_tottenham"
-        },
-        {
-          "name": "⚽ [22:00 26/12] Tottenham Hotspur vs AFC Bournemouth (BLV SAPPORO) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwMzQ6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnNueDZqZjR4MXh3cmd2N3lkMjd0NmhrZA/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/tottenham-hotspur-6",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_22:00_bournemouth_tottenham"
-        },
-        {
-          "name": "⚽ [22:00 26/12] Tottenham Hotspur vs AFC Bournemouth (BLV Vịt Nướng) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwMzQ6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmF6NzZrM24wZHIxd2twdzhyZmJ3NmV2MA/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/tottenham-hotspur-6",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_22:00_bournemouth_tottenham"
-        },
-        {
-          "name": "⚽ [22:00 26/12] Tottenham Hotspur vs Bournemouth AFC (BLV NGƯỜI KHỈ) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/tot-bou-prem/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/96b16dc0-cc76-42f4-aee4-b84e42bf4bfc",
-          "competition": "",
-          "group": "⚡ S8 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_22:00_bournemouth_tottenham"
-        },
-        {
-          "name": "⚽ [22:00 26/12] Tottenham Hotspur vs Bournemouth AFC (BLV Gà Siêu Phệ + Gà Siêu Quỷ) [hls] - Gà Vàng 33 TV",
-          "url": "https://live2.zktsva.app/live/126492.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/25f7ecf7a7274adfad2f458d1cca63d2.png",
-          "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_22:00_bournemouth_tottenham"
-        },
-        {
-          "name": "⚽ [22:00 26/12] Tottenham vs Bournemouth (BLV Kai) [hls] - Sao Kê TV",
-          "url": "https://wtyi0525.edgemaxcdn.org/live/x00-hd-1111/playlist.m3u8",
-          "logo": "https://static.flashscore.com/res/image/data/v3SzDxVH-Ig5FKJZ5.png",
-          "competition": "",
-          "group": "⚡ Sao Kê TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_22:00_bournemouth_tottenham"
-        },
-        {
-          "name": "⚽ [22:00 26/12] Tottenham vs AFC Bournemouth (BLV LÝ LONG) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/d5b924b74fb748a1bd5f352c93341df9/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/l965mkyh90gr1ge/image/small",
-          "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_22:00_bournemouth_tottenham"
-        }
-      ],
-      "displayTitle": "⚽ [22:00 26/12] Tottenham Hotspur vs Bournemouth",
-      "number": 5
-    },
-    {
-      "key": "26/12_22:00_brighton_fulham",
-      "match_key": "26/12_22:00_brighton_fulham",
-      "c_home": "fulham",
-      "c_away": "brighton",
-      "homeTeam": "Fulham",
-      "awayTeam": "Brighton",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-      "time": "22:00",
-      "date": "26/12",
-      "timestamp": 1798297200000,
-      "league": "EPL",
-      "leagueName": "EPL",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_epl",
-      "isOngoing": false,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [22:00 26/12] Fulham Vs Brighton Hove Albion (BLV Gà Siêu Ngố) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
-          "home_logo": "https://img.cltvap.cc/football/team/01ac732387904b048bc6982a4f45670f.png",
-          "away_logo": "https://img.cltvap.cc/football/team/29083e9b799845be80570fa263aa5be7.png",
-          "competition": "English Premier League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "26/12_22:00_brighton_fulham"
-        },
-        {
-          "name": "⚽ [22:00 26/12] Fulham vs Brighton & Hove Albion (BLV ASAHI) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwMzk6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Omo0MWFsbGxvZ2RqNmxqbHd0Z284cnEyZA/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/fulham-11",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_22:00_brighton_fulham"
-        },
-        {
-          "name": "⚽ [22:00 26/12] Fulham vs Brighton Hove Albion (BLV NGƯỜI CAT) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/ful-bha-prem/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/52662b47-4826-4aed-b9ca-e28d3f142c88",
-          "competition": "",
-          "group": "⚡ S8 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_22:00_brighton_fulham"
-        },
-        {
-          "name": "⚽ [22:00 26/12] Fulham vs Brighton (BLV Bút Chì) [hls] - Sao Kê TV",
-          "url": "https://wtyi0525.edgemaxcdn.org/live/x22-hd-1111/playlist.m3u8",
-          "logo": "https://static.flashscore.com/res/image/data/fkbYUWme-ImMEe0UF.png",
-          "competition": "",
-          "group": "⚡ Sao Kê TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_22:00_brighton_fulham"
-        },
-        {
-          "name": "⚽ [22:00 26/12] Fulham vs Brighton (BLV LÃM LÀNG) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/08218c9d3c034ecd9890044e908230c9/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehz23r510/image/small",
-          "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "26/12_22:00_brighton_fulham"
-        },
-        {
-          "name": "⚽ [LIVE 26/12] Fulham vs Brighton Hove Albion (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1798298172-0-0-455c709c292ae725d1d4b172a2e63fb5",
-          "logo": "https://sta.vnres.co/file/common/20261226/c600aeb8c21bfdf03a807c12bce3a52f.png",
-          "competition": "ENG PR",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "26/12_22:00_brighton_fulham"
-        }
-      ],
-      "displayTitle": "⚽ [22:00 26/12] Fulham vs Brighton",
-      "number": 6
-    },
-    {
       "key": "27/12_00:30_hull_liverpool",
       "match_key": "27/12_00:30_hull_liverpool",
       "c_home": "hull",
@@ -917,7 +530,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 27/12] Hull City vs Liverpool",
-      "number": 7
+      "number": 5
     },
     {
       "key": "27/12_03:00_mancity_newcastle",
@@ -1037,7 +650,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 27/12] Newcastle United vs Manchester City",
-      "number": 8
+      "number": 6
     },
     {
       "key": "27/12_03:30_nba_hawks_nba_hornets",
@@ -1077,7 +690,7 @@
         }
       ],
       "displayTitle": "🏀 [03:30 27/12] Atlanta Hawks vs Charlotte Hornets",
-      "number": 9
+      "number": 7
     },
     {
       "key": "27/12_08:00_nba_bulls_nba_pistons",
@@ -1117,7 +730,7 @@
         }
       ],
       "displayTitle": "🏀 [08:00 27/12] Chicago Bulls vs Detroit Pistons",
-      "number": 10
+      "number": 8
     },
     {
       "key": "27/12_21:00_chelsea_coventrycity",
@@ -1159,7 +772,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 27/12] Coventry City vs Chelsea",
-      "number": 11
+      "number": 9
     },
     {
       "key": "27/12_23:00_alnassr_alwasl",
@@ -1192,7 +805,7 @@
         }
       ],
       "displayTitle": "⚽ [23:00 27/12] Al Nassr vs Al Wasl Sc",
-      "number": 12
+      "number": 10
     },
     {
       "key": "27/12_23:30_manutd_nottingham",
@@ -1225,7 +838,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 27/12] Manchester United vs Nottingham Forest",
-      "number": 13
+      "number": 11
     }
   ],
   "source_groups": [
@@ -1233,74 +846,24 @@
       "name": "🐔 Gà Vàng / Tiếu Lâm",
       "channels": [
         {
-          "name": "⚽ [19:30 26/12] Aston Villa Vs Leeds United (BLV Gà Siêu Gáy) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "name": "⚽ [22:00 26/12] Tottenham Hotspur Vs Bournemouth Afc (BLV Gà Siêu Phệ + Gà Siêu Quỷ) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/126492.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
-          "home_logo": "https://img.cltvap.cc/football/team/42703a6d65494454a252c12de6606767.png",
-          "away_logo": "https://img.cltvap.cc/football/team/4aa578d66de64e7cb0d61073529bcb07.png",
+          "home_logo": "https://img.cltvap.cc/football/team/25f7ecf7a7274adfad2f458d1cca63d2.png",
+          "away_logo": "https://img.cltvap.cc/football/team/932f872b378d4c9280f2f898b8c42905.png",
           "competition": "English Premier League",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "match_key": "26/12_22:00_bournemouth_tottenham"
         },
         {
-          "name": "⚽ [19:15 26/12] Cong An Ho Chi Minh City Vs Dong Nai (BLV Gà Siêu Ngố) - Gà Vàng",
+          "name": "⚽ [22:00 26/12] Fulham Vs Brighton Hove Albion (BLV Gà Siêu Ngố) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/0402fbeb5c375de21ee74f868d2b5f0b.png",
-          "home_logo": "https://img.cltvap.cc/football/team/99dd3ac7267c0e3870d9ad785e6f9661.png",
-          "away_logo": "https://img.cltvap.cc/football/team/a9741c7972e214b1c312092c8b51acd8.png",
-          "competition": "Vietnam National Champion League",
+          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
+          "home_logo": "https://img.cltvap.cc/football/team/01ac732387904b048bc6982a4f45670f.png",
+          "away_logo": "https://img.cltvap.cc/football/team/29083e9b799845be80570fa263aa5be7.png",
+          "competition": "English Premier League",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "26/12_19:15_dongnai_tphcm"
-        },
-        {
-          "name": "⚽ [19:30 26/12] Bolton Wanderers Vs Burnley (BLV Gà Siêu Son) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/306290.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/349caefc8ea220e4e840776502a67d90.png",
-          "home_logo": "https://img.cltvap.cc/football/team/2c3f4f15f3330c4ea9ea9638ae5fb9ce.png",
-          "away_logo": "https://img.cltvap.cc/football/team/1091af5aa9fc4a30411785954edb9159.png",
-          "competition": "English Football League Championship",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "26/12_19:30_boltonwanderers_burnley"
-        },
-        {
-          "name": "⚽ [19:30 26/12] Sheffield United Vs Middlesbrough (BLV Gà Siêu Kiêu) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/741294.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/349caefc8ea220e4e840776502a67d90.png",
-          "home_logo": "https://img.cltvap.cc/football/team/008437c93501963e6ca1b2450994007a.png",
-          "away_logo": "https://img.cltvap.cc/football/team/86362a528ef9467c95b080d25444fc82.png",
-          "competition": "English Football League Championship",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "26/12_19:30_middlesbrough_sheffieldunited"
-        },
-        {
-          "name": "⚽ [19:30 26/12] Club Brugge Vs Rc Sporting Charleroi (BLV Gà Siêu Tốc) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/307240.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/a9eb31c940c541218492e72d24baddad.png",
-          "home_logo": "https://img.cltvap.cc/football/team/2e9f652d28ec91e0b66c0b714bff8d78.png",
-          "away_logo": "https://img.cltvap.cc/football/team/6ba531d9c12ad7e627c516dfdcee6c10.png",
-          "competition": "Belgian Pro League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "26/12_19:30_brugge_sportingcp"
-        },
-        {
-          "name": "⚽ [19:30 26/12] Singha Chiangrai United Vs Rayong Fc (BLV Gà Siêu Bệu) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/289650.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/568f4b544f3d286be88ecffebb132726.png",
-          "home_logo": "https://img.cltvap.cc/football/team/72e738f86c289330982cfdf225169768.png",
-          "away_logo": "https://img.cltvap.cc/football/team/e968db5c732912f533c10dd5eb9da8fd.png",
-          "competition": "Thai League 1",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "26/12_19:30_rayong_singhachiangraiunited"
-        },
-        {
-          "name": "⚽ [22:00 26/12] Celtic Fc Vs Motherwell Fc (BLV Gà Siêu Nhí) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/301263.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/01773553ef47b46962ac8cd7cc6b802d.png",
-          "home_logo": "https://img.cltvap.cc/football/team/4952d00987ef86afeda3204d66ac3fd6.png",
-          "away_logo": "https://img.cltvap.cc/football/team/5cb7c1dd88e5c3358210c33b61bd6c5f.png",
-          "competition": "Scottish Premiership",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "26/12_22:00_celtic_motherwell"
+          "match_key": "26/12_22:00_brighton_fulham"
         },
         {
           "name": "⚽ [22:00 26/12] Everton Vs Sunderland (BLV Gà Siêu Quậy) - Gà Vàng",
@@ -1323,36 +886,6 @@
           "match_key": "26/12_22:00_brentford_ipswich"
         },
         {
-          "name": "⚽ [22:00 26/12] Tottenham Hotspur Vs Bournemouth Afc (BLV Gà Siêu Phệ + Gà Siêu Quỷ) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/126492.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
-          "home_logo": "https://img.cltvap.cc/football/team/25f7ecf7a7274adfad2f458d1cca63d2.png",
-          "away_logo": "https://img.cltvap.cc/football/team/932f872b378d4c9280f2f898b8c42905.png",
-          "competition": "English Premier League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "26/12_22:00_bournemouth_tottenham"
-        },
-        {
-          "name": "⚽ [22:00 26/12] Fulham Vs Brighton Hove Albion (BLV Gà Siêu Ngố) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
-          "home_logo": "https://img.cltvap.cc/football/team/01ac732387904b048bc6982a4f45670f.png",
-          "away_logo": "https://img.cltvap.cc/football/team/29083e9b799845be80570fa263aa5be7.png",
-          "competition": "English Premier League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "26/12_22:00_brighton_fulham"
-        },
-        {
-          "name": "⚽ [22:00 26/12] Kv Kortrijk Vs Cercle Brugge (BLV Gà Siêu Tồ) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/a9eb31c940c541218492e72d24baddad.png",
-          "home_logo": "https://img.cltvap.cc/football/team/2bf79e7efd876266b055f68c318ef7ec.png",
-          "away_logo": "https://img.cltvap.cc/football/team/a825b9006d763920de9e7dc17adf6693.png",
-          "competition": "Belgian Pro League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "26/12_22:00_brugge_kvkortrijk"
-        },
-        {
           "name": "⚽ [22:00 26/12] West Ham United Vs Norwich City (BLV Gà Siêu Gáy) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/349caefc8ea220e4e840776502a67d90.png",
@@ -1371,6 +904,26 @@
           "competition": "English Football League Championship",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "26/12_22:00_swanseacity_wolves"
+        },
+        {
+          "name": "⚽ [22:00 26/12] Celtic Fc Vs Motherwell Fc (BLV Gà Siêu Nhí) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/301263.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/01773553ef47b46962ac8cd7cc6b802d.png",
+          "home_logo": "https://img.cltvap.cc/football/team/4952d00987ef86afeda3204d66ac3fd6.png",
+          "away_logo": "https://img.cltvap.cc/football/team/5cb7c1dd88e5c3358210c33b61bd6c5f.png",
+          "competition": "Scottish Premiership",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "26/12_22:00_celtic_motherwell"
+        },
+        {
+          "name": "⚽ [22:00 26/12] Kv Kortrijk Vs Cercle Brugge (BLV Gà Siêu Tồ) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/a9eb31c940c541218492e72d24baddad.png",
+          "home_logo": "https://img.cltvap.cc/football/team/2bf79e7efd876266b055f68c318ef7ec.png",
+          "away_logo": "https://img.cltvap.cc/football/team/a825b9006d763920de9e7dc17adf6693.png",
+          "competition": "Belgian Pro League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "26/12_22:00_brugge_kvkortrijk"
         },
         {
           "name": "⚽ [23:15 26/12] Avellino Vs Juve Stabia (BLV Gà Siêu Péo) - Gà Vàng",
@@ -1780,56 +1333,49 @@
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/40/image",
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (TNT SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/40/image",
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (SKY SPORT PL DE) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/40/image",
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (SKY SPORTS FHD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS9lNWJhY2FjM2I4ZTczMDc5MWQ0Y2FiMjBhZTgxY2Q4Zi9pbmRleC5tM3U4P3M9RHh4MTNTM2RsT2phdmJSRnFSdFE2ZyZlPTIwNzUyODU2MzAmc2NoZW1lPSIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE0MS4wLjAuMCBTYWZhcmkvNTM3LjM2IEVkZy8xNDEuMC4wLjAifQ.m3u8?exp=1798318800000&sig=1lHJO5An8jrEhw9bzQ6pxC",
           "logo": "https://img.sofascore.com/api/v1/team/40/image",
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (USA NETWORK HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM0MTkvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1798318800000&sig=0OnpheWDMK6yTsvMoJvmAa",
           "logo": "https://img.sofascore.com/api/v1/team/40/image",
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (HD QUALITY) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ycnR5LXNvdW5kLmh1bmJpYWQuY24vcnJ0eS9oZC16aC0xLTQ1NTg2OTRfZ3F6bS5tM3U4P2F1dGhfa2V5PTE3OTgyOTA0NTMtMC0wLTlhNzMxOTk2MjU2MTAyNzJmMzk4MDlkNDYwMmQzOWMwJnRva2VuPWYzZDJmOTZiMGY2NzE5MDMmZGV2aWNlPTQmcGxhdGZvcm09cnJ0eSJ9.m3u8?exp=1798318800000&sig=vkzEz0Di90DJeJDEappQ41",
           "logo": "https://img.sofascore.com/api/v1/team/40/image",
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (LOW QUALITY) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvTjMzMy5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798318800000&sig=EchQ3jG9FKkvicj2OILnNc",
           "logo": "https://img.sofascore.com/api/v1/team/40/image",
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "group": "F4K Sport"
         },
         {
           "name": "⚽ [19:30 26/12] Bolton vs Burnley (PARAMOUNT+ FHD) - F4K Sport",
@@ -1837,7 +1383,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/5/image",
           "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
-          "match_key": "26/12_19:30_boltonwanderers_burnley"
+          "match_key": "26/12_19:30_bolton_burnley"
         },
         {
           "name": "⚽ [19:30 26/12] Bolton vs Burnley (HD QUALITY) - F4K Sport",
@@ -1845,7 +1391,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/5/image",
           "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
-          "match_key": "26/12_19:30_boltonwanderers_burnley"
+          "match_key": "26/12_19:30_bolton_burnley"
         },
         {
           "name": "⚽ [19:30 26/12] Bolton vs Burnley (LOW QUALITY) - F4K Sport",
@@ -1853,7 +1399,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/5/image",
           "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
-          "match_key": "26/12_19:30_boltonwanderers_burnley"
+          "match_key": "26/12_19:30_bolton_burnley"
         },
         {
           "name": "⚽ [19:30 26/12] Sheffield Utd vs Middlesbrough (PARAMOUNT+ FHD) - F4K Sport",
@@ -1888,76 +1434,82 @@
           "match_key": "26/12_19:30_middlesbrough_sheffieldutd"
         },
         {
-          "name": "🏀 [17:15 26/12] SCO vs STA (WILLOW FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gweo0mnz4r/out/v1/118fa41981c74ccd8ea82bf5df7ffd43/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187735/image",
-          "competition": "BBL",
+          "name": "⚽ [22:00 26/12] Peterborough Utd vs Wycombe (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xyi44wvlsx/out/v1/ffda2c0c1e6b457eb9ddd8dbe723942c/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/54/image",
+          "competition": "League One 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
-          "sport": "BASKETBALL"
+          "match_key": "26/12_22:00_peterboroughutd_wycombe"
         },
         {
-          "name": "🏀 [17:15 26/12] SCO vs STA (AUSTRALIA TV FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ob3N0LTY0LTIzNS0yNTAtOTkuY29udGVudGZhYnJpYy5pby9xbGlicy9pbGliQkZWVm5aRDJIc3lXMVJtaTVhdE1qZGRxMk5RL3EvaHFfX2Qzenp3U25FQWE0UUZOMVpMd0FHbTVKam4yWXFFNEVob2FXaHBIWlN1dWUzeTdSa3U0dGJEUkJwM292NTQ4UjU3MzJ1RDFMYTFzVC9yZXAvcGxheW91dC9kZWZhdWx0L2hscy1hZXMxMjgvcGxheWxpc3QubTN1OD9hdXRob3JpemF0aW9uPWFjc3NqY2k2TG0xNlA4dVNFdVR6UlRCZ1NVZWt4cnNMWlhSTDNWVDdIaVc0aXRqZ21hUWF4cVJyYnlKekZ6R3p5QUFLVUtCaFRKQVh1Rk5RUVNpY1pWeUNSQUozWWVSVEg3eTdnMkRWcWJac1JERzc2RzhQVHFYS3dUNWlYOW9yejV2cDF4UXluVVJKYVRDeUE2d1hDNFBNUUtXbU5pS0sxVG9UendGdXhiUFptb2lwRHJhVU13anI3OHhyTGtZdDFZQkxNTXNDaUxuMzdZanIyZVg3b3IyMTNwcEVGQ1ZielpIV3F6ZkVYV1puajRrV0tvbXV0Nk1nYVpUUER5MUFNdUV2REVCVnR6a2dHc0Vxd2tmUTJqOU12ZzladGpTUmtTRzY3a0M1Q2h3S3pKWWJIc2hxR2JmZkhzbVZrWnpwUmJCVHpqYnluQ3FFZUh5QmZOVzczM3o3VGV2R2VBS1pkcER1UGd1R2tUbnFFZHZTWXhEYktYSnJwS2ZDb2tudHRyUGJ4QzdlcUoxUFF5aWRzZVpUTmRmYTZnM1MxQUJVTWVaUnZmRDZvdHJSOG5oZ0pxdVBUa2ZKazFLZVdQdUZTTDJMS2QyQ0p5WjRhaXl5S2VzTDhXcmt2ejV5b0taM1JHYnNTZkVaUVk1bkJrU2dKa3B3REVyRHhWOU1BNzVuVHkzTnVlSFNZdGdScGpiOHY4dml5V2txMVlneWlwREJwM2lNM1JWdzlWVFVIVGR5QlgyUjRKYndEUm9nNmliVnNrZnlDV0c4VjNmdldyZ0RtOUtDJnNpZD0xOEM0NDZDQUVFMzYifQ.m3u8?exp=1798318800000&sig=8-GwGzIGdIA_GHoSbmcczG",
-          "logo": "https://img.sofascore.com/api/v1/team/187735/image",
-          "competition": "BBL",
+          "name": "⚽ [22:00 26/12] Peterborough Utd vs Wycombe (beIN ENGLISH FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/54/image",
+          "competition": "League One 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
-          "sport": "BASKETBALL"
+          "match_key": "26/12_22:00_peterboroughutd_wycombe"
         },
         {
-          "name": "🏀 [17:15 26/12] SCO vs STA (WILLOW ALT) - F4K Sport",
-          "url": "https://a201aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/gweo0mnz4r/out/v1/118fa41981c74ccd8ea82bf5df7ffd43/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187735/image",
-          "competition": "BBL",
+          "name": "⚽ [22:00 26/12] Salford vs Grimsby (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/uazcwlwjnz/out/v1/da87c90de90141c49e92f359d9a5f1b3/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/37998/image",
+          "competition": "League Two 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
-          "sport": "BASKETBALL"
+          "match_key": "26/12_22:00_grimsby_salford"
         },
         {
-          "name": "🏀 [17:15 26/12] SCO vs STA (TAPMAD FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YTlmYjkwYzE1ZmM2MGU5MWUxNzg2YjA2MS8wMWExNGE5ZmViODgxZWE1NDBhODFjMmI0MWI3NWUvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8ifQ.m3u8?exp=1798318800000&sig=COw5SMOyuHSZyngNfUvFcE",
-          "logo": "https://img.sofascore.com/api/v1/team/187735/image",
-          "competition": "BBL",
+          "name": "🏉 [22:00 26/12] Dragons vs Cardiff Rugby (SportzX  TV Live) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvSjMzM0FBQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTI4LjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798318800000&sig=2-5lDYq4JYgAl54_hHGDYz",
+          "logo": "https://img.sofascore.com/api/v1/team/8084/image",
+          "competition": "Rugby",
           "group": "F4K Sport",
-          "sport": "BASKETBALL"
+          "sport": "RUGBY",
+          "match_key": "26/12_22:00_cardiffrugby_dragons"
         },
         {
-          "name": "🏀 [17:15 26/12] SCO vs STA (TEN SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3Rlbi1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1798318800000&sig=yMS3HQHAkKG5gHdLg9nALU",
-          "logo": "https://img.sofascore.com/api/v1/team/187735/image",
-          "competition": "BBL",
+          "name": "🏉 [22:05 26/12] Bristol Bears vs Newcastle Red Bulls (TNT SPORTS AQ) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4191/image",
+          "competition": "Rugby",
           "group": "F4K Sport",
-          "sport": "BASKETBALL"
+          "sport": "RUGBY",
+          "match_key": "26/12_22:05_bristolbears_newcastleredbulls"
         },
         {
-          "name": "🏀 [17:15 26/12] SCO vs STA (PTV SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3B0di1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1798318800000&sig=IBDwsvVPrz7GqqDXc8rUwg",
-          "logo": "https://img.sofascore.com/api/v1/team/187735/image",
-          "competition": "BBL",
+          "name": "🏉 [22:05 26/12] Bristol Bears vs Newcastle Red Bulls (FLO SPORTS AQ) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4191/image",
+          "competition": "Rugby",
           "group": "F4K Sport",
-          "sport": "BASKETBALL"
+          "sport": "RUGBY",
+          "match_key": "26/12_22:05_bristolbears_newcastleredbulls"
         },
         {
-          "name": "🏀 [17:15 26/12] SCO vs STA (EUROSPORT HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kcms2eHEwdmhuLmdwY2RuLm5ldC9obHMvZXVyb19zcG9ydHNfaGQubTN1OCJ9.m3u8?exp=1798318800000&sig=0LmLHc_o9KfSYqjkr8tyY8",
-          "logo": "https://img.sofascore.com/api/v1/team/187735/image",
-          "competition": "BBL",
+          "name": "🏉 [22:05 26/12] Bristol Bears vs Newcastle Red Bulls (NOVA SPORT CZ AQ) - F4K Sport",
+          "url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4191/image",
+          "competition": "Rugby",
           "group": "F4K Sport",
-          "sport": "BASKETBALL"
+          "sport": "RUGBY",
+          "match_key": "26/12_22:05_bristolbears_newcastleredbulls"
         },
         {
-          "name": "🏀 [17:15 26/12] SCO vs STA (SANDBRIX - HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9hbXNzYW5kYnJpeC5zYW5kYnJpeC5saXZlL3NhbmRicml4L3N0cmVhbXMvQlBXQTM2bHRsamp6ajhnczc4MzQyODM2NzU5OS5tM3U4In0.m3u8?exp=1798318800000&sig=rQIRFtlO1KzZpQ1ZwxfFqB",
-          "logo": "https://img.sofascore.com/api/v1/team/187735/image",
-          "competition": "BBL",
+          "name": "🏉 [22:05 26/12] Bristol Bears vs Newcastle Red Bulls (SD STREAM) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvSFVVVUFBQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTI4LjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798318800000&sig=K0d5v3FrA4-nQOxyPParbI",
+          "logo": "https://img.sofascore.com/api/v1/team/4191/image",
+          "competition": "Rugby",
           "group": "F4K Sport",
-          "sport": "BASKETBALL"
+          "sport": "RUGBY",
+          "match_key": "26/12_22:05_bristolbears_newcastleredbulls"
         },
         {
-          "name": "🏀 [17:15 26/12] SCO vs STA (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvTE9MT0xPLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798318800000&sig=PIv6WG3GTidew_LMp01f84",
-          "logo": "https://img.sofascore.com/api/v1/team/187735/image",
-          "competition": "BBL",
+          "name": "🏉 [22:05 26/12] Bristol Bears vs Newcastle Red Bulls (STAN SPORTS AQ (AUS)) - F4K Sport",
+          "url": "https://fastlylive.stan.video/out/v1/live/live-7472580B/CENCxALL/timeline.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4191/image",
+          "competition": "Rugby",
           "group": "F4K Sport",
-          "sport": "BASKETBALL"
+          "sport": "RUGBY",
+          "match_key": "26/12_22:05_bristolbears_newcastleredbulls"
         },
         {
           "name": "🏆 [23:00 26/12] SA-W vs IND-W (WILLOW FHD) - F4K Sport",
@@ -2066,6 +1618,78 @@
           "group": "F4K Sport",
           "sport": "NFL",
           "match_key": "27/12_04:30_bengals_colts"
+        },
+        {
+          "name": "🏆 [06:30 27/12] AUS vs NZ (WILLOW FHD) - F4K Sport",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z4p1lrfpcw/out/v1/656b3f4961274ec9b40c16453c256f8c/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "27/12_06:30_aus_nz"
+        },
+        {
+          "name": "🏆 [06:30 27/12] AUS vs NZ (TNT SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "27/12_06:30_aus_nz"
+        },
+        {
+          "name": "🏆 [06:30 27/12] AUS vs NZ (FANCODE FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "27/12_06:30_aus_nz"
+        },
+        {
+          "name": "🏆 [06:30 27/12] AUS vs NZ (WILLOW ALT) - F4K Sport",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/z4p1lrfpcw/out/v1/656b3f4961274ec9b40c16453c256f8c/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "27/12_06:30_aus_nz"
+        },
+        {
+          "name": "🏆 [06:30 27/12] AUS vs NZ (TAPMAD FHD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YWJiY2ZmMzFlYTU0MGE4MWMyYjQxYjc2MC8wMWExNGFiYzA2NDIxNTY3ZWU5MzFlMTA5ZmE1NzcvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8ifQ.m3u8?exp=1798318800000&sig=hMrmMoKZvhDKE1lgH0wUCq",
+          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "27/12_06:30_aus_nz"
+        },
+        {
+          "name": "🏆 [06:30 27/12] AUS vs NZ (TEN SPORTS HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3Rlbi1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1798318800000&sig=yMS3HQHAkKG5gHdLg9nALU",
+          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "27/12_06:30_aus_nz"
+        },
+        {
+          "name": "🏆 [06:30 27/12] AUS vs NZ (PTV SPORTS HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3B0di1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1798318800000&sig=IBDwsvVPrz7GqqDXc8rUwg",
+          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "27/12_06:30_aus_nz"
+        },
+        {
+          "name": "🏆 [06:30 27/12] AUS vs NZ (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvNTVHR0cubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1798318800000&sig=CBdj4J9DNLoztjTYJUL3N_",
+          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
+          "competition": "Cricket",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "27/12_06:30_aus_nz"
         },
         {
           "name": "🏈 [08:00 27/12] Vikings vs Commanders (FOX NFL FHD) - F4K Sport",
@@ -2325,66 +1949,6 @@
       "name": "🍌 Chuối Chiên TV",
       "channels": [
         {
-          "name": "⚽ [19:15 26/12] TP. Hồ Chí Minh vs Trường Tươi Đồng Nai (BLV Chuối Tây) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/20260417_091125_e069e829.png",
-          "home_logo": "https://media.chuoichientv.net/media/20260417_091125_e069e829.png",
-          "away_logo": "https://media.chuoichientv.net/media/20251121_155919_59876ece.png",
-          "competition": "V.League 1",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "26/12_19:15_dongnai_tphcm"
-        },
-        {
-          "name": "⚽ [19:15 26/12] TP. Hồ Chí Minh vs Trường Tươi Đồng Nai (BLV Chuối Tây) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/20260417_091125_e069e829.png",
-          "home_logo": "https://media.chuoichientv.net/media/20260417_091125_e069e829.png",
-          "away_logo": "https://media.chuoichientv.net/media/20251121_155919_59876ece.png",
-          "competition": "V.League 1",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "26/12_19:15_dongnai_tphcm"
-        },
-        {
-          "name": "⚽ [19:15 26/12] TP. Hồ Chí Minh vs Trường Tươi Đồng Nai (BLV Chuối Tây) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/20260417_091125_e069e829.png",
-          "home_logo": "https://media.chuoichientv.net/media/20260417_091125_e069e829.png",
-          "away_logo": "https://media.chuoichientv.net/media/20251121_155919_59876ece.png",
-          "competition": "V.League 1",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "26/12_19:15_dongnai_tphcm"
-        },
-        {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (BLV Chuối Nhỏ) [FHD] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130851_9f58f9f7.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "26/12_19:30_astonvilla_leeds"
-        },
-        {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (BLV Chuối Nhỏ) [HD1] - Chuối Chiên",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130851_9f58f9f7.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "26/12_19:30_astonvilla_leeds"
-        },
-        {
-          "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (BLV Chuối Nhỏ) [HD2] - Chuối Chiên",
-          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/",
-          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png",
-          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png",
-          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130851_9f58f9f7.png",
-          "competition": "Ngoại Hạng Anh",
-          "group": "🍌 Chuối Chiên TV",
-          "match_key": "26/12_19:30_astonvilla_leeds"
-        },
-        {
           "name": "⚽ [22:00 26/12] Everton vs Sunderland (BLV Chuối Kem) [FHD] - Chuối Chiên",
           "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
           "logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_7d798d13.png",
@@ -2413,6 +1977,36 @@
           "competition": "Ngoại Hạng Anh",
           "group": "🍌 Chuối Chiên TV",
           "match_key": "26/12_22:00_everton_sunderland"
+        },
+        {
+          "name": "⚽ [22:00 26/12] Fulham vs Brighton (BLV Chuối Tây) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_3735bd31.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_3735bd31.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_d9b536ef.png",
+          "competition": "Ngoại Hạng Anh",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "26/12_22:00_brighton_fulham"
+        },
+        {
+          "name": "⚽ [22:00 26/12] Fulham vs Brighton (BLV Chuối Tây) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_3735bd31.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_3735bd31.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_d9b536ef.png",
+          "competition": "Ngoại Hạng Anh",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "26/12_22:00_brighton_fulham"
+        },
+        {
+          "name": "⚽ [22:00 26/12] Fulham vs Brighton (BLV Chuối Tây) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_3735bd31.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_3735bd31.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_d9b536ef.png",
+          "competition": "Ngoại Hạng Anh",
+          "group": "🍌 Chuối Chiên TV",
+          "match_key": "26/12_22:00_brighton_fulham"
         },
         {
           "name": "⚽ [22:00 26/12] Tottenham vs Bournemouth (BLV Chuối Lá) [FHD] - Chuối Chiên",
@@ -2503,6 +2097,33 @@
           "competition": "Ngoại Hạng Anh",
           "group": "🍌 Chuối Chiên TV",
           "match_key": "27/12_03:00_mancity_newcastle"
+        },
+        {
+          "name": "⚽ [11:15 27/12] Melbourne City W vs Sydney FC W (BLV Chuối Nhỏ) [FHD] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_133802_858d0eac.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133802_858d0eac.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133801_53d90f93.png",
+          "competition": "A-League Women",
+          "group": "🍌 Chuối Chiên TV"
+        },
+        {
+          "name": "⚽ [11:15 27/12] Melbourne City W vs Sydney FC W (BLV Chuối Nhỏ) [HD1] - Chuối Chiên",
+          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_133802_858d0eac.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133802_858d0eac.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133801_53d90f93.png",
+          "competition": "A-League Women",
+          "group": "🍌 Chuối Chiên TV"
+        },
+        {
+          "name": "⚽ [11:15 27/12] Melbourne City W vs Sydney FC W (BLV Chuối Nhỏ) [HD2] - Chuối Chiên",
+          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/",
+          "logo": "https://media.chuoichientv.net/media/uploads/20250623_133802_858d0eac.png",
+          "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133802_858d0eac.png",
+          "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133801_53d90f93.png",
+          "competition": "A-League Women",
+          "group": "🍌 Chuối Chiên TV"
         }
       ]
     },
@@ -2542,24 +2163,21 @@
           "url": "https://pzhgifbkllliv.vcdn.cloud/1798050315_hd/1798050315_hd@720p.m3u8",
           "logo": "https://images.keovip88.net/images/teams/port-fc.png",
           "competition": "",
-          "group": "⚡ Giờ Vàng TV",
-          "match_key": "26/12_19:00_port_uthaithani"
+          "group": "⚡ Giờ Vàng TV"
         },
         {
           "name": "⚽ [19:00 26/12] Garudayaksa vs Adhyaksa Farmel FC (BLV Trĩ) [hls] - Giờ Vàng TV",
           "url": "https://pzhgifbkllliv.vcdn.cloud/1798049638_hd/1798049638_hd@720p.m3u8",
           "logo": "https://images.keovip88.net/images/teams/garudayaksa.png",
           "competition": "",
-          "group": "⚡ Giờ Vàng TV",
-          "match_key": "26/12_19:00_adhyaksafarmel_garudayaksa"
+          "group": "⚡ Giờ Vàng TV"
         },
         {
           "name": "⚽ [19:00 26/12] Persijap Jepara vs PSM Makassar (BLV Ngu) [hls] - Giờ Vàng TV",
           "url": "https://pzhgifbkllliv.vcdn.cloud/1798050379_hd/1798050379_hd@720p.m3u8",
           "logo": "https://images.keovip88.net/images/teams/persijap-jepara.png",
           "competition": "",
-          "group": "⚡ Giờ Vàng TV",
-          "match_key": "26/12_19:00_persijapjepara_psmmakassar"
+          "group": "⚡ Giờ Vàng TV"
         },
         {
           "name": "⚽ [19:15 26/12] TP Hồ Chí Minh vs Trường Tươi Đồng Nai (BLV Cận) [hls] - Giờ Vàng TV",
@@ -2567,15 +2185,14 @@
           "logo": "https://static.flashscore.com/res/image/data/Cf2X2OAr-pnSvBhcE.png",
           "competition": "",
           "group": "⚡ Giờ Vàng TV",
-          "match_key": "26/12_19:15_dongnai_tphcm"
+          "match_key": "26/12_19:15_tphcm_truongtuoidongnai"
         },
         {
           "name": "⚽ [19:30 26/12] Aston Villa vs Leeds United (BLV Súp) [hls] - Giờ Vàng TV",
           "url": "https://pzhgifbkllliv.vcdn.cloud/1798050692_hd/1798050692_hd@720p.m3u8",
           "logo": "https://images.keovip88.net/images/teams/aston-villa.png",
           "competition": "",
-          "group": "⚡ Giờ Vàng TV",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "group": "⚡ Giờ Vàng TV"
         },
         {
           "name": "⚽ [19:30 26/12] Chiangrai United vs Rayong FC (BLV Hấu) [hls] - Giờ Vàng TV",
@@ -2583,7 +2200,7 @@
           "logo": "https://images.keovip88.net/images/teams/chiangrai-united.png",
           "competition": "",
           "group": "⚡ Giờ Vàng TV",
-          "match_key": "26/12_19:30_rayong_singhachiangraiunited"
+          "match_key": "26/12_19:30_chiangraiunited_rayong"
         },
         {
           "name": "🏐 [20:00 26/12] Altekma vs Fenerbahce (BLV Chồn) [hls] - Giờ Vàng TV",
@@ -2610,32 +2227,28 @@
           "url": "https://live2.zktsva.app/live/931452.m3u8",
           "logo": "https://img.cltvap.cc/football/team/fb00f7ae0bf4530e86baf7bec110f69f.png",
           "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "26/12_19:00_nottingham_port"
+          "group": "⚡ Gà Vàng 33 TV"
         },
         {
           "name": "⚽ [19:00 26/12] Garudayaksa FC vs Isenmulang Kalteng (BLV Gà Siêu Péo) [hls] - Gà Vàng 33 TV",
           "url": "https://live2.zktsva.app/live/303098.m3u8",
           "logo": "https://img.cltvap.cc/football/team/015df51660b2918c97305936453e454c.png",
           "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "26/12_19:00_garudayaksa_isenmulangkalteng33tv"
+          "group": "⚡ Gà Vàng 33 TV"
         },
         {
           "name": "⚽ [19:00 26/12] Persatuan Sepakbola Indonesia Jepara vs Persatuan Sepakbola Makassar (BLV Gà Siêu Nhí) [hls] - Gà Vàng 33 TV",
           "url": "https://live2.zktsva.app/live/301263.m3u8",
           "logo": "https://img.cltvap.cc/football/team/f4bd932b7d276a93696f4491f334c932.png",
           "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "26/12_19:00_indonesia_persatuansepakbolamakassar33tv"
+          "group": "⚡ Gà Vàng 33 TV"
         },
         {
           "name": "⚽ [19:00 26/12] PSS Sleman vs Persatuan Sepakbola Indonesia Jakarta (BLV Gà Siêu Tồ) [hls] - Gà Vàng 33 TV",
           "url": "https://live2.zktsva.app/live/796315.m3u8",
           "logo": "https://img.cltvap.cc/football/team/20bf90d9a55ef5dc4a503754db3f8b49.png",
           "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "26/12_19:00_indonesia_psssleman"
+          "group": "⚡ Gà Vàng 33 TV"
         },
         {
           "name": "⚽ [19:15 26/12] Cong An Ho Chi Minh City vs Dong Nai (BLV Gà Siêu Ngố) [hls] - Gà Vàng 33 TV",
@@ -2643,15 +2256,14 @@
           "logo": "https://img.cltvap.cc/football/team/99dd3ac7267c0e3870d9ad785e6f9661.png",
           "competition": "",
           "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "26/12_19:15_dongnai_tphcm"
+          "match_key": "26/12_19:15_dongnai33tv_tphcm"
         },
         {
           "name": "⚽ [19:30 26/12] Aston Villa vs Leeds United (BLV Gà Siêu Gáy) [hls] - Gà Vàng 33 TV",
           "url": "https://live2.zktsva.app/live/294335.m3u8",
           "logo": "https://img.cltvap.cc/football/team/42703a6d65494454a252c12de6606767.png",
           "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "group": "⚡ Gà Vàng 33 TV"
         },
         {
           "name": "⚽ [19:30 26/12] Bolton Wanderers vs Burnley (BLV Gà Siêu Son) [hls] - Gà Vàng 33 TV",
@@ -2659,7 +2271,7 @@
           "logo": "https://img.cltvap.cc/football/team/2c3f4f15f3330c4ea9ea9638ae5fb9ce.png",
           "competition": "",
           "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "26/12_19:30_boltonwanderers_burnley"
+          "match_key": "26/12_19:30_bolton_burnley"
         },
         {
           "name": "⚽ [19:30 26/12] Sheffield United vs Middlesbrough (BLV Gà Siêu Kiêu) [hls] - Gà Vàng 33 TV",
@@ -2683,7 +2295,7 @@
           "logo": "https://img.cltvap.cc/football/team/72e738f86c289330982cfdf225169768.png",
           "competition": "",
           "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "26/12_19:30_rayong_singhachiangraiunited"
+          "match_key": "26/12_19:30_chiangraiunited_rayong"
         },
         {
           "name": "⚽ [22:00 26/12] Tottenham Hotspur vs Bournemouth AFC (BLV Gà Siêu Phệ + Gà Siêu Quỷ) [hls] - Gà Vàng 33 TV",
@@ -2745,64 +2357,56 @@
           "url": "https://live05.wecile.app/live/33860426.m3u8",
           "logo": "https://img.cltvap.cc/football/team/fb00f7ae0bf4530e86baf7bec110f69f.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "26/12_19:00_port_uthaithani"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [19:00 26/12] Port FC vs Uthai Thani (BLV TEPPY) [hls 2] - Cola TV",
           "url": "https://live05.gdidnxi.app/live/33860426_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/fb00f7ae0bf4530e86baf7bec110f69f.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "26/12_19:00_port_uthaithani"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [19:00 26/12] Garudayaksa FC vs Adhyaksa FC Banten (BLV REDBULL) [hls] - Cola TV",
           "url": "https://live05.wecile.app/live/49572724.m3u8",
           "logo": "https://img.cltvap.cc/football/team/015df51660b2918c97305936453e454c.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "26/12_19:00_adhyaksabanten_garudayaksa"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [19:00 26/12] Garudayaksa FC vs Adhyaksa FC Banten (BLV REDBULL) [hls 2] - Cola TV",
           "url": "https://live05.gdidnxi.app/live/49572724_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/015df51660b2918c97305936453e454c.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "26/12_19:00_adhyaksabanten_garudayaksa"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [19:00 26/12] Persijap Jepara vs PSM Makassar (BLV SPRITE) [hls] - Cola TV",
           "url": "https://live05.wecile.app/live/75748097.m3u8",
           "logo": "https://img.cltvap.cc/football/team/f4bd932b7d276a93696f4491f334c932.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "26/12_19:00_persijapjepara_psmmakassar"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [19:00 26/12] Persijap Jepara vs PSM Makassar (BLV SPRITE) [hls 2] - Cola TV",
           "url": "https://live05.gdidnxi.app/live/75748097_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/f4bd932b7d276a93696f4491f334c932.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "26/12_19:00_persijapjepara_psmmakassar"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [19:00 26/12] PSS Sleman vs Persija Jakarta (BLV BÍ ĐAO) [hls] - Cola TV",
           "url": "https://live05.wecile.app/live/99121525.m3u8",
           "logo": "https://img.cltvap.cc/football/team/20bf90d9a55ef5dc4a503754db3f8b49.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "26/12_19:00_persijajakarta_psssleman"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [19:00 26/12] PSS Sleman vs Persija Jakarta (BLV BÍ ĐAO) [hls 2] - Cola TV",
           "url": "https://live05.gdidnxi.app/live/99121525_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/20bf90d9a55ef5dc4a503754db3f8b49.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "26/12_19:00_persijajakarta_psssleman"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [19:15 26/12] CA TP Hồ Chí Minh vs Đồng Nai (BLV HỔ VẰN) [hls] - Cola TV",
@@ -2810,7 +2414,7 @@
           "logo": "https://img.cltvap.cc/football/team/99dd3ac7267c0e3870d9ad785e6f9661.png!w80",
           "competition": "",
           "group": "⚡ Cola TV",
-          "match_key": "26/12_19:15_dongnai_tphcm"
+          "match_key": "26/12_19:15_tphcm_truongtuoidongnai"
         },
         {
           "name": "⚽ [19:15 26/12] CA TP Hồ Chí Minh vs Đồng Nai (BLV HỔ VẰN) [hls 2] - Cola TV",
@@ -2818,39 +2422,35 @@
           "logo": "https://img.cltvap.cc/football/team/99dd3ac7267c0e3870d9ad785e6f9661.png!w80",
           "competition": "",
           "group": "⚡ Cola TV",
-          "match_key": "26/12_19:15_dongnai_tphcm"
+          "match_key": "26/12_19:15_tphcm_truongtuoidongnai"
         },
         {
           "name": "⚽ [19:30 26/12] Aston Villa vs Leeds United (BLV REVIVE) [hls] - Cola TV",
           "url": "https://live05.wecile.app/live/33982309.m3u8",
           "logo": "https://img.cltvap.cc/football/team/a3c32d6a906083118cac2cb796edaab3.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [19:30 26/12] Aston Villa vs Leeds United (BLV REVIVE) [hls 2] - Cola TV",
           "url": "https://live05.gdidnxi.app/live/33982309_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/a3c32d6a906083118cac2cb796edaab3.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [19:30 26/12] Aston Villa vs Leeds United (BLV C2) [hls] - Cola TV",
           "url": "https://live05.wecile.app/live/08552895.m3u8",
           "logo": "https://img.cltvap.cc/football/team/a3c32d6a906083118cac2cb796edaab3.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [19:30 26/12] Aston Villa vs Leeds United (BLV C2) [hls 2] - Cola TV",
           "url": "https://live05.gdidnxi.app/live/08552895_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/a3c32d6a906083118cac2cb796edaab3.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [19:30 26/12] Sheffield United vs Middlesbrough (BLV MONSTER) [hls] - Cola TV",
@@ -2874,7 +2474,7 @@
           "logo": "https://img.cltvap.cc/football/team/2c3f4f15f3330c4ea9ea9638ae5fb9ce.png!w80",
           "competition": "",
           "group": "⚡ Cola TV",
-          "match_key": "26/12_19:30_boltonwanderers_burnley"
+          "match_key": "26/12_19:30_bolton_burnley"
         },
         {
           "name": "⚽ [19:30 26/12] Bolton Wanderers vs Burnley (BLV RỒNG ĐỎ) [hls 2] - Cola TV",
@@ -2882,7 +2482,7 @@
           "logo": "https://img.cltvap.cc/football/team/2c3f4f15f3330c4ea9ea9638ae5fb9ce.png!w80",
           "competition": "",
           "group": "⚡ Cola TV",
-          "match_key": "26/12_19:30_boltonwanderers_burnley"
+          "match_key": "26/12_19:30_bolton_burnley"
         },
         {
           "name": "⚽ [19:30 26/12] Club Brugge vs Charleroi (BLV FANTA) [hls] - Cola TV",
@@ -3038,8 +2638,7 @@
           "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8",
           "logo": "https://media.chuoichientv.net/media/uploads/20250623_131734_5b38fa5e.png",
           "competition": "",
-          "group": "⚡ Chuối Chiên TV",
-          "match_key": "26/12_19:00_port_uthaithani"
+          "group": "⚡ Chuối Chiên TV"
         },
         {
           "name": "⚽ [19:15 26/12] TP. Hồ Chí Minh vs Trường Tươi Đồng Nai (BLV Chuối Tây) [FHD] [hls] - Chuối Chiên TV",
@@ -3047,15 +2646,14 @@
           "logo": "https://media.chuoichientv.net/media/20260417_091125_e069e829.png",
           "competition": "",
           "group": "⚡ Chuối Chiên TV",
-          "match_key": "26/12_19:15_dongnai_tphcm"
+          "match_key": "26/12_19:15_tphcm_truongtuoidongnai"
         },
         {
           "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (BLV Chuối Nhỏ) [FHD] [hls] - Chuối Chiên TV",
           "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8",
           "logo": "https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png",
           "competition": "",
-          "group": "⚡ Chuối Chiên TV",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "group": "⚡ Chuối Chiên TV"
         },
         {
           "name": "⚽ [22:00 26/12] Everton vs Sunderland (BLV Chuối Kem) [FHD] [hls] - Chuối Chiên TV",
@@ -3083,16 +2681,14 @@
           "url": "https://hls.lauthaitv.cc/live/port-uthai-thait1/index.m3u8",
           "logo": "https://s8tvkc.top/wp-json/s8-image/8886d6ef-7c4f-4d72-b134-47f658273e14",
           "competition": "",
-          "group": "⚡ S8 TV",
-          "match_key": "26/12_19:00_nottingham_port"
+          "group": "⚡ S8 TV"
         },
         {
           "name": "⚽ [19:00 26/12] PSS Sleman vs Persija Jakarta (BLV NGƯỜI SÓI) [hls] - S8 TV",
           "url": "https://hls.lauthaitv.cc/live/pss-persa-idnsup/index.m3u8",
           "logo": "https://s8tvkc.top/wp-json/s8-image/b9a0af33-5166-4689-aac6-8d4047b80368",
           "competition": "",
-          "group": "⚡ S8 TV",
-          "match_key": "26/12_19:00_persijajakarta_psssleman"
+          "group": "⚡ S8 TV"
         },
         {
           "name": "⚽ [19:15 26/12] Cong An Ho Chi Minh FC vs Truong Tuoi Dong Nai (BLV NGƯỜI CAT) [hls] - S8 TV",
@@ -3100,15 +2696,14 @@
           "logo": "https://s8tvkc.top/wp-json/s8-image/77a85d93-97a0-4994-9997-809d505e5ae5",
           "competition": "",
           "group": "⚡ S8 TV",
-          "match_key": "26/12_19:15_dongnai_tphcm"
+          "match_key": "26/12_19:15_tphcm_truongtuoidongnai"
         },
         {
           "name": "⚽ [19:30 26/12] Aston Villa vs Leeds United (BLV NGƯỜI KHỈ) [hls] - S8 TV",
           "url": "https://hls.lauthaitv.cc/live/ast-lee-prem/index.m3u8",
           "logo": "https://s8tvkc.top/wp-json/s8-image/f948a5ef-2e04-4b4e-b10b-2ad36a918cc0",
           "competition": "",
-          "group": "⚡ S8 TV",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "group": "⚡ S8 TV"
         },
         {
           "name": "⚽ [19:30 26/12] Sheffield United vs Middlesbrough (BLV NGƯỜI NẶN) [hls] - S8 TV",
@@ -3124,7 +2719,7 @@
           "logo": "https://s8tvkc.top/wp-json/s8-image/af1d919c-58b4-438d-9502-ae91efc490ef",
           "competition": "",
           "group": "⚡ S8 TV",
-          "match_key": "26/12_19:30_boltonwanderers_burnley"
+          "match_key": "26/12_19:30_bolton_burnley"
         },
         {
           "name": "⚽ [22:00 26/12] Fulham vs Brighton Hove Albion (BLV NGƯỜI CAT) [hls] - S8 TV",
@@ -3216,8 +2811,7 @@
           "url": "https://wtyi0525.edgemaxcdn.org/live/x1-hd-1111/playlist.m3u8",
           "logo": "https://static.flashscore.com/res/image/data/GI6T9L96-fcsqdDUg.png",
           "competition": "",
-          "group": "⚡ Sao Kê TV",
-          "match_key": "26/12_19:00_port_uthaithani"
+          "group": "⚡ Sao Kê TV"
         },
         {
           "name": "⚽ [19:15 26/12] Ho Chi Minh vs Truong Tuoi Dong Nai (BLV Nếp Cẩm) [hls] - Sao Kê TV",
@@ -3225,15 +2819,14 @@
           "logo": "https://static.flashscore.com/res/image/data/fDAcQI86-pnSvBhcE.png",
           "competition": "",
           "group": "⚡ Sao Kê TV",
-          "match_key": "26/12_19:15_dongnai_tphcm"
+          "match_key": "26/12_19:15_tphcm_truongtuoidongnai"
         },
         {
           "name": "⚽ [19:30 26/12] Aston Villa vs Leeds (BLV Ricky) [hls] - Sao Kê TV",
           "url": "https://wtyi0525.edgemaxcdn.org/live/x83-hd-1111/playlist.m3u8",
           "logo": "https://static.flashscore.com/res/image/data/UHchCEVH-jwz95gs0.png",
           "competition": "",
-          "group": "⚡ Sao Kê TV",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "group": "⚡ Sao Kê TV"
         },
         {
           "name": "⚽ [22:00 26/12] Everton vs Sunderland (BLV Nobita) [hls] - Sao Kê TV",
@@ -3277,8 +2870,7 @@
           "url": "https://wncdnhls-global01.losartang.org/live/vsc-channel-17.m3u8",
           "logo": "https://global-cdn.cdnx.tech/football/team/fb00f7ae0bf4530e86baf7bec110f69f.png",
           "competition": "",
-          "group": "⚡ Vua Sân Cỏ TV",
-          "match_key": "26/12_19:00_nottingham_port"
+          "group": "⚡ Vua Sân Cỏ TV"
         },
         {
           "name": "⚽ [19:30 26/12] Sheffield United vs Middlesbrough (BLV Lê Hoàn) - Vua Sân Cỏ TV",
@@ -3293,8 +2885,7 @@
           "url": "https://wncdnhls-global01.losartang.org/live/vsc-channel-7.m3u8",
           "logo": "https://global-cdn.cdnx.tech/football/team/a3c32d6a906083118cac2cb796edaab3.png",
           "competition": "",
-          "group": "⚡ Vua Sân Cỏ TV",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "group": "⚡ Vua Sân Cỏ TV"
         },
         {
           "name": "⚽ [19:30 26/12] Club Brugge vs RC Sporting Charleroi (BLV Nguyễn Đảm) - Vua Sân Cỏ TV",
@@ -3310,7 +2901,7 @@
           "logo": "https://global-cdn.cdnx.tech/football/team/2c3f4f15f3330c4ea9ea9638ae5fb9ce.png",
           "competition": "",
           "group": "⚡ Vua Sân Cỏ TV",
-          "match_key": "26/12_19:30_boltonwanderers_burnley"
+          "match_key": "26/12_19:30_bolton_burnley"
         },
         {
           "name": "⚽ [22:00 26/12] Stoke City vs Wrexham (BLV Tào Duệ) - Vua Sân Cỏ TV",
@@ -3338,8 +2929,7 @@
           "url": "https://pull.digitalcdn.net/live/7c2f3f37b7cf44da83a27641588db353/index.m3u8",
           "logo": "https://thumb.wikimedia.org/wikipedia/vi/thumb/2/2b/Bi%E1%BB%83u_tr%C6%B0ng_t%E1%BB%89nh_B%E1%BA%AFc_Ninh.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_t%E1%BB%89nh_B%E1%BA%AFc_Ninh.svg.png",
           "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "match_key": "26/12_19:00_impbacninh_trebinhchungthongtinbinhdoan19_youth"
+          "group": "⚡ Phá Làng TV"
         },
         {
           "name": "⚽ [19:15 26/12] Hồ Chí Minh vs Bình Phước (BLV LÝ LẦY LỘI) [geo] - Phá Làng TV",
@@ -3354,8 +2944,7 @@
           "url": "https://pull.digitalcdn.net/live/49a44901a9234382afa85f7969d8c803/index.m3u8",
           "logo": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small",
           "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "group": "⚡ Phá Làng TV"
         },
         {
           "name": "⚽ [21:00 26/12] Naft Missan vs Al Gharraf (BLV Unknown) [geo] - Phá Làng TV",
@@ -3488,7 +3077,7 @@
           "logo": "https://apiv3.apifootball.com/badges/438_cong-an-h-chi-minh.jpg",
           "competition": "",
           "group": "⚡ Khô Gà TV",
-          "match_key": "26/12_19:15_dongnai_tphcm"
+          "match_key": "26/12_19:15_tphcm_truongtuoidongnai"
         },
         {
           "name": "⚽ [19:30 26/12] Sheffield Utd vs Middlesbrough (BLV Tam Mao) [hls] - Khô Gà TV",
@@ -3503,8 +3092,7 @@
           "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
           "logo": "https://apiv3.apifootball.com/badges/3088_aston-villa.jpg",
           "competition": "",
-          "group": "⚡ Khô Gà TV",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "group": "⚡ Khô Gà TV"
         },
         {
           "name": "⚽ [22:00 26/12] Everton vs Sunderland (BLV Khô Mật) [hls] - Khô Gà TV",
@@ -3533,7 +3121,7 @@
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/cong-an-tpho-chi-minh-13369",
           "competition": "",
           "group": "⚡ Bia Ôm TV",
-          "match_key": "26/12_19:15_dongnai_tphcm"
+          "match_key": "26/12_19:15_tphcm_truongtuoidongnai"
         },
         {
           "name": "⚽ [19:30 26/12] Sheffield United vs Middlesbrough FC (BLV Cá Nướng) [hls] - Bia Ôm TV",
@@ -3549,31 +3137,28 @@
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/bolton-wanderers-16",
           "competition": "",
           "group": "⚡ Bia Ôm TV",
-          "match_key": "26/12_19:30_boltonwanderers_burnley"
+          "match_key": "26/12_19:30_bolton_burnley"
         },
         {
           "name": "⚽ [19:30 26/12] Aston Villa vs Leeds United (BLV Lẩu Ếch) [hls] - Bia Ôm TV",
           "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNDM6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnZjN2kwOHh4d3ptazNhcndtMm5vM21nMQ/index.m3u8",
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/aston-villa-15",
           "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "group": "⚡ Bia Ôm TV"
         },
         {
           "name": "⚽ [19:30 26/12] Aston Villa vs Leeds United (BLV SAPPORO) [hls] - Bia Ôm TV",
           "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNDM6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmQ3bTJlenJieDc1NjA1dXJleTV6ZDl1cw/index.m3u8",
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/aston-villa-15",
           "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "group": "⚡ Bia Ôm TV"
         },
         {
           "name": "⚽ [19:30 26/12] Aston Villa vs Leeds United (BLV Vịt Nướng) [hls] - Bia Ôm TV",
           "url": "https://cdnhls.xbdbotv.live/live/MTk3MjIwNDM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOm5qNjJpYW16b3FjMDN0YmU2YnY3dTd5MQ/index.m3u8",
           "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/aston-villa-15",
           "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "match_key": "26/12_19:30_astonvilla_leeds"
+          "group": "⚡ Bia Ôm TV"
         },
         {
           "name": "⚽ [22:00 26/12] Tottenham Hotspur vs AFC Bournemouth (BLV 333) [hls] - Bia Ôm TV",
@@ -3661,20 +3246,19 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "⚽ [LIVE 26/12] Aston Villa vs Leeds United (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798298172-0-0-0dccd35393dff14af4f44fcb6d3e5e55",
-          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
-          "competition": "ENG PR",
-          "group": "🐿️ SocoLive",
-          "match_key": "26/12_19:30_astonvilla_leeds"
-        },
-        {
           "name": "⚽ [LIVE 26/12] Fulham vs Brighton Hove Albion (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1798298172-0-0-455c709c292ae725d1d4b172a2e63fb5",
+          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1798299072-0-0-e9c2ec1b68e372dbbeccdb98d1d264a1",
           "logo": "https://sta.vnres.co/file/common/20261226/c600aeb8c21bfdf03a807c12bce3a52f.png",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
           "match_key": "26/12_22:00_brighton_fulham"
+        },
+        {
+          "name": "⚽ [LIVE 26/12] Aston Villa vs Leeds United (BLV TẠ BIÊN GIỚI) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798299072-0-0-d3894892a6ccc4c5762249784e1ab9cf",
+          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
+          "competition": "ENG PR",
+          "group": "🐿️ SocoLive"
         }
       ]
     }
@@ -3686,9 +3270,9 @@
       "home_score": "2",
       "away_score": "0",
       "league": "EPL",
-      "state": "in",
-      "is_completed": false,
-      "detail": "88'",
+      "state": "post",
+      "is_completed": true,
+      "detail": "FT",
       "date": "2026-12-26T12:30Z"
     },
     {
