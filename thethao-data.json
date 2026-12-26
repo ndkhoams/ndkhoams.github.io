@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 00:02:16",
+  "updated_at": "2026-12-27 00:17:10",
   "live_events": [
     {
       "key": "27/12_00:30_hull_liverpool",
@@ -16,7 +16,7 @@
       "league": "EPL",
       "leagueName": "EPL",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_epl",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -137,15 +137,24 @@
         },
         {
           "name": "⚽ [LIVE 27/12] Hull City vs Liverpool (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=c3dcdb8e9dd96c2e28c27b62a2d5fabd&txTime=6b304738",
+          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=2306e2d3380670ec9f595947ee7151fb&txTime=6b304abc",
           "logo": "https://sta.vnres.co/file/common/20261227/2eafafd74682a614436c9bfbfe26c5df.png",
+          "competition": "ENG PR",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "27/12_00:30_hull_liverpool"
+        },
+        {
+          "name": "⚽ [LIVE 27/12] Hull City vs Liverpool (BLV TẠ BIÊN GIỚI) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798308972-0-0-f4f129f06dfe86a49e5bf236cad24be6",
+          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
           "match_key": "27/12_00:30_hull_liverpool"
         }
       ],
-      "displayTitle": "⚽ [00:30 27/12] Hull City vs Liverpool",
+      "displayTitle": "🔴 [00:30 27/12] Hull City vs Liverpool",
       "number": 1
     },
     {
@@ -462,16 +471,6 @@
       "name": "🐔 Gà Vàng / Tiếu Lâm",
       "channels": [
         {
-          "name": "⚽ [00:15 27/12] Oud Heverlee Leuven Vs Kvc Westerlo (BLV Gà Siêu Tốc) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/307240.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/a9eb31c940c541218492e72d24baddad.png",
-          "home_logo": "https://img.cltvap.cc/football/team/3d0191f6fe1e152222e4b19b3cc9316a.png",
-          "away_logo": "https://img.cltvap.cc/football/team/d702c6992274d3c1d1dfc4c1b69ae932.png",
-          "competition": "Belgian Pro League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "27/12_00:15_kvcwesterlo_oudheverleeleuven"
-        },
-        {
           "name": "⚽ [00:30 27/12] Hull City Vs Liverpool (BLV Gà Siêu Gáy) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
@@ -480,6 +479,16 @@
           "competition": "English Premier League",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "27/12_00:30_hull_liverpool"
+        },
+        {
+          "name": "⚽ [00:15 27/12] Oud Heverlee Leuven Vs Kvc Westerlo (BLV Gà Siêu Tốc) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/307240.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/a9eb31c940c541218492e72d24baddad.png",
+          "home_logo": "https://img.cltvap.cc/football/team/3d0191f6fe1e152222e4b19b3cc9316a.png",
+          "away_logo": "https://img.cltvap.cc/football/team/d702c6992274d3c1d1dfc4c1b69ae932.png",
+          "competition": "Belgian Pro League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "27/12_00:15_kvcwesterlo_oudheverleeleuven"
         },
         {
           "name": "⚽ [00:45 27/12] Kilmarnock Fc Vs Rangers Fc (BLV Gà Siêu Đô) - Gà Vàng",
@@ -885,6 +894,14 @@
         {
           "name": "⚽ [00:45 27/12] Kilmarnock vs Rangers (PREMIER SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2347/image",
+          "competition": "Scottish Premiership",
+          "group": "F4K Sport",
+          "match_key": "27/12_00:45_kilmarnock_rangers"
+        },
+        {
+          "name": "⚽ [00:45 27/12] Kilmarnock vs Rangers (beIN ENGLISH FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2347/image",
           "competition": "Scottish Premiership",
           "group": "F4K Sport",
@@ -1626,16 +1643,17 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "⚽ [LIVE 27/12] Fulham vs Brighton Hove Albion (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798308072-0-0-435158be1ad127efeede8c108248a422",
-          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
+          "name": "⚽ [LIVE 27/12] Hull City vs Liverpool (BLV CR Bưởi) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=2306e2d3380670ec9f595947ee7151fb&txTime=6b304abc",
+          "logo": "https://sta.vnres.co/file/common/20261227/2eafafd74682a614436c9bfbfe26c5df.png",
           "competition": "ENG PR",
-          "group": "🐿️ SocoLive"
+          "group": "🐿️ SocoLive",
+          "match_key": "27/12_00:30_hull_liverpool"
         },
         {
-          "name": "⚽ [LIVE 27/12] Hull City vs Liverpool (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=c3dcdb8e9dd96c2e28c27b62a2d5fabd&txTime=6b304738",
-          "logo": "https://sta.vnres.co/file/common/20261227/2eafafd74682a614436c9bfbfe26c5df.png",
+          "name": "⚽ [LIVE 27/12] Hull City vs Liverpool (BLV TẠ BIÊN GIỚI) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798308972-0-0-f4f129f06dfe86a49e5bf236cad24be6",
+          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
           "match_key": "27/12_00:30_hull_liverpool"
