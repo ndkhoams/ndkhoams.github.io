@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 20:35:00",
+  "updated_at": "2026-12-27 20:50:06",
   "live_events": [
     {
       "key": "27/12_21:00_chelsea_coventrycity",
@@ -16,7 +16,7 @@
       "league": "EPL",
       "leagueName": "EPL",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_epl",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -182,7 +182,7 @@
         },
         {
           "name": "⚽ [LIVE 27/12] Coventry City vs Chelsea (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798382052-0-0-4047e9e2a4c7e92759354db74fef6b00",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798382952-0-0-caa72e7a94a662b0d7803308474d0b58",
           "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
@@ -190,7 +190,7 @@
           "match_key": "27/12_21:00_chelsea_coventrycity"
         }
       ],
-      "displayTitle": "⚽ [21:00 27/12] Coventry City vs Chelsea",
+      "displayTitle": "🔴 [21:00 27/12] Coventry City vs Chelsea",
       "number": 1
     },
     {
@@ -502,6 +502,16 @@
       "name": "🐔 Gà Vàng / Tiếu Lâm",
       "channels": [
         {
+          "name": "⚽ [21:00 27/12] Coventry City Vs Chelsea (BLV Gà Siêu Gáy) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
+          "home_logo": "https://img.cltvap.cc/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png",
+          "away_logo": "https://img.cltvap.cc/football/team/e498984443da45129524c96731153e82.png",
+          "competition": "English Premier League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "27/12_21:00_chelsea_coventrycity"
+        },
+        {
           "name": "⚽ [19:00 27/12] Heart Of Midlothian Fc Vs Hibernian Fc (BLV Gà Siêu Quỷ) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/304565.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/01773553ef47b46962ac8cd7cc6b802d.png",
@@ -560,16 +570,6 @@
           "competition": "Malaysian Super League",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "27/12_20:00_kelantanredwarrior_melaka"
-        },
-        {
-          "name": "⚽ [21:00 27/12] Coventry City Vs Chelsea (BLV Gà Siêu Gáy) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/294335.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
-          "home_logo": "https://img.cltvap.cc/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png",
-          "away_logo": "https://img.cltvap.cc/football/team/e498984443da45129524c96731153e82.png",
-          "competition": "English Premier League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "27/12_21:00_chelsea_coventrycity"
         },
         {
           "name": "⚽ [21:00 27/12] Avs Futebol Sad Vs Porto B (BLV Gà Siêu Son) - Gà Vàng",
@@ -885,33 +885,6 @@
           "sport": "OTHER_SPORT"
         },
         {
-          "name": "🏆 [18:30 27/12] Modena vs Palermo (SERIE BKT FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vusflsfolk/out/v1/b51df00ca8d64090a53703fdf8d6056e/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2706/image",
-          "competition": "Serie B",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "27/12_18:30_modena_palermo"
-        },
-        {
-          "name": "🏆 [18:30 27/12] Modena vs Palermo (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMTA4MC5ueXhlbGxlZGdlcGlwZWxpbmUuY29tL2xpdmUvY2hhbm5lbDEzLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChYMTE7IExpbnV4IHg4Nl82NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE1Ni4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHBzOi8veGx6LmRvbWFpbmtxdC5jYy9hamF4L2NoYW5lbC90eXBlLzgvbGluay9jaGFubmVsMTMvb2ZmLXR2Yz9pc19vZmZfYWRkPWZhbHNlIn0.m3u8?exp=1798401600000&sig=VyjwSWX0uFyBlPi2jKwUDO",
-          "logo": "https://img.sofascore.com/api/v1/team/2706/image",
-          "competition": "Serie B",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "27/12_18:30_modena_palermo"
-        },
-        {
-          "name": "🏆 [18:30 27/12] Modena vs Palermo (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvTFRUVEFBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1798401600000&sig=WJrhw6dZin2XKwi7rVWulK",
-          "logo": "https://img.sofascore.com/api/v1/team/2706/image",
-          "competition": "Serie B",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "27/12_18:30_modena_palermo"
-        },
-        {
           "name": "⚽ [19:00 27/12] Hearts vs Hibernian (PARAMOUNT+ FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yfhdxo5ocm/out/v1/bced38cde96f4fc19aed3a26d1136155/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2353/image",
@@ -1064,6 +1037,33 @@
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
           "match_key": "27/12_21:00_chelsea_coventrycity"
+        },
+        {
+          "name": "🏆 [18:30 27/12] Modena vs Palermo (SERIE BKT FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vusflsfolk/out/v1/b51df00ca8d64090a53703fdf8d6056e/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2706/image",
+          "competition": "Serie B",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "27/12_18:30_modena_palermo"
+        },
+        {
+          "name": "🏆 [18:30 27/12] Modena vs Palermo (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlMTA4MC5ueXhlbGxlZGdlcGlwZWxpbmUuY29tL2xpdmUvY2hhbm5lbDEzLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChYMTE7IExpbnV4IHg4Nl82NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE1Ni4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHBzOi8veGx6LmRvbWFpbmtxdC5jYy9hamF4L2NoYW5lbC90eXBlLzgvbGluay9jaGFubmVsMTMvb2ZmLXR2Yz9pc19vZmZfYWRkPWZhbHNlIn0.m3u8?exp=1798401600000&sig=VyjwSWX0uFyBlPi2jKwUDO",
+          "logo": "https://img.sofascore.com/api/v1/team/2706/image",
+          "competition": "Serie B",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "27/12_18:30_modena_palermo"
+        },
+        {
+          "name": "🏆 [18:30 27/12] Modena vs Palermo (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvTFRUVEFBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1798401600000&sig=WJrhw6dZin2XKwi7rVWulK",
+          "logo": "https://img.sofascore.com/api/v1/team/2706/image",
+          "competition": "Serie B",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "27/12_18:30_modena_palermo"
         },
         {
           "name": "🏉 [22:00 27/12] Vannes vs Stade Rochelais (PREMIER SPORTS FHD) - F4K Sport",
@@ -1912,8 +1912,7 @@
           "url": "https://live05.gdidnxi.app/live/99121525_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/49fd8e61435ffb68f10b8e9353f948fc.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "27/12_18:30_pattani_sisaketunited"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "🏀 [18:35 27/12] Shanghai vs Xinjiang Yilite (BLV TARZAAN) [hls] - Cola TV",
@@ -2810,7 +2809,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 27/12] Coventry City vs Chelsea (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798382052-0-0-4047e9e2a4c7e92759354db74fef6b00",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798382952-0-0-caa72e7a94a662b0d7803308474d0b58",
           "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
@@ -2818,7 +2817,7 @@
         },
         {
           "name": "⚽ [LIVE 27/12] Persib Bandung vs PSIM Yogyakarta (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1798382052-0-0-de98cef76f25dc43770033b4adaafd8b",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1798382952-0-0-b1c3cae94b4b344da5eafef6baa5597e",
           "logo": "https://sta.vnres.co/file/common/20261220/1a5f61131a062b9601fa1d9a04a3121c.jpg",
           "competition": "IDN D1",
           "group": "🐿️ SocoLive",
@@ -2826,7 +2825,7 @@
         },
         {
           "name": "⚽ [LIVE 27/12] Kuching City FC vs Star City Football Club (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1798382052-0-0-164e80ed945109db46bc6b1f53ea21e6",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1798382952-0-0-7a4d8fdbd20d8e68259e03b964954792",
           "logo": "https://sta.vnres.co/file/common/20261209/76126c480190c287854ec57f7c77391d.jpg",
           "competition": "MAS SL",
           "group": "🐿️ SocoLive",
@@ -2834,7 +2833,7 @@
         },
         {
           "name": "⚽ [LIVE 27/12] Anderlecht vs Sint-Truidense (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1798382052-0-0-2e0292a3e4803e978781c7a870fa0913",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1798382952-0-0-21ee576a74405f0dcd68f477bd719cc2",
           "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
           "competition": "BEL D1",
           "group": "🐿️ SocoLive",
@@ -2842,7 +2841,7 @@
         },
         {
           "name": "⚽ [LIVE 27/12] Unics Kazan vs CSKA Moscow (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798382052-0-0-50f4d5c19c2708fc1457d4fd0f5562f1",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798382952-0-0-af2bdecc68da7a9e3ec5772d9ac83d3c",
           "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
           "competition": "VTBUL",
           "group": "🐿️ SocoLive",
