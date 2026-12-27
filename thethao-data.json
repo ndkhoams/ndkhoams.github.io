@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 10:03:28",
+  "updated_at": "2026-12-27 10:18:28",
   "live_events": [
     {
       "key": "27/12_08:00_nba_bulls_nba_pistons",
@@ -89,7 +89,7 @@
         },
         {
           "name": "🏀 [LIVE 27/12] Chicago Bulls vs Detroit Pistons (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798344132-0-0-136ea0599bc9fb3cfcd52cd489d275da",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798345032-0-0-5ec86742b4ba68d8cf098b17c0ec5b01",
           "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -188,7 +188,7 @@
         },
         {
           "name": "🏀 [LIVE 27/12] Dallas Mavericks vs Phoenix Suns (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798344132-0-0-54ba59812edf3080e83fba0f7891f477",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798345032-0-0-c0e1b2f4ec202311b9646203a6b227ac",
           "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -214,7 +214,7 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -238,6 +238,26 @@
           "match_key": "27/12_10:30_nba_clippers_nba_grizzlies"
         },
         {
+          "name": "🏀 [10:30 27/12] Clippers vs Grizzlies (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS8zOGFlMTMwNi1lYzk4LTRiMzktYmYxOS02NzQ5MjAxZTExNzQvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798365600000&sig=Vu0mxLpjtpjXFt0tCc-4U_",
+          "logo": "https://img.sofascore.com/api/v1/team/3425/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "27/12_10:30_nba_clippers_nba_grizzlies"
+        },
+        {
+          "name": "🏀 [10:30 27/12] Clippers vs Grizzlies (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvVlJWUlZSQUFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798365600000&sig=WxgJftC9AcMIZGBanM7rjS",
+          "logo": "https://img.sofascore.com/api/v1/team/3425/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "27/12_10:30_nba_clippers_nba_grizzlies"
+        },
+        {
           "name": "🏀 [10:30 27/12] Los Angeles Clippers vs Memphis Grizzlies (BLV Cozy) [hls] - Cola TV",
           "url": "https://live05.wecile.app/live/87379114.m3u8",
           "logo": "https://img.cltvap.cc/basketball/team/848b21021b2a1db7bde95ea52a1e021b.png!w80",
@@ -253,6 +273,15 @@
           "competition": "",
           "group": "⚡ Cola TV",
           "ref": "https://tqm-mos.com/",
+          "match_key": "27/12_10:30_nba_clippers_nba_grizzlies"
+        },
+        {
+          "name": "🏀 [LIVE 27/12] Los Angeles Clippers vs Memphis Grizzlies (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798345032-0-0-5ff77bc9f8461c6a09b6696c1b755677",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
           "match_key": "27/12_10:30_nba_clippers_nba_grizzlies"
         }
       ],
@@ -1110,46 +1139,6 @@
           "match_key": "27/12_10:00_goldenknights_sharks"
         },
         {
-          "name": "🏒 [07:00 27/12] Canadiens vs Maple Leafs (PREMIER SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/3690/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
-          "name": "🏒 [07:00 27/12] Canadiens vs Maple Leafs (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM0NTAvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798365600000&sig=OpUfyc4GdupjthEkEt6oVJ",
-          "logo": "https://img.sofascore.com/api/v1/team/3690/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
-          "name": "🏒 [07:00 27/12] Canadiens vs Maple Leafs (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS8wOWE0NGMwNS02NjhlLTRkZTQtOTc2MS1lZjE0MjdiMDM2ZjMvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798365600000&sig=K62seex3u-KUU8YPHfVuVi",
-          "logo": "https://img.sofascore.com/api/v1/team/3690/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
-          "name": "🏒 [07:00 27/12] Predators vs Red Wings (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM0NTEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798365600000&sig=23KzMQ-vUuv73zMog2R7SD",
-          "logo": "https://img.sofascore.com/api/v1/team/3705/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
-          "name": "🏒 [07:00 27/12] Predators vs Red Wings (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS9mNTU1NjI2Zi01YWFlLTQyNmMtOTMzYy0wNTc3YmI4ZGFiYjcvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798365600000&sig=BLDlY6hWJsth1ZxojFlE4M",
-          "logo": "https://img.sofascore.com/api/v1/team/3705/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
           "name": "🏀 [10:30 27/12] Clippers vs Grizzlies (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM0NjYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798365600000&sig=nzfbhxok53TY2BmB-UoJUm",
           "logo": "https://img.sofascore.com/api/v1/team/3425/image",
@@ -1161,6 +1150,24 @@
         {
           "name": "🏀 [10:30 27/12] Clippers vs Grizzlies (SERVER 2 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM0NjUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798365600000&sig=8BPx7dutbaKBwqXeW5JNmd",
+          "logo": "https://img.sofascore.com/api/v1/team/3425/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "27/12_10:30_nba_clippers_nba_grizzlies"
+        },
+        {
+          "name": "🏀 [10:30 27/12] Clippers vs Grizzlies (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS8zOGFlMTMwNi1lYzk4LTRiMzktYmYxOS02NzQ5MjAxZTExNzQvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798365600000&sig=Vu0mxLpjtpjXFt0tCc-4U_",
+          "logo": "https://img.sofascore.com/api/v1/team/3425/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "27/12_10:30_nba_clippers_nba_grizzlies"
+        },
+        {
+          "name": "🏀 [10:30 27/12] Clippers vs Grizzlies (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvVlJWUlZSQUFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798365600000&sig=WxgJftC9AcMIZGBanM7rjS",
           "logo": "https://img.sofascore.com/api/v1/team/3425/image",
           "competition": "NBA",
           "group": "F4K Sport",
@@ -2524,8 +2531,32 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
+          "name": "⚽ [LIVE 27/12] Tasmania Jewels W vs Bendigo W (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798345032-0-0-a4fa42dad599eb5de9b38efeb33fbc01",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "competition": "WNBL",
+          "group": "🐿️ SocoLive",
+          "match_key": "27/12_LIVE_bendigow_tasmaniajewelsw"
+        },
+        {
+          "name": "🏀 [LIVE 27/12] Los Angeles Clippers vs Memphis Grizzlies (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798345032-0-0-5ff77bc9f8461c6a09b6696c1b755677",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "27/12_10:30_nba_clippers_nba_grizzlies"
+        },
+        {
+          "name": "🏀 [LIVE 27/12] Chicago Bulls vs Detroit Pistons (BLV HENRY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798345032-0-0-5ec86742b4ba68d8cf098b17c0ec5b01",
+          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "27/12_08:00_nba_bulls_nba_pistons"
+        },
+        {
           "name": "⚽ [LIVE 27/12] Tasmania Jewels W vs Bendigo W (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798344132-0-0-f2414cad020489845185557a0d99f723",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798345032-0-0-6cf7bf148f609eb24257f735a061db23",
           "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
           "competition": "WNBL",
           "group": "🐿️ SocoLive",
@@ -2533,27 +2564,11 @@
         },
         {
           "name": "🏀 [LIVE 27/12] Dallas Mavericks vs Phoenix Suns (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798344132-0-0-54ba59812edf3080e83fba0f7891f477",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798345032-0-0-c0e1b2f4ec202311b9646203a6b227ac",
           "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "27/12_08:00_nba_mavericks_nba_suns"
-        },
-        {
-          "name": "🏀 [LIVE 27/12] Chicago Bulls vs Detroit Pistons (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798344132-0-0-136ea0599bc9fb3cfcd52cd489d275da",
-          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "27/12_08:00_nba_bulls_nba_pistons"
-        },
-        {
-          "name": "⚽ [LIVE 27/12] Tasmania Jewels W vs Bendigo W (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798344132-0-0-6cddfa00feadcfcf652876660e56b692",
-          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
-          "competition": "WNBL",
-          "group": "🐿️ SocoLive",
-          "match_key": "27/12_LIVE_bendigow_tasmaniajewelsw"
         }
       ]
     }
@@ -2959,12 +2974,12 @@
       "away_team": "Detroit Pistons",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-      "home_score": "83",
-      "away_score": "93",
+      "home_score": "95",
+      "away_score": "100",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "10:31 - 4th",
+      "detail": "5:44 - 4th",
       "date": "2026-12-27T01:00Z"
     },
     {
@@ -2972,12 +2987,12 @@
       "away_team": "Phoenix Suns",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-      "home_score": "89",
-      "away_score": "92",
+      "home_score": "100",
+      "away_score": "102",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "9:07 - 4th",
+      "detail": "4:48 - 4th",
       "date": "2026-12-27T01:00Z"
     },
     {
