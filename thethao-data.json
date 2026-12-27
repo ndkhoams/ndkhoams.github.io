@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 03:05:44",
+  "updated_at": "2026-12-28 03:20:45",
   "live_events": [
     {
       "key": "28/12_02:00_arsenal_crystalpalace",
@@ -209,7 +209,7 @@
         },
         {
           "name": "⚽ [LIVE 28/12] Crystal Palace vs Arsenal (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1798405512-0-0-4a1602ad58c1aa16963765808a41a8c8",
+          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1798406412-0-0-36e032acaca6915e62883e2c202da190",
           "logo": "https://sta.vnres.co/file/common/20261228/266fc0570693f19eca9dd89be0409e83.png",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
@@ -235,12 +235,22 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
           "name": "🏀 [03:30 28/12] Rockets vs Thunder (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM1MDIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798426800000&sig=fZcVXgCYPzCfJ1mEUEKj8N",
+          "logo": "https://img.sofascore.com/api/v1/team/3412/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "28/12_03:30_nba_rockets_nba_thunder"
+        },
+        {
+          "name": "🏀 [03:30 28/12] Rockets vs Thunder (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvTFpaWi5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798426800000&sig=-wwjJ36Mc8uWLjG2lNZoVx",
           "logo": "https://img.sofascore.com/api/v1/team/3412/image",
           "competition": "NBA",
           "group": "F4K Sport",
@@ -266,16 +276,6 @@
           "competition": "English Premier League",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "28/12_02:00_arsenal_crystalpalace"
-        },
-        {
-          "name": "⚽ [01:15 28/12] Kv Mechelen Vs Zulte Waregem (BLV Gà Siêu Quậy) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/931452.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/a9eb31c940c541218492e72d24baddad.png",
-          "home_logo": "https://img.cltvap.cc/football/team/709f693365f30926be88929adfeae9f9.png",
-          "away_logo": "https://img.cltvap.cc/football/team/1818ea30e1a1e461dd571d54e19962a0.png",
-          "competition": "Belgian Pro League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "28/12_01:15_kvmechelen_zultewaregem"
         },
         {
           "name": "⚽ [01:30 28/12] Sampdoria Vs Hellas Verona (BLV Gà Siêu Nhí) - Gà Vàng",
@@ -533,14 +533,6 @@
       "name": "F4K Sport",
       "channels": [
         {
-          "name": "🏉 [00:05 28/12] Racing 92 vs Paris (PREMIER SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/36538/image",
-          "competition": "Rugby",
-          "group": "F4K Sport",
-          "sport": "RUGBY"
-        },
-        {
           "name": "🏉 [00:30 28/12] Ulster vs Connacht (PREMIER SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/4211/image",
@@ -562,8 +554,7 @@
           "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_00:55_nfl_redzone"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [00:55 28/12] NFL vs REDZONE (REDZONE TSN FHD) - F4K Sport",
@@ -571,8 +562,7 @@
           "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_00:55_nfl_redzone"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [00:55 28/12] NFL vs REDZONE (NFL GAMEPASS FHD) - F4K Sport",
@@ -580,8 +570,7 @@
           "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_00:55_nfl_redzone"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [00:55 28/12] NFL vs REDZONE (NFL Konferenz - Week 15) - F4K Sport",
@@ -589,8 +578,7 @@
           "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_00:55_nfl_redzone"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [00:55 28/12] NFL vs REDZONE (SportzX NFL REDZONE) - F4K Sport",
@@ -598,8 +586,7 @@
           "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_00:55_nfl_redzone"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [00:55 28/12] NFL vs REDZONE (SERVER 1 HD [USA]) - F4K Sport",
@@ -607,8 +594,7 @@
           "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_00:55_nfl_redzone"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [00:55 28/12] NFL vs REDZONE (SERVER 2 HD [USA]) - F4K Sport",
@@ -616,8 +602,7 @@
           "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_00:55_nfl_redzone"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [00:55 28/12] NFL vs REDZONE (SERVER 3 HD [USA]) - F4K Sport",
@@ -625,8 +610,7 @@
           "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_00:55_nfl_redzone"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [00:55 28/12] NFL vs REDZONE (NFL NETWORK HD) - F4K Sport",
@@ -634,8 +618,7 @@
           "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_00:55_nfl_redzone"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Steelers vs Panthers (FOX NFL (Multi-Audio)) - F4K Sport",
@@ -643,8 +626,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4345/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_panthers_steelers"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Steelers vs Panthers (NFL GAMEPASS FHD) - F4K Sport",
@@ -652,8 +634,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4345/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_panthers_steelers"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Steelers vs Panthers (FOX STATION FHD) - F4K Sport",
@@ -661,8 +642,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4345/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_panthers_steelers"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Steelers vs Panthers (SportzX NFL HD) - F4K Sport",
@@ -670,8 +650,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4345/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_panthers_steelers"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Steelers vs Panthers (SERVER 1 HD [USA]) - F4K Sport",
@@ -679,8 +658,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4345/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_panthers_steelers"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Steelers vs Panthers (SERVER 2 HD [USA]) - F4K Sport",
@@ -688,8 +666,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4345/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_panthers_steelers"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Steelers vs Panthers (LOW QUALITY) - F4K Sport",
@@ -697,8 +674,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4345/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_panthers_steelers"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Jets vs Patriots (NFL GAMEPASS (Multi-Audio)) - F4K Sport",
@@ -706,8 +682,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4427/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_jets_patriots"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Jets vs Patriots (NFL GAMEPASS FHD) - F4K Sport",
@@ -715,8 +690,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4427/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_jets_patriots"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Jets vs Patriots (CBS STATION FHD) - F4K Sport",
@@ -724,8 +698,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4427/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_jets_patriots"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Jets vs Patriots (SportzX NFL HD) - F4K Sport",
@@ -733,8 +706,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4427/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_jets_patriots"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Jets vs Patriots (SERVER 1 HD [USA]) - F4K Sport",
@@ -742,8 +714,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4427/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_jets_patriots"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Jets vs Patriots (SERVER 2 HD [USA]) - F4K Sport",
@@ -751,8 +722,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4427/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_jets_patriots"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Jets vs Patriots (LOW QUALITY) - F4K Sport",
@@ -760,8 +730,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4427/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_jets_patriots"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Saints vs Cardinals (FOX NFL (Multi-Audio)) - F4K Sport",
@@ -769,8 +738,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4425/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_cardinals_saints"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Saints vs Cardinals (NFL GAMEPASS FHD) - F4K Sport",
@@ -778,8 +746,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4425/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_cardinals_saints"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Saints vs Cardinals (SportzX NFL HD) - F4K Sport",
@@ -787,8 +754,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4425/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_cardinals_saints"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Saints vs Cardinals (SERVER 1 HD [USA]) - F4K Sport",
@@ -796,8 +762,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4425/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_cardinals_saints"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Saints vs Cardinals (SERVER 2 HD [USA]) - F4K Sport",
@@ -805,8 +770,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4425/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_cardinals_saints"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Saints vs Cardinals (LOW QUALITY) - F4K Sport",
@@ -814,8 +778,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4425/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_cardinals_saints"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Falcons vs Buccaneers (NFL GAMEPASS (Multi-Audio)) - F4K Sport",
@@ -823,8 +786,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4393/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_buccaneers_falcons"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Falcons vs Buccaneers (NFL GAMEPASS FHD) - F4K Sport",
@@ -832,8 +794,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4393/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_buccaneers_falcons"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Falcons vs Buccaneers (SportzX NFL HD) - F4K Sport",
@@ -841,8 +802,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4393/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_buccaneers_falcons"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Falcons vs Buccaneers (SERVER 1 HD [USA]) - F4K Sport",
@@ -850,8 +810,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4393/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_buccaneers_falcons"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Falcons vs Buccaneers (SERVER 2 HD [USA]) - F4K Sport",
@@ -859,8 +818,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4393/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_buccaneers_falcons"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Falcons vs Buccaneers (LOW QUALITY) - F4K Sport",
@@ -868,8 +826,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4393/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_buccaneers_falcons"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Ravens vs Browns (NFL GAMEPASS (Multi-Audio)) - F4K Sport",
@@ -877,8 +834,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4413/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_browns_ravens"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Ravens vs Browns (NFL GAMEPASS FHD) - F4K Sport",
@@ -886,8 +842,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4413/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_browns_ravens"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Ravens vs Browns (TSN SPORTS FHD) - F4K Sport",
@@ -895,8 +850,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4413/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_browns_ravens"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Ravens vs Browns (SportzX NFL HD) - F4K Sport",
@@ -904,8 +858,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4413/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_browns_ravens"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Ravens vs Browns (SERVER 1 HD [USA]) - F4K Sport",
@@ -913,8 +866,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4413/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_browns_ravens"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Ravens vs Browns (SERVER 2 HD [USA]) - F4K Sport",
@@ -922,8 +874,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4413/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_browns_ravens"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Ravens vs Browns (LOW QUALITY) - F4K Sport",
@@ -931,8 +882,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4413/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_browns_ravens"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Dolphins vs Chargers (NFL GAMEPASS (Multi-Audio)) - F4K Sport",
@@ -940,8 +890,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4287/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_chargers_dolphins"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Dolphins vs Chargers (NFL GAMEPASS FHD) - F4K Sport",
@@ -949,8 +898,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4287/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_chargers_dolphins"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Dolphins vs Chargers (SportzX NFL HD) - F4K Sport",
@@ -958,8 +906,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4287/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_chargers_dolphins"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Dolphins vs Chargers (SERVER 1 HD [USA]) - F4K Sport",
@@ -967,8 +914,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4287/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_chargers_dolphins"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Dolphins vs Chargers (SERVER 2 HD [USA]) - F4K Sport",
@@ -976,8 +922,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4287/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_chargers_dolphins"
+          "sport": "NFL"
         },
         {
           "name": "🏈 [01:00 28/12] Dolphins vs Chargers (LOW QUALITY) - F4K Sport",
@@ -985,8 +930,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/4287/image",
           "competition": "NFL",
           "group": "F4K Sport",
-          "sport": "NFL",
-          "match_key": "28/12_01:00_chargers_dolphins"
+          "sport": "NFL"
         },
         {
           "name": "🏒 [01:00 28/12] Latvia U20 vs Czechia U20 (TSN SPORTS FHD) - F4K Sport",
@@ -994,8 +938,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/39516/image",
           "competition": "Hockey",
           "group": "F4K Sport",
-          "sport": "HOCKEY",
-          "match_key": "28/12_01:00_czech_youth_latvia_youth"
+          "sport": "HOCKEY"
         },
         {
           "name": "🏒 [01:00 28/12] Latvia U20 vs Czechia U20 (TSN 4 SPORTS FHD) - F4K Sport",
@@ -1003,8 +946,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/39516/image",
           "competition": "Hockey",
           "group": "F4K Sport",
-          "sport": "HOCKEY",
-          "match_key": "28/12_01:00_czech_youth_latvia_youth"
+          "sport": "HOCKEY"
         },
         {
           "name": "🏆 [01:30 28/12] Sampdoria vs Verona (SERIE BKT FHD) - F4K Sport",
@@ -1167,8 +1109,25 @@
           "match_key": "28/12_03:05_toulon_toulouse"
         },
         {
+          "name": "🏉 [00:05 28/12] Racing 92 vs Paris (PREMIER SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/36538/image",
+          "competition": "Rugby",
+          "group": "F4K Sport",
+          "sport": "RUGBY"
+        },
+        {
           "name": "🏀 [03:30 28/12] Rockets vs Thunder (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM1MDIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798426800000&sig=fZcVXgCYPzCfJ1mEUEKj8N",
+          "logo": "https://img.sofascore.com/api/v1/team/3412/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "28/12_03:30_nba_rockets_nba_thunder"
+        },
+        {
+          "name": "🏀 [03:30 28/12] Rockets vs Thunder (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvTFpaWi5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798426800000&sig=-wwjJ36Mc8uWLjG2lNZoVx",
           "logo": "https://img.sofascore.com/api/v1/team/3412/image",
           "competition": "NBA",
           "group": "F4K Sport",
@@ -1625,8 +1584,7 @@
           "url": "https://hls.lauthaitv.cc/live/pyra-zama-egyprem/index.m3u8",
           "logo": "https://s8tvkc.top/wp-json/s8-image/b9735499-0366-4cc2-a011-58f09f3cd838",
           "competition": "",
-          "group": "⚡ S8 TV",
-          "match_key": "28/12_01:00_pyramids_zamalek"
+          "group": "⚡ S8 TV"
         },
         {
           "name": "⚽ [01:15 28/12] Sampdoria vs Hellas Verona (BLV NGƯỜI CÁO) [hls] - S8 TV",
@@ -1687,7 +1645,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 28/12] Crystal Palace vs Arsenal (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1798405512-0-0-4a1602ad58c1aa16963765808a41a8c8",
+          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1798406412-0-0-36e032acaca6915e62883e2c202da190",
           "logo": "https://sta.vnres.co/file/common/20261228/266fc0570693f19eca9dd89be0409e83.png",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
@@ -1695,7 +1653,7 @@
         },
         {
           "name": "⚽ [LIVE 28/12] SC Farense vs Portimonense SC (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1798405512-0-0-c596850505457a71b0148dce0e62f3af",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1798406412-0-0-307576a2dc7ebd1260aa8f1347e492fe",
           "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
           "competition": "POR D2",
           "group": "🐿️ SocoLive",
@@ -1735,7 +1693,7 @@
       "league": "EPL",
       "state": "in",
       "is_completed": false,
-      "detail": "48'",
+      "detail": "63'",
       "date": "2026-12-27T19:00Z"
     },
     {
