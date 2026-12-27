@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 01:35:36",
+  "updated_at": "2026-12-28 01:50:40",
   "live_events": [
     {
       "key": "28/12_02:00_arsenal_crystalpalace",
@@ -16,7 +16,7 @@
       "league": "EPL",
       "leagueName": "EPL",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_epl",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -152,9 +152,18 @@
           "group": "⚡ Phá Làng TV",
           "ref": "https://tqm-mos.com/",
           "match_key": "28/12_02:00_arsenal_crystalpalace"
+        },
+        {
+          "name": "⚽ [LIVE 28/12] Crystal Palace vs Arsenal (BLV CR Bưởi) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1798401012-0-0-ad5b23ecbe9246a16f5f460c8a5f8c2d",
+          "logo": "https://sta.vnres.co/file/common/20261228/266fc0570693f19eca9dd89be0409e83.png",
+          "competition": "ENG PR",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "28/12_02:00_arsenal_crystalpalace"
         }
       ],
-      "displayTitle": "⚽ [02:00 28/12] Crystal Palace vs Arsenal",
+      "displayTitle": "🔴 [02:00 28/12] Crystal Palace vs Arsenal",
       "number": 1
     }
   ],
@@ -162,6 +171,16 @@
     {
       "name": "🐔 Gà Vàng / Tiếu Lâm",
       "channels": [
+        {
+          "name": "⚽ [02:00 28/12] Crystal Palace Vs Arsenal (BLV Gà Siêu Phệ + Gà Siêu Quỷ) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/126492.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
+          "home_logo": "https://img.cltvap.cc/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png",
+          "away_logo": "https://img.cltvap.cc/football/team/10ea668ae8bd495eba6759f5cbf51898.png",
+          "competition": "English Premier League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "28/12_02:00_arsenal_crystalpalace"
+        },
         {
           "name": "⚽ [00:30 28/12] Egnatia Vs Fc Dinamo City (BLV Gà Siêu Bệu) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/289650.m3u8|Referer=https://gavangtvttbdo.tv/",
@@ -221,16 +240,6 @@
           "competition": "Italian Serie B",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "28/12_01:30_sampdoria_verona"
-        },
-        {
-          "name": "⚽ [02:00 28/12] Crystal Palace Vs Arsenal (BLV Gà Siêu Phệ + Gà Siêu Quỷ) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/126492.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
-          "home_logo": "https://img.cltvap.cc/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png",
-          "away_logo": "https://img.cltvap.cc/football/team/10ea668ae8bd495eba6759f5cbf51898.png",
-          "competition": "English Premier League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "28/12_02:00_arsenal_crystalpalace"
         },
         {
           "name": "⚽ [03:30 28/12] Sc Farense Vs Portimonense Sc (BLV Gà Siêu Péo) - Gà Vàng",
@@ -1537,6 +1546,19 @@
           "competition": "",
           "group": "⚡ Phá Làng TV",
           "match_key": "28/12_15:00_macarthur_sydney"
+        }
+      ]
+    },
+    {
+      "name": "🐿️ SocoLive",
+      "channels": [
+        {
+          "name": "⚽ [LIVE 28/12] Crystal Palace vs Arsenal (BLV CR Bưởi) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1798401012-0-0-ad5b23ecbe9246a16f5f460c8a5f8c2d",
+          "logo": "https://sta.vnres.co/file/common/20261228/266fc0570693f19eca9dd89be0409e83.png",
+          "competition": "ENG PR",
+          "group": "🐿️ SocoLive",
+          "match_key": "28/12_02:00_arsenal_crystalpalace"
         }
       ]
     }
