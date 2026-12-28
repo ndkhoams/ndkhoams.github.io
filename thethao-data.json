@@ -1,159 +1,6 @@
 {
-  "updated_at": "2026-12-28 08:36:27",
+  "updated_at": "2026-12-28 08:51:27",
   "live_events": [
-    {
-      "key": "28/12_06:00_nba_heat_nba_hornets",
-      "match_key": "28/12_06:00_nba_heat_nba_hornets",
-      "c_home": "nba_heat",
-      "c_away": "nba_hornets",
-      "homeTeam": "Miami Heat",
-      "awayTeam": "Charlotte Hornets",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-      "time": "06:00",
-      "date": "28/12",
-      "timestamp": 1798412400000,
-      "league": "NBA",
-      "leagueName": "NBA",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "🏀 [06:00 28/12] Heat vs Hornets (HEAT CAM. FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX19heGsxcEpMYlp3VUJCNVlQRzkzVGRKeEh5enAvcmVwL3BsYXlvdXQvZGVmYXVsdC9obHMtY2xlYXIvcGxheWxpc3QubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1798444800000&sig=MziiRH0ZgbJrpzhANyPT8i",
-          "logo": "https://img.sofascore.com/api/v1/team/3435/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "28/12_06:00_nba_heat_nba_hornets"
-        },
-        {
-          "name": "🏀 [06:00 28/12] Heat vs Hornets (HORNET CAM. FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX18zZllKNEdWTkNYbjVmclFidEFwSHYyQjFCV2MvcmVwL3BsYXlvdXQvZGVmYXVsdC9obHMtY2xlYXIvcGxheWxpc3QubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1798444800000&sig=80h9fce9L7nXpx4M8xPMNB",
-          "logo": "https://img.sofascore.com/api/v1/team/3435/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "28/12_06:00_nba_heat_nba_hornets"
-        },
-        {
-          "name": "🏀 [06:00 28/12] Heat vs Hornets (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM1MDcvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798444800000&sig=8mesaLxw83JjGPIRykigXN",
-          "logo": "https://img.sofascore.com/api/v1/team/3435/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "28/12_06:00_nba_heat_nba_hornets"
-        },
-        {
-          "name": "🏀 [06:00 28/12] Heat vs Hornets (FHD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS8yNTZlMmI5OS04MTNkLTRkYmUtYjYzMS02N2QzYzgzMzlmNWEvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798444800000&sig=XgL4O7Cl4jCI8BjsDgiaeQ",
-          "logo": "https://img.sofascore.com/api/v1/team/3435/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "28/12_06:00_nba_heat_nba_hornets"
-        },
-        {
-          "name": "🏀 [06:00 28/12] Heat vs Hornets (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvSUlJSS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798444800000&sig=BES6gNMvxKVXesQ0sdKxaA",
-          "logo": "https://img.sofascore.com/api/v1/team/3435/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "28/12_06:00_nba_heat_nba_hornets"
-        },
-        {
-          "name": "🏀 [LIVE 28/12] Miami Heat vs Charlotte Hornets (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798425312-0-0-215ba388f88eed02597909a1449620ce",
-          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "28/12_06:00_nba_heat_nba_hornets"
-        }
-      ],
-      "displayTitle": "🏀 [06:00 28/12] Miami Heat vs Charlotte Hornets",
-      "number": 1
-    },
-    {
-      "key": "28/12_06:00_nba_knicks_nba_nets",
-      "match_key": "28/12_06:00_nba_knicks_nba_nets",
-      "c_home": "nba_knicks",
-      "c_away": "nba_nets",
-      "homeTeam": "New York Knicks",
-      "awayTeam": "Brooklyn Nets",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-      "time": "06:00",
-      "date": "28/12",
-      "timestamp": 1798412400000,
-      "league": "NBA",
-      "leagueName": "NBA",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "🏀 [06:00 28/12] Knicks vs Nets (NETS CAM. FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX18yS1ljZG1QWmdiQnlYOExYb1YxV3BSM01NNHdqL3JlcC9wbGF5b3V0L2RlZmF1bHQvaGxzLWNsZWFyL3BsYXlsaXN0Lm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiJ9.m3u8?exp=1798444800000&sig=DUAyraf64kOMm1ztC8CtDe",
-          "logo": "https://img.sofascore.com/api/v1/team/3421/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "28/12_06:00_nba_knicks_nba_nets"
-        },
-        {
-          "name": "🏀 [06:00 28/12] Knicks vs Nets (KNICKS CAM. FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX180UDduTmNoOTE1WnhyRE1Sem9EbXdITFFOSFp5L3JlcC9wbGF5b3V0L2RlZmF1bHQvaGxzLWNsZWFyL3BsYXlsaXN0Lm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiJ9.m3u8?exp=1798444800000&sig=4uPtww3RLmP69fmGdnZ4bA",
-          "logo": "https://img.sofascore.com/api/v1/team/3421/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "28/12_06:00_nba_knicks_nba_nets"
-        },
-        {
-          "name": "🏀 [06:00 28/12] Knicks vs Nets (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM1MTAvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798444800000&sig=rc3PmWZ43_jaqiosHsGESD",
-          "logo": "https://img.sofascore.com/api/v1/team/3421/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "28/12_06:00_nba_knicks_nba_nets"
-        },
-        {
-          "name": "🏀 [06:00 28/12] Knicks vs Nets (FHD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLmtpbmVzY29wZWNkbi5uZXQvb24tYWlyLzViZjJjMDdlLTM2MDQtNDJjZi05NTlhLTY3ZWQ4OTE0ZmZkNS9jNTFmMDc1ZC04NDM1LTQ2ZWMtYmY3MC1hYjU2MWVlNjU3Y2MvbWFzdGVyLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798444800000&sig=hs_KT293z0Fqos_RQxa1vX",
-          "logo": "https://img.sofascore.com/api/v1/team/3421/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "28/12_06:00_nba_knicks_nba_nets"
-        },
-        {
-          "name": "🏀 [06:00 28/12] Knicks vs Nets (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvU1NTUy5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798444800000&sig=7TSCOVmgi-SlqP2xI_AKEB",
-          "logo": "https://img.sofascore.com/api/v1/team/3421/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "28/12_06:00_nba_knicks_nba_nets"
-        }
-      ],
-      "displayTitle": "🏀 [06:00 28/12] New York Knicks vs Brooklyn Nets",
-      "number": 2
-    },
     {
       "key": "28/12_07:00_nba_blazers_nba_pistons",
       "match_key": "28/12_07:00_nba_blazers_nba_pistons",
@@ -224,7 +71,7 @@
         },
         {
           "name": "🏀 [LIVE 28/12] Detroit Pistons vs Portland Trail Blazers (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798425312-0-0-6a233d694223944a7453b11380626e9c",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798426212-0-0-b2a638e2f09f0dde70b22245dc75a61c",
           "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -233,7 +80,7 @@
         },
         {
           "name": "🏀 [LIVE 28/12] Detroit Pistons vs Portland Trail Blazers (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798425312-0-0-330fad1ed7293c1857120396edd194fd",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798426212-0-0-ac9119d8de3797eab028e16b17a2879d",
           "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -242,7 +89,7 @@
         }
       ],
       "displayTitle": "🏀 [07:00 28/12] Detroit Pistons vs Portland Trail Blazers",
-      "number": 3
+      "number": 1
     },
     {
       "key": "28/12_07:00_nba_hawks_nba_spurs",
@@ -314,7 +161,7 @@
         },
         {
           "name": "🏀 [LIVE 28/12] San Antonio Spurs vs Atlanta Hawks (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798425312-0-0-8666f77236ce7eec68c16a8681064c5f",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798426212-0-0-2cde53a050b5f4705a366c1c81c8fd81",
           "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -323,7 +170,7 @@
         },
         {
           "name": "🏀 [LIVE 28/12] San Antonio Spurs vs Atlanta Hawks (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798425312-0-0-3e0eedf60e06ffb4e8b999678f689162",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798426212-0-0-4a151360749aea032e81fcfcd5c56f90",
           "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -332,7 +179,7 @@
         }
       ],
       "displayTitle": "🏀 [07:00 28/12] San Antonio Spurs vs Atlanta Hawks",
-      "number": 4
+      "number": 2
     },
     {
       "key": "28/12_08:00_nba_nuggets_nba_pacers",
@@ -401,10 +248,19 @@
           "ref": "https://film4k.pl/",
           "sport": "NBA",
           "match_key": "28/12_08:00_nba_nuggets_nba_pacers"
+        },
+        {
+          "name": "🏀 [LIVE 28/12] Denver Nuggets vs Indiana Pacers (BLV HENRY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798426212-0-0-456d7bb69090ebe2e7281bed0ffc7899",
+          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "28/12_08:00_nba_nuggets_nba_pacers"
         }
       ],
       "displayTitle": "🏀 [08:00 28/12] Denver Nuggets vs Indiana Pacers",
-      "number": 5
+      "number": 3
     },
     {
       "key": "28/12_08:30_nba_timberwolves_nba_warriors",
@@ -476,7 +332,7 @@
         },
         {
           "name": "🏀 [LIVE 28/12] Golden State Warriors vs Minnesota Timberwolves (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798425312-0-0-efa2281f08517f055865ca5f885f4802",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798426212-0-0-9a51f9bb9a74fe5e42d5072145bad4f5",
           "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -485,7 +341,7 @@
         }
       ],
       "displayTitle": "🏀 [08:30 28/12] Golden State Warriors vs Minnesota Timberwolves",
-      "number": 6
+      "number": 4
     },
     {
       "key": "28/12_09:00_nba_76ers_nba_clippers",
@@ -502,7 +358,7 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -557,7 +413,7 @@
         }
       ],
       "displayTitle": "🏀 [09:00 28/12] LA Clippers vs Philadelphia 76ers",
-      "number": 7
+      "number": 5
     },
     {
       "key": "28/12_09:00_nba_grizzlies_nba_lakers",
@@ -574,7 +430,7 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -639,7 +495,7 @@
         }
       ],
       "displayTitle": "🏀 [09:00 28/12] Los Angeles Lakers vs Memphis Grizzlies",
-      "number": 8
+      "number": 6
     }
   ],
   "source_groups": [
@@ -887,8 +743,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3435/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "28/12_06:00_nba_heat_nba_hornets"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [06:00 28/12] Heat vs Hornets (HORNET CAM. FHD) - F4K Sport",
@@ -896,8 +751,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3435/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "28/12_06:00_nba_heat_nba_hornets"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [06:00 28/12] Heat vs Hornets (SERVER 1 HD) - F4K Sport",
@@ -905,8 +759,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3435/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "28/12_06:00_nba_heat_nba_hornets"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [06:00 28/12] Heat vs Hornets (FHD QUALITY) - F4K Sport",
@@ -914,8 +767,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3435/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "28/12_06:00_nba_heat_nba_hornets"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [06:00 28/12] Heat vs Hornets (LOW QUALITY) - F4K Sport",
@@ -923,8 +775,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3435/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "28/12_06:00_nba_heat_nba_hornets"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [06:00 28/12] Knicks vs Nets (NETS CAM. FHD) - F4K Sport",
@@ -932,8 +783,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3421/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "28/12_06:00_nba_knicks_nba_nets"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [06:00 28/12] Knicks vs Nets (KNICKS CAM. FHD) - F4K Sport",
@@ -941,8 +791,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3421/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "28/12_06:00_nba_knicks_nba_nets"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [06:00 28/12] Knicks vs Nets (SERVER 1 HD) - F4K Sport",
@@ -950,8 +799,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3421/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "28/12_06:00_nba_knicks_nba_nets"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [06:00 28/12] Knicks vs Nets (FHD QUALITY) - F4K Sport",
@@ -959,8 +807,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3421/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "28/12_06:00_nba_knicks_nba_nets"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [06:00 28/12] Knicks vs Nets (LOW QUALITY) - F4K Sport",
@@ -968,8 +815,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3421/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "28/12_06:00_nba_knicks_nba_nets"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [06:00 28/12] Magic vs Bucks (MAGIC CAM. FHD) - F4K Sport",
@@ -1089,8 +935,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "28/12_06:30_aus_nz"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [06:30 28/12] AUS vs NZ (TNT SPORTS FHD) - F4K Sport",
@@ -1098,8 +943,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "28/12_06:30_aus_nz"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [06:30 28/12] AUS vs NZ (FANCODE FHD) - F4K Sport",
@@ -1107,8 +951,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "28/12_06:30_aus_nz"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [06:30 28/12] AUS vs NZ (WILLOW ALT) - F4K Sport",
@@ -1116,8 +959,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "28/12_06:30_aus_nz"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [06:30 28/12] AUS vs NZ (TAPMAD - FHD) - F4K Sport",
@@ -1125,8 +967,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "28/12_06:30_aus_nz"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [06:30 28/12] AUS vs NZ (TEN SPORTS HD) - F4K Sport",
@@ -1134,8 +975,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "28/12_06:30_aus_nz"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [06:30 28/12] AUS vs NZ (PTV SPORTS HD) - F4K Sport",
@@ -1143,8 +983,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "28/12_06:30_aus_nz"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [06:30 28/12] AUS vs NZ (LOW QUALITY) - F4K Sport",
@@ -1152,8 +991,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "competition": "Cricket",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "28/12_06:30_aus_nz"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏀 [07:00 28/12] Pistons vs Trail Blazers (SERVER 1 HD) - F4K Sport",
@@ -1907,52 +1745,52 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "🏀 [LIVE 28/12] San Antonio Spurs vs Atlanta Hawks (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798425312-0-0-8666f77236ce7eec68c16a8681064c5f",
-          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "28/12_07:00_nba_hawks_nba_spurs"
-        },
-        {
-          "name": "🏀 [LIVE 28/12] Detroit Pistons vs Portland Trail Blazers (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798425312-0-0-6a233d694223944a7453b11380626e9c",
-          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "28/12_07:00_nba_blazers_nba_pistons"
-        },
-        {
           "name": "🏀 [LIVE 28/12] Golden State Warriors vs Minnesota Timberwolves (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798425312-0-0-efa2281f08517f055865ca5f885f4802",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798426212-0-0-9a51f9bb9a74fe5e42d5072145bad4f5",
           "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "28/12_08:30_nba_timberwolves_nba_warriors"
         },
         {
-          "name": "🏀 [LIVE 28/12] Miami Heat vs Charlotte Hornets (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798425312-0-0-215ba388f88eed02597909a1449620ce",
-          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
+          "name": "🏀 [LIVE 28/12] San Antonio Spurs vs Atlanta Hawks (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798426212-0-0-2cde53a050b5f4705a366c1c81c8fd81",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
-          "match_key": "28/12_06:00_nba_heat_nba_hornets"
+          "match_key": "28/12_07:00_nba_hawks_nba_spurs"
+        },
+        {
+          "name": "🏀 [LIVE 28/12] San Antonio Spurs vs Atlanta Hawks (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798426212-0-0-4a151360749aea032e81fcfcd5c56f90",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "28/12_07:00_nba_hawks_nba_spurs"
+        },
+        {
+          "name": "🏀 [LIVE 28/12] Detroit Pistons vs Portland Trail Blazers (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798426212-0-0-b2a638e2f09f0dde70b22245dc75a61c",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "28/12_07:00_nba_blazers_nba_pistons"
         },
         {
           "name": "🏀 [LIVE 28/12] Detroit Pistons vs Portland Trail Blazers (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798425312-0-0-330fad1ed7293c1857120396edd194fd",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798426212-0-0-ac9119d8de3797eab028e16b17a2879d",
           "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "28/12_07:00_nba_blazers_nba_pistons"
         },
         {
-          "name": "🏀 [LIVE 28/12] San Antonio Spurs vs Atlanta Hawks (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798425312-0-0-3e0eedf60e06ffb4e8b999678f689162",
-          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "name": "🏀 [LIVE 28/12] Denver Nuggets vs Indiana Pacers (BLV HENRY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798426212-0-0-456d7bb69090ebe2e7281bed0ffc7899",
+          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
-          "match_key": "28/12_07:00_nba_hawks_nba_spurs"
+          "match_key": "28/12_08:00_nba_nuggets_nba_pacers"
         }
       ]
     }
@@ -2308,12 +2146,12 @@
       "away_team": "Charlotte Hornets",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-      "home_score": "122",
+      "home_score": "123",
       "away_score": "129",
       "league": "NBA",
-      "state": "in",
-      "is_completed": false,
-      "detail": "19.7 - 4th",
+      "state": "post",
+      "is_completed": true,
+      "detail": "Final",
       "date": "2026-12-27T23:00Z"
     },
     {
@@ -2321,12 +2159,12 @@
       "away_team": "Brooklyn Nets",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-      "home_score": "113",
-      "away_score": "105",
+      "home_score": "115",
+      "away_score": "106",
       "league": "NBA",
-      "state": "in",
-      "is_completed": false,
-      "detail": "47.4 - 4th",
+      "state": "post",
+      "is_completed": true,
+      "detail": "Final",
       "date": "2026-12-27T23:00Z"
     },
     {
@@ -2360,12 +2198,12 @@
       "away_team": "Portland Trail Blazers",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-      "home_score": "68",
-      "away_score": "44",
+      "home_score": "83",
+      "away_score": "54",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "9:33 - 3rd",
+      "detail": "3:36 - 3rd",
       "date": "2026-12-28T00:00Z"
     },
     {
@@ -2373,12 +2211,12 @@
       "away_team": "Atlanta Hawks",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-      "home_score": "93",
-      "away_score": "62",
+      "home_score": "105",
+      "away_score": "74",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "3:22 - 3rd",
+      "detail": "9:43 - 4th",
       "date": "2026-12-28T00:00Z"
     },
     {
@@ -2386,12 +2224,12 @@
       "away_team": "Indiana Pacers",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-      "home_score": "31",
-      "away_score": "23",
+      "home_score": "40",
+      "away_score": "28",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "1:37 - 1st",
+      "detail": "8:11 - 2nd",
       "date": "2026-12-28T01:00Z"
     },
     {
@@ -2399,12 +2237,12 @@
       "away_team": "Minnesota Timberwolves",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "11",
+      "away_score": "7",
       "league": "NBA",
-      "state": "pre",
+      "state": "in",
       "is_completed": false,
-      "detail": "12/27 - 8:30 PM EST",
+      "detail": "7:35 - 1st",
       "date": "2026-12-28T01:30Z"
     },
     {
