@@ -1,78 +1,6 @@
 {
-  "updated_at": "2026-12-29 11:18:02",
+  "updated_at": "2026-12-29 11:33:08",
   "live_events": [
-    {
-      "key": "29/12_09:00_nba_suns_nba_warriors",
-      "match_key": "29/12_09:00_nba_suns_nba_warriors",
-      "c_home": "nba_suns",
-      "c_away": "nba_warriors",
-      "homeTeam": "Phoenix Suns",
-      "awayTeam": "Golden State Warriors",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-      "time": "09:00",
-      "date": "29/12",
-      "timestamp": 1798509600000,
-      "league": "NBA",
-      "leagueName": "NBA",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "🏀 [09:00 29/12] Suns vs Warriors (SUNS CAM. FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX19odlJ3OHk0aXBCRUhVQ2tFblJXWDJmZ29xeVQvcmVwL3BsYXlvdXQvZGVmYXVsdC9obHMtY2xlYXIvcGxheWxpc3QubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1798542000000&sig=8DetE7BqFJV8WP2bmh8JJB",
-          "logo": "https://img.sofascore.com/api/v1/team/3416/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "29/12_09:00_nba_suns_nba_warriors"
-        },
-        {
-          "name": "🏀 [09:00 29/12] Suns vs Warriors (WARRIORS CAM. FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX19NUzJYYXd2cVREd2NYTFhMVHVKcnJSOFdmSEcvcmVwL3BsYXlvdXQvZGVmYXVsdC9obHMtY2xlYXIvcGxheWxpc3QubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1798542000000&sig=aD35rO-FwEOrankCH7oTcm",
-          "logo": "https://img.sofascore.com/api/v1/team/3416/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "29/12_09:00_nba_suns_nba_warriors"
-        },
-        {
-          "name": "🏀 [09:00 29/12] Suns vs Warriors (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM1ODgvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798542000000&sig=IlyHKy14uBDObI_04lWnBq",
-          "logo": "https://img.sofascore.com/api/v1/team/3416/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "29/12_09:00_nba_suns_nba_warriors"
-        },
-        {
-          "name": "🏀 [09:00 29/12] Suns vs Warriors (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLW5nLmtpbmVzY29wZWNkbi5uZXQvNWQxY2Y5ZTItN2Y3Ni00NjVkLWEyYTUtODQ2ZmYyNjY1NzY4L21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798542000000&sig=eCsEpDizzdbeCQeebqPun3",
-          "logo": "https://img.sofascore.com/api/v1/team/3416/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "29/12_09:00_nba_suns_nba_warriors"
-        },
-        {
-          "name": "🏀 [09:00 29/12] Suns vs Warriors (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvS0tLS2ZBQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798542000000&sig=88HX86qIgUtyFUX52MwDY1",
-          "logo": "https://img.sofascore.com/api/v1/team/3416/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "29/12_09:00_nba_suns_nba_warriors"
-        }
-      ],
-      "displayTitle": "🏀 [09:00 29/12] Phoenix Suns vs Golden State Warriors",
-      "number": 1
-    },
     {
       "key": "29/12_10:30_nba_nuggets_nba_timberwolves",
       "match_key": "29/12_10:30_nba_nuggets_nba_timberwolves",
@@ -152,9 +80,9 @@
           "match_key": "29/12_10:30_nba_nuggets_nba_timberwolves"
         },
         {
-          "name": "🏀 [LIVE 29/12] Denver Nuggets vs Minnesota Timberwolves (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798521432-0-0-d629794a8c2c84f14866d2ef9a440dd5",
-          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "name": "🏀 [LIVE 29/12] Denver Nuggets vs Minnesota Timberwolves (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798522332-0-0-6935de3891e72e3660fab1c457550241",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
@@ -162,7 +90,7 @@
         },
         {
           "name": "🏀 [LIVE 29/12] Denver Nuggets vs Minnesota Timberwolves (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798521432-0-0-505befb95fd02f3b7dd6ddd7f42d459a",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798522332-0-0-1ae413c09fe34ff11e141ed7161f16e9",
           "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -171,7 +99,7 @@
         },
         {
           "name": "🏀 [LIVE 29/12] Denver Nuggets vs Minnesota Timberwolves (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798521442-0-0-e689273bbb9af9d04ab756ad568ed975",
+          "url": "https://pull.niur.live/live/stream-558264_lhd.m3u8?txSecret=7190f0c547711cab956b1aabd4f87b9a&txTime=6b338b83",
           "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -179,18 +107,18 @@
           "match_key": "29/12_10:30_nba_nuggets_nba_timberwolves"
         },
         {
-          "name": "🏀 [LIVE 29/12] Denver Nuggets vs Minnesota Timberwolves (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798521432-0-0-266091f1ba8fceabe9551c22481b16cd",
-          "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
+          "name": "🏀 [LIVE 29/12] Denver Nuggets vs Minnesota Timberwolves (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798522332-0-0-9c3e7c78ba792f7480e1443cf7ef52ed",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
           "match_key": "29/12_10:30_nba_nuggets_nba_timberwolves"
         },
         {
-          "name": "🏀 [LIVE 29/12] Denver Nuggets vs Minnesota Timberwolves (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798521432-0-0-a2e53ff28ae2fcb3fdbc365bbc49a562",
-          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "name": "🏀 [LIVE 29/12] Denver Nuggets vs Minnesota Timberwolves (BLV ZERO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798522332-0-0-b3ceba8f65ee02ed49e1bc6fd84fd7e3",
+          "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
@@ -198,7 +126,7 @@
         }
       ],
       "displayTitle": "🏀 [10:30 29/12] Denver Nuggets vs Minnesota Timberwolves",
-      "number": 2
+      "number": 1
     },
     {
       "key": "30/12_02:30_hull_leeds",
@@ -231,7 +159,7 @@
         }
       ],
       "displayTitle": "⚽ [02:30 30/12] Hull City vs Leeds United",
-      "number": 3
+      "number": 2
     },
     {
       "key": "30/12_02:30_brighton_tottenham",
@@ -264,7 +192,7 @@
         }
       ],
       "displayTitle": "⚽ [02:30 30/12] Tottenham Hotspur vs Brighton",
-      "number": 4
+      "number": 3
     },
     {
       "key": "30/12_03:15_everton_mancity",
@@ -297,7 +225,7 @@
         }
       ],
       "displayTitle": "⚽ [03:15 30/12] Everton vs Manchester City",
-      "number": 5
+      "number": 4
     },
     {
       "key": "31/12_02:30_bournemouth_crystalpalace",
@@ -330,7 +258,7 @@
         }
       ],
       "displayTitle": "⚽ [02:30 31/12] Crystal Palace vs Bournemouth",
-      "number": 6
+      "number": 5
     },
     {
       "key": "31/12_02:30_manutd_sunderland",
@@ -363,7 +291,7 @@
         }
       ],
       "displayTitle": "⚽ [02:30 31/12] Manchester United vs Sunderland",
-      "number": 7
+      "number": 6
     },
     {
       "key": "31/12_02:30_newcastle_nottingham",
@@ -396,7 +324,7 @@
         }
       ],
       "displayTitle": "⚽ [02:30 31/12] Newcastle United vs Nottingham Forest",
-      "number": 8
+      "number": 7
     },
     {
       "key": "31/12_03:15_astonvilla_liverpool",
@@ -429,7 +357,7 @@
         }
       ],
       "displayTitle": "⚽ [03:15 31/12] Aston Villa vs Liverpool",
-      "number": 9
+      "number": 8
     },
     {
       "key": "31/12_03:15_chelsea_ipswich",
@@ -462,7 +390,7 @@
         }
       ],
       "displayTitle": "⚽ [03:15 31/12] Ipswich Town vs Chelsea",
-      "number": 10
+      "number": 9
     }
   ],
   "source_groups": [
@@ -950,8 +878,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3416/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "29/12_09:00_nba_suns_nba_warriors"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [09:00 29/12] Suns vs Warriors (WARRIORS CAM. FHD) - F4K Sport",
@@ -959,8 +886,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3416/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "29/12_09:00_nba_suns_nba_warriors"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [09:00 29/12] Suns vs Warriors (SERVER 1 HD) - F4K Sport",
@@ -968,8 +894,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3416/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "29/12_09:00_nba_suns_nba_warriors"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [09:00 29/12] Suns vs Warriors (HD QUALITY) - F4K Sport",
@@ -977,8 +902,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3416/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "29/12_09:00_nba_suns_nba_warriors"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [09:00 29/12] Suns vs Warriors (LOW QUALITY) - F4K Sport",
@@ -986,8 +910,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3416/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "29/12_09:00_nba_suns_nba_warriors"
+          "sport": "NBA"
         },
         {
           "name": "🏒 [09:30 29/12] Canucks vs Kings (PREMIER SPORTS FHD) - F4K Sport",
@@ -1423,16 +1346,16 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "🏀 [LIVE 29/12] Denver Nuggets vs Minnesota Timberwolves (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798521432-0-0-d629794a8c2c84f14866d2ef9a440dd5",
-          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "name": "🏀 [LIVE 29/12] Denver Nuggets vs Minnesota Timberwolves (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798522332-0-0-6935de3891e72e3660fab1c457550241",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "29/12_10:30_nba_nuggets_nba_timberwolves"
         },
         {
           "name": "🏀 [LIVE 29/12] Denver Nuggets vs Minnesota Timberwolves (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798521432-0-0-505befb95fd02f3b7dd6ddd7f42d459a",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798522332-0-0-1ae413c09fe34ff11e141ed7161f16e9",
           "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -1440,24 +1363,24 @@
         },
         {
           "name": "🏀 [LIVE 29/12] Denver Nuggets vs Minnesota Timberwolves (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798521442-0-0-e689273bbb9af9d04ab756ad568ed975",
+          "url": "https://pull.niur.live/live/stream-558264_lhd.m3u8?txSecret=7190f0c547711cab956b1aabd4f87b9a&txTime=6b338b83",
           "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "29/12_10:30_nba_nuggets_nba_timberwolves"
         },
         {
-          "name": "🏀 [LIVE 29/12] Denver Nuggets vs Minnesota Timberwolves (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798521432-0-0-266091f1ba8fceabe9551c22481b16cd",
-          "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
+          "name": "🏀 [LIVE 29/12] Denver Nuggets vs Minnesota Timberwolves (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798522332-0-0-9c3e7c78ba792f7480e1443cf7ef52ed",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "29/12_10:30_nba_nuggets_nba_timberwolves"
         },
         {
-          "name": "🏀 [LIVE 29/12] Denver Nuggets vs Minnesota Timberwolves (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798521432-0-0-a2e53ff28ae2fcb3fdbc365bbc49a562",
-          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "name": "🏀 [LIVE 29/12] Denver Nuggets vs Minnesota Timberwolves (BLV ZERO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798522332-0-0-b3ceba8f65ee02ed49e1bc6fd84fd7e3",
+          "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "29/12_10:30_nba_nuggets_nba_timberwolves"
@@ -1816,12 +1739,12 @@
       "away_team": "Golden State Warriors",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-      "home_score": "107",
-      "away_score": "103",
+      "home_score": "110",
+      "away_score": "107",
       "league": "NBA",
-      "state": "in",
-      "is_completed": false,
-      "detail": "1:32 - 4th",
+      "state": "post",
+      "is_completed": true,
+      "detail": "Final",
       "date": "2026-12-29T02:00Z"
     },
     {
@@ -1829,12 +1752,12 @@
       "away_team": "Minnesota Timberwolves",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-      "home_score": "26",
-      "away_score": "39",
+      "home_score": "34",
+      "away_score": "53",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "9:25 - 2nd",
+      "detail": "4:48 - 2nd",
       "date": "2026-12-29T03:30Z"
     }
   ]
