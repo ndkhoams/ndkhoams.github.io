@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-29 07:02:46",
+  "updated_at": "2026-12-29 07:17:48",
   "live_events": [
+    {
+      "key": "29/12_07:30_nba_pelicans_nba_raptors",
+      "match_key": "29/12_07:30_nba_pelicans_nba_raptors",
+      "c_home": "nba_raptors",
+      "c_away": "nba_pelicans",
+      "homeTeam": "Toronto Raptors",
+      "awayTeam": "New Orleans Pelicans",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+      "time": "07:30",
+      "date": "29/12",
+      "timestamp": 1798504200000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "🏀 [07:30 29/12] Raptors vs Pelicans (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM1NzEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798527600000&sig=7sXFtN_Hl1SbVoWYoSbTdE",
+          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "29/12_07:30_nba_pelicans_nba_raptors"
+        },
+        {
+          "name": "🏀 [07:30 29/12] Raptors vs Pelicans (SERVER 2 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM1NzUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798527600000&sig=7brqa_YPyQftU0Q_TybehZ",
+          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "29/12_07:30_nba_pelicans_nba_raptors"
+        },
+        {
+          "name": "🏀 [LIVE 29/12] Toronto Raptors vs New Orleans Pelicans (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798507032-0-0-f22770d4513261bd37dc1dd66986e098",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "29/12_07:30_nba_pelicans_nba_raptors"
+        }
+      ],
+      "displayTitle": "🏀 [07:30 29/12] Toronto Raptors vs New Orleans Pelicans",
+      "number": 1
+    },
     {
       "key": "29/12_08:00_nba_cavaliers_nba_celtics",
       "match_key": "29/12_08:00_nba_cavaliers_nba_celtics",
@@ -51,7 +102,7 @@
         }
       ],
       "displayTitle": "🏀 [08:00 29/12] Boston Celtics vs Cleveland Cavaliers",
-      "number": 1
+      "number": 2
     },
     {
       "key": "29/12_10:30_nba_nuggets_nba_timberwolves",
@@ -103,7 +154,7 @@
         }
       ],
       "displayTitle": "🏀 [10:30 29/12] Denver Nuggets vs Minnesota Timberwolves",
-      "number": 2
+      "number": 3
     },
     {
       "key": "30/12_02:30_hull_leeds",
@@ -136,7 +187,7 @@
         }
       ],
       "displayTitle": "⚽ [02:30 30/12] Hull City vs Leeds United",
-      "number": 3
+      "number": 4
     },
     {
       "key": "30/12_02:30_brighton_tottenham",
@@ -169,7 +220,7 @@
         }
       ],
       "displayTitle": "⚽ [02:30 30/12] Tottenham Hotspur vs Brighton",
-      "number": 4
+      "number": 5
     },
     {
       "key": "30/12_03:15_everton_mancity",
@@ -202,7 +253,7 @@
         }
       ],
       "displayTitle": "⚽ [03:15 30/12] Everton vs Manchester City",
-      "number": 5
+      "number": 6
     },
     {
       "key": "31/12_02:30_bournemouth_crystalpalace",
@@ -235,7 +286,7 @@
         }
       ],
       "displayTitle": "⚽ [02:30 31/12] Crystal Palace vs Bournemouth",
-      "number": 6
+      "number": 7
     },
     {
       "key": "31/12_02:30_manutd_sunderland",
@@ -268,7 +319,7 @@
         }
       ],
       "displayTitle": "⚽ [02:30 31/12] Manchester United vs Sunderland",
-      "number": 7
+      "number": 8
     },
     {
       "key": "31/12_02:30_newcastle_nottingham",
@@ -301,7 +352,7 @@
         }
       ],
       "displayTitle": "⚽ [02:30 31/12] Newcastle United vs Nottingham Forest",
-      "number": 8
+      "number": 9
     },
     {
       "key": "31/12_03:15_astonvilla_liverpool",
@@ -334,7 +385,7 @@
         }
       ],
       "displayTitle": "⚽ [03:15 31/12] Aston Villa vs Liverpool",
-      "number": 9
+      "number": 10
     },
     {
       "key": "31/12_03:15_chelsea_ipswich",
@@ -367,7 +418,7 @@
         }
       ],
       "displayTitle": "⚽ [03:15 31/12] Ipswich Town vs Chelsea",
-      "number": 10
+      "number": 11
     }
   ],
   "source_groups": [
@@ -870,8 +921,26 @@
           "match_key": "29/12_07:00_hurricanes_lightning"
         },
         {
+          "name": "🏒 [07:00 29/12] Hurricanes vs Lightning (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLW5nLmtpbmVzY29wZWNkbi5uZXQvYzMwYTcyNzYtYTE3Yy00MmFjLWJhYWMtZWNmM2Y2ZTc3M2VjL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798527600000&sig=3XZEeBk6rRN7xhwoBiSWdu",
+          "logo": "https://img.sofascore.com/api/v1/team/3680/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "29/12_07:00_hurricanes_lightning"
+        },
+        {
           "name": "🏒 [07:00 29/12] Panthers vs Predators (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM1NjMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798527600000&sig=b8bQ9VY3Y0dVBB-xoY9GWs",
+          "logo": "https://img.sofascore.com/api/v1/team/3687/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "29/12_07:00_panthers_predators"
+        },
+        {
+          "name": "🏒 [07:00 29/12] Panthers vs Predators (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLW5nLmtpbmVzY29wZWNkbi5uZXQvNDkwZDkzZmUtYWQyNS00YTk5LTgxMzctMjI1M2U5MDE0MGU2L21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798527600000&sig=Q8_w4_cJ40lmh_SedvgDgs",
           "logo": "https://img.sofascore.com/api/v1/team/3687/image",
           "competition": "NHL",
           "group": "F4K Sport",
@@ -940,6 +1009,51 @@
           "group": "F4K Sport",
           "sport": "OTHER_SPORT",
           "match_key": "29/12_07:00_highpoint_pfeiffer"
+        },
+        {
+          "name": "🏀 [07:30 29/12] Raptors vs Pelicans (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM1NzEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798527600000&sig=7sXFtN_Hl1SbVoWYoSbTdE",
+          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "29/12_07:30_nba_pelicans_nba_raptors"
+        },
+        {
+          "name": "🏀 [07:30 29/12] Raptors vs Pelicans (SERVER 2 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM1NzUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798527600000&sig=7brqa_YPyQftU0Q_TybehZ",
+          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "29/12_07:30_nba_pelicans_nba_raptors"
+        },
+        {
+          "name": "🏆 [07:30 29/12] Texas Tech vs Mississippi Valley (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM1NzQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798527600000&sig=ucOlhiTs4KjauNTc-U-I5C",
+          "logo": "https://img.sofascore.com/api/v1/team/86812/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "29/12_07:30_mississippivalley_texastech"
+        },
+        {
+          "name": "🏆 [07:30 29/12] Mississippi State vs Campbell (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM1NzIvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798527600000&sig=oKu6cK8i493xzA8EFhsRkH",
+          "logo": "https://img.sofascore.com/api/v1/team/34613/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "29/12_07:30_campbell_mississippistate"
+        },
+        {
+          "name": "🏆 [07:30 29/12] Central Arkansas vs Stetson (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM1NzMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798527600000&sig=g4lqK0U7mWJZV0Dp9q6Bkl",
+          "logo": "https://img.sofascore.com/api/v1/team/211633/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "29/12_07:30_centralarkansas_stetson"
         },
         {
           "name": "🏀 [08:00 29/12] Celtics vs Cavaliers (TSN SPORTS FHD) - F4K Sport",
@@ -1368,6 +1482,19 @@
           "competition": "VĐQG Bồ Đào Nha",
           "group": "🍌 Chuối Chiên TV",
           "match_key": "30/12_03:45_benfica_sportingcp"
+        }
+      ]
+    },
+    {
+      "name": "🐿️ SocoLive",
+      "channels": [
+        {
+          "name": "🏀 [LIVE 29/12] Toronto Raptors vs New Orleans Pelicans (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798507032-0-0-f22770d4513261bd37dc1dd66986e098",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "29/12_07:30_nba_pelicans_nba_raptors"
         }
       ]
     }
