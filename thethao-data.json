@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 19:09:48",
+  "updated_at": "2026-12-29 19:25:03",
   "live_events": [
     {
       "key": "30/12_02:30_hull_leeds",
@@ -1023,6 +1023,14 @@
           "sport": "OTHER_SPORT"
         },
         {
+          "name": "⚽ [02:30 30/12] Tottenham vs Brighton (FUBO SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/t8yiqifbxt/out/v1/c47b141c14d041398b261ebd143aea6d/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/33/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "group": "F4K Sport",
+          "match_key": "30/12_02:30_brighton_tottenham"
+        },
+        {
           "name": "🏀 [15:15 29/12] HUR vs STA (WILLOW FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dnrddc4pcu/out/v1/1cb8340173e340a69988989f6017f980/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/187759/image",
@@ -1069,14 +1077,6 @@
           "competition": "BBL",
           "group": "F4K Sport",
           "sport": "BASKETBALL"
-        },
-        {
-          "name": "⚽ [02:30 30/12] Tottenham vs Brighton (FUBO SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/t8yiqifbxt/out/v1/c47b141c14d041398b261ebd143aea6d/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/33/image",
-          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "30/12_02:30_brighton_tottenham"
         },
         {
           "name": "🏆 [23:00 29/12] SA-W vs IND-W (WILLOW FHD) - F4K Sport",
@@ -1417,16 +1417,14 @@
           "url": "https://live05.wecile.app/live/56998120.m3u8",
           "logo": "https://img.cltvap.cc/basketball/team/30683c359531664a5b97f129c047fcdc.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "29/12_17:00_anyangkgc_lgsakers"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "🏀 [17:00 29/12] Anyang KGC vs LG Sakers (BLV TARZAAN) [hls 2] - Cola TV",
           "url": "https://live05.gdidnxi.app/live/56998120_tsc.m3u8",
           "logo": "https://img.cltvap.cc/basketball/team/30683c359531664a5b97f129c047fcdc.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "29/12_17:00_anyangkgc_lgsakers"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "🏀 [18:35 29/12] Jiangsu Kendiya vs Xinjiang Yilite (BLV POCARI) [hls] - Cola TV",
@@ -2381,24 +2379,8 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "⚽ [LIVE 29/12] Anyang JungKwanJang vs LG Sakers (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798549692-0-0-4efe8ce01bd33c026c690649c46b2a01",
-          "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
-          "competition": "KBL",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/12_LIVE_anyangjungkwanjang_lgsakers"
-        },
-        {
-          "name": "⚽ [LIVE 29/12] Anyang JungKwanJang vs LG Sakers (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798549692-0-0-6015cb0baa60d8a1ff0b27f89e1a365e",
-          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
-          "competition": "KBL",
-          "group": "🐿️ SocoLive",
-          "match_key": "29/12_LIVE_anyangjungkwanjang_lgsakers"
-        },
-        {
           "name": "⚽ [LIVE 29/12] Kheybar Khorramabad vs Esteghlal Tehran (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1798549692-0-0-c552d1ba061f2259b1c337b97c6ad63b",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1798550652-0-0-2124b4a698d229c5ef83a0edef37dadc",
           "logo": "https://sta.vnres.co/file/common/20261209/76126c480190c287854ec57f7c77391d.jpg",
           "competition": "IRN PR",
           "group": "🐿️ SocoLive",
