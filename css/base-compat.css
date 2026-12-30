@@ -1,7 +1,0 @@
-/* Tailwind reset nút bằng :where(), Chromium 69 bỏ cả luật đó nên nút hiện nền trắng.
- * Đặt trước Tailwind để các lớp bg-* vẫn thắng. */
-button, [type="button"], [type="submit"] {
-  -webkit-appearance: button;
-  background-color: transparent;
-  background-image: none;
-}
