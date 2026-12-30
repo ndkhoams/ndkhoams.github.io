@@ -478,7 +478,7 @@ class SportsManager {
             this.sportsData = parsed;
             const deduplicated = this.deduplicateEvents(parsed.live_events || []);
             const active = this.filterAndNormalizeEvents(deduplicated, parsed);
-            this.liveEvents = this.sortLiveEvents(active);
+            this.setLiveEvents(this.sortLiveEvents(active));
             this.buildStandingsMap();
             this.renderSports(container);
             const countBadge = document.getElementById('sportsCountBadge');
@@ -544,7 +544,7 @@ class SportsManager {
 
         const deduplicated = this.deduplicateEvents(data.live_events || []);
         const active = this.filterAndNormalizeEvents(deduplicated, data);
-        this.liveEvents = this.sortLiveEvents(active);
+        this.setLiveEvents(this.sortLiveEvents(active));
         this.buildStandingsMap();
         this.renderSports(container);
 
@@ -1157,6 +1157,7 @@ class SportsManager {
 
       html += `
         <div onclick="window.sportsManager.toggleMatchExpand(${idx})" 
+             data-match="${`${home}|${away}|${league}`.replace(/"/g, '&quot;')}"
              class="glass-card rounded-2xl p-4 space-y-3 border ${isEventActive ? 'border-[var(--accent)] bg-orange-500/[0.04]' : isExpanded ? 'border-white/25 bg-white/[0.04]' : 'border-white/10 hover:border-white/20'
         } transition-all duration-200 cursor-pointer relative overflow-hidden select-none">
           
@@ -1164,7 +1165,7 @@ class SportsManager {
           <div class="flex items-center justify-between gap-2 text-xs text-[var(--label-2)]">
             <div class="flex items-center gap-1.5 min-w-0 flex-1">
               <!-- Sport Name Badge (Hiện tên môn thể thao thay vì logo quả bóng ở đầu tiên) -->
-              <span class="px-2 py-0.5 rounded-md font-bold text-[11px] flex items-center gap-1 border ${sport.badgeColor} shrink-0 shadow-sm">
+              <span class="tv-hide-compact px-2 py-0.5 rounded-md font-bold text-[11px] flex items-center gap-1 border ${sport.badgeColor} shrink-0 shadow-sm">
                 <span>${sport.icon}</span>
                 <span>${sport.name}</span>
               </span>
@@ -1233,7 +1234,7 @@ class SportsManager {
           </div>
 
           <!-- Compact Expand Header Toggle Bar -->
-          <div class="pt-2 border-t border-[var(--separator)] flex items-center justify-between text-[11px]">
+          <div class="tv-toggle pt-2 border-t border-[var(--separator)] flex items-center justify-between text-[11px]">
             <div class="flex items-center gap-1.5 text-[var(--label-2)]">
               <span class="w-2 h-2 rounded-full ${isLive ? 'bg-emerald-400 animate-pulse' : 'bg-white/40'}"></span>
               <span class="font-medium text-white/80">${sources.length} luồng phát</span>
@@ -1251,7 +1252,7 @@ class SportsManager {
 
           <!-- EXPANDABLE STREAM CHANNELS LIST (Chỉ xổ ra khi nhấn vào trận đấu) -->
           ${isExpanded ? `
-            <div onclick="event.stopPropagation()" class="pt-3 border-t border-dashed border-white/15 space-y-2.5 animate-fadeIn">
+            <div onclick="event.stopPropagation()" class="tv-sources pt-3 border-t border-dashed border-white/15 space-y-2.5 animate-fadeIn">
               <div class="flex items-center justify-between text-[11px] text-[var(--label-3)]">
                 <span class="font-medium text-white/90">Danh sách kênh phát trực tiếp:</span>
                 <span class="text-[var(--orange)] font-mono">Chạm luồng để phát</span>
@@ -1288,6 +1289,17 @@ class SportsManager {
 
     const countBadge = document.getElementById('sportsCountBadge');
     if (countBadge) countBadge.textContent = `${visibleEvents.length} trận đấu`;
+  }
+
+  // Làm mới dữ liệu có thể đổi thứ tự trận: giữ đúng trận đang mở và đang phát.
+  setLiveEvents(events) {
+    const move = idx => {
+      const old = this.liveEvents && this.liveEvents[idx];
+      return old ? events.findIndex(e => e.homeTeam === old.homeTeam && e.awayTeam === old.awayTeam) : -1;
+    };
+    this.expandedEventIdx = move(this.expandedEventIdx);
+    this.activeEventIdx = move(this.activeEventIdx);
+    this.liveEvents = events;
   }
 
   toggleMatchExpand(index) {

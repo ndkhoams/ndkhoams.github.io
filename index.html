@@ -15,18 +15,24 @@
   <meta name="description" content="IPTV Streaming PWA for Apple Screens & Web">
   <meta name="referrer" content="no-referrer">
 
-  <link rel="manifest" href="manifest.json?v=8">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="icon" type="image/png" href="icons/favicon.png">
 
-  <!-- Tailwind CSS & Custom Styles (Cache busted ?v=55) -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="css/strand.css?v=55">
-
-  <!-- Hls.js, Shaka Player & mpegts.js for HLS, DASH ClearKey & udpxy MPEG-TS streams -->
-  <script src="https://cdn.jsdelivr.net/npm/hls.js@1"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/shaka-player/4.7.11/shaka-player.compiled.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mpegts.js@1.7.3/dist/mpegts.min.js"></script>
+  <script>
+    // Bản đóng gói Tizen: luôn bật giao diện TV.
+    (function (d) {
+      window.IS_TV = true; // gói .wgt chỉ chạy trên TV
+      if (window.IS_TV) d.classList.add('tv');
+      // Chromium 69 trên TU8500 chưa có flex gap.
+      var t = document.createElement('div');
+      t.style.cssText = 'display:inline-flex;gap:1px;position:absolute';
+      t.innerHTML = '<i></i><i></i>';
+      d.appendChild(t);
+      if (t.offsetWidth < 1) d.classList.add('no-flexgap');
+      d.removeChild(t);
+    })(document.documentElement);
+  </script>
+  <link rel="stylesheet" href="css/app.min.css">
 </head>
 
 <body class="min-h-screen relative selection:bg-[#ff6500] selection:text-white">
@@ -694,13 +700,9 @@
     </div>
   </div>
 
-  <!-- Application Logic Modules (Cache busted ?v=55) -->
-  <script src="js/player.js?v=50"></script>
-  <script src="js/channels.js?v=52"></script>
-  <script src="js/timeline.js?v=50"></script>
-  <script src="js/sports.js?v=55"></script>
-  <script src="js/multistream.js?v=55"></script>
-  <script src="js/app.js?v=55"></script>
+  <!-- Application bundle -->
+  <script src="$WEBAPIS/webapis/webapis.js"></script>
+  <script src="js/tv.min.js"></script>
 </body>
 
 </html>

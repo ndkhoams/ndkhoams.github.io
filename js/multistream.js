@@ -247,6 +247,7 @@ class MultiStreamManager {
 
   destroySlotPlayer(slotId) {
     const slot = this.slots[slotId];
+    if (slot) slot.pending = null;
     if (slot && slot.hls) {
       slot.hls.destroy();
       slot.hls = null;
@@ -259,7 +260,7 @@ class MultiStreamManager {
     }
   }
 
-  initSlotPlayer(slotId) {
+  async initSlotPlayer(slotId) {
     const slot = this.slots[slotId];
     if (!slot || !slot.stream) return;
 
@@ -275,6 +276,11 @@ class MultiStreamManager {
     video.muted = isMuted;
 
     const isHls = targetUrl.includes('.m3u8') || targetUrl.includes('play.m3u8');
+    const request = slot.pending = {};
+    if (isHls && !window.Hls) {
+      await loadEngine('Hls');
+      if (slot.pending !== request || video !== document.getElementById(`msVideo_${slotId}`)) return;
+    }
     const spinner = document.getElementById(`msBuffering_${slotId}`);
 
     video.addEventListener('waiting', () => { if (spinner) spinner.classList.remove('hidden'); });
@@ -476,7 +482,7 @@ class MultiStreamManager {
     const searchInput = document.getElementById('msSearchInput');
     if (searchInput) {
       searchInput.value = '';
-      searchInput.focus();
+      if (!window.IS_TV) searchInput.focus();
     }
   }
 
@@ -568,7 +574,7 @@ class MultiStreamManager {
               ${sources.map((s, sIdx) => `
                 <button type="button" onclick="event.stopPropagation(); window.multiStreamManager.pickSportsSourceByIdx(${idx}, ${sIdx})"
                   class="px-2 py-0.5 rounded text-[10px] font-medium bg-white/10 hover:bg-orange-500/30 text-white/80 hover:text-white border border-white/10 hover:border-orange-500/40 transition">
-                  ${this.escapeHtml(s.name || 'Nguồn ' + (sIdx + 1))}
+                  ${this.escapeHtml(window.IS_TV ? window.sportsManager.formatStreamButtonLabel(s.name, sIdx) : (s.name || 'Nguồn ' + (sIdx + 1)))}
                 </button>
               `).join('')}
             </div>
@@ -581,7 +587,7 @@ class MultiStreamManager {
   }
 
   renderChannelsInSelector(container, query) {
-    const channels = (window.channelManager && window.channelManager.allChannels) || [];
+    const channels = (window.channelManager && window.channelManager.channels) || [];
     if (channels.length === 0) {
       container.innerHTML = '<div class="p-8 text-center text-xs text-[var(--label-2)]">Đang tải danh sách kênh TV...</div>';
       return;

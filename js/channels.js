@@ -20,6 +20,14 @@ function fetchWithSafeTimeout(url, options = {}, timeoutMs = 4500) {
   });
 }
 
+// Older TV engines cannot parse Unicode property escapes.
+let channelPrefix;
+try {
+  channelPrefix = new RegExp('^[\\p{Extended_Pictographic}\\uFE0F\\s]+', 'u');
+} catch (err) {
+  channelPrefix = /^[\u{1F000}-\u{1FAFF}\u2600-\u27BF\uFE0F\s]+/u;
+}
+
 class ChannelManager {
   constructor(player) {
     this.player = player;
@@ -362,8 +370,8 @@ class ChannelManager {
       this.tvChannels = [];
       this.channels = [...this.sportsChannels];
       this.channels.forEach((ch, idx) => { ch.id = idx; });
-      this.renderChannels();
-      this.renderCategories();
+      this.extractCategories();
+      this.filterChannels();
       this.renderError(`Không thể tải nguồn "${activePl.name}". Vui lòng kiểm tra lại đường dẫn mạng.`);
       return false;
     }
@@ -688,6 +696,7 @@ class ChannelManager {
   }
 
   setCategory(category) {
+    this.keepRows = 0;
     if (category === 'all' || category === 'sports_all' || category === 'tv_all' || category === 'f4k_sport' || category === 'film4k_live_events') {
       this.currentCategory = category;
     } else {
@@ -701,6 +710,7 @@ class ChannelManager {
   }
 
   setSearchQuery(query) {
+    this.keepRows = 0;
     this.searchQuery = (query || '').toLowerCase().trim();
     this.filterChannels();
   }
@@ -859,13 +869,28 @@ class ChannelManager {
       return;
     }
 
+    // TV: vẽ theo lô, remote đi gần cuối thì vẽ thêm. Thiết bị khác vẽ hết như cũ.
+    this.renderedRows = window.IS_TV ? Math.max(40, this.keepRows || 0) : this.filteredChannels.length;
+    container.innerHTML = this.channelRowsHtml(this.filteredChannels.slice(0, this.renderedRows));
+  }
+
+  renderMoreRows() {
+    const container = document.getElementById('channelContainer');
+    const rows = this.filteredChannels.slice(this.renderedRows, this.renderedRows + 40);
+    if (!container || rows.length === 0) return;
+    this.renderedRows += rows.length;
+    this.keepRows = this.renderedRows; // làm mới định kỳ không rút ngắn danh sách
+    container.insertAdjacentHTML('beforeend', this.channelRowsHtml(rows));
+  }
+
+  channelRowsHtml(channels) {
     let html = '';
-    this.filteredChannels.forEach(ch => {
+    channels.forEach(ch => {
       const isActive = this.currentIndex === ch.id;
       const sport = ch.isSports ? this.getChannelSportInfo(ch) : null;
       
       // 1. Luôn loại bỏ triệt để các emoji thể thao / biểu tượng ở đầu chuỗi (hỗ trợ Unicode surrogate pairs)
-      let displayName = (ch.name || '').replace(/^[\p{Extended_Pictographic}\uFE0F\s]+/u, '').trim();
+      let displayName = (ch.name || '').replace(channelPrefix, '').trim();
 
       // 2. Tách thẻ thời gian dạng [HH:MM DD/MM] hoặc [24/7] để hiển thị badge nổi bật, nhường toàn bộ bề ngang cho tên trận
       const timeMatch = displayName.match(/^(\[(?:\d{1,2}:\d{2}(?:\s+\d{1,2}\/\d{1,2})?|24\/7)\])\s*(.*)$/);
@@ -916,7 +941,7 @@ class ChannelManager {
       `;
     });
 
-    container.innerHTML = html;
+    return html;
   }
 
   selectChannel(channelId, autoPlay = true) {
@@ -926,17 +951,19 @@ class ChannelManager {
     this.currentIndex = channelId;
 
     // Update active row visual
-    document.querySelectorAll('.channel-row').forEach(row => row.classList.remove('active'));
+    document.querySelectorAll('.channel-row.active').forEach(row => row.classList.remove('active'));
     const rowEl = document.getElementById(`chan-row-${channelId}`);
     if (rowEl) rowEl.classList.add('active');
+    const tvRow = document.getElementById(`tv-now-${channelId}`);
+    if (tvRow) tvRow.classList.add('active');
 
     // Update timeline cells visual
-    document.querySelectorAll('.timeline-channel-cell').forEach(cell => cell.classList.remove('active'));
+    document.querySelectorAll('.timeline-channel-cell.active').forEach(cell => cell.classList.remove('active'));
 
     // Inform player
     if (this.player && autoPlay) {
       const sport = ch.isSports ? this.getChannelSportInfo(ch) : null;
-      let cleanTitle = (ch.name || '').replace(/^[\p{Extended_Pictographic}\uFE0F\s]+/u, '').trim();
+      let cleanTitle = (ch.name || '').replace(channelPrefix, '').trim();
 
       this.player.playStream(ch.url, {
         name: ch.name,

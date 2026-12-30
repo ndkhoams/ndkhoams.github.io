@@ -154,7 +154,7 @@ class StrandPlayer {
     } catch (e) {}
   }
 
-  playStream(streamUrl, channelInfo = {}) {
+  async playStream(streamUrl, channelInfo = {}) {
     if (!this.video || !streamUrl) return;
 
     let targetUrl = streamUrl;
@@ -178,17 +178,32 @@ class StrandPlayer {
     const isHls = targetUrl.includes('.m3u8') || targetUrl.includes('play.m3u8');
     const isMpegTs = targetUrl.includes('/udp/') || targetUrl.includes(':4022') || targetUrl.endsWith('.ts');
 
+    const request = this.pendingStream = {};
     if (this.hls) {
       this.hls.destroy();
       this.hls = null;
     }
     if (this.shakaPlayer) {
-      this.shakaPlayer.destroy().catch(() => {});
+      this.shakaClosing = this.shakaPlayer.destroy().catch(() => {});
       this.shakaPlayer = null;
     }
     if (this.mpegtsPlayer) {
       this.mpegtsPlayer.destroy();
       this.mpegtsPlayer = null;
+    }
+
+    // Shaka gỡ video không đồng bộ: phải chờ xong, nếu không nó xóa luôn luồng của kênh vừa chọn.
+    if (this.shakaClosing) {
+      await this.shakaClosing;
+      if (this.pendingStream !== request) return;
+      this.shakaClosing = null;
+    }
+
+    const engine = isDash ? 'shaka' : isMpegTs ? 'mpegts' : isHls ? 'Hls' : null;
+    if (engine && !window[engine]) {
+      this.video.pause();
+      await loadEngine(engine);
+      if (this.pendingStream !== request) return;
     }
 
     // 1. DASH with ClearKey (Shaka Player)
@@ -198,6 +213,7 @@ class StrandPlayer {
       this.shakaPlayer = shakaInstance;
 
       shakaInstance.attach(this.video).then(() => {
+        if (this.pendingStream !== request) return;
         if (channelInfo.clearKey && channelInfo.clearKey.keyId && channelInfo.clearKey.key) {
           shakaInstance.configure({
             drm: {
@@ -209,8 +225,9 @@ class StrandPlayer {
         }
         return shakaInstance.load(targetUrl);
       }).then(() => {
-        this.safePlay();
+        if (this.pendingStream === request) this.safePlay();
       }).catch(err => {
+        if (this.pendingStream !== request) return;
         console.error('[Player] Shaka error, falling back:', err);
         this.video.src = targetUrl;
         this.safePlay();

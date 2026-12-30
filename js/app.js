@@ -45,6 +45,8 @@ document.addEventListener('DOMContentLoaded', () => {
     timelineManager.onChannelsLoaded();
   };
 
+  if (window.IS_TV) window.tvUI = new TvUI();
+
   // 4. Load initial data
   channelManager.loadChannels();
   sportsManager.loadSports();
@@ -64,7 +66,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }, 3 * 60 * 1000);
 
   // 6. Register Service Worker for PWA & force update check
-  if ('serviceWorker' in navigator) {
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) { // gói .wgt không cần
     navigator.serviceWorker.register('./sw.js')
       .then(reg => {
         console.log('[PWA] Service Worker registered:', reg.scope);
@@ -73,11 +75,23 @@ document.addEventListener('DOMContentLoaded', () => {
       .catch(err => console.warn('[PWA] Service Worker registration failed:', err));
   }
 
-  // 7. Keyboard Shortcuts
+  // Limit held keys without delaying individual taps or direction changes.
+  const remote = {37: 'ArrowLeft', 38: 'ArrowUp', 39: 'ArrowRight', 40: 'ArrowDown', 10009: 'Escape'};
+  let held, lastMove = 0;
+  window.addEventListener('keyup', () => { held = null; });
+  window.addEventListener('blur', () => { held = null; });
   window.addEventListener('keydown', (e) => {
     if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
 
-    switch (e.code) {
+    const key = remote[e.keyCode] || e.code || e.key;
+    if (key && key.startsWith('Arrow')) {
+      e.preventDefault();
+      const now = performance.now();
+      if (held === key && now - lastMove < 150) return;
+      held = key;
+      lastMove = now;
+    }
+    switch (key) {
       case 'Space':
         e.preventDefault();
         player.togglePlay();
@@ -109,11 +123,14 @@ document.addEventListener('DOMContentLoaded', () => {
         player.setVolume((player.video?.volume || 1) - 0.05);
         break;
       case 'ArrowLeft':
-        timelineManager.prevCategory();
+      case 'ArrowRight': {
+        const list = timelineManager.categories;
+        const delta = key === 'ArrowRight' ? 1 : -1;
+        if (list.length) timelineManager.selectCategory(
+          list[(timelineManager.currentCatIndex + delta + list.length) % list.length]
+        );
         break;
-      case 'ArrowRight':
-        timelineManager.nextCategory();
-        break;
+      }
       case 'KeyM':
         if (multiStreamManager && multiStreamManager.isActive) {
           multiStreamManager.muteAll();
@@ -244,7 +261,7 @@ function openSettingsModal() {
       window.channelManager.renderPlaylistsUI();
     }
     const nameInput = document.getElementById('newPlaylistName');
-    if (nameInput) {
+    if (nameInput && !window.IS_TV) {
       setTimeout(() => nameInput.focus(), 150);
     }
   }
