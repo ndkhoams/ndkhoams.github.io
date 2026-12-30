@@ -219,38 +219,6 @@ class TimelineManager {
           </div>
         </div>
 
-        ${window.IS_TV ? this.renderTvList(channelsInCat) : this.renderMatrix(channelsInCat, gridWidth)}
-
-      </div>
-    `;
-
-    container.innerHTML = html;
-    this.updateNowIndicator();
-  }
-
-  // TV: mỗi kênh một dòng kèm chương trình đang chiếu, dễ đi bằng remote hơn lưới giờ.
-  renderTvList(channels) {
-    return `<div class="tv-now-list">${channels.map(ch => {
-      const list = this.getProgrammesForChannel(ch).filter(p => p.isReal);
-      const at = list.findIndex(p => p.isCurrent);
-      const now = list[at];
-      const next = now && list[at + 1];
-      const prog = now
-        ? `${this.formatTime(now.startDate)} – ${this.formatTime(now.stopDate)} · ${now.title}`
-        : (this.epgStatus === 'loading' ? 'Đang tải lịch phát sóng...' : 'Chưa có lịch phát sóng');
-      const active = this.channelManager.currentIndex === ch.id ? 'active' : '';
-      return `
-        <div onclick="window.channelManager.selectChannel(${ch.id}, true)" id="tv-now-${ch.id}" class="channel-row tv-now ${active}">
-          <div class="tv-now-logo">${ch.logo
-            ? `<img src="${ch.logo}" alt="" onerror="this.nextElementSibling.style.display='';this.remove()"><span style="display:none">${ch.name.substring(0, 4)}</span>`
-            : `<span>${ch.name.substring(0, 4)}</span>`}</div>
-          <div class="tv-now-text"><div class="tv-now-name">${ch.name}</div><div class="tv-now-prog">${prog}</div>${next ? `<div class="tv-now-prog tv-now-next">Tiếp: ${this.formatTime(next.startDate)} · ${next.title}</div>` : ''}</div>
-        </div>`;
-    }).join('')}</div>`;
-  }
-
-  renderMatrix(channelsInCat, gridWidth) {
-    return `
         <!-- Scrollable Timeline Matrix -->
         <div id="timelineScrollArea" class="timeline-scroll-area no-scrollbar">
           
@@ -280,7 +248,11 @@ class TimelineManager {
 
         </div>
 
+      </div>
     `;
+
+    container.innerHTML = html;
+    this.updateNowIndicator();
   }
 
   renderChannelLogoCell(ch) {
@@ -410,8 +382,7 @@ class TimelineManager {
             stopDate: p.stopDate,
             leftPx: leftPx,
             widthPx: widthPx,
-            isCurrent: now >= p.startDate && now < p.stopDate,
-            isReal: true
+            isCurrent: now >= p.startDate && now < p.stopDate
           };
         });
       }
