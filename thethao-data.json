@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 15:27:43",
+  "updated_at": "2026-12-30 15:42:37",
   "live_events": [
     {
       "key": "31/12_01:00_cdtondela_feirense",
@@ -708,8 +708,25 @@
       "name": "F4K Sport",
       "channels": [
         {
+          "name": "⚽ [15:00 30/12] Ayutthaya PK FC vs Ratchaburi FC (Ayutthaya PK FC vs Ratchaburi FC) - F4K Sport",
+          "url": "https://live-thaileague.monomax.me/channel3/dash/index.mpd?aws.manifestfilter=video_codec:h264&manifest_filter=video_codec:H264",
+          "logo": "https://film4k.pl/icon.png",
+          "competition": "Muang Thai Cup",
+          "group": "F4K Sport",
+          "match_key": "30/12_15:00_ayutthaya_ratchaburi"
+        },
+        {
           "name": "🏀 [15:15 30/12] SCO vs THU (WILLOW FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyjcjs3arh/out/v1/e352c30bbcae4c71988d9f4a39c621e3/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/187735/image",
+          "competition": "BBL",
+          "group": "F4K Sport",
+          "sport": "BASKETBALL",
+          "match_key": "30/12_15:15_sco_thu"
+        },
+        {
+          "name": "🏀 [15:15 30/12] SCO vs THU (FANCODE FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/187735/image",
           "competition": "BBL",
           "group": "F4K Sport",
@@ -1519,7 +1536,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 30/12] Brisbane Roar vs Perth Glory (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798622772-0-0-d992ceb711e097ec76127adfe72cd3b5",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798623672-0-0-c1a90bdaf2c30e6399e5cb723f82c094",
           "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "AUS D1",
           "group": "🐿️ SocoLive",
@@ -1527,7 +1544,7 @@
         },
         {
           "name": "⚽ [LIVE 30/12] Brisbane Bullets vs Adelaide (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798622772-0-0-033b624552ff358a0c65c808fdff53ac",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798623672-0-0-242fe52d55a25fa3637654545e5737da",
           "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
           "competition": "NBL",
           "group": "🐿️ SocoLive",
@@ -1535,7 +1552,7 @@
         },
         {
           "name": "⚽ [LIVE 30/12] Brisbane Bullets vs Adelaide (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798622772-0-0-218f46aa98ccbdc2f5dac8cea59d42cc",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798623672-0-0-1263c27116a7ea09c93d4a05bbc28872",
           "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "NBL",
           "group": "🐿️ SocoLive",
