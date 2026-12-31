@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 02:32:21",
+  "updated_at": "2027-01-01 02:47:18",
   "live_events": [
     {
       "key": "01/01_01:00_nba_hornets_nba_spurs",
@@ -98,7 +98,7 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -160,7 +160,7 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -222,7 +222,7 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -248,6 +248,26 @@
         {
           "name": "🏀 [03:00 01/01] Pacers vs Magic (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM3NzQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798768800000&sig=ltX335nC9FAsONKTrnUpC0",
+          "logo": "https://img.sofascore.com/api/v1/team/3419/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "01/01_03:00_nba_magic_nba_pacers"
+        },
+        {
+          "name": "🏀 [03:00 01/01] Pacers vs Magic (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLW5nLmtpbmVzY29wZWNkbi5uZXQvNWNhYTczOTQtYTZmZS00NzlmLTlhYmYtMGM5OWJhMDgzOGE1L21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798768800000&sig=XLcnV-IepkL8kg7N7yB2of",
+          "logo": "https://img.sofascore.com/api/v1/team/3419/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "01/01_03:00_nba_magic_nba_pacers"
+        },
+        {
+          "name": "🏀 [03:00 01/01] Pacers vs Magic (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvU0JCQkFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798768800000&sig=J3D_gQP-Kpr8z5z7AdQXdn",
           "logo": "https://img.sofascore.com/api/v1/team/3419/image",
           "competition": "NBA",
           "group": "F4K Sport",
@@ -1577,8 +1597,35 @@
           "match_key": "01/01_03:00_nba_magic_nba_pacers"
         },
         {
+          "name": "🏀 [03:00 01/01] Pacers vs Magic (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLW5nLmtpbmVzY29wZWNkbi5uZXQvNWNhYTczOTQtYTZmZS00NzlmLTlhYmYtMGM5OWJhMDgzOGE1L21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798768800000&sig=XLcnV-IepkL8kg7N7yB2of",
+          "logo": "https://img.sofascore.com/api/v1/team/3419/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "01/01_03:00_nba_magic_nba_pacers"
+        },
+        {
+          "name": "🏀 [03:00 01/01] Pacers vs Magic (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40NC9obHMvU0JCQkFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798768800000&sig=J3D_gQP-Kpr8z5z7AdQXdn",
+          "logo": "https://img.sofascore.com/api/v1/team/3419/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "01/01_03:00_nba_magic_nba_pacers"
+        },
+        {
           "name": "🏒 [03:00 01/01] Golden Knights vs Blues (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM3NzAvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798768800000&sig=Ugss4_pv3DcgPNGBYWBe_W",
+          "logo": "https://img.sofascore.com/api/v1/team/257523/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "01/01_03:00_blues_goldenknights"
+        },
+        {
+          "name": "🏒 [03:00 01/01] Golden Knights vs Blues (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLW5nLmtpbmVzY29wZWNkbi5uZXQvYjA1ZGYwMGUtNGNmZS00MmZhLTk3ZDQtNjNiNjBkYTBjYTkyL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798768800000&sig=icHLB9xMroMdTn2zHgdjnB",
           "logo": "https://img.sofascore.com/api/v1/team/257523/image",
           "competition": "NHL",
           "group": "F4K Sport",
@@ -2207,12 +2254,12 @@
       "away_team": "San Antonio Spurs",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-      "home_score": "60",
-      "away_score": "57",
+      "home_score": "70",
+      "away_score": "68",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "9:30 - 3rd",
+      "detail": "4:00 - 3rd",
       "date": "2026-12-31T18:00Z"
     },
     {
