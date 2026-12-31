@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 01:02:05",
+  "updated_at": "2027-01-01 01:17:19",
   "live_events": [
     {
       "key": "01/01_01:00_nba_hornets_nba_spurs",
@@ -42,6 +42,16 @@
         {
           "name": "🏀 [01:00 01/01] Hornets vs Spurs (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM3NTMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798765200000&sig=LQk_4z6Qlro4u8gUdDUH1G",
+          "logo": "https://img.sofascore.com/api/v1/team/3430/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "01/01_01:00_nba_hornets_nba_spurs"
+        },
+        {
+          "name": "🏀 [01:00 01/01] Hornets vs Spurs (SERVER 2 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM3NjUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798765200000&sig=Waw0JV-S0rrGDnWyEwxc3Q",
           "logo": "https://img.sofascore.com/api/v1/team/3430/image",
           "competition": "NBA",
           "group": "F4K Sport",
@@ -1093,6 +1103,15 @@
           "match_key": "01/01_01:00_nba_hornets_nba_spurs"
         },
         {
+          "name": "🏀 [01:00 01/01] Hornets vs Spurs (SERVER 2 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM3NjUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798765200000&sig=Waw0JV-S0rrGDnWyEwxc3Q",
+          "logo": "https://img.sofascore.com/api/v1/team/3430/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "01/01_01:00_nba_hornets_nba_spurs"
+        },
+        {
           "name": "🏀 [01:00 01/01] Hornets vs Spurs (LOW QUALITY) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvSjg4OEFBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1798765200000&sig=KQtY-SbtytVW3FkjIAMNwH",
           "logo": "https://img.sofascore.com/api/v1/team/3430/image",
@@ -1470,19 +1489,6 @@
           "match_key": "01/01_15:00_macarthur_westernsydneywanderers"
         }
       ]
-    },
-    {
-      "name": "🐿️ SocoLive",
-      "channels": [
-        {
-          "name": "⚽ [LIVE 01/01] Naft Missan vs Karbala'a (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798743672-0-0-1e2c190fb198b716075979101cfc49ab",
-          "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
-          "competition": "IRQ D1",
-          "group": "🐿️ SocoLive",
-          "match_key": "01/01_LIVE_karbalaa_naftmissan"
-        }
-      ]
     }
   ],
   "fixtures": [
@@ -1766,12 +1772,12 @@
       "away_team": "San Antonio Spurs",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "8",
+      "away_score": "9",
       "league": "NBA",
-      "state": "pre",
+      "state": "in",
       "is_completed": false,
-      "detail": "12/31 - 1:00 PM EST",
+      "detail": "7:22 - 1st",
       "date": "2026-12-31T18:00Z"
     },
     {
