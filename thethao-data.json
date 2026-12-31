@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 03:32:19",
+  "updated_at": "2027-01-01 03:47:23",
   "live_events": [
     {
       "key": "01/01_03:00_nba_bucks_nba_hawks",
@@ -252,12 +252,32 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
           "name": "🏀 [04:00 01/01] Timberwolves vs Nuggets (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM3ODcvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798772400000&sig=3xQPjgWAzwymao0ICbMKGl",
+          "logo": "https://img.sofascore.com/api/v1/team/3426/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "01/01_04:00_nba_nuggets_nba_timberwolves"
+        },
+        {
+          "name": "🏀 [04:00 01/01] Timberwolves vs Nuggets (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLW5nLmtpbmVzY29wZWNkbi5uZXQvMzdmZmNmMmMtMTkzZC00NWM5LWFlMTMtOTc2YjM3ODRiNTFiL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798772400000&sig=gN6eRAFLmXgkBN_xMalQPj",
+          "logo": "https://img.sofascore.com/api/v1/team/3426/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "01/01_04:00_nba_nuggets_nba_timberwolves"
+        },
+        {
+          "name": "🏀 [04:00 01/01] Timberwolves vs Nuggets (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvU0JCQkFBQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798772400000&sig=0RBOh0cpdKpMBUNvLjPqhw",
           "logo": "https://img.sofascore.com/api/v1/team/3426/image",
           "competition": "NBA",
           "group": "F4K Sport",
@@ -1629,46 +1649,6 @@
           "match_key": "01/01_03:30_finland_youth_slovakia_youth"
         },
         {
-          "name": "🏆 [00:00 01/01] Nebraska vs Florida (ESPN SPORTS HD) - F4K Sport",
-          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_hd/dash/viya_espn_hd.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/4282/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [00:00 01/01] Nebraska vs Florida (ESPN DEPORTES HD) - F4K Sport",
-          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/4282/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [00:00 01/01] Nebraska vs Florida (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM3NTAvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798772400000&sig=hVKdc73s_5GDCswcEVV4KN",
-          "logo": "https://img.sofascore.com/api/v1/team/4282/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [00:00 01/01] Nebraska vs Florida (SERVER 2 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM3NTEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798772400000&sig=LFAFXyNwSCZ5c9qA2oVXeK",
-          "logo": "https://img.sofascore.com/api/v1/team/4282/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [00:00 01/01] Nebraska vs Florida (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvSjg4OC5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798772400000&sig=alDXrTSsQdBwGWRg_qIHan",
-          "logo": "https://img.sofascore.com/api/v1/team/4282/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
           "name": "🏆 [03:45 01/01] Ole Miss vs USC (ESPN SPORTS HD) - F4K Sport",
           "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_hd/dash/viya_espn_hd.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/4385/image",
@@ -1716,6 +1696,24 @@
         {
           "name": "🏀 [04:00 01/01] Timberwolves vs Nuggets (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM3ODcvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798772400000&sig=3xQPjgWAzwymao0ICbMKGl",
+          "logo": "https://img.sofascore.com/api/v1/team/3426/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "01/01_04:00_nba_nuggets_nba_timberwolves"
+        },
+        {
+          "name": "🏀 [04:00 01/01] Timberwolves vs Nuggets (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLW5nLmtpbmVzY29wZWNkbi5uZXQvMzdmZmNmMmMtMTkzZC00NWM5LWFlMTMtOTc2YjM3ODRiNTFiL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798772400000&sig=gN6eRAFLmXgkBN_xMalQPj",
+          "logo": "https://img.sofascore.com/api/v1/team/3426/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "01/01_04:00_nba_nuggets_nba_timberwolves"
+        },
+        {
+          "name": "🏀 [04:00 01/01] Timberwolves vs Nuggets (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvU0JCQkFBQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798772400000&sig=0RBOh0cpdKpMBUNvLjPqhw",
           "logo": "https://img.sofascore.com/api/v1/team/3426/image",
           "competition": "NBA",
           "group": "F4K Sport",
@@ -2330,12 +2328,12 @@
       "away_team": "Milwaukee Bucks",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-      "home_score": "26",
-      "away_score": "21",
+      "home_score": "43",
+      "away_score": "33",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "2:11 - 1st",
+      "detail": "7:55 - 2nd",
       "date": "2026-12-31T20:00Z"
     },
     {
@@ -2343,12 +2341,12 @@
       "away_team": "LA Clippers",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-      "home_score": "29",
-      "away_score": "22",
+      "home_score": "41",
+      "away_score": "42",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "1:56 - 1st",
+      "detail": "8:32 - 2nd",
       "date": "2026-12-31T20:00Z"
     },
     {
@@ -2356,12 +2354,12 @@
       "away_team": "Orlando Magic",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-      "home_score": "17",
-      "away_score": "25",
+      "home_score": "28",
+      "away_score": "50",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "1:54 - 1st",
+      "detail": "7:29 - 2nd",
       "date": "2026-12-31T20:00Z"
     },
     {
