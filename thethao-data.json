@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 05:32:39",
+  "updated_at": "2027-01-01 05:47:35",
   "live_events": [
     {
       "key": "01/01_04:00_nba_nuggets_nba_timberwolves",
@@ -78,12 +78,32 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
           "name": "🏀 [06:00 01/01] Kings vs Nets (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM3OTUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798779600000&sig=eWNSTnnG3lda0RKQxOJm3_",
+          "logo": "https://img.sofascore.com/api/v1/team/3413/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "01/01_06:00_nba_kings_nba_nets"
+        },
+        {
+          "name": "🏀 [06:00 01/01] Kings vs Nets (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLW5nLmtpbmVzY29wZWNkbi5uZXQvNDkzODA4YWEtNGRhYi00NjcyLWI5YzAtNDdhODViMmE1NTM5L21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798779600000&sig=c6U4nGxJRWeQoGeE5RHKd_",
+          "logo": "https://img.sofascore.com/api/v1/team/3413/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "01/01_06:00_nba_kings_nba_nets"
+        },
+        {
+          "name": "🏀 [06:00 01/01] Kings vs Nets (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvT1BQUC5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798779600000&sig=8SbkZEvEcSsIUEBWPgFChu",
           "logo": "https://img.sofascore.com/api/v1/team/3413/image",
           "competition": "NBA",
           "group": "F4K Sport",
@@ -523,6 +543,171 @@
       ],
       "displayTitle": "⚽ [23:00 02/01] Brest vs Marseille",
       "number": 15
+    },
+    {
+      "key": "03/01_00:00_frosinone_roma",
+      "match_key": "03/01_00:00_frosinone_roma",
+      "c_home": "roma",
+      "c_away": "frosinone",
+      "homeTeam": "AS Roma",
+      "awayTeam": "Frosinone",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+      "awayLogo": "https://img.cltvap.cc/football/team/6056c4b18e804ef0aec7331ef83c80e6.png",
+      "time": "00:00",
+      "date": "03/01",
+      "timestamp": 1798909200000,
+      "league": "SERIE_A",
+      "leagueName": "Serie A",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_seriea",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [00:00 03/01] As Roma Vs Frosinone (BLV Gà Siêu Kiêu) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/741294.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
+          "home_logo": "https://img.cltvap.cc/football/team/7a192686d30c1ad031d2fb605eaf2f2a.png",
+          "away_logo": "https://img.cltvap.cc/football/team/6056c4b18e804ef0aec7331ef83c80e6.png",
+          "competition": "Italian Serie A",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "03/01_00:00_frosinone_roma"
+        }
+      ],
+      "displayTitle": "⚽ [00:00 03/01] AS Roma vs Frosinone",
+      "number": 16
+    },
+    {
+      "key": "03/01_00:30_astonvilla_bournemouth",
+      "match_key": "03/01_00:30_astonvilla_bournemouth",
+      "c_home": "bournemouth",
+      "c_away": "astonvilla",
+      "homeTeam": "Bournemouth",
+      "awayTeam": "Aston Villa",
+      "homeLogo": "https://img.cltvap.cc/football/team/932f872b378d4c9280f2f898b8c42905.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "time": "00:30",
+      "date": "03/01",
+      "timestamp": 1798911000000,
+      "league": "EPL",
+      "leagueName": "EPL",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_epl",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [00:30 03/01] Bournemouth Afc Vs Aston Villa (BLV Gà Siêu Ngố) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
+          "home_logo": "https://img.cltvap.cc/football/team/932f872b378d4c9280f2f898b8c42905.png",
+          "away_logo": "https://img.cltvap.cc/football/team/42703a6d65494454a252c12de6606767.png",
+          "competition": "English Premier League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "03/01_00:30_astonvilla_bournemouth"
+        }
+      ],
+      "displayTitle": "⚽ [00:30 03/01] Bournemouth vs Aston Villa",
+      "number": 17
+    },
+    {
+      "key": "03/01_00:30_osasuna_realsociedad",
+      "match_key": "03/01_00:30_osasuna_realsociedad",
+      "c_home": "realsociedad",
+      "c_away": "osasuna",
+      "homeTeam": "Real Sociedad",
+      "awayTeam": "Osasuna",
+      "homeLogo": "https://img.cltvap.cc/football/team/7a53e6d23881468e94c000bc6db40c3a.png",
+      "awayLogo": "https://img.cltvap.cc/football/team/08bced4593f94f6fa92bb6fb509e1f1f.png",
+      "time": "00:30",
+      "date": "03/01",
+      "timestamp": 1798911000000,
+      "league": "LALIGA",
+      "leagueName": "La Liga",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_laliga",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [00:30 03/01] Real Sociedad Vs Ca Osasuna (BLV Gà Siêu Quậy) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/931452.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/3f3a136c558e4aefa30f173ea58e8490.png",
+          "home_logo": "https://img.cltvap.cc/football/team/7a53e6d23881468e94c000bc6db40c3a.png",
+          "away_logo": "https://img.cltvap.cc/football/team/08bced4593f94f6fa92bb6fb509e1f1f.png",
+          "competition": "Spanish La Liga",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "03/01_00:30_osasuna_realsociedad"
+        }
+      ],
+      "displayTitle": "⚽ [00:30 03/01] Real Sociedad vs Osasuna",
+      "number": 18
+    },
+    {
+      "key": "03/01_22:15_getafe_realmadrid",
+      "match_key": "03/01_22:15_getafe_realmadrid",
+      "c_home": "realmadrid",
+      "c_away": "getafe",
+      "homeTeam": "Real Madrid",
+      "awayTeam": "Getafe",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+      "awayLogo": "https://img.cltvap.cc/football/team/46f7af864f494251bb2f5e916d22048a.png",
+      "time": "22:15",
+      "date": "03/01",
+      "timestamp": 1798989300000,
+      "league": "LALIGA",
+      "leagueName": "La Liga",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_laliga",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [22:15 03/01] Real Madrid Vs Getafe (BLV Gà Siêu Ngố) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/3f3a136c558e4aefa30f173ea58e8490.png",
+          "home_logo": "https://img.cltvap.cc/football/team/5d83fbd4a22c445080c53e8ab832a889.png",
+          "away_logo": "https://img.cltvap.cc/football/team/46f7af864f494251bb2f5e916d22048a.png",
+          "competition": "Spanish La Liga",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "03/01_22:15_getafe_realmadrid"
+        }
+      ],
+      "displayTitle": "⚽ [22:15 03/01] Real Madrid vs Getafe",
+      "number": 19
+    },
+    {
+      "key": "03/01_23:30_mancity_tottenham",
+      "match_key": "03/01_23:30_mancity_tottenham",
+      "c_home": "mancity",
+      "c_away": "tottenham",
+      "homeTeam": "Manchester City",
+      "awayTeam": "Tottenham Hotspur",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+      "time": "23:30",
+      "date": "03/01",
+      "timestamp": 1798993800000,
+      "league": "EPL",
+      "leagueName": "EPL",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_epl",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [23:30 03/01] Manchester City Vs Tottenham Hotspur (BLV Gà Siêu Quậy) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/931452.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
+          "home_logo": "https://img.cltvap.cc/football/team/ec2c30faf28746e7b60788b56ae1b6e3.png",
+          "away_logo": "https://img.cltvap.cc/football/team/25f7ecf7a7274adfad2f458d1cca63d2.png",
+          "competition": "English Premier League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "03/01_23:30_mancity_tottenham"
+        }
+      ],
+      "displayTitle": "⚽ [23:30 03/01] Manchester City vs Tottenham Hotspur",
+      "number": 20
     }
   ],
   "source_groups": [
@@ -1264,40 +1449,26 @@
           "match_key": "01/01_05:00_creighton_marquette"
         },
         {
-          "name": "🏆 [02:00 01/01] UCLA vs SMU (PARAMOUNT+ FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/kjgpdv795c/out/v1/4d874e2617bb481e94d0564d2c7da15a/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/4313/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [02:00 01/01] UCLA vs SMU (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM3NjQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798779600000&sig=whvdweZkHHvdh-Fgwbu6nI",
-          "logo": "https://img.sofascore.com/api/v1/team/4313/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [02:00 01/01] UCLA vs SMU (SERVER 2 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM3NjMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798779600000&sig=C_2lxbaq769DYXQ6Y3SaGB",
-          "logo": "https://img.sofascore.com/api/v1/team/4313/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
-          "name": "🏆 [02:00 01/01] UCLA vs SMU (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvNVVVVUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1798779600000&sig=VhBVYhwtFYS_NlYjDToXhZ",
-          "logo": "https://img.sofascore.com/api/v1/team/4313/image",
-          "competition": "NCAA",
-          "group": "F4K Sport",
-          "sport": "OTHER_SPORT"
-        },
-        {
           "name": "🏀 [06:00 01/01] Kings vs Nets (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM3OTUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798779600000&sig=eWNSTnnG3lda0RKQxOJm3_",
+          "logo": "https://img.sofascore.com/api/v1/team/3413/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "01/01_06:00_nba_kings_nba_nets"
+        },
+        {
+          "name": "🏀 [06:00 01/01] Kings vs Nets (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLW5nLmtpbmVzY29wZWNkbi5uZXQvNDkzODA4YWEtNGRhYi00NjcyLWI5YzAtNDdhODViMmE1NTM5L21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798779600000&sig=c6U4nGxJRWeQoGeE5RHKd_",
+          "logo": "https://img.sofascore.com/api/v1/team/3413/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "01/01_06:00_nba_kings_nba_nets"
+        },
+        {
+          "name": "🏀 [06:00 01/01] Kings vs Nets (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvT1BQUC5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798779600000&sig=8SbkZEvEcSsIUEBWPgFChu",
           "logo": "https://img.sofascore.com/api/v1/team/3413/image",
           "competition": "NBA",
           "group": "F4K Sport",
@@ -1352,6 +1523,15 @@
         {
           "name": "🏒 [06:00 01/01] Mammoth vs Avalanche (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM3OTQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798779600000&sig=qILwlqDnHrpPuzJouoe1qL",
+          "logo": "https://img.sofascore.com/api/v1/team/530472/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "01/01_06:00_avalanche_mammoth"
+        },
+        {
+          "name": "🏒 [06:00 01/01] Mammoth vs Avalanche (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLW5nLmtpbmVzY29wZWNkbi5uZXQvOGVkNWE3ZGMtOTgxMy00OGVkLTg1MjYtNDc2MDg3M2JkZDU3L21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798779600000&sig=K3wNFZvrdng59dmtj5YeQR",
           "logo": "https://img.sofascore.com/api/v1/team/530472/image",
           "competition": "NHL",
           "group": "F4K Sport",
@@ -1969,12 +2149,12 @@
       "away_team": "Denver Nuggets",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-      "home_score": "61",
-      "away_score": "61",
+      "home_score": "78",
+      "away_score": "86",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "9:04 - 3rd",
+      "detail": "2:12 - 3rd",
       "date": "2026-12-31T21:00Z"
     },
     {
