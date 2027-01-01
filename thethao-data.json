@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 23:11:39",
+  "updated_at": "2027-01-01 23:26:41",
   "live_events": [
     {
       "key": "02/01_03:00_everton_leeds",
@@ -35,6 +35,48 @@
       "number": 1
     },
     {
+      "key": "02/01_07:30_nba_clippers_nba_raptors",
+      "match_key": "02/01_07:30_nba_clippers_nba_raptors",
+      "c_home": "nba_raptors",
+      "c_away": "nba_clippers",
+      "homeTeam": "Toronto Raptors",
+      "awayTeam": "LA Clippers",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+      "time": "07:30",
+      "date": "02/01",
+      "timestamp": 1798849800000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "🏀 [07:30 02/01] Raptors vs Clippers (TSN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "02/01_07:30_nba_clippers_nba_raptors"
+        },
+        {
+          "name": "🏀 [07:30 02/01] Raptors vs Clippers (TSN 5 SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "02/01_07:30_nba_clippers_nba_raptors"
+        }
+      ],
+      "displayTitle": "🏀 [07:30 02/01] Toronto Raptors vs LA Clippers",
+      "number": 2
+    },
+    {
       "key": "02/01_18:30_cagliari_genoa",
       "match_key": "02/01_18:30_cagliari_genoa",
       "c_home": "cagliari",
@@ -65,7 +107,7 @@
         }
       ],
       "displayTitle": "⚽ [18:30 02/01] Cagliari vs Genoa",
-      "number": 2
+      "number": 3
     },
     {
       "key": "02/01_19:30_brighton_manutd",
@@ -98,7 +140,7 @@
         }
       ],
       "displayTitle": "⚽ [19:30 02/01] Brighton vs Manchester United",
-      "number": 3
+      "number": 4
     },
     {
       "key": "02/01_20:00_atleticomadrid_rayovallecano",
@@ -131,7 +173,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 02/01] Rayo Vallecano vs Atletico Madrid",
-      "number": 4
+      "number": 5
     },
     {
       "key": "02/01_21:00_torino_venezia",
@@ -164,7 +206,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 02/01] Torino vs Venezia",
-      "number": 5
+      "number": 6
     },
     {
       "key": "02/01_21:00_fiorentina_lazio",
@@ -230,7 +272,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 02/01] Fiorentina vs Lazio",
-      "number": 6
+      "number": 7
     },
     {
       "key": "02/01_22:00_arsenal_ipswich",
@@ -263,7 +305,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 02/01] Arsenal vs Ipswich Town",
-      "number": 7
+      "number": 8
     },
     {
       "key": "02/01_22:00_brentford_crystalpalace",
@@ -296,7 +338,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 02/01] Brentford vs Crystal Palace",
-      "number": 8
+      "number": 9
     },
     {
       "key": "02/01_22:00_coventrycity_liverpool",
@@ -362,7 +404,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 02/01] Liverpool vs Coventry",
-      "number": 9
+      "number": 10
     },
     {
       "key": "02/01_22:00_fulham_nottingham",
@@ -395,7 +437,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 02/01] Nottingham Forest vs Fulham",
-      "number": 10
+      "number": 11
     },
     {
       "key": "02/01_22:00_hull_sunderland",
@@ -428,7 +470,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 02/01] Sunderland vs Hull City",
-      "number": 11
+      "number": 12
     },
     {
       "key": "02/01_22:15_levante_valencia",
@@ -461,7 +503,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 02/01] Levante vs Valencia",
-      "number": 12
+      "number": 13
     },
     {
       "key": "02/01_23:00_brest_marseille",
@@ -494,7 +536,7 @@
         }
       ],
       "displayTitle": "⚽ [23:00 02/01] Brest vs Marseille",
-      "number": 13
+      "number": 14
     },
     {
       "key": "03/01_00:00_frosinone_roma",
@@ -527,7 +569,7 @@
         }
       ],
       "displayTitle": "⚽ [00:00 03/01] AS Roma vs Frosinone",
-      "number": 14
+      "number": 15
     },
     {
       "key": "03/01_00:30_astonvilla_bournemouth",
@@ -560,7 +602,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 03/01] Bournemouth vs Aston Villa",
-      "number": 15
+      "number": 16
     },
     {
       "key": "03/01_00:30_osasuna_realsociedad",
@@ -593,7 +635,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 03/01] Real Sociedad vs Osasuna",
-      "number": 16
+      "number": 17
     },
     {
       "key": "03/01_02:45_acmilan_monza",
@@ -626,7 +668,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 03/01] Monza vs AC Milan",
-      "number": 17
+      "number": 18
     },
     {
       "key": "03/01_03:00_barcelona_rcdespanyoldebarcelona",
@@ -659,7 +701,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 03/01] Rcd Espanyol De Barcelona vs Barcelona",
-      "number": 18
+      "number": 19
     },
     {
       "key": "03/01_03:00_auxerre_lorient",
@@ -692,7 +734,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 03/01] Lorient vs Auxerre",
-      "number": 19
+      "number": 20
     },
     {
       "key": "03/01_03:00_monaco_ogcnice",
@@ -725,7 +767,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 03/01] Monaco vs Ogc Nice",
-      "number": 20
+      "number": 21
     },
     {
       "key": "03/01_03:00_angerssco_toulouse",
@@ -758,7 +800,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 03/01] Toulouse vs Angers Sco",
-      "number": 21
+      "number": 22
     },
     {
       "key": "03/01_03:00_rennais_troyes",
@@ -791,7 +833,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 03/01] Troyes vs Rennais",
-      "number": 22
+      "number": 23
     },
     {
       "key": "03/01_18:30_intermilan_sassuolo",
@@ -824,7 +866,7 @@
         }
       ],
       "displayTitle": "⚽ [18:30 03/01] Inter Milan vs Sassuolo",
-      "number": 23
+      "number": 24
     },
     {
       "key": "03/01_20:00_sevilla_villarreal",
@@ -857,7 +899,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 03/01] Villarreal vs Sevilla",
-      "number": 24
+      "number": 25
     },
     {
       "key": "03/01_21:00_chelsea_newcastle",
@@ -890,7 +932,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 03/01] Chelsea vs Newcastle United",
-      "number": 25
+      "number": 26
     },
     {
       "key": "03/01_21:00_atalanta_udinese",
@@ -923,7 +965,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 03/01] Udinese vs Atalanta",
-      "number": 26
+      "number": 27
     },
     {
       "key": "03/01_21:00_como_lecce",
@@ -956,7 +998,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 03/01] Como vs Lecce",
-      "number": 27
+      "number": 28
     },
     {
       "key": "03/01_21:00_lemans_lyon",
@@ -989,7 +1031,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 03/01] Le Mans vs Lyon",
-      "number": 28
+      "number": 29
     },
     {
       "key": "03/01_22:15_getafe_realmadrid",
@@ -1022,7 +1064,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 03/01] Real Madrid vs Getafe",
-      "number": 29
+      "number": 30
     },
     {
       "key": "03/01_23:15_losclille_strasbourg",
@@ -1055,7 +1097,7 @@
         }
       ],
       "displayTitle": "⚽ [23:15 03/01] Losc Lille vs Strasbourg",
-      "number": 30
+      "number": 31
     },
     {
       "key": "03/01_23:15_bilbao_paris",
@@ -1088,7 +1130,7 @@
         }
       ],
       "displayTitle": "⚽ [23:15 03/01] Paris vs Athletic Bilbao",
-      "number": 31
+      "number": 32
     },
     {
       "key": "03/01_23:30_mancity_tottenham",
@@ -1121,23 +1163,13 @@
         }
       ],
       "displayTitle": "⚽ [23:30 03/01] Manchester City vs Tottenham Hotspur",
-      "number": 32
+      "number": 33
     }
   ],
   "source_groups": [
     {
       "name": "🐔 Gà Vàng / Tiếu Lâm",
       "channels": [
-        {
-          "name": "⚽ [21:00 01/01] Neom Sc Vs Al Ahli Sc (BLV Gà Siêu Ngố) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/9115e93d22380b87e231573b0a796f27.png",
-          "home_logo": "https://img.cltvap.cc/football/team/e5516d35314acec9169f33834a199842.png",
-          "away_logo": "https://img.cltvap.cc/football/team/a0a227a6100628d3213e1fc321acd4f2.png",
-          "competition": "Saudi Professional League",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "01/01_21:00_alahli_neom"
-        },
         {
           "name": "⚽ [22:00 01/01] Bristol City Vs West Ham United (BLV Gà Siêu Péo) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/303098.m3u8|Referer=https://gavangtvttbdo.tv/",
@@ -1544,6 +1576,14 @@
       "name": "F4K Sport",
       "channels": [
         {
+          "name": "⚽ [22:00 01/01] Wrexham vs Bolton Wanderers (Wrexham vs Bolton Wanderers) - F4K Sport",
+          "url": "https://abjp4cyaaaaaaaamaaaaaaaaaaaaa.live-sport-6.monomax.me/dash/index.mpd?aws.manifestfilter=video_codec:h264&manifest_filter=video_codec:H264",
+          "logo": "https://cdn.sportmonks.com/images/soccer/teams/27/283.png",
+          "competition": "Championship",
+          "group": "F4K Sport",
+          "match_key": "01/01_22:00_boltonwanderers_wrexham"
+        },
+        {
           "name": "⚽ [22:00 01/01] Accrington Stanley vs Shrewsbury Town (Accrington Stanley vs Shrewsbury Town) - F4K Sport",
           "url": "https://abjp4cyaaaaaaaamaaaaaaaaaaaaa.live-sport-5.monomax.me/sports5/dash/index.mpd?aws.manifestfilter=video_codec:h264&manifest_filter=video_codec:H264",
           "logo": "https://film4k.pl/icon.png",
@@ -1741,7 +1781,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/64/image",
           "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
-          "match_key": "01/01_22:00_bolton_wrexham"
+          "match_key": "01/01_22:00_boltonwanderers_wrexham"
         },
         {
           "name": "⚽ [22:00 01/01] Wrexham vs Bolton (PARAMOUNT+ FHD) - F4K Sport",
@@ -1749,7 +1789,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/64/image",
           "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
-          "match_key": "01/01_22:00_bolton_wrexham"
+          "match_key": "01/01_22:00_boltonwanderers_wrexham"
         },
         {
           "name": "⚽ [22:00 01/01] Wrexham vs Bolton (SKY SPORTS EPL) - F4K Sport",
@@ -1757,7 +1797,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/64/image",
           "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
-          "match_key": "01/01_22:00_bolton_wrexham"
+          "match_key": "01/01_22:00_boltonwanderers_wrexham"
         },
         {
           "name": "⚽ [22:00 01/01] Wrexham vs Bolton (beIN ENGLISH FHD) - F4K Sport",
@@ -1765,7 +1805,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/64/image",
           "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
-          "match_key": "01/01_22:00_bolton_wrexham"
+          "match_key": "01/01_22:00_boltonwanderers_wrexham"
         },
         {
           "name": "⚽ [22:00 01/01] Wrexham vs Bolton (SKY TOP EVENT) - F4K Sport",
@@ -1773,7 +1813,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/64/image",
           "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
-          "match_key": "01/01_22:00_bolton_wrexham"
+          "match_key": "01/01_22:00_boltonwanderers_wrexham"
         },
         {
           "name": "⚽ [22:00 01/01] Wrexham vs Bolton (HD QUALITY) - F4K Sport",
@@ -1781,7 +1821,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/64/image",
           "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
-          "match_key": "01/01_22:00_bolton_wrexham"
+          "match_key": "01/01_22:00_boltonwanderers_wrexham"
         },
         {
           "name": "⚽ [22:00 01/01] Wrexham vs Bolton (LOW QUALITY) - F4K Sport",
@@ -1789,7 +1829,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/64/image",
           "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
-          "match_key": "01/01_22:00_bolton_wrexham"
+          "match_key": "01/01_22:00_boltonwanderers_wrexham"
         },
         {
           "name": "⚽ [22:00 01/01] Sheffield Wed vs Huddersfield (PARAMOUNT+ FHD) - F4K Sport",
@@ -1833,30 +1873,6 @@
           "match_key": "01/01_23:30_bkszgobielskobiaa_uniopole"
         },
         {
-          "name": "⚽ [21:00 01/01] Neom vs Al-Ahli (SPORTDIGITAL FUSSBALL) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/530631/image",
-          "competition": "Pro League 🇸🇦",
-          "group": "F4K Sport",
-          "match_key": "01/01_21:00_alahli_neom"
-        },
-        {
-          "name": "⚽ [21:00 01/01] Neom vs Al-Ahli (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvQlNTU0FBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1798844400000&sig=s3Al_3FXZkZHBodasIClnJ",
-          "logo": "https://img.sofascore.com/api/v1/team/530631/image",
-          "competition": "Pro League 🇸🇦",
-          "group": "F4K Sport",
-          "match_key": "01/01_21:00_alahli_neom"
-        },
-        {
-          "name": "⚽ [22:00 01/01] Wrexham vs Bolton Wanderers (Wrexham vs Bolton Wanderers) - F4K Sport",
-          "url": "https://abjp4cyaaaaaaaamaaaaaaaaaaaaa.live-sport-6.monomax.me/dash/index.mpd?aws.manifestfilter=video_codec:h264&manifest_filter=video_codec:H264",
-          "logo": "https://cdn.sportmonks.com/images/soccer/teams/27/283.png",
-          "competition": "Championship",
-          "group": "F4K Sport",
-          "match_key": "01/01_22:00_bolton_wrexham"
-        },
-        {
           "name": "⚽ [23:30 01/01] Al-Nassr vs Al-Hilal (FOX SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/23400/image",
@@ -1881,12 +1897,101 @@
           "match_key": "01/01_23:30_alhilal_alnassr"
         },
         {
+          "name": "⚽ [23:30 01/01] Al-Nassr vs Al-Hilal (FOX SPORTS HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4MTgvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798844400000&sig=sc50rWUiv7VzT7qQZ4pRh8",
+          "logo": "https://img.sofascore.com/api/v1/team/23400/image",
+          "competition": "Pro League 🇸🇦",
+          "group": "F4K Sport",
+          "match_key": "01/01_23:30_alhilal_alnassr"
+        },
+        {
           "name": "⚽ [00:30 02/01] Burnley vs Sheffield United (Burnley vs Sheffield United) - F4K Sport",
           "url": "https://abjp4cyaaaaaaaamaaaaaaaaaaaaa.live-sport-7.monomax.me/dash/index.mpd?aws.manifestfilter=video_codec:h264&manifest_filter=video_codec:H264",
           "logo": "https://cdn.sportmonks.com/images/soccer/teams/27/27.png",
           "competition": "Championship",
           "group": "F4K Sport",
           "match_key": "02/01_00:30_burnley_sheffieldunited"
+        },
+        {
+          "name": "🏆 [00:00 02/01] Notre Dame vs Iowa (TSN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4372/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "02/01_00:00_iowa_notredame"
+        },
+        {
+          "name": "🏆 [00:00 02/01] Notre Dame vs Iowa (TSN 3 SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4372/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "02/01_00:00_iowa_notredame"
+        },
+        {
+          "name": "🏆 [00:00 02/01] Notre Dame vs Iowa (TSN 4 SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4372/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "02/01_00:00_iowa_notredame"
+        },
+        {
+          "name": "🏆 [04:00 02/01] Georgia Bulldogs vs BYU (TSN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/47358/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "02/01_04:00_byu_georgia"
+        },
+        {
+          "name": "🏆 [04:00 02/01] Georgia Bulldogs vs BYU (TSN 3 SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/47358/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "02/01_04:00_byu_georgia"
+        },
+        {
+          "name": "🏀 [07:30 02/01] Raptors vs Clippers (TSN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "02/01_07:30_nba_clippers_nba_raptors"
+        },
+        {
+          "name": "🏀 [07:30 02/01] Raptors vs Clippers (TSN 5 SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "02/01_07:30_nba_clippers_nba_raptors"
+        },
+        {
+          "name": "🏆 [08:00 02/01] Wake Forest vs Texas (TSN SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4327/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "02/01_08:00_texas_wakeforest"
+        },
+        {
+          "name": "🏆 [08:00 02/01] Wake Forest vs Texas (TSN 3 SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/4327/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "02/01_08:00_texas_wakeforest"
         },
         {
           "name": "🏀 [15:15 02/01] THU vs SCO (WILLOW FHD) - F4K Sport",
@@ -1982,7 +2087,7 @@
           "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130901_7af32717.png",
           "competition": "Hạng Nhất Anh",
           "group": "🍌 Chuối Chiên TV",
-          "match_key": "01/01_22:00_bolton_wrexham"
+          "match_key": "01/01_22:00_boltonwanderers_wrexham"
         },
         {
           "name": "⚽ [22:00 01/01] Wrexham vs Bolton (BLV Chuối Kem) [HD1] - Chuối Chiên",
@@ -1992,7 +2097,7 @@
           "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130901_7af32717.png",
           "competition": "Hạng Nhất Anh",
           "group": "🍌 Chuối Chiên TV",
-          "match_key": "01/01_22:00_bolton_wrexham"
+          "match_key": "01/01_22:00_boltonwanderers_wrexham"
         },
         {
           "name": "⚽ [22:00 01/01] Wrexham vs Bolton (BLV Chuối Kem) [HD2] - Chuối Chiên",
@@ -2002,7 +2107,7 @@
           "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130901_7af32717.png",
           "competition": "Hạng Nhất Anh",
           "group": "🍌 Chuối Chiên TV",
-          "match_key": "01/01_22:00_bolton_wrexham"
+          "match_key": "01/01_22:00_boltonwanderers_wrexham"
         },
         {
           "name": "⚽ [23:30 01/01] Al-Nassr vs Al-Hilal Saudi FC (BLV Chuối Lá) [FHD] - Chuối Chiên",
@@ -2188,7 +2293,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 01/01] Bristol City vs West Ham United (BLV REDBULL) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1798823412-0-0-9d29f7808872a4926fff68831921b945",
+          "url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1798824312-0-0-e61b79428b53f7863caaadc42472fcb1",
           "logo": "https://sta.vnres.co/file/common/20261209/76126c480190c287854ec57f7c77391d.jpg",
           "competition": "ENG LCH",
           "group": "🐿️ SocoLive",
@@ -2196,15 +2301,15 @@
         },
         {
           "name": "⚽ [LIVE 01/01] Wrexham vs Bolton Wanderers (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1798823412-0-0-6c2582b810ba562da4d2a74452e138d9",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1798824312-0-0-0e2606db7cd8df39192cd3c9f06834d8",
           "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
           "competition": "ENG LCH",
           "group": "🐿️ SocoLive",
-          "match_key": "01/01_22:00_bolton_wrexham"
+          "match_key": "01/01_22:00_boltonwanderers_wrexham"
         },
         {
           "name": "⚽ [LIVE 01/01] Korfez Basket vs Bordo Bandirma (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798823412-0-0-25dec83e8bb9cff0a047584c444e6036",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798824312-0-0-26e7aa1e29668cfb0f5a42a59f9accd4",
           "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
           "competition": "Super Ligi",
           "group": "🐿️ SocoLive",
