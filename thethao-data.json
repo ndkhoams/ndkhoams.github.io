@@ -1,87 +1,6 @@
 {
-  "updated_at": "2027-01-01 10:18:27",
+  "updated_at": "2027-01-01 10:33:26",
   "live_events": [
-    {
-      "key": "01/01_08:00_nba_lakers_nba_pelicans",
-      "match_key": "01/01_08:00_nba_lakers_nba_pelicans",
-      "c_home": "nba_pelicans",
-      "c_away": "nba_lakers",
-      "homeTeam": "New Orleans Pelicans",
-      "awayTeam": "Los Angeles Lakers",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-      "time": "08:00",
-      "date": "01/01",
-      "timestamp": 1798765200000,
-      "league": "NBA",
-      "leagueName": "NBA",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "🏀 [08:00 01/01] Pelicans vs Lakers (LAKERS CAM. FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX18yUThyZ1BvM3NFSDhKenJXU2hrVnRlNHg2aVdTL3JlcC9wbGF5b3V0L2RlZmF1bHQvaGxzLWNsZWFyL3BsYXlsaXN0Lm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNDkuMC4wLjAgU2FmYXJpLzUzNy4zNiJ9.m3u8?exp=1798797600000&sig=R4LwPJjPJHWVJRRves-sbB",
-          "logo": "https://img.sofascore.com/api/v1/team/5539/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "01/01_08:00_nba_lakers_nba_pelicans"
-        },
-        {
-          "name": "🏀 [08:00 01/01] Pelicans vs Lakers (PELICANS CAM. FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX180S2ZVblNqbVN2TjE3ejdlZFFodlpyeG5Ia2trL3JlcC9wbGF5b3V0L2RlZmF1bHQvaGxzLWNsZWFyL3BsYXlsaXN0Lm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNDkuMC4wLjAgU2FmYXJpLzUzNy4zNiJ9.m3u8?exp=1798797600000&sig=ixMgXJYj_LV0X2lNXRQXHM",
-          "logo": "https://img.sofascore.com/api/v1/team/5539/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "01/01_08:00_nba_lakers_nba_pelicans"
-        },
-        {
-          "name": "🏀 [08:00 01/01] Pelicans vs Lakers (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4MDkvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798797600000&sig=tfA6pBZmZQOliDe9FFIvRJ",
-          "logo": "https://img.sofascore.com/api/v1/team/5539/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "01/01_08:00_nba_lakers_nba_pelicans"
-        },
-        {
-          "name": "🏀 [08:00 01/01] Pelicans vs Lakers (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLW5nLmtpbmVzY29wZWNkbi5uZXQvZmQzNGVmZmEtYTc5OC00OTQzLTg2MWUtNjMxYjZjMjQxZTNkL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798797600000&sig=JGJ07xPspQAWVXw-Z8PBMt",
-          "logo": "https://img.sofascore.com/api/v1/team/5539/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "01/01_08:00_nba_lakers_nba_pelicans"
-        },
-        {
-          "name": "🏀 [08:00 01/01] Pelicans vs Lakers (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvT1BQUEFBQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798797600000&sig=iJGgGgfdm6oDdFwqMQdOvH",
-          "logo": "https://img.sofascore.com/api/v1/team/5539/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "01/01_08:00_nba_lakers_nba_pelicans"
-        },
-        {
-          "name": "🏀 [LIVE 01/01] New Orleans Pelicans vs Los Angeles Lakers (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798777032-0-0-215f83c66c82fb5d26ea16697a5a956a",
-          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "01/01_08:00_nba_lakers_nba_pelicans"
-        }
-      ],
-      "displayTitle": "🏀 [08:00 01/01] New Orleans Pelicans vs Los Angeles Lakers",
-      "number": 1
-    },
     {
       "key": "01/01_08:00_nba_heat_nba_thunder",
       "match_key": "01/01_08:00_nba_heat_nba_thunder",
@@ -152,7 +71,7 @@
         },
         {
           "name": "🏀 [LIVE 01/01] Oklahoma City Thunder vs Miami Heat (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798777032-0-0-5ee97ca6768c71798575cf1bda056700",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798777932-0-0-54914d6a02f665b72b7b2906275446c1",
           "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -161,7 +80,7 @@
         },
         {
           "name": "🏀 [LIVE 01/01] Oklahoma City Thunder vs Miami Heat (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798777032-0-0-8b1fd60302c83e03c25c65b16fe8724f",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798777932-0-0-04eda554a442c3658d69c8109f7c8dd2",
           "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -170,6 +89,106 @@
         }
       ],
       "displayTitle": "🏀 [08:00 01/01] Oklahoma City Thunder vs Miami Heat",
+      "number": 1
+    },
+    {
+      "key": "01/01_09:00_nba_knicks_nba_suns",
+      "match_key": "01/01_09:00_nba_knicks_nba_suns",
+      "c_home": "nba_suns",
+      "c_away": "nba_knicks",
+      "homeTeam": "Phoenix Suns",
+      "awayTeam": "New York Knicks",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+      "time": "09:00",
+      "date": "01/01",
+      "timestamp": 1798768800000,
+      "league": "NBA",
+      "leagueName": "NBA",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "🏀 [09:00 01/01] Suns vs Knicks (KNICKS CAM. FHD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX18yR1ZObTRoS1Q1dWNvbjFQRUN6WXBLM2R3QkFiL3JlcC9wbGF5b3V0L2RlZmF1bHQvaGxzLWNsZWFyL3BsYXlsaXN0Lm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNDkuMC4wLjAgU2FmYXJpLzUzNy4zNiJ9.m3u8?exp=1798797600000&sig=_OBmiUzb0u-Un0ekIGr1Cq",
+          "logo": "https://img.sofascore.com/api/v1/team/3416/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "01/01_09:00_nba_knicks_nba_suns"
+        },
+        {
+          "name": "🏀 [09:00 01/01] Suns vs Knicks (SUNS CAM. FHD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kaWdpdGFsc3RyZWFtLm5iYS5jb20vcy9xL2lxX19nNzV4MXFwazRKa2ppck5kZzRoUUFMSHJlVGIvcmVwL3BsYXlvdXQvZGVmYXVsdC9obHMtY2xlYXIvcGxheWxpc3QubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE0OS4wLjAuMCBTYWZhcmkvNTM3LjM2In0.m3u8?exp=1798797600000&sig=lzBVBkZwfS7DlBS2-On8RF",
+          "logo": "https://img.sofascore.com/api/v1/team/3416/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "01/01_09:00_nba_knicks_nba_suns"
+        },
+        {
+          "name": "🏀 [09:00 01/01] Suns vs Knicks (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4MTQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798797600000&sig=TAqr1FVF3B1s_xmUjRPBvg",
+          "logo": "https://img.sofascore.com/api/v1/team/3416/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "01/01_09:00_nba_knicks_nba_suns"
+        },
+        {
+          "name": "🏀 [09:00 01/01] Suns vs Knicks (SERVER 2 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4MTYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798797600000&sig=V2OCdveGWGyBuntoGm_TKy",
+          "logo": "https://img.sofascore.com/api/v1/team/3416/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "01/01_09:00_nba_knicks_nba_suns"
+        },
+        {
+          "name": "🏀 [09:00 01/01] Suns vs Knicks (FHD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLW5nLmtpbmVzY29wZWNkbi5uZXQvNDE4ZWQ1ZWEtYmNhMi00YTUzLTk4NjUtODIzNzFkMjAwN2RjL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798797600000&sig=OcHZ0N7F1NWX17jGDJX_oo",
+          "logo": "https://img.sofascore.com/api/v1/team/3416/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "01/01_09:00_nba_knicks_nba_suns"
+        },
+        {
+          "name": "🏀 [09:00 01/01] Suns vs Knicks (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvT1BQUEEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1798797600000&sig=U0x6LFDz-jevvopOcFYSDv",
+          "logo": "https://img.sofascore.com/api/v1/team/3416/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "01/01_09:00_nba_knicks_nba_suns"
+        },
+        {
+          "name": "🏀 [LIVE 01/01] Phoenix Suns vs New York Knicks (BLV HENRY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798777932-0-0-c706dc9e7251d07726aca3416b9afd71",
+          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "01/01_09:00_nba_knicks_nba_suns"
+        },
+        {
+          "name": "🏀 [LIVE 01/01] Phoenix Suns vs New York Knicks (BLV HUNTER) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798777932-0-0-d2081fd9a2e5990beeacd8884eeb7b47",
+          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
+          "match_key": "01/01_09:00_nba_knicks_nba_suns"
+        }
+      ],
+      "displayTitle": "🏀 [09:00 01/01] Phoenix Suns vs New York Knicks",
       "number": 2
     },
     {
@@ -1728,8 +1747,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/5539/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "01/01_08:00_nba_lakers_nba_pelicans"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [08:00 01/01] Pelicans vs Lakers (PELICANS CAM. FHD) - F4K Sport",
@@ -1737,8 +1755,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/5539/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "01/01_08:00_nba_lakers_nba_pelicans"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [08:00 01/01] Pelicans vs Lakers (SERVER 1 HD) - F4K Sport",
@@ -1746,8 +1763,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/5539/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "01/01_08:00_nba_lakers_nba_pelicans"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [08:00 01/01] Pelicans vs Lakers (HD QUALITY) - F4K Sport",
@@ -1755,8 +1771,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/5539/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "01/01_08:00_nba_lakers_nba_pelicans"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [08:00 01/01] Pelicans vs Lakers (LOW QUALITY) - F4K Sport",
@@ -1764,8 +1779,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/5539/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "01/01_08:00_nba_lakers_nba_pelicans"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [08:00 01/01] Thunder vs Heat (HEAT CAM. FHD) - F4K Sport",
@@ -1818,8 +1832,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/34620/image",
           "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "01/01_08:00_cornell_gonzaga"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏆 [08:00 01/01] Wichita State vs North Texas (SERVER 1 HD) - F4K Sport",
@@ -1827,8 +1840,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/66354/image",
           "competition": "NCAA",
           "group": "F4K Sport",
-          "sport": "OTHER_SPORT",
-          "match_key": "01/01_08:00_northtexas_wichitastate"
+          "sport": "OTHER_SPORT"
         },
         {
           "name": "🏒 [08:00 01/01] Flames vs Jets (SERVER 1 HD) - F4K Sport",
@@ -1836,8 +1848,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3679/image",
           "competition": "NHL",
           "group": "F4K Sport",
-          "sport": "HOCKEY",
-          "match_key": "01/01_08:00_flames_jets"
+          "sport": "HOCKEY"
         },
         {
           "name": "🏒 [08:00 01/01] Flames vs Jets (LOW QUALITY) - F4K Sport",
@@ -1845,8 +1856,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3679/image",
           "competition": "NHL",
           "group": "F4K Sport",
-          "sport": "HOCKEY",
-          "match_key": "01/01_08:00_flames_jets"
+          "sport": "HOCKEY"
         },
         {
           "name": "🏈 [08:15 01/01] Bengals vs Ravens (PRIME VIDEO FHD) - F4K Sport",
@@ -1980,7 +1990,8 @@
           "logo": "https://img.sofascore.com/api/v1/team/3416/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA"
+          "sport": "NBA",
+          "match_key": "01/01_09:00_nba_knicks_nba_suns"
         },
         {
           "name": "🏀 [09:00 01/01] Suns vs Knicks (SUNS CAM. FHD) - F4K Sport",
@@ -1988,7 +1999,8 @@
           "logo": "https://img.sofascore.com/api/v1/team/3416/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA"
+          "sport": "NBA",
+          "match_key": "01/01_09:00_nba_knicks_nba_suns"
         },
         {
           "name": "🏀 [09:00 01/01] Suns vs Knicks (SERVER 1 HD) - F4K Sport",
@@ -1996,7 +2008,8 @@
           "logo": "https://img.sofascore.com/api/v1/team/3416/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA"
+          "sport": "NBA",
+          "match_key": "01/01_09:00_nba_knicks_nba_suns"
         },
         {
           "name": "🏀 [09:00 01/01] Suns vs Knicks (SERVER 2 HD) - F4K Sport",
@@ -2004,7 +2017,8 @@
           "logo": "https://img.sofascore.com/api/v1/team/3416/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA"
+          "sport": "NBA",
+          "match_key": "01/01_09:00_nba_knicks_nba_suns"
         },
         {
           "name": "🏀 [09:00 01/01] Suns vs Knicks (FHD QUALITY) - F4K Sport",
@@ -2012,7 +2026,8 @@
           "logo": "https://img.sofascore.com/api/v1/team/3416/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA"
+          "sport": "NBA",
+          "match_key": "01/01_09:00_nba_knicks_nba_suns"
         },
         {
           "name": "🏀 [09:00 01/01] Suns vs Knicks (LOW QUALITY) - F4K Sport",
@@ -2020,7 +2035,8 @@
           "logo": "https://img.sofascore.com/api/v1/team/3416/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA"
+          "sport": "NBA",
+          "match_key": "01/01_09:00_nba_knicks_nba_suns"
         },
         {
           "name": "🏒 [09:00 01/01] Stars vs Rangers (PRIME VIDEO FHD) - F4K Sport",
@@ -2270,38 +2286,39 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
+          "name": "🏀 [LIVE 01/01] New Orleans Pelicans vs Los Angeles Lakers (BLV BRIAN) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798777932-0-0-d6a53d31ecffdeb077fc9962f268101d",
+          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive"
+        },
+        {
+          "name": "🏀 [LIVE 01/01] Phoenix Suns vs New York Knicks (BLV HENRY) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798777932-0-0-c706dc9e7251d07726aca3416b9afd71",
+          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "01/01_09:00_nba_knicks_nba_suns"
+        },
+        {
+          "name": "🏀 [LIVE 01/01] Phoenix Suns vs New York Knicks (BLV HUNTER) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798777932-0-0-d2081fd9a2e5990beeacd8884eeb7b47",
+          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "01/01_09:00_nba_knicks_nba_suns"
+        },
+        {
           "name": "🏀 [LIVE 01/01] Oklahoma City Thunder vs Miami Heat (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798777032-0-0-5ee97ca6768c71798575cf1bda056700",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798777932-0-0-54914d6a02f665b72b7b2906275446c1",
           "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "01/01_08:00_nba_heat_nba_thunder"
         },
         {
-          "name": "🏀 [LIVE 01/01] New Orleans Pelicans vs Los Angeles Lakers (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798777032-0-0-215f83c66c82fb5d26ea16697a5a956a",
-          "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "01/01_08:00_nba_lakers_nba_pelicans"
-        },
-        {
-          "name": "🏀 [LIVE 01/01] Phoenix Suns vs New York Knicks (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798777032-0-0-d298c1f58d45c188f7592cead879f6f7",
-          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive"
-        },
-        {
-          "name": "🏀 [LIVE 01/01] Phoenix Suns vs New York Knicks (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798777032-0-0-a226dbf091c9d28f9fbd562c2bb8fc84",
-          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive"
-        },
-        {
           "name": "🏀 [LIVE 01/01] Oklahoma City Thunder vs Miami Heat (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798777032-0-0-8b1fd60302c83e03c25c65b16fe8724f",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798777932-0-0-04eda554a442c3658d69c8109f7c8dd2",
           "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -2669,12 +2686,12 @@
       "away_team": "Los Angeles Lakers",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-      "home_score": "89",
-      "away_score": "101",
+      "home_score": "111",
+      "away_score": "116",
       "league": "NBA",
-      "state": "in",
-      "is_completed": false,
-      "detail": "4:36 - 4th",
+      "state": "post",
+      "is_completed": true,
+      "detail": "Final",
       "date": "2027-01-01T01:00Z"
     },
     {
@@ -2682,12 +2699,12 @@
       "away_team": "Miami Heat",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-      "home_score": "100",
-      "away_score": "98",
+      "home_score": "112",
+      "away_score": "109",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "5:35 - 4th",
+      "detail": "12.6 - 4th",
       "date": "2027-01-01T01:00Z"
     },
     {
@@ -2696,11 +2713,11 @@
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
       "home_score": "71",
-      "away_score": "52",
+      "away_score": "54",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "Halftime",
+      "detail": "11:43 - 3rd",
       "date": "2027-01-01T02:00Z"
     }
   ]
