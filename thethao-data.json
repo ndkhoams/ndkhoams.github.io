@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 02:41:43",
+  "updated_at": "2027-01-02 02:56:49",
   "live_events": [
     {
       "key": "02/01_03:00_everton_leeds",
@@ -16,7 +16,7 @@
       "league": "EPL",
       "leagueName": "EPL",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_epl",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -110,7 +110,7 @@
         },
         {
           "name": "⚽ [LIVE 02/01] Leeds United vs Everton (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1798836072-0-0-8faa9e531bbe89ca5f9e44e40621d584",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1798836972-0-0-40849dc7d97ed524cb914d6126897b66",
           "logo": "https://sta.vnres.co/file/common/20261220/1a5f61131a062b9601fa1d9a04a3121c.jpg",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
@@ -118,7 +118,7 @@
           "match_key": "02/01_03:00_everton_leeds"
         }
       ],
-      "displayTitle": "⚽ [03:00 02/01] Leeds United vs Everton",
+      "displayTitle": "🔴 [03:00 02/01] Leeds United vs Everton",
       "number": 1
     },
     {
@@ -1251,6 +1251,204 @@
       ],
       "displayTitle": "⚽ [23:30 03/01] Manchester City vs Tottenham Hotspur",
       "number": 33
+    },
+    {
+      "key": "04/01_00:00_napoli_parma",
+      "match_key": "04/01_00:00_napoli_parma",
+      "c_home": "parma",
+      "c_away": "napoli",
+      "homeTeam": "Parma",
+      "awayTeam": "Napoli",
+      "homeLogo": "https://img.cltvap.cc/football/team/4bcaf303d62c48df9e94380c0d8981a2.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+      "time": "00:00",
+      "date": "04/01",
+      "timestamp": 1798995600000,
+      "league": "SERIE_A",
+      "leagueName": "Serie A",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_seriea",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [00:00 04/01] Parma Vs Napoli (BLV Gà Ô Long) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/432017.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
+          "home_logo": "https://img.cltvap.cc/football/team/4bcaf303d62c48df9e94380c0d8981a2.png",
+          "away_logo": "https://img.cltvap.cc/football/team/9c738b85e092484ea03b3aab3fd68450.png",
+          "competition": "Italian Serie A",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "04/01_00:00_napoli_parma"
+        }
+      ],
+      "displayTitle": "⚽ [00:00 04/01] Parma vs Napoli",
+      "number": 34
+    },
+    {
+      "key": "04/01_00:30_elche_malaga",
+      "match_key": "04/01_00:30_elche_malaga",
+      "c_home": "malaga",
+      "c_away": "elche",
+      "homeTeam": "Malaga",
+      "awayTeam": "Elche",
+      "homeLogo": "https://img.cltvap.cc/football/team/57c2f658f8e348b985018c6d65c8caa0.png",
+      "awayLogo": "https://img.cltvap.cc/football/team/8ac0fa63d0d04be984b6f7ca57d854e1.png",
+      "time": "00:30",
+      "date": "04/01",
+      "timestamp": 1798997400000,
+      "league": "LALIGA",
+      "leagueName": "La Liga",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_laliga",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [00:30 04/01] Malaga Vs Elche Cf (BLV Gà Siêu Ngố) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/3f3a136c558e4aefa30f173ea58e8490.png",
+          "home_logo": "https://img.cltvap.cc/football/team/57c2f658f8e348b985018c6d65c8caa0.png",
+          "away_logo": "https://img.cltvap.cc/football/team/8ac0fa63d0d04be984b6f7ca57d854e1.png",
+          "competition": "Spanish La Liga",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "04/01_00:30_elche_malaga"
+        }
+      ],
+      "displayTitle": "⚽ [00:30 04/01] Malaga vs Elche",
+      "number": 35
+    },
+    {
+      "key": "04/01_00:30_bilbao_santander",
+      "match_key": "04/01_00:30_bilbao_santander",
+      "c_home": "santander",
+      "c_away": "bilbao",
+      "homeTeam": "Racing Santander",
+      "awayTeam": "Athletic Bilbao",
+      "homeLogo": "https://img.cltvap.cc/football/team/0747bed6010b493bbb243d7aaeb7e4a0.png",
+      "awayLogo": "https://img.cltvap.cc/football/team/42d190d177fc45e18272cffb515a86da.png",
+      "time": "00:30",
+      "date": "04/01",
+      "timestamp": 1798997400000,
+      "league": "LALIGA",
+      "leagueName": "La Liga",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_laliga",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [00:30 04/01] Racing Santander Vs Athletic Club (BLV Gà Siêu Péo) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/303098.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/3f3a136c558e4aefa30f173ea58e8490.png",
+          "home_logo": "https://img.cltvap.cc/football/team/0747bed6010b493bbb243d7aaeb7e4a0.png",
+          "away_logo": "https://img.cltvap.cc/football/team/42d190d177fc45e18272cffb515a86da.png",
+          "competition": "Spanish La Liga",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "04/01_00:30_bilbao_santander"
+        }
+      ],
+      "displayTitle": "⚽ [00:30 04/01] Racing Santander vs Athletic Bilbao",
+      "number": 36
+    },
+    {
+      "key": "04/01_02:45_bologna_juventus",
+      "match_key": "04/01_02:45_bologna_juventus",
+      "c_home": "bologna",
+      "c_away": "juventus",
+      "homeTeam": "Bologna",
+      "awayTeam": "Juventus",
+      "homeLogo": "https://img.cltvap.cc/football/team/de1764657d2642e0893928e7ed86a19c.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+      "time": "02:45",
+      "date": "04/01",
+      "timestamp": 1799005500000,
+      "league": "SERIE_A",
+      "leagueName": "Serie A",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_seriea",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [02:45 04/01] Bologna Vs Juventus (BLV Gà Siêu Quậy) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/931452.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
+          "home_logo": "https://img.cltvap.cc/football/team/de1764657d2642e0893928e7ed86a19c.png",
+          "away_logo": "https://img.cltvap.cc/football/team/3b1eace38b5847ab87a09bbdd885f1c4.png",
+          "competition": "Italian Serie A",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "04/01_02:45_bologna_juventus"
+        }
+      ],
+      "displayTitle": "⚽ [02:45 04/01] Bologna vs Juventus",
+      "number": 37
+    },
+    {
+      "key": "04/01_02:45_lens_psg",
+      "match_key": "04/01_02:45_lens_psg",
+      "c_home": "lens",
+      "c_away": "psg",
+      "homeTeam": "Lens",
+      "awayTeam": "Paris Saint-Germain",
+      "homeLogo": "https://img.cltvap.cc/football/team/3a5b0e69dab94560a31b0d2ff025eab9.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+      "time": "02:45",
+      "date": "04/01",
+      "timestamp": 1799005500000,
+      "league": "LIGUE1",
+      "leagueName": "Ligue 1",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_ligue1",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [02:45 04/01] Rc Lens Vs Paris Saint Germain (BLV Gà Siêu Quỷ) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/304565.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/cf612a87b09f469ebb367da53e07a45f.png",
+          "home_logo": "https://img.cltvap.cc/football/team/3a5b0e69dab94560a31b0d2ff025eab9.png",
+          "away_logo": "https://img.cltvap.cc/football/team/52b1faac01114db59798b5191df5c925.png",
+          "competition": "French Ligue 1",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "04/01_02:45_lens_psg"
+        }
+      ],
+      "displayTitle": "⚽ [02:45 04/01] Lens vs Paris Saint-Germain",
+      "number": 38
+    },
+    {
+      "key": "04/01_03:00_celtavigo_deportivo",
+      "match_key": "04/01_03:00_celtavigo_deportivo",
+      "c_home": "celtavigo",
+      "c_away": "deportivo",
+      "homeTeam": "Celta Vigo",
+      "awayTeam": "Deportivo La Coruna",
+      "homeLogo": "https://img.cltvap.cc/football/team/4cae02e963f046f381c25a5d16039d0b.png",
+      "awayLogo": "https://img.cltvap.cc/football/team/90b7d421e20d46f5b1c9913504c67ed0.png",
+      "time": "03:00",
+      "date": "04/01",
+      "timestamp": 1799006400000,
+      "league": "LALIGA",
+      "leagueName": "La Liga",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_laliga",
+      "isOngoing": false,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [03:00 04/01] Rc Celta Vs Rc Deportivo (BLV Gà Ô Long) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/432017.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/3f3a136c558e4aefa30f173ea58e8490.png",
+          "home_logo": "https://img.cltvap.cc/football/team/4cae02e963f046f381c25a5d16039d0b.png",
+          "away_logo": "https://img.cltvap.cc/football/team/90b7d421e20d46f5b1c9913504c67ed0.png",
+          "competition": "Spanish La Liga",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "04/01_03:00_celtavigo_deportivo"
+        }
+      ],
+      "displayTitle": "⚽ [03:00 04/01] Celta Vigo vs Deportivo La Coruna",
+      "number": 39
     }
   ],
   "source_groups": [
@@ -2006,62 +2204,6 @@
           "match_key": "02/01_02:00_panthers_predators"
         },
         {
-          "name": "⚽ [00:30 02/01] Burnley vs Sheffield Utd (DAZN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lprbjvcxj4/out/v1/78daf26fa9fa4b268dcb15ba8f8da07a/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/6/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "02/01_00:30_burnley_sheffieldutd"
-        },
-        {
-          "name": "⚽ [00:30 02/01] Burnley vs Sheffield Utd (PARAMOUNT+ FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/itxhm8obuv/out/v1/5e4e796ff5384f19b3d20824fa195cb7/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/6/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "02/01_00:30_burnley_sheffieldutd"
-        },
-        {
-          "name": "⚽ [00:30 02/01] Burnley vs Sheffield Utd (beIN ENGLISH FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/6/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "02/01_00:30_burnley_sheffieldutd"
-        },
-        {
-          "name": "⚽ [00:30 02/01] Burnley vs Sheffield Utd (SKY SPORTS (DE/EN)) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/6/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "02/01_00:30_burnley_sheffieldutd"
-        },
-        {
-          "name": "⚽ [00:30 02/01] Burnley vs Sheffield Utd (SKY TOP EVENT) - F4K Sport",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/6/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "02/01_00:30_burnley_sheffieldutd"
-        },
-        {
-          "name": "⚽ [00:30 02/01] Burnley vs Sheffield Utd (CBS NETWORK FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/6/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "02/01_00:30_burnley_sheffieldutd"
-        },
-        {
-          "name": "⚽ [00:30 02/01] Burnley vs Sheffield Utd (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvSUJCQkFBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1798855200000&sig=x9cZGjHBVes7-0pCx0ybZ5",
-          "logo": "https://img.sofascore.com/api/v1/team/6/image",
-          "competition": "Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "group": "F4K Sport",
-          "match_key": "02/01_00:30_burnley_sheffieldutd"
-        },
-        {
           "name": "⚽ [03:00 02/01] Leeds United vs Everton (Leeds United vs Everton) - F4K Sport",
           "url": "https://abjp4cyaaaaaaaamaaaaaaaaaaaaa.live-sport-3.monomax.me/sports3/dash/index.mpd?aws.manifestfilter=video_codec:h264&manifest_filter=video_codec:H264",
           "logo": "https://cdn.sportmonks.com/images/soccer/teams/7/71.png",
@@ -2113,6 +2255,15 @@
         {
           "name": "🏒 [03:00 02/01] Blackhawks vs Bruins (SERVER 2 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4MzUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798855200000&sig=XJXFQAm00VDCMZEa0IRVuy",
+          "logo": "https://img.sofascore.com/api/v1/team/3681/image",
+          "competition": "NHL",
+          "group": "F4K Sport",
+          "sport": "HOCKEY",
+          "match_key": "02/01_03:00_blackhawks_bruins"
+        },
+        {
+          "name": "🏒 [03:00 02/01] Blackhawks vs Bruins (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLW5nLmtpbmVzY29wZWNkbi5uZXQvOWZlMzFlNDMtZDNiMC00OTNmLWJjNzktMmZmNjM0YmE3OGVmL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798855200000&sig=bjYODGbHNHXShzROlbX9_Z",
           "logo": "https://img.sofascore.com/api/v1/team/3681/image",
           "competition": "NHL",
           "group": "F4K Sport",
@@ -2488,7 +2639,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 02/01] Leeds United vs Everton (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1798836072-0-0-8faa9e531bbe89ca5f9e44e40621d584",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1798836972-0-0-40849dc7d97ed524cb914d6126897b66",
           "logo": "https://sta.vnres.co/file/common/20261220/1a5f61131a062b9601fa1d9a04a3121c.jpg",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
