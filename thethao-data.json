@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 17:44:05",
+  "updated_at": "2027-01-02 17:58:56",
   "live_events": [
     {
       "key": "02/01_18:30_cagliari_genoa",
@@ -133,6 +133,24 @@
           "competition": "English Premier League",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "02/01_19:30_brighton_manutd"
+        },
+        {
+          "name": "⚽ [19:30 02/01] (4K) Brighton & Hove Albion vs Manchester United ((4K) Brighton & Hove Albion vs Manchester United) - F4K Sport",
+          "url": "https://ak-live-sport-13.monomax.me/sports13/dash/index.mpd?aws.manifestfilter=video_codec:h265&manifest_filter=video_codec:H265",
+          "logo": "https://film4k.pl/icon.png",
+          "competition": "English Premier League",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "02/01_19:30_brighton_manutd"
+        },
+        {
+          "name": "⚽ [19:30 02/01] Brighton & Hove Albion vs Manchester United (Brighton & Hove Albion vs Manchester United) - F4K Sport",
+          "url": "https://abjp4cyaaaaaaaamaaaaaaaaaaaaa.live-sport-3.monomax.me/sports3/dash/index.mpd?aws.manifestfilter=video_codec:h264&manifest_filter=video_codec:H264",
+          "logo": "https://cdn.sportmonks.com/images/soccer/teams/14/78.png",
+          "competition": "Premier League",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
           "match_key": "02/01_19:30_brighton_manutd"
         },
         {
@@ -2228,14 +2246,34 @@
       "name": "🐔 Gà Vàng / Tiếu Lâm",
       "channels": [
         {
-          "name": "⚽ [15:40 02/01] Sydney Fc Vs Brisbane Roar (BLV Gà Siêu Kiêu) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/741294.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/a84499fb6fbf42729271d6b70d22492d.png",
-          "home_logo": "https://img.cltvap.cc/football/team/a0c772584c00e1b6efd1c421344cd005.png",
-          "away_logo": "https://img.cltvap.cc/football/team/1963b39a28bc14ed984423858194208e.png",
-          "competition": "Australia A-League",
+          "name": "⚽ [18:00 02/01] Thep Xanh Nam Dinh Fc Vs Xuan Thien Phu Tho (BLV Gà Siêu Ngố) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/66f314c41d4ac724515a03da0e70847e.png",
+          "home_logo": "https://img.cltvap.cc/football/team/bc5db4dd418cb566a4475649876b55bb.png",
+          "away_logo": "https://img.cltvap.cc/football/team/a3fa1f2bd7dbd79b0c531417b56647d6.png",
+          "competition": "Vietnam National Cup",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "02/01_15:40_brisbaneroar_sydney"
+          "match_key": "02/01_18:00_namdinh_xuanthienphutho"
+        },
+        {
+          "name": "⚽ [18:00 02/01] Song Lam Nghe An Vs Pvf Cand Fc (BLV Gà Siêu Bệu) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/289650.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/66f314c41d4ac724515a03da0e70847e.png",
+          "home_logo": "https://img.cltvap.cc/football/team/7f95b001711ce3978d498602e1d2c9fd.png",
+          "away_logo": "https://img.cltvap.cc/football/team/16b802abec41440eb4996fc68f16125b.png",
+          "competition": "Vietnam National Cup",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "02/01_18:00_pvfcand_slna"
+        },
+        {
+          "name": "⚽ [18:00 02/01] Bac Ninh Vs Van Hien University (BLV Gà Siêu Đô) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/795819.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/66f314c41d4ac724515a03da0e70847e.png",
+          "home_logo": "https://img.cltvap.cc/football/team/40b7d679de613aedfb80bcaba85fa7e0.png",
+          "away_logo": "https://img.cltvap.cc/football/team/9610ddd41e9e46f5db6a61850e1e0183.png",
+          "competition": "Vietnam National Cup",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "02/01_18:00_bacninh_vanhienuniversity"
         },
         {
           "name": "⚽ [16:00 02/01] Hantharwady United Vs Dagon Star United (BLV Gà Siêu Son) - Gà Vàng",
@@ -2266,36 +2304,6 @@
           "competition": "Italian Campionato Primavera 1",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "02/01_17:00_empoliyouth_youth_lecceu20_youth"
-        },
-        {
-          "name": "⚽ [18:00 02/01] Song Lam Nghe An Vs Pvf Cand Fc (BLV Gà Siêu Bệu) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/289650.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/66f314c41d4ac724515a03da0e70847e.png",
-          "home_logo": "https://img.cltvap.cc/football/team/7f95b001711ce3978d498602e1d2c9fd.png",
-          "away_logo": "https://img.cltvap.cc/football/team/16b802abec41440eb4996fc68f16125b.png",
-          "competition": "Vietnam National Cup",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "02/01_18:00_pvfcand_slna"
-        },
-        {
-          "name": "⚽ [18:00 02/01] Thep Xanh Nam Dinh Fc Vs Xuan Thien Phu Tho (BLV Gà Siêu Ngố) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/66f314c41d4ac724515a03da0e70847e.png",
-          "home_logo": "https://img.cltvap.cc/football/team/bc5db4dd418cb566a4475649876b55bb.png",
-          "away_logo": "https://img.cltvap.cc/football/team/a3fa1f2bd7dbd79b0c531417b56647d6.png",
-          "competition": "Vietnam National Cup",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "02/01_18:00_namdinh_xuanthienphutho"
-        },
-        {
-          "name": "⚽ [18:00 02/01] Bac Ninh Vs Van Hien University (BLV Gà Siêu Đô) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/795819.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/66f314c41d4ac724515a03da0e70847e.png",
-          "home_logo": "https://img.cltvap.cc/football/team/40b7d679de613aedfb80bcaba85fa7e0.png",
-          "away_logo": "https://img.cltvap.cc/football/team/9610ddd41e9e46f5db6a61850e1e0183.png",
-          "competition": "Vietnam National Cup",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "02/01_18:00_bacninh_vanhienuniversity"
         },
         {
           "name": "⚽ [18:30 02/01] Cagliari Vs Genoa (BLV Gà Siêu Tồ) - Gà Vàng",
@@ -2940,6 +2948,22 @@
           "group": "F4K Sport",
           "sport": "VOLLEYBALL",
           "match_key": "02/01_18:00_itatoolsstalmielec_metalkaspaacbydgoszcz"
+        },
+        {
+          "name": "⚽ [19:30 02/01] (4K) Brighton & Hove Albion vs Manchester United ((4K) Brighton & Hove Albion vs Manchester United) - F4K Sport",
+          "url": "https://ak-live-sport-13.monomax.me/sports13/dash/index.mpd?aws.manifestfilter=video_codec:h265&manifest_filter=video_codec:H265",
+          "logo": "https://film4k.pl/icon.png",
+          "competition": "English Premier League",
+          "group": "F4K Sport",
+          "match_key": "02/01_19:30_brighton_manutd"
+        },
+        {
+          "name": "⚽ [19:30 02/01] Brighton & Hove Albion vs Manchester United (Brighton & Hove Albion vs Manchester United) - F4K Sport",
+          "url": "https://abjp4cyaaaaaaaamaaaaaaaaaaaaa.live-sport-3.monomax.me/sports3/dash/index.mpd?aws.manifestfilter=video_codec:h264&manifest_filter=video_codec:H264",
+          "logo": "https://cdn.sportmonks.com/images/soccer/teams/14/78.png",
+          "competition": "Premier League",
+          "group": "F4K Sport",
+          "match_key": "02/01_19:30_brighton_manutd"
         }
       ]
     },
@@ -3460,8 +3484,7 @@
           "url": "https://live2.zktsva.app/live/795819.m3u8",
           "logo": "https://img.cltvap.cc/football/team/81591ca25d2179a9877ec9c24bbe59e3.png",
           "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "02/01_15:30_shanunited_yangoncity33tv"
+          "group": "⚡ Gà Vàng 33 TV"
         },
         {
           "name": "⚽ [15:40 02/01] Sydney FC vs Brisbane Roar (BLV Gà Siêu Kiêu) [hls] - Gà Vàng 33 TV",
@@ -3645,32 +3668,28 @@
           "url": "https://live05.wecile.app/live/59444581.m3u8",
           "logo": "https://img.cltvap.cc/football/team/81591ca25d2179a9877ec9c24bbe59e3.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "02/01_15:30_shanunited_yangoncity33tv"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [15:30 02/01] Shan United vs Yangon City (BLV PEPSI) [hls 2] - Cola TV",
           "url": "https://live05.gdidnxi.app/live/59444581_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/81591ca25d2179a9877ec9c24bbe59e3.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "02/01_15:30_shanunited_yangoncity33tv"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "🏀 [15:30 02/01] Adelaide 36ers vs South East Melbourne (BLV Cozy) [hls] - Cola TV",
           "url": "https://live05.wecile.app/live/87379114.m3u8",
           "logo": "https://img.cltvap.cc/basketball/team/af9d0a8374fb9658485eadbe1e224f4c.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "02/01_15:30_adelaide36ers_southeastmelbourne"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "🏀 [15:30 02/01] Adelaide 36ers vs South East Melbourne (BLV Cozy) [hls 2] - Cola TV",
           "url": "https://live05.gdidnxi.app/live/87379114_tsc.m3u8",
           "logo": "https://img.cltvap.cc/basketball/team/af9d0a8374fb9658485eadbe1e224f4c.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "02/01_15:30_adelaide36ers_southeastmelbourne"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [15:40 02/01] Sydney FC vs CLB Brisbane Roar (BLV MONSTER) [hls] - Cola TV",
@@ -4116,8 +4135,7 @@
           "url": "https://tc-playback.thogoth.pro/live/256004d9-c889-44e0-b01d-22f4145018a8.m3u8",
           "logo": "https://live-volleyball-api.com/teams/0a414020-45e6-6144-a3ec-887e4188cee4.png",
           "competition": "",
-          "group": "⚡ Thỏ Vàng TV",
-          "match_key": "02/01_15:30_jiangsu_tianjinthovangtv"
+          "group": "⚡ Thỏ Vàng TV"
         },
         {
           "name": "⚽ [15:40 02/01] Sydney vs Brisbane Roar (BLV Tino) - Thỏ Vàng TV",
@@ -4281,8 +4299,7 @@
           "url": "https://pzhgifbkllliv.vcdn.cloud/1798856840_hd/1798856840_hd@720p.m3u8",
           "logo": "https://cdn.keobongvip.digital/images/basketball-teams/6a6d3d4063e675d1ce3e701153e3f367.png",
           "competition": "",
-          "group": "⚡ Giờ Vàng TV",
-          "match_key": "02/01_15:30_adelaide36ers_nba_suns"
+          "group": "⚡ Giờ Vàng TV"
         },
         {
           "name": "⚽ [15:40 02/01] Sydney FC vs Brisbane Roar FC (BLV Tỵ) [hls] - Giờ Vàng TV",
@@ -4302,8 +4319,7 @@
           "url": "https://playback.livetl002.com/live/69d37c3a4da3e15776b6db56.m3u8",
           "logo": "https://static.sportsfeed.pro/basketball/team/af9d0a8374fb9658485eadbe1e224f4c.png",
           "competition": "",
-          "group": "⚡ Gà Vàng 24h TV",
-          "match_key": "02/01_15:30_adelaide36ers_nba_suns"
+          "group": "⚡ Gà Vàng 24h TV"
         },
         {
           "name": "⚽ [18:30 02/01] Cagliari vs Genoa (BLV Saitama) [hls] - Gà Vàng 24h TV",
@@ -4649,20 +4665,20 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "⚽ [LIVE 02/01] Lecce U20 vs Empoli U20 (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1798890192-0-0-364f8658043ea29d7fa394ba62140b84",
-          "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
-          "competition": "ITA YTHL",
-          "group": "🐿️ SocoLive",
-          "match_key": "02/01_LIVE_empoliu20_youth_lecceu20_youth"
-        },
-        {
           "name": "⚽ [LIVE 02/01] Thep Xanh Nam Dinh FC vs Xuan Thien Phu Tho (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1798890192-0-0-cd0c88196adf8930ce56568aabbf8ab5",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1798891092-0-0-cd5147f7c4670f3d56fa9fd09361253a",
           "logo": "https://sta.vnres.co/file/common/20261220/1a5f61131a062b9601fa1d9a04a3121c.jpg",
           "competition": "VIE Cup",
           "group": "🐿️ SocoLive",
           "match_key": "02/01_18:00_namdinh_xuanthienphutho"
+        },
+        {
+          "name": "⚽ [LIVE 02/01] Lecce U20 vs Empoli U20 (BLV NHỊ CA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1798891093-0-0-bb7cc0514678d8c8608baaaa856f8445",
+          "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
+          "competition": "ITA YTHL",
+          "group": "🐿️ SocoLive",
+          "match_key": "02/01_LIVE_empoliu20_youth_lecceu20_youth"
         }
       ]
     }
