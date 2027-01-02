@@ -1,87 +1,6 @@
 {
-  "updated_at": "2027-01-02 07:12:25",
+  "updated_at": "2027-01-02 07:27:33",
   "live_events": [
-    {
-      "key": "02/01_05:00_nba_spurs_nba_wizards",
-      "match_key": "02/01_05:00_nba_spurs_nba_wizards",
-      "c_home": "nba_wizards",
-      "c_away": "nba_spurs",
-      "homeTeam": "Washington Wizards",
-      "awayTeam": "San Antonio Spurs",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-      "time": "05:00",
-      "date": "02/01",
-      "timestamp": 1798840800000,
-      "league": "NBA",
-      "leagueName": "NBA",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "🏀 [05:00 02/01] Wizards vs Spurs (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4NDUvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798873200000&sig=yRmV_bZNiv14IQdaDvplmo",
-          "logo": "https://img.sofascore.com/api/v1/team/3431/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "02/01_05:00_nba_spurs_nba_wizards"
-        },
-        {
-          "name": "🏀 [05:00 02/01] Wizards vs Spurs (SERVER 2 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4NTMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798873200000&sig=KWlm4ymxpzBYbG5Gu6y7Bg",
-          "logo": "https://img.sofascore.com/api/v1/team/3431/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "02/01_05:00_nba_spurs_nba_wizards"
-        },
-        {
-          "name": "🏀 [05:00 02/01] Wizards vs Spurs (SERVER 3 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4NTQvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798873200000&sig=ea23t3wc3z4kXwcBFbiY78",
-          "logo": "https://img.sofascore.com/api/v1/team/3431/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "02/01_05:00_nba_spurs_nba_wizards"
-        },
-        {
-          "name": "🏀 [05:00 02/01] Wizards vs Spurs (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLW5nLmtpbmVzY29wZWNkbi5uZXQvMjRlNTZmYWItYjY1Zi00NzEyLTljMTAtOTk5OTU2MGY5OWU3L21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798873200000&sig=iUt9BGtVtsc9ZOC2l4xRHM",
-          "logo": "https://img.sofascore.com/api/v1/team/3431/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "02/01_05:00_nba_spurs_nba_wizards"
-        },
-        {
-          "name": "🏀 [05:00 02/01] Wizards vs Spurs (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi40MS9obHMvVklJSUFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798873200000&sig=0oAytj5gmmjWgGay-gQPOZ",
-          "logo": "https://img.sofascore.com/api/v1/team/3431/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "02/01_05:00_nba_spurs_nba_wizards"
-        },
-        {
-          "name": "🏀 [LIVE 02/01] Washington Wizards vs San Antonio Spurs (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798852272-0-0-b0319ab011144cc10762a25e55716d8a",
-          "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "02/01_05:00_nba_spurs_nba_wizards"
-        }
-      ],
-      "displayTitle": "🏀 [05:00 02/01] Washington Wizards vs San Antonio Spurs",
-      "number": 1
-    },
     {
       "key": "02/01_07:30_nba_magic_nba_pistons",
       "match_key": "02/01_07:30_nba_magic_nba_pistons",
@@ -97,7 +16,7 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -111,9 +30,29 @@
           "match_key": "02/01_07:30_nba_magic_nba_pistons"
         },
         {
-          "name": "🏀 [LIVE 02/01] Detroit Pistons vs Orlando Magic (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798852272-0-0-a84628f52348dba6635573e5f3c0de18",
-          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
+          "name": "🏀 [07:30 02/01] Pistons vs Magic (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLW5nLmtpbmVzY29wZWNkbi5uZXQvNDBhMGI0NjgtMzEyYy00MmI3LWJmOTAtY2I0NjUyNDEzMDBhL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798873200000&sig=TelzmPHKkzAlsCuu71HHiz",
+          "logo": "https://img.sofascore.com/api/v1/team/3424/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "02/01_07:30_nba_magic_nba_pistons"
+        },
+        {
+          "name": "🏀 [07:30 02/01] Pistons vs Magic (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41MC9obHMvTk9PTy5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798873200000&sig=jMqOwQ9D_qeyoG2IRupMr3",
+          "logo": "https://img.sofascore.com/api/v1/team/3424/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "02/01_07:30_nba_magic_nba_pistons"
+        },
+        {
+          "name": "🏀 [LIVE 02/01] Detroit Pistons vs Orlando Magic (BLV ZERO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798853172-0-0-a103d161d22bae4abab4e188ed38aa27",
+          "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "ref": "https://socolive.pro/",
@@ -121,7 +60,7 @@
         }
       ],
       "displayTitle": "🏀 [07:30 02/01] Detroit Pistons vs Orlando Magic",
-      "number": 2
+      "number": 1
     },
     {
       "key": "02/01_07:30_nba_clippers_nba_raptors",
@@ -138,7 +77,7 @@
       "league": "NBA",
       "leagueName": "NBA",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -172,8 +111,28 @@
           "match_key": "02/01_07:30_nba_clippers_nba_raptors"
         },
         {
+          "name": "🏀 [07:30 02/01] Raptors vs Clippers (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLW5nLmtpbmVzY29wZWNkbi5uZXQvYjc2NzQ0YWQtY2JmMS00NzgwLWIwZDgtN2M3YzBlYzM0MzkzL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798873200000&sig=nIfK8XV8yUq9uFaoDlVh76",
+          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "02/01_07:30_nba_clippers_nba_raptors"
+        },
+        {
+          "name": "🏀 [07:30 02/01] Raptors vs Clippers (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvTk9PT0EubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1798873200000&sig=zTq0QQSxI3ZE_KFV9RUWBE",
+          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "02/01_07:30_nba_clippers_nba_raptors"
+        },
+        {
           "name": "🏀 [LIVE 02/01] Toronto Raptors vs Los Angeles Clippers (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798852272-0-0-d89452ca61374d8dff9d84dc2a235877",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798853172-0-0-59ad546a107f2dd95dd69cf1c7eb85ee",
           "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -182,7 +141,7 @@
         }
       ],
       "displayTitle": "🏀 [07:30 02/01] Toronto Raptors vs LA Clippers",
-      "number": 3
+      "number": 2
     },
     {
       "key": "02/01_08:00_nba_76ers_nba_bucks",
@@ -203,8 +162,28 @@
       "isCompleted": false,
       "sources": [
         {
+          "name": "🏀 [08:00 02/01] Bucks vs 76ers (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4NjEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798873200000&sig=e-2rv_BwJD8v3evAejQo6c",
+          "logo": "https://img.sofascore.com/api/v1/team/3410/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "02/01_08:00_nba_76ers_nba_bucks"
+        },
+        {
+          "name": "🏀 [08:00 02/01] Bucks vs 76ers (SERVER 2 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4NjAvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798873200000&sig=jPaqJCSG94C1Ez7_nPTlYz",
+          "logo": "https://img.sofascore.com/api/v1/team/3410/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "sport": "NBA",
+          "match_key": "02/01_08:00_nba_76ers_nba_bucks"
+        },
+        {
           "name": "🏀 [LIVE 02/01] Milwaukee Bucks vs Philadelphia 76ers (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798852272-0-0-88424b99dfc2d3695eee01066750443a",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798853172-0-0-5498702f21a7012ce7018c2f2e17c5ee",
           "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -213,7 +192,7 @@
         }
       ],
       "displayTitle": "🏀 [08:00 02/01] Milwaukee Bucks vs Philadelphia 76ers",
-      "number": 4
+      "number": 3
     },
     {
       "key": "02/01_18:30_cagliari_genoa",
@@ -246,7 +225,7 @@
         }
       ],
       "displayTitle": "⚽ [18:30 02/01] Cagliari vs Genoa",
-      "number": 5
+      "number": 4
     },
     {
       "key": "02/01_19:30_brighton_manutd",
@@ -279,7 +258,7 @@
         }
       ],
       "displayTitle": "⚽ [19:30 02/01] Brighton vs Manchester United",
-      "number": 6
+      "number": 5
     },
     {
       "key": "02/01_20:00_atleticomadrid_rayovallecano",
@@ -312,7 +291,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 02/01] Rayo Vallecano vs Atletico Madrid",
-      "number": 7
+      "number": 6
     },
     {
       "key": "02/01_21:00_torino_venezia",
@@ -345,7 +324,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 02/01] Torino vs Venezia",
-      "number": 8
+      "number": 7
     },
     {
       "key": "02/01_21:00_fiorentina_lazio",
@@ -411,7 +390,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 02/01] Fiorentina vs Lazio",
-      "number": 9
+      "number": 8
     },
     {
       "key": "02/01_22:00_arsenal_ipswich",
@@ -444,7 +423,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 02/01] Arsenal vs Ipswich Town",
-      "number": 10
+      "number": 9
     },
     {
       "key": "02/01_22:00_brentford_crystalpalace",
@@ -477,7 +456,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 02/01] Brentford vs Crystal Palace",
-      "number": 11
+      "number": 10
     },
     {
       "key": "02/01_22:00_coventrycity_liverpool",
@@ -543,7 +522,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 02/01] Liverpool vs Coventry",
-      "number": 12
+      "number": 11
     },
     {
       "key": "02/01_22:00_fulham_nottingham",
@@ -576,7 +555,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 02/01] Nottingham Forest vs Fulham",
-      "number": 13
+      "number": 12
     },
     {
       "key": "02/01_22:00_hull_sunderland",
@@ -609,7 +588,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 02/01] Sunderland vs Hull City",
-      "number": 14
+      "number": 13
     },
     {
       "key": "02/01_22:15_levante_valencia",
@@ -642,7 +621,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 02/01] Levante vs Valencia",
-      "number": 15
+      "number": 14
     },
     {
       "key": "02/01_23:00_brest_marseille",
@@ -675,7 +654,7 @@
         }
       ],
       "displayTitle": "⚽ [23:00 02/01] Brest vs Marseille",
-      "number": 16
+      "number": 15
     },
     {
       "key": "03/01_00:00_frosinone_roma",
@@ -708,7 +687,7 @@
         }
       ],
       "displayTitle": "⚽ [00:00 03/01] AS Roma vs Frosinone",
-      "number": 17
+      "number": 16
     },
     {
       "key": "03/01_00:30_astonvilla_bournemouth",
@@ -741,7 +720,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 03/01] Bournemouth vs Aston Villa",
-      "number": 18
+      "number": 17
     },
     {
       "key": "03/01_00:30_osasuna_realsociedad",
@@ -774,7 +753,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 03/01] Real Sociedad vs Osasuna",
-      "number": 19
+      "number": 18
     },
     {
       "key": "03/01_02:45_acmilan_monza",
@@ -807,7 +786,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 03/01] Monza vs AC Milan",
-      "number": 20
+      "number": 19
     },
     {
       "key": "03/01_03:00_barcelona_rcdespanyoldebarcelona",
@@ -840,7 +819,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 03/01] Rcd Espanyol De Barcelona vs Barcelona",
-      "number": 21
+      "number": 20
     },
     {
       "key": "03/01_03:00_auxerre_lorient",
@@ -873,7 +852,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 03/01] Lorient vs Auxerre",
-      "number": 22
+      "number": 21
     },
     {
       "key": "03/01_03:00_monaco_ogcnice",
@@ -906,7 +885,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 03/01] Monaco vs Ogc Nice",
-      "number": 23
+      "number": 22
     },
     {
       "key": "03/01_03:00_angerssco_toulouse",
@@ -939,7 +918,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 03/01] Toulouse vs Angers Sco",
-      "number": 24
+      "number": 23
     },
     {
       "key": "03/01_03:00_rennais_troyes",
@@ -972,7 +951,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 03/01] Troyes vs Rennais",
-      "number": 25
+      "number": 24
     },
     {
       "key": "03/01_18:30_intermilan_sassuolo",
@@ -1005,7 +984,7 @@
         }
       ],
       "displayTitle": "⚽ [18:30 03/01] Inter Milan vs Sassuolo",
-      "number": 26
+      "number": 25
     },
     {
       "key": "03/01_20:00_sevilla_villarreal",
@@ -1038,7 +1017,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 03/01] Villarreal vs Sevilla",
-      "number": 27
+      "number": 26
     },
     {
       "key": "03/01_21:00_chelsea_newcastle",
@@ -1071,7 +1050,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 03/01] Chelsea vs Newcastle United",
-      "number": 28
+      "number": 27
     },
     {
       "key": "03/01_21:00_atalanta_udinese",
@@ -1104,7 +1083,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 03/01] Udinese vs Atalanta",
-      "number": 29
+      "number": 28
     },
     {
       "key": "03/01_21:00_como_lecce",
@@ -1137,7 +1116,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 03/01] Como vs Lecce",
-      "number": 30
+      "number": 29
     },
     {
       "key": "03/01_21:00_lemans_lyon",
@@ -1170,7 +1149,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 03/01] Le Mans vs Lyon",
-      "number": 31
+      "number": 30
     },
     {
       "key": "03/01_22:15_getafe_realmadrid",
@@ -1203,7 +1182,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 03/01] Real Madrid vs Getafe",
-      "number": 32
+      "number": 31
     },
     {
       "key": "03/01_23:15_losclille_strasbourg",
@@ -1236,7 +1215,7 @@
         }
       ],
       "displayTitle": "⚽ [23:15 03/01] Losc Lille vs Strasbourg",
-      "number": 33
+      "number": 32
     },
     {
       "key": "03/01_23:15_bilbao_paris",
@@ -1269,7 +1248,7 @@
         }
       ],
       "displayTitle": "⚽ [23:15 03/01] Paris vs Athletic Bilbao",
-      "number": 34
+      "number": 33
     },
     {
       "key": "03/01_23:30_mancity_tottenham",
@@ -1302,7 +1281,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 03/01] Manchester City vs Tottenham Hotspur",
-      "number": 35
+      "number": 34
     },
     {
       "key": "04/01_00:00_napoli_parma",
@@ -1335,7 +1314,7 @@
         }
       ],
       "displayTitle": "⚽ [00:00 04/01] Parma vs Napoli",
-      "number": 36
+      "number": 35
     },
     {
       "key": "04/01_00:30_elche_malaga",
@@ -1368,7 +1347,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 04/01] Malaga vs Elche",
-      "number": 37
+      "number": 36
     },
     {
       "key": "04/01_00:30_bilbao_santander",
@@ -1401,7 +1380,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 04/01] Racing Santander vs Athletic Bilbao",
-      "number": 38
+      "number": 37
     },
     {
       "key": "04/01_02:45_bologna_juventus",
@@ -1434,7 +1413,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 04/01] Bologna vs Juventus",
-      "number": 39
+      "number": 38
     },
     {
       "key": "04/01_02:45_lens_psg",
@@ -1467,7 +1446,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 04/01] Lens vs Paris Saint-Germain",
-      "number": 40
+      "number": 39
     },
     {
       "key": "04/01_03:00_celtavigo_deportivo",
@@ -1500,7 +1479,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 04/01] Celta Vigo vs Deportivo La Coruna",
-      "number": 41
+      "number": 40
     }
   ],
   "source_groups": [
@@ -2200,8 +2179,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3431/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "02/01_05:00_nba_spurs_nba_wizards"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [05:00 02/01] Wizards vs Spurs (SERVER 2 HD) - F4K Sport",
@@ -2209,8 +2187,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3431/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "02/01_05:00_nba_spurs_nba_wizards"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [05:00 02/01] Wizards vs Spurs (SERVER 3 HD) - F4K Sport",
@@ -2218,8 +2195,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3431/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "02/01_05:00_nba_spurs_nba_wizards"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [05:00 02/01] Wizards vs Spurs (HD QUALITY) - F4K Sport",
@@ -2227,8 +2203,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3431/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "02/01_05:00_nba_spurs_nba_wizards"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [05:00 02/01] Wizards vs Spurs (LOW QUALITY) - F4K Sport",
@@ -2236,8 +2211,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3431/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "02/01_05:00_nba_spurs_nba_wizards"
+          "sport": "NBA"
         },
         {
           "name": "🏒 [06:00 02/01] Penguins vs Wild (PREMIER SPORTS FHD) - F4K Sport",
@@ -2267,56 +2241,26 @@
           "match_key": "02/01_06:00_penguins_wild"
         },
         {
-          "name": "🏒 [04:00 02/01] Ducks vs Devils (PREMIER SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/3675/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
-          "name": "🏒 [04:00 02/01] Ducks vs Devils (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4NDAvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798873200000&sig=JdxVzP-me6ls4-ojN7SueM",
-          "logo": "https://img.sofascore.com/api/v1/team/3675/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
-          "name": "🏒 [04:00 02/01] Ducks vs Devils (SERVER 2 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4MzkvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798873200000&sig=j1VCobQmL2TJ4YtqSnB44H",
-          "logo": "https://img.sofascore.com/api/v1/team/3675/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
-          "name": "🏒 [04:00 02/01] Ducks vs Devils (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLW5nLmtpbmVzY29wZWNkbi5uZXQvNDExMTA4MWItZTMxZC00ZDdmLWFhMTQtN2YzYTY2MzhhNTJmL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798873200000&sig=6TDv0d_B_SFg7pc8WFwcz3",
-          "logo": "https://img.sofascore.com/api/v1/team/3675/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
-          "name": "🏒 [04:00 02/01] Sharks vs Flyers (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4NDMvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798873200000&sig=NAT18SUXW3NZl0mdBGvJtA",
-          "logo": "https://img.sofascore.com/api/v1/team/3696/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
-          "name": "🏒 [04:00 02/01] Sharks vs Flyers (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLW5nLmtpbmVzY29wZWNkbi5uZXQvZTk2ZTJmN2MtMzU4Yy00ZjA5LWIzZTgtN2FiNGQwMWFhYWIyL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798873200000&sig=WJEH1Bk2JTu35TkFuqBTb8",
-          "logo": "https://img.sofascore.com/api/v1/team/3696/image",
-          "competition": "NHL",
-          "group": "F4K Sport",
-          "sport": "HOCKEY"
-        },
-        {
           "name": "🏀 [07:30 02/01] Pistons vs Magic (SERVER 1 HD) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4NTYvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798873200000&sig=YXmi_IU-iZY3TPTeBKBHud",
+          "logo": "https://img.sofascore.com/api/v1/team/3424/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "02/01_07:30_nba_magic_nba_pistons"
+        },
+        {
+          "name": "🏀 [07:30 02/01] Pistons vs Magic (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLW5nLmtpbmVzY29wZWNkbi5uZXQvNDBhMGI0NjgtMzEyYy00MmI3LWJmOTAtY2I0NjUyNDEzMDBhL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798873200000&sig=TelzmPHKkzAlsCuu71HHiz",
+          "logo": "https://img.sofascore.com/api/v1/team/3424/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "02/01_07:30_nba_magic_nba_pistons"
+        },
+        {
+          "name": "🏀 [07:30 02/01] Pistons vs Magic (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41MC9obHMvTk9PTy5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798873200000&sig=jMqOwQ9D_qeyoG2IRupMr3",
           "logo": "https://img.sofascore.com/api/v1/team/3424/image",
           "competition": "NBA",
           "group": "F4K Sport",
@@ -2351,6 +2295,24 @@
           "match_key": "02/01_07:30_nba_clippers_nba_raptors"
         },
         {
+          "name": "🏀 [07:30 02/01] Raptors vs Clippers (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLW5nLmtpbmVzY29wZWNkbi5uZXQvYjc2NzQ0YWQtY2JmMS00NzgwLWIwZDgtN2M3YzBlYzM0MzkzL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798873200000&sig=nIfK8XV8yUq9uFaoDlVh76",
+          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "02/01_07:30_nba_clippers_nba_raptors"
+        },
+        {
+          "name": "🏀 [07:30 02/01] Raptors vs Clippers (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvTk9PT0EubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1798873200000&sig=zTq0QQSxI3ZE_KFV9RUWBE",
+          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "02/01_07:30_nba_clippers_nba_raptors"
+        },
+        {
           "name": "🏆 [08:00 02/01] Wake Forest vs Texas (TSN SPORTS FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/4327/image",
@@ -2367,6 +2329,42 @@
           "group": "F4K Sport",
           "sport": "OTHER_SPORT",
           "match_key": "02/01_08:00_texas_wakeforest"
+        },
+        {
+          "name": "🏆 [08:00 02/01] Wake Forest vs Texas (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4NTkvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798873200000&sig=Y8gg-5a_WYqvBG-duFRzuI",
+          "logo": "https://img.sofascore.com/api/v1/team/4327/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "02/01_08:00_texas_wakeforest"
+        },
+        {
+          "name": "🏆 [08:00 02/01] Wake Forest vs Texas (SERVER 2 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4NTgvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798873200000&sig=0E7hERpsZwlplRgfAk4eVv",
+          "logo": "https://img.sofascore.com/api/v1/team/4327/image",
+          "competition": "NCAA",
+          "group": "F4K Sport",
+          "sport": "OTHER_SPORT",
+          "match_key": "02/01_08:00_texas_wakeforest"
+        },
+        {
+          "name": "🏀 [08:00 02/01] Bucks vs 76ers (SERVER 1 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4NjEvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798873200000&sig=e-2rv_BwJD8v3evAejQo6c",
+          "logo": "https://img.sofascore.com/api/v1/team/3410/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "02/01_08:00_nba_76ers_nba_bucks"
+        },
+        {
+          "name": "🏀 [08:00 02/01] Bucks vs 76ers (SERVER 2 HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4NjAvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798873200000&sig=jPaqJCSG94C1Ez7_nPTlYz",
+          "logo": "https://img.sofascore.com/api/v1/team/3410/image",
+          "competition": "NBA",
+          "group": "F4K Sport",
+          "sport": "NBA",
+          "match_key": "02/01_08:00_nba_76ers_nba_bucks"
         },
         {
           "name": "🏀 [15:15 02/01] THU vs SCO (WILLOW FHD) - F4K Sport",
@@ -2664,36 +2662,28 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
-          "name": "🏀 [LIVE 02/01] Washington Wizards vs San Antonio Spurs (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798852272-0-0-b0319ab011144cc10762a25e55716d8a",
+          "name": "🏀 [LIVE 02/01] Detroit Pistons vs Orlando Magic (BLV ZERO) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798853172-0-0-a103d161d22bae4abab4e188ed38aa27",
           "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "02/01_05:00_nba_spurs_nba_wizards"
-        },
-        {
-          "name": "🏀 [LIVE 02/01] Detroit Pistons vs Orlando Magic (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798852272-0-0-a84628f52348dba6635573e5f3c0de18",
-          "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "02/01_07:30_nba_magic_nba_pistons"
         },
         {
-          "name": "🏀 [LIVE 02/01] Toronto Raptors vs Los Angeles Clippers (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798852272-0-0-d89452ca61374d8dff9d84dc2a235877",
-          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "02/01_07:30_nba_clippers_nba_raptors"
-        },
-        {
           "name": "🏀 [LIVE 02/01] Milwaukee Bucks vs Philadelphia 76ers (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798852272-0-0-88424b99dfc2d3695eee01066750443a",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798853172-0-0-5498702f21a7012ce7018c2f2e17c5ee",
           "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "02/01_08:00_nba_76ers_nba_bucks"
+        },
+        {
+          "name": "🏀 [LIVE 02/01] Toronto Raptors vs Los Angeles Clippers (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798853172-0-0-59ad546a107f2dd95dd69cf1c7eb85ee",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "02/01_07:30_nba_clippers_nba_raptors"
         }
       ]
     }
@@ -2979,12 +2969,12 @@
       "away_team": "San Antonio Spurs",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-      "home_score": "87",
-      "away_score": "113",
+      "home_score": "101",
+      "away_score": "120",
       "league": "NBA",
-      "state": "in",
-      "is_completed": false,
-      "detail": "4:50 - 4th",
+      "state": "post",
+      "is_completed": true,
+      "detail": "Final",
       "date": "2027-01-01T22:00Z"
     },
     {
