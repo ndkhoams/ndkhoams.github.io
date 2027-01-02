@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 18:44:10",
+  "updated_at": "2027-01-02 18:59:12",
   "live_events": [
     {
       "key": "02/01_18:30_cagliari_genoa",
@@ -427,6 +427,15 @@
           "competition": "",
           "group": "⚡ Phá Làng TV",
           "ref": "https://tqm-mos.com/",
+          "match_key": "02/01_19:30_brighton_manutd"
+        },
+        {
+          "name": "⚽ [LIVE 02/01] Brighton Hove Albion vs Manchester United (BLV CR Bưởi) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=898653f896f8aa2f170c7bdd8561ebe9&txTime=6b393ab4",
+          "logo": "https://sta.vnres.co/file/common/20270102/e6b95523825441cd83f020b04cd55f63.png",
+          "competition": "ENG PR",
+          "group": "🐿️ SocoLive",
+          "ref": "https://socolive.pro/",
           "match_key": "02/01_19:30_brighton_manutd"
         }
       ],
@@ -2366,16 +2375,6 @@
           "competition": "Italian Campionato Primavera 1",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "02/01_17:00_bolognau20_youth_juventus_youth"
-        },
-        {
-          "name": "⚽ [17:00 02/01] Lecce U20 Vs Empoli Youth (BLV Gà Siêu Péo) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/303098.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/b0ee786578f1e9c7c648c9536197b452.png",
-          "home_logo": "https://img.cltvap.cc/football/team/4f2e83d7ea96cd246798576467693370.png",
-          "away_logo": "https://img.cltvap.cc/football/team/ba333b6635e4a6683a519fffe65b6f12.png",
-          "competition": "Italian Campionato Primavera 1",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "02/01_17:00_empoliyouth_youth_lecceu20_youth"
         },
         {
           "name": "⚽ [19:30 02/01] Dundee Fc Vs Dundee United (BLV Gà Siêu Tốc) - Gà Vàng",
@@ -4778,20 +4777,20 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
+          "name": "⚽ [LIVE 02/01] Brighton Hove Albion vs Manchester United (BLV CR Bưởi) - SocoLive",
+          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=898653f896f8aa2f170c7bdd8561ebe9&txTime=6b393ab4",
+          "logo": "https://sta.vnres.co/file/common/20270102/e6b95523825441cd83f020b04cd55f63.png",
+          "competition": "ENG PR",
+          "group": "🐿️ SocoLive",
+          "match_key": "02/01_19:30_brighton_manutd"
+        },
+        {
           "name": "⚽ [LIVE 02/01] Thep Xanh Nam Dinh FC vs Xuan Thien Phu Tho (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1798893793-0-0-b8e8f37200a8d5f6b2f69faddd5e6dac",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1798894692-0-0-a898eee2e34b88422cd02e6167c7e9fb",
           "logo": "https://sta.vnres.co/file/common/20261220/1a5f61131a062b9601fa1d9a04a3121c.jpg",
           "competition": "VIE Cup",
           "group": "🐿️ SocoLive",
           "match_key": "02/01_18:00_namdinh_xuanthienphutho"
-        },
-        {
-          "name": "⚽ [LIVE 02/01] Lecce U20 vs Empoli U20 (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1798893793-0-0-3dcf3e2eb60fa4d9b9d490e2cd7c6dd7",
-          "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
-          "competition": "ITA YTHL",
-          "group": "🐿️ SocoLive",
-          "match_key": "02/01_LIVE_empoliu20_youth_lecceu20_youth"
         }
       ]
     }
@@ -4922,11 +4921,11 @@
       "home_team": "Cagliari",
       "away_team": "Genoa",
       "home_score": "0",
-      "away_score": "0",
+      "away_score": "1",
       "league": "SERIE_A",
       "state": "in",
       "is_completed": false,
-      "detail": "12'",
+      "detail": "27'",
       "date": "2027-01-02T11:30Z"
     },
     {
