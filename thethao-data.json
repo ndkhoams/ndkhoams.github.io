@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 18:29:08",
+  "updated_at": "2027-01-02 18:44:10",
   "live_events": [
     {
       "key": "02/01_18:30_cagliari_genoa",
@@ -3012,14 +3012,6 @@
           "match_key": "02/01_18:00_itatoolsstalmielec_metalkaspaacbydgoszcz"
         },
         {
-          "name": "⚽ [19:30 02/01] (4K) Brighton & Hove Albion vs Manchester United ((4K) Brighton & Hove Albion vs Manchester United) - F4K Sport",
-          "url": "https://ak-live-sport-13.monomax.me/sports13/dash/index.mpd?aws.manifestfilter=video_codec:h265&manifest_filter=video_codec:H265",
-          "logo": "https://film4k.pl/icon.png",
-          "competition": "English Premier League",
-          "group": "F4K Sport",
-          "match_key": "02/01_19:30_brighton_manutd"
-        },
-        {
           "name": "⚽ [18:30 02/01] Cagliari vs Genoa (PARAMOUNT+ FHD) - F4K Sport",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e7wuq6rxze/out/v1/41f76dc5394546589b0215d2bf6abc7b/cenc.mpd",
           "logo": "https://img.sofascore.com/api/v1/team/2719/image",
@@ -3082,6 +3074,14 @@
           "competition": "Serie A 🇮🇹",
           "group": "F4K Sport",
           "match_key": "02/01_18:30_cagliari_genoa"
+        },
+        {
+          "name": "⚽ [19:30 02/01] (4K) Brighton & Hove Albion vs Manchester United ((4K) Brighton & Hove Albion vs Manchester United) - F4K Sport",
+          "url": "https://ak-live-sport-13.monomax.me/sports13/dash/index.mpd?aws.manifestfilter=video_codec:h265&manifest_filter=video_codec:H265",
+          "logo": "https://film4k.pl/icon.png",
+          "competition": "English Premier League",
+          "group": "F4K Sport",
+          "match_key": "02/01_19:30_brighton_manutd"
         },
         {
           "name": "⚽ [19:30 02/01] Brighton & Hove Albion vs Manchester United (Brighton & Hove Albion vs Manchester United) - F4K Sport",
@@ -4779,7 +4779,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 02/01] Thep Xanh Nam Dinh FC vs Xuan Thien Phu Tho (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1798892893-0-0-3a63ab125b149d88dfdc3786e83dde5e",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1798893793-0-0-b8e8f37200a8d5f6b2f69faddd5e6dac",
           "logo": "https://sta.vnres.co/file/common/20261220/1a5f61131a062b9601fa1d9a04a3121c.jpg",
           "competition": "VIE Cup",
           "group": "🐿️ SocoLive",
@@ -4787,7 +4787,7 @@
         },
         {
           "name": "⚽ [LIVE 02/01] Lecce U20 vs Empoli U20 (BLV NHỊ CA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1798892893-0-0-7ad48c4d73d017b54007a26878d41c73",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1798893793-0-0-3dcf3e2eb60fa4d9b9d490e2cd7c6dd7",
           "logo": "https://sta.vnres.co/file/common/20261213/7d0b1c511acba50367c3d2bdf608dac6.jpg",
           "competition": "ITA YTHL",
           "group": "🐿️ SocoLive",
@@ -4924,9 +4924,9 @@
       "home_score": "0",
       "away_score": "0",
       "league": "SERIE_A",
-      "state": "pre",
+      "state": "in",
       "is_completed": false,
-      "detail": "Scheduled",
+      "detail": "12'",
       "date": "2027-01-02T11:30Z"
     },
     {
