@@ -1,183 +1,6 @@
 {
-  "updated_at": "2027-01-02 19:14:09",
+  "updated_at": "2027-01-02 19:29:12",
   "live_events": [
-    {
-      "key": "02/01_18:30_cagliari_genoa",
-      "match_key": "02/01_18:30_cagliari_genoa",
-      "c_home": "cagliari",
-      "c_away": "genoa",
-      "homeTeam": "Cagliari",
-      "awayTeam": "Genoa",
-      "homeLogo": "https://img.cltvap.cc/football/team/bbe4920c1e3346f693b3c02f8cb38fa1.png",
-      "awayLogo": "https://img.cltvap.cc/football/team/0bb9d6f52ebc48018824c0e63bd5479d.png",
-      "time": "18:30",
-      "date": "02/01",
-      "timestamp": 1798889400000,
-      "league": "SERIE_A",
-      "leagueName": "Serie A",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_seriea",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "⚽ [18:30 02/01] Cagliari Vs Genoa (BLV Gà Siêu Tồ) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
-          "home_logo": "https://img.cltvap.cc/football/team/bbe4920c1e3346f693b3c02f8cb38fa1.png",
-          "away_logo": "https://img.cltvap.cc/football/team/0bb9d6f52ebc48018824c0e63bd5479d.png",
-          "competition": "Italian Serie A",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "ref": "https://gavangtvttbdo.tv/",
-          "match_key": "02/01_18:30_cagliari_genoa"
-        },
-        {
-          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (PARAMOUNT+ FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e7wuq6rxze/out/v1/41f76dc5394546589b0215d2bf6abc7b/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2719/image",
-          "competition": "Serie A 🇮🇹",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "02/01_18:30_cagliari_genoa"
-        },
-        {
-          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (FUBO SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2719/image",
-          "competition": "Serie A 🇮🇹",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "02/01_18:30_cagliari_genoa"
-        },
-        {
-          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (DAZN ITALIA FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r1dyxbkcqt/out/v1/5fb43b2ba9234d94969cd276d042a121/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2719/image",
-          "competition": "Serie A 🇮🇹",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "02/01_18:30_cagliari_genoa"
-        },
-        {
-          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (beIN ENGLISH FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2719/image",
-          "competition": "Serie A 🇮🇹",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "02/01_18:30_cagliari_genoa"
-        },
-        {
-          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (SPORT 1 CZ FHD) - F4K Sport",
-          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/2719/image",
-          "competition": "Serie A 🇮🇹",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "02/01_18:30_cagliari_genoa"
-        },
-        {
-          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (CBS SPORTS FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9vdHRlLmNhY2hlLmFpdi1jZG4ubmV0L2lhZC1uaXRyby9saXZlL2NsaWVudHMvZGFzaC9lbmMvNXF6OHdtZG9tZS9vdXQvdjEvYjkzMjNlODUzZGNlNDI3ZWFjMjE0Yjc3YmQ0OGEyMDQvY2VuYy5tcGQiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTAuMC4wLjAgU2FmYXJpLzUzNy4zNiBFZGcvMTUwLjAuMC4wIiwibyI6Imh0dHBzOi8vYW1hem9uLmNvbSJ9.mpd?exp=1798916400000&sig=2tDT-VczgDC9C_GkkSOXy1",
-          "logo": "https://img.sofascore.com/api/v1/team/2719/image",
-          "competition": "Serie A 🇮🇹",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "02/01_18:30_cagliari_genoa"
-        },
-        {
-          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (SportzX TV+ HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4NjcvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1798916400000&sig=I0te8S1Fjhijh5tO7RyFz_",
-          "logo": "https://img.sofascore.com/api/v1/team/2719/image",
-          "competition": "Serie A 🇮🇹",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "02/01_18:30_cagliari_genoa"
-        },
-        {
-          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvSjExMUFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798916400000&sig=742Xa1IfGuSZPKM6FheiJr",
-          "logo": "https://img.sofascore.com/api/v1/team/2719/image",
-          "competition": "Serie A 🇮🇹",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "match_key": "02/01_18:30_cagliari_genoa"
-        },
-        {
-          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (BLV Khô Mật) [hls] - Khô Gà TV",
-          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
-          "logo": "https://apiv3.apifootball.com/badges/4981_cagliari.jpg",
-          "competition": "",
-          "group": "⚡ Khô Gà TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "02/01_18:30_cagliari_genoa"
-        },
-        {
-          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (BLV ASAHI) [hls] - Bia Ôm TV",
-          "url": "https://cdnhls.xbdbotv.live/live/MTk3MTM0NTY6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmtxMm04eDE5MDQzbHFkd3MyM3BuaHVmYg/index.m3u8",
-          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/cagliari-585",
-          "competition": "",
-          "group": "⚡ Bia Ôm TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "02/01_18:30_cagliari_genoa"
-        },
-        {
-          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (BLV NGƯỜI SÓI) [hls] - S8 TV",
-          "url": "https://hls.lauthaitv.cc/live/cagl-geno-seriea/index.m3u8",
-          "logo": "https://s8tvkc.top/wp-json/s8-image/f20fd764-601a-4e64-8fe0-889f1663a64a",
-          "competition": "",
-          "group": "⚡ S8 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "02/01_18:30_cagliari_genoa"
-        },
-        {
-          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (BLV Gà Siêu Tồ) [hls] - Gà Vàng 33 TV",
-          "url": "https://live2.zktsva.app/live/796315.m3u8",
-          "logo": "https://img.cltvap.cc/football/team/bbe4920c1e3346f693b3c02f8cb38fa1.png",
-          "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "02/01_18:30_cagliari_genoa"
-        },
-        {
-          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (BLV Xavi) - Thỏ Vàng TV",
-          "url": "https://tc-playback.thogoth.pro/live/501a4299-b4e8-41b7-b1e2-fc199161cafd.m3u8",
-          "logo": "https://media.api-sports.io/football/teams/490.png",
-          "competition": "",
-          "group": "⚡ Thỏ Vàng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "02/01_18:30_cagliari_genoa"
-        },
-        {
-          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (BLV Saitama) [hls] - Gà Vàng 24h TV",
-          "url": "https://playback.livetl002.com/live/69f42e961f739deff81510c0.m3u8",
-          "logo": "https://static.sportsfeed.pro/football/team/dba65c184e03c860ed919ce192b86c5e.png",
-          "competition": "",
-          "group": "⚡ Gà Vàng 24h TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "02/01_18:30_cagliari_genoa"
-        },
-        {
-          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (BLV Gohannguyen) [hls] - Gà Vàng 24h TV",
-          "url": "https://playback.livetl002.com/live/6aef22d1f72fb30b985aafbe.m3u8",
-          "logo": "https://static.sportsfeed.pro/football/team/dba65c184e03c860ed919ce192b86c5e.png",
-          "competition": "",
-          "group": "⚡ Gà Vàng 24h TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "02/01_18:30_cagliari_genoa"
-        },
-        {
-          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (BLV LÝ LO LẮNG) [geo] - Phá Làng TV",
-          "url": "https://pull.digitalcdn.net/live/ab3663e4a8f74c578184d2d19915115a/index.m3u8",
-          "logo": "https://imgts.sportpulseapiz.com/football/team/kn54qllh6xwqvy9/image/small",
-          "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "ref": "https://tqm-mos.com/",
-          "match_key": "02/01_18:30_cagliari_genoa"
-        }
-      ],
-      "displayTitle": "🔴 [18:30 02/01] Cagliari vs Genoa",
-      "number": 1
-    },
     {
       "key": "02/01_19:30_brighton_manutd",
       "match_key": "02/01_19:30_brighton_manutd",
@@ -193,7 +16,7 @@
       "league": "EPL",
       "leagueName": "EPL",
       "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_epl",
-      "isOngoing": false,
+      "isOngoing": true,
       "isCompleted": false,
       "sources": [
         {
@@ -221,6 +44,15 @@
           "url": "https://abjp4cyaaaaaaaamaaaaaaaaaaaaa.live-sport-3.monomax.me/sports3/dash/index.mpd?aws.manifestfilter=video_codec:h264&manifest_filter=video_codec:H264",
           "logo": "https://cdn.sportmonks.com/images/soccer/teams/14/78.png",
           "competition": "Premier League",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "02/01_19:30_brighton_manutd"
+        },
+        {
+          "name": "⚽ [19:30 02/01] Brighton vs Man Utd (FUBO SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/30/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
           "ref": "https://film4k.pl/",
           "match_key": "02/01_19:30_brighton_manutd"
@@ -264,6 +96,33 @@
         {
           "name": "⚽ [19:30 02/01] Brighton vs Man Utd (SKY SPORTS EPL) - F4K Sport",
           "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS9lNWJhY2FjM2I4ZTczMDc5MWQ0Y2FiMjBhZTgxY2Q4Zi9pbmRleC5tM3U4P3M9RHh4MTNTM2RsT2phdmJSRnFSdFE2ZyZlPTIwNzUyODU2MzAmc2NoZW1lPSIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE0MS4wLjAuMCBTYWZhcmkvNTM3LjM2IEVkZy8xNDEuMC4wLjAifQ.m3u8?exp=1798916400000&sig=smUopZmc0HUKUua20_-UlN",
+          "logo": "https://img.sofascore.com/api/v1/team/30/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "02/01_19:30_brighton_manutd"
+        },
+        {
+          "name": "⚽ [19:30 02/01] Brighton vs Man Utd (SportzX TV+ HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4NjgvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1798916400000&sig=46IUVurVnCvVfQtRQ69bS5",
+          "logo": "https://img.sofascore.com/api/v1/team/30/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "02/01_19:30_brighton_manutd"
+        },
+        {
+          "name": "⚽ [19:30 02/01] Brighton vs Man Utd (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ycnR5LXNvdW5kLmh1bmJpYWQuY24vcnJ0eS9oZC16aC0xLTQ1NTg3NTlfZ3F6bS5tM3U4P2F1dGhfa2V5PTE3OTg4OTU3MDctMC0wLThiNTNiNWY3NjU0MjFlYjkyZGE1NjA2OGE2OTQ4MDllJnRva2VuPWU5ZmY0NjQ2Njg0MjQ3N2ImZGV2aWNlPTQmcGxhdGZvcm09cnJ0eSJ9.m3u8?exp=1798916400000&sig=IdW1p7KtHwxmCviesw7VCq",
+          "logo": "https://img.sofascore.com/api/v1/team/30/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "02/01_19:30_brighton_manutd"
+        },
+        {
+          "name": "⚽ [19:30 02/01] Brighton vs Man Utd (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvR0ZGRi5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798916400000&sig=NWL0gGbF6K6zVOQjsXW2ox",
           "logo": "https://img.sofascore.com/api/v1/team/30/image",
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
@@ -476,7 +335,7 @@
         },
         {
           "name": "⚽ [LIVE 02/01] Brighton Hove Albion vs Manchester United (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=df15c230cddd9887d7ebfb565bf8cba1&txTime=6b393e39",
+          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=7bb71252326599c881f3711e8bf7282f&txTime=6b3941bd",
           "logo": "https://sta.vnres.co/file/common/20270102/e6b95523825441cd83f020b04cd55f63.png",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
@@ -485,7 +344,7 @@
         },
         {
           "name": "⚽ [LIVE 02/01] Brighton Hove Albion vs Manchester United (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798895593-0-0-4691be3a7ca74893582834293e83fdbd",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798896493-0-0-f280b0d5ba3f6649e00db427ebd24a00",
           "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
@@ -493,7 +352,184 @@
           "match_key": "02/01_19:30_brighton_manutd"
         }
       ],
-      "displayTitle": "⚽ [19:30 02/01] Brighton vs Manchester United",
+      "displayTitle": "🔴 [19:30 02/01] Brighton vs Manchester United",
+      "number": 1
+    },
+    {
+      "key": "02/01_18:30_cagliari_genoa",
+      "match_key": "02/01_18:30_cagliari_genoa",
+      "c_home": "cagliari",
+      "c_away": "genoa",
+      "homeTeam": "Cagliari",
+      "awayTeam": "Genoa",
+      "homeLogo": "https://img.cltvap.cc/football/team/bbe4920c1e3346f693b3c02f8cb38fa1.png",
+      "awayLogo": "https://img.cltvap.cc/football/team/0bb9d6f52ebc48018824c0e63bd5479d.png",
+      "time": "18:30",
+      "date": "02/01",
+      "timestamp": 1798889400000,
+      "league": "SERIE_A",
+      "leagueName": "Serie A",
+      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_seriea",
+      "isOngoing": true,
+      "isCompleted": false,
+      "sources": [
+        {
+          "name": "⚽ [18:30 02/01] Cagliari Vs Genoa (BLV Gà Siêu Tồ) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
+          "home_logo": "https://img.cltvap.cc/football/team/bbe4920c1e3346f693b3c02f8cb38fa1.png",
+          "away_logo": "https://img.cltvap.cc/football/team/0bb9d6f52ebc48018824c0e63bd5479d.png",
+          "competition": "Italian Serie A",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "ref": "https://gavangtvttbdo.tv/",
+          "match_key": "02/01_18:30_cagliari_genoa"
+        },
+        {
+          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (PARAMOUNT+ FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e7wuq6rxze/out/v1/41f76dc5394546589b0215d2bf6abc7b/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2719/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "02/01_18:30_cagliari_genoa"
+        },
+        {
+          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (FUBO SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2719/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "02/01_18:30_cagliari_genoa"
+        },
+        {
+          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (DAZN ITALIA FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r1dyxbkcqt/out/v1/5fb43b2ba9234d94969cd276d042a121/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2719/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "02/01_18:30_cagliari_genoa"
+        },
+        {
+          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (beIN ENGLISH FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2719/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "02/01_18:30_cagliari_genoa"
+        },
+        {
+          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (SPORT 1 CZ FHD) - F4K Sport",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2719/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "02/01_18:30_cagliari_genoa"
+        },
+        {
+          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (CBS SPORTS FHD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9vdHRlLmNhY2hlLmFpdi1jZG4ubmV0L2lhZC1uaXRyby9saXZlL2NsaWVudHMvZGFzaC9lbmMvNXF6OHdtZG9tZS9vdXQvdjEvYjkzMjNlODUzZGNlNDI3ZWFjMjE0Yjc3YmQ0OGEyMDQvY2VuYy5tcGQiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTAuMC4wLjAgU2FmYXJpLzUzNy4zNiBFZGcvMTUwLjAuMC4wIiwibyI6Imh0dHBzOi8vYW1hem9uLmNvbSJ9.mpd?exp=1798916400000&sig=2tDT-VczgDC9C_GkkSOXy1",
+          "logo": "https://img.sofascore.com/api/v1/team/2719/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "02/01_18:30_cagliari_genoa"
+        },
+        {
+          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (SportzX TV+ HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4NjcvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1798916400000&sig=I0te8S1Fjhijh5tO7RyFz_",
+          "logo": "https://img.sofascore.com/api/v1/team/2719/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "02/01_18:30_cagliari_genoa"
+        },
+        {
+          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvSjExMUFBLm0zdTgiLCJ1YSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMTEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsInIiOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjLyIsIm8iOiJodHRwOi8vd3d3LmZhd2FuZXdzLnNjIn0.m3u8?exp=1798916400000&sig=742Xa1IfGuSZPKM6FheiJr",
+          "logo": "https://img.sofascore.com/api/v1/team/2719/image",
+          "competition": "Serie A 🇮🇹",
+          "group": "F4K Sport",
+          "ref": "https://film4k.pl/",
+          "match_key": "02/01_18:30_cagliari_genoa"
+        },
+        {
+          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (BLV Khô Mật) [hls] - Khô Gà TV",
+          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
+          "logo": "https://apiv3.apifootball.com/badges/4981_cagliari.jpg",
+          "competition": "",
+          "group": "⚡ Khô Gà TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "02/01_18:30_cagliari_genoa"
+        },
+        {
+          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (BLV ASAHI) [hls] - Bia Ôm TV",
+          "url": "https://cdnhls.xbdbotv.live/live/MTk3MTM0NTY6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmtxMm04eDE5MDQzbHFkd3MyM3BuaHVmYg/index.m3u8",
+          "logo": "https://d1c0s7hi3ugzoc.cloudfront.net/teams/cagliari-585",
+          "competition": "",
+          "group": "⚡ Bia Ôm TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "02/01_18:30_cagliari_genoa"
+        },
+        {
+          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (BLV NGƯỜI SÓI) [hls] - S8 TV",
+          "url": "https://hls.lauthaitv.cc/live/cagl-geno-seriea/index.m3u8",
+          "logo": "https://s8tvkc.top/wp-json/s8-image/f20fd764-601a-4e64-8fe0-889f1663a64a",
+          "competition": "",
+          "group": "⚡ S8 TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "02/01_18:30_cagliari_genoa"
+        },
+        {
+          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (BLV Gà Siêu Tồ) [hls] - Gà Vàng 33 TV",
+          "url": "https://live2.zktsva.app/live/796315.m3u8",
+          "logo": "https://img.cltvap.cc/football/team/bbe4920c1e3346f693b3c02f8cb38fa1.png",
+          "competition": "",
+          "group": "⚡ Gà Vàng 33 TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "02/01_18:30_cagliari_genoa"
+        },
+        {
+          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (BLV Xavi) - Thỏ Vàng TV",
+          "url": "https://tc-playback.thogoth.pro/live/501a4299-b4e8-41b7-b1e2-fc199161cafd.m3u8",
+          "logo": "https://media.api-sports.io/football/teams/490.png",
+          "competition": "",
+          "group": "⚡ Thỏ Vàng TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "02/01_18:30_cagliari_genoa"
+        },
+        {
+          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (BLV Saitama) [hls] - Gà Vàng 24h TV",
+          "url": "https://playback.livetl002.com/live/69f42e961f739deff81510c0.m3u8",
+          "logo": "https://static.sportsfeed.pro/football/team/dba65c184e03c860ed919ce192b86c5e.png",
+          "competition": "",
+          "group": "⚡ Gà Vàng 24h TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "02/01_18:30_cagliari_genoa"
+        },
+        {
+          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (BLV Gohannguyen) [hls] - Gà Vàng 24h TV",
+          "url": "https://playback.livetl002.com/live/6aef22d1f72fb30b985aafbe.m3u8",
+          "logo": "https://static.sportsfeed.pro/football/team/dba65c184e03c860ed919ce192b86c5e.png",
+          "competition": "",
+          "group": "⚡ Gà Vàng 24h TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "02/01_18:30_cagliari_genoa"
+        },
+        {
+          "name": "⚽ [18:30 02/01] Cagliari vs Genoa (BLV LÝ LO LẮNG) [geo] - Phá Làng TV",
+          "url": "https://pull.digitalcdn.net/live/ab3663e4a8f74c578184d2d19915115a/index.m3u8",
+          "logo": "https://imgts.sportpulseapiz.com/football/team/kn54qllh6xwqvy9/image/small",
+          "competition": "",
+          "group": "⚡ Phá Làng TV",
+          "ref": "https://tqm-mos.com/",
+          "match_key": "02/01_18:30_cagliari_genoa"
+        }
+      ],
+      "displayTitle": "🔴 [18:30 02/01] Cagliari vs Genoa",
       "number": 2
     },
     {
@@ -2381,6 +2417,16 @@
       "name": "🐔 Gà Vàng / Tiếu Lâm",
       "channels": [
         {
+          "name": "⚽ [19:30 02/01] Brighton Hove Albion Vs Manchester United (BLV Gà Siêu Phệ + Gà Siêu Quỷ) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/126492.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
+          "home_logo": "https://img.cltvap.cc/football/team/29083e9b799845be80570fa263aa5be7.png",
+          "away_logo": "https://img.cltvap.cc/football/team/85f3bc66effc4225b0efb602bb5e85e3.png",
+          "competition": "English Premier League",
+          "group": "🐔 Gà Vàng / Tiếu Lâm",
+          "match_key": "02/01_19:30_brighton_manutd"
+        },
+        {
           "name": "⚽ [18:30 02/01] Cagliari Vs Genoa (BLV Gà Siêu Tồ) - Gà Vàng",
           "url": "https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavangtvttbdo.tv/",
           "logo": "https://img.cltvap.cc/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
@@ -2389,16 +2435,6 @@
           "competition": "Italian Serie A",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
           "match_key": "02/01_18:30_cagliari_genoa"
-        },
-        {
-          "name": "⚽ [18:00 02/01] Thep Xanh Nam Dinh Fc Vs Xuan Thien Phu Tho (BLV Gà Siêu Ngố) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/66f314c41d4ac724515a03da0e70847e.png",
-          "home_logo": "https://img.cltvap.cc/football/team/bc5db4dd418cb566a4475649876b55bb.png",
-          "away_logo": "https://img.cltvap.cc/football/team/a3fa1f2bd7dbd79b0c531417b56647d6.png",
-          "competition": "Vietnam National Cup",
-          "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "02/01_18:00_namdinh_xuanthienphutho"
         },
         {
           "name": "⚽ [18:00 02/01] Song Lam Nghe An Vs Pvf Cand Fc (BLV Gà Siêu Bệu) - Gà Vàng",
@@ -2431,14 +2467,14 @@
           "match_key": "02/01_19:30_dundee_dundeeunited"
         },
         {
-          "name": "⚽ [19:30 02/01] Brighton Hove Albion Vs Manchester United (BLV Gà Siêu Phệ + Gà Siêu Quỷ) - Gà Vàng",
-          "url": "https://live2.zktsva.app/live/126492.m3u8|Referer=https://gavangtvttbdo.tv/",
-          "logo": "https://img.cltvap.cc/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
-          "home_logo": "https://img.cltvap.cc/football/team/29083e9b799845be80570fa263aa5be7.png",
-          "away_logo": "https://img.cltvap.cc/football/team/85f3bc66effc4225b0efb602bb5e85e3.png",
-          "competition": "English Premier League",
+          "name": "⚽ [18:00 02/01] Thep Xanh Nam Dinh Fc Vs Xuan Thien Phu Tho (BLV Gà Siêu Ngố) - Gà Vàng",
+          "url": "https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavangtvttbdo.tv/",
+          "logo": "https://img.cltvap.cc/football/competition/66f314c41d4ac724515a03da0e70847e.png",
+          "home_logo": "https://img.cltvap.cc/football/team/bc5db4dd418cb566a4475649876b55bb.png",
+          "away_logo": "https://img.cltvap.cc/football/team/a3fa1f2bd7dbd79b0c531417b56647d6.png",
+          "competition": "Vietnam National Cup",
           "group": "🐔 Gà Vàng / Tiếu Lâm",
-          "match_key": "02/01_19:30_brighton_manutd"
+          "match_key": "02/01_18:00_namdinh_xuanthienphutho"
         },
         {
           "name": "⚽ [20:00 02/01] Rayo Vallecano Vs Atletico Madrid (BLV Gà Siêu Péo) - Gà Vàng",
@@ -2966,86 +3002,6 @@
       "name": "F4K Sport",
       "channels": [
         {
-          "name": "🏀 [15:15 02/01] THU vs SCO (WILLOW FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xifqedbeup/out/v1/abf10e66f4834e73bc641b767d57eb29/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187758/image",
-          "competition": "BBL",
-          "group": "F4K Sport",
-          "sport": "BASKETBALL"
-        },
-        {
-          "name": "🏀 [15:15 02/01] THU vs SCO (FOX CRICKET FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187758/image",
-          "competition": "BBL",
-          "group": "F4K Sport",
-          "sport": "BASKETBALL"
-        },
-        {
-          "name": "🏀 [15:15 02/01] THU vs SCO (FANCODE FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187758/image",
-          "competition": "BBL",
-          "group": "F4K Sport",
-          "sport": "BASKETBALL"
-        },
-        {
-          "name": "🏀 [15:15 02/01] THU vs SCO (SKY CRICKET FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS83YzEzYTUxNTc2YjlmZjI2MDFmMDhmNWQ1N2RkNTE2OS9pbmRleC5tM3U4P3M9dWlYRVMyZVB0N3hUcFFuYkp4bjdEZyZlPTIwNzQ2ODQ0NzQmc2NoZW1lPWh0dHBzIiwidWEiOiJNb3ppbGxhIn0.m3u8?exp=1798916400000&sig=gfe95XbBdSJzSe5Ta6sDQV",
-          "logo": "https://img.sofascore.com/api/v1/team/187758/image",
-          "competition": "BBL",
-          "group": "F4K Sport",
-          "sport": "BASKETBALL"
-        },
-        {
-          "name": "🏀 [15:15 02/01] THU vs SCO (WILLOW ALT) - F4K Sport",
-          "url": "https://a201aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/xifqedbeup/out/v1/abf10e66f4834e73bc641b767d57eb29/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/187758/image",
-          "competition": "BBL",
-          "group": "F4K Sport",
-          "sport": "BASKETBALL"
-        },
-        {
-          "name": "🏀 [15:15 02/01] THU vs SCO (TEN SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3Rlbi1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1798916400000&sig=3aKnJbQJU2hbuFV04e_RbD",
-          "logo": "https://img.sofascore.com/api/v1/team/187758/image",
-          "competition": "BBL",
-          "group": "F4K Sport",
-          "sport": "BASKETBALL"
-        },
-        {
-          "name": "🏀 [15:15 02/01] THU vs SCO (TAPMAD - FHD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YWJiY2ZmMzFlYTU0MGE4MWMyYjQxYjc2MC8wMWExNGFiYzA2NDIxNTY3ZWU5MzFlMTA5ZmE1NzcvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8iLCJvIjoiaHR0cHM6Ly90YXBtYWQuY29tIn0.m3u8?exp=1798916400000&sig=3kDhN2g1YKeWV6LdBML7zB",
-          "logo": "https://img.sofascore.com/api/v1/team/187758/image",
-          "competition": "BBL",
-          "group": "F4K Sport",
-          "sport": "BASKETBALL"
-        },
-        {
-          "name": "🏀 [15:15 02/01] THU vs SCO (PTV SPORTS HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3B0di1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1798916400000&sig=22yUYMm8h7Lj3mLBjytkoB",
-          "logo": "https://img.sofascore.com/api/v1/team/187758/image",
-          "competition": "BBL",
-          "group": "F4K Sport",
-          "sport": "BASKETBALL"
-        },
-        {
-          "name": "🏀 [15:15 02/01] THU vs SCO (EUROSPORT HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kcms2eHEwdmhuLmdwY2RuLm5ldC9obHMvZXVyb19zcG9ydHNfaGQubTN1OCJ9.m3u8?exp=1798916400000&sig=AijkDYhSuF9oj_kJF-H9K1",
-          "logo": "https://img.sofascore.com/api/v1/team/187758/image",
-          "competition": "BBL",
-          "group": "F4K Sport",
-          "sport": "BASKETBALL"
-        },
-        {
-          "name": "🏀 [15:15 02/01] THU vs SCO (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvYmJiYkFBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1798916400000&sig=63ZWlNM2f3FnyULkgY5sjs",
-          "logo": "https://img.sofascore.com/api/v1/team/187758/image",
-          "competition": "BBL",
-          "group": "F4K Sport",
-          "sport": "BASKETBALL"
-        },
-        {
           "name": "🏐 [18:00 02/01] Metalkas Pałac Bydgoszcz vs ITA TOOLS STAL Mielec (Metalkas Pałac Bydgoszcz vs ITA TOOLS STAL Mielec) - F4K Sport",
           "url": "https://live-sport-t.monomax.me/v1/01a29dd29b45150b585a26f5ec3bd5/01a29dd44429150b585a26f5ec3bd8/main.mpd?aws.manifestfilter=video_codec:h264&manifest_filter=video_codec:H264",
           "logo": "https://film4k.pl/icon.png",
@@ -3127,10 +3083,27 @@
           "match_key": "02/01_19:30_brighton_manutd"
         },
         {
+          "name": "🏐 [21:00 02/01] BOGDANKA LUK Lublin vs ZAKSA Kędzierzyn-Koźle (BOGDANKA LUK Lublin vs ZAKSA Kędzierzyn-Koźle) - F4K Sport",
+          "url": "https://live-sport-t.monomax.me/v1/01986500fe6b150b585a0500da85/019865170023150b5c730395d82f/index.mpd?aws.manifestfilter=video_codec:h264&manifest_filter=video_codec:H264",
+          "logo": "https://film4k.pl/icon.png",
+          "competition": "TAURON Liga",
+          "group": "F4K Sport",
+          "sport": "VOLLEYBALL",
+          "match_key": "02/01_21:00_bogdankaluklublin_zaksakedzierzynkozle"
+        },
+        {
           "name": "⚽ [19:30 02/01] Brighton & Hove Albion vs Manchester United (Brighton & Hove Albion vs Manchester United) - F4K Sport",
           "url": "https://abjp4cyaaaaaaaamaaaaaaaaaaaaa.live-sport-3.monomax.me/sports3/dash/index.mpd?aws.manifestfilter=video_codec:h264&manifest_filter=video_codec:H264",
           "logo": "https://cdn.sportmonks.com/images/soccer/teams/14/78.png",
           "competition": "Premier League",
+          "group": "F4K Sport",
+          "match_key": "02/01_19:30_brighton_manutd"
+        },
+        {
+          "name": "⚽ [19:30 02/01] Brighton vs Man Utd (FUBO SPORTS FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/30/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
           "match_key": "02/01_19:30_brighton_manutd"
         },
@@ -3173,6 +3146,136 @@
           "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "group": "F4K Sport",
           "match_key": "02/01_19:30_brighton_manutd"
+        },
+        {
+          "name": "⚽ [19:30 02/01] Brighton vs Man Utd (SportzX TV+ HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4NjgvbG9hZC1wbGF5bGlzdC1tdWx0aSIsInIiOiJodHRwczovL2dvb3ouYWFwbWFpbnMubmV0In0.m3u8?exp=1798916400000&sig=46IUVurVnCvVfQtRQ69bS5",
+          "logo": "https://img.sofascore.com/api/v1/team/30/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "group": "F4K Sport",
+          "match_key": "02/01_19:30_brighton_manutd"
+        },
+        {
+          "name": "⚽ [19:30 02/01] Brighton vs Man Utd (HD QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ycnR5LXNvdW5kLmh1bmJpYWQuY24vcnJ0eS9oZC16aC0xLTQ1NTg3NTlfZ3F6bS5tM3U4P2F1dGhfa2V5PTE3OTg4OTU3MDctMC0wLThiNTNiNWY3NjU0MjFlYjkyZGE1NjA2OGE2OTQ4MDllJnRva2VuPWU5ZmY0NjQ2Njg0MjQ3N2ImZGV2aWNlPTQmcGxhdGZvcm09cnJ0eSJ9.m3u8?exp=1798916400000&sig=IdW1p7KtHwxmCviesw7VCq",
+          "logo": "https://img.sofascore.com/api/v1/team/30/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "group": "F4K Sport",
+          "match_key": "02/01_19:30_brighton_manutd"
+        },
+        {
+          "name": "⚽ [19:30 02/01] Brighton vs Man Utd (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvR0ZGRi5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798916400000&sig=NWL0gGbF6K6zVOQjsXW2ox",
+          "logo": "https://img.sofascore.com/api/v1/team/30/image",
+          "competition": "EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "group": "F4K Sport",
+          "match_key": "02/01_19:30_brighton_manutd"
+        },
+        {
+          "name": "⚽ [20:00 02/01] Eibar vs Real Sociedad B (Laliga Hypermotion ES) - F4K Sport",
+          "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/2839/image",
+          "competition": "LaLiga 2",
+          "group": "F4K Sport",
+          "match_key": "02/01_20:00_eibar_realsociedad"
+        },
+        {
+          "name": "⚽ [20:30 02/01] Al Faisaly vs Al-Riyadh (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvS0sxMTFBQUFBQS5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798916400000&sig=_vJUd9Oh_3hDvaSa6C7Dc7",
+          "logo": "https://img.sofascore.com/api/v1/team/56035/image",
+          "competition": "Pro League 🇸🇦",
+          "group": "F4K Sport",
+          "match_key": "02/01_20:30_alfaisaly_alriyadh"
+        },
+        {
+          "name": "🏀 [15:15 03/01] SIX vs STR (WILLOW FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xifqedbeup/out/v1/abf10e66f4834e73bc641b767d57eb29/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/187764/image",
+          "competition": "BBL",
+          "group": "F4K Sport",
+          "sport": "BASKETBALL",
+          "match_key": "03/01_15:15_six_str"
+        },
+        {
+          "name": "🏀 [15:15 03/01] SIX vs STR (FOX CRICKET FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/187764/image",
+          "competition": "BBL",
+          "group": "F4K Sport",
+          "sport": "BASKETBALL",
+          "match_key": "03/01_15:15_six_str"
+        },
+        {
+          "name": "🏀 [15:15 03/01] SIX vs STR (FANCODE FHD) - F4K Sport",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/187764/image",
+          "competition": "BBL",
+          "group": "F4K Sport",
+          "sport": "BASKETBALL",
+          "match_key": "03/01_15:15_six_str"
+        },
+        {
+          "name": "🏀 [15:15 03/01] SIX vs STR (SKY CRICKET FHD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS83YzEzYTUxNTc2YjlmZjI2MDFmMDhmNWQ1N2RkNTE2OS9pbmRleC5tM3U4P3M9dWlYRVMyZVB0N3hUcFFuYkp4bjdEZyZlPTIwNzQ2ODQ0NzQmc2NoZW1lPWh0dHBzIiwidWEiOiJNb3ppbGxhIn0.m3u8?exp=1798916400000&sig=gfe95XbBdSJzSe5Ta6sDQV",
+          "logo": "https://img.sofascore.com/api/v1/team/187764/image",
+          "competition": "BBL",
+          "group": "F4K Sport",
+          "sport": "BASKETBALL",
+          "match_key": "03/01_15:15_six_str"
+        },
+        {
+          "name": "🏀 [15:15 03/01] SIX vs STR (WILLOW ALT) - F4K Sport",
+          "url": "https://a201aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/xifqedbeup/out/v1/abf10e66f4834e73bc641b767d57eb29/cenc.mpd",
+          "logo": "https://img.sofascore.com/api/v1/team/187764/image",
+          "competition": "BBL",
+          "group": "F4K Sport",
+          "sport": "BASKETBALL",
+          "match_key": "03/01_15:15_six_str"
+        },
+        {
+          "name": "🏀 [15:15 03/01] SIX vs STR (TEN SPORTS HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3Rlbi1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1798916400000&sig=3aKnJbQJU2hbuFV04e_RbD",
+          "logo": "https://img.sofascore.com/api/v1/team/187764/image",
+          "competition": "BBL",
+          "group": "F4K Sport",
+          "sport": "BASKETBALL",
+          "match_key": "03/01_15:15_six_str"
+        },
+        {
+          "name": "🏀 [15:15 03/01] SIX vs STR (TAPMAD - FHD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly90ZW5jZW50LWNkbi50YXBtYWQuY29tL3YxLzAxYTE0YWJiY2ZmMzFlYTU0MGE4MWMyYjQxYjc2MC8wMWExNGFiYzA2NDIxNTY3ZWU5MzFlMTA5ZmE1NzcvbWFpbi5tM3U4IiwiciI6Imh0dHBzOi8vdGFwbWFkLmNvbS8iLCJvIjoiaHR0cHM6Ly90YXBtYWQuY29tIn0.m3u8?exp=1798916400000&sig=3kDhN2g1YKeWV6LdBML7zB",
+          "logo": "https://img.sofascore.com/api/v1/team/187764/image",
+          "competition": "BBL",
+          "group": "F4K Sport",
+          "sport": "BASKETBALL",
+          "match_key": "03/01_15:15_six_str"
+        },
+        {
+          "name": "🏀 [15:15 03/01] SIX vs STR (PTV SPORTS HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLm1zbmV0d29ya3MubmV0L3B0di1zcG9ydHMvbWFzdGVyLm0zdTgifQ.m3u8?exp=1798916400000&sig=22yUYMm8h7Lj3mLBjytkoB",
+          "logo": "https://img.sofascore.com/api/v1/team/187764/image",
+          "competition": "BBL",
+          "group": "F4K Sport",
+          "sport": "BASKETBALL",
+          "match_key": "03/01_15:15_six_str"
+        },
+        {
+          "name": "🏀 [15:15 03/01] SIX vs STR (EUROSPORT HD) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9kcms2eHEwdmhuLmdwY2RuLm5ldC9obHMvZXVyb19zcG9ydHNfaGQubTN1OCJ9.m3u8?exp=1798916400000&sig=AijkDYhSuF9oj_kJF-H9K1",
+          "logo": "https://img.sofascore.com/api/v1/team/187764/image",
+          "competition": "BBL",
+          "group": "F4K Sport",
+          "sport": "BASKETBALL",
+          "match_key": "03/01_15:15_six_str"
+        },
+        {
+          "name": "🏀 [15:15 03/01] SIX vs STR (LOW QUALITY) - F4K Sport",
+          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41NS9obHMvYmJiYkFBQUEubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1798916400000&sig=63ZWlNM2f3FnyULkgY5sjs",
+          "logo": "https://img.sofascore.com/api/v1/team/187764/image",
+          "competition": "BBL",
+          "group": "F4K Sport",
+          "sport": "BASKETBALL",
+          "match_key": "03/01_15:15_six_str"
         }
       ]
     },
@@ -3712,16 +3815,14 @@
           "url": "https://live2.zktsva.app/live/301263.m3u8",
           "logo": "https://img.cltvap.cc/football/team/df779a10612c24a6fcd4885ba3767f7e.png",
           "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "02/01_17:00_bolognau2033tv_youth_juventus_youth"
+          "group": "⚡ Gà Vàng 33 TV"
         },
         {
           "name": "⚽ [17:00 02/01] Lecce U20 vs Empoli Youth (BLV Gà Siêu Péo) [hls] - Gà Vàng 33 TV",
           "url": "https://live2.zktsva.app/live/303098.m3u8",
           "logo": "https://img.cltvap.cc/football/team/4f2e83d7ea96cd246798576467693370.png",
           "competition": "",
-          "group": "⚡ Gà Vàng 33 TV",
-          "match_key": "02/01_17:00_empoliyouth33tv_youth_lecceu20_youth"
+          "group": "⚡ Gà Vàng 33 TV"
         },
         {
           "name": "⚽ [18:00 02/01] Song Lam Nghe An vs PVF-CAND FC (BLV Gà Siêu Bệu) [hls] - Gà Vàng 33 TV",
@@ -3927,16 +4028,14 @@
           "url": "https://live05.wecile.app/live/33860426.m3u8",
           "logo": "https://img.cltvap.cc/football/team/111187735403171f460903cb8cd42bcf.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "02/01_17:00_empoliu19_youth_lecceu19_youth"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [17:00 02/01] Lecce U19 vs Empoli U19 (BLV TEPPY) [hls 2] - Cola TV",
           "url": "https://live05.gdidnxi.app/live/33860426_tsc.m3u8",
           "logo": "https://img.cltvap.cc/football/team/111187735403171f460903cb8cd42bcf.png!w80",
           "competition": "",
-          "group": "⚡ Cola TV",
-          "match_key": "02/01_17:00_empoliu19_youth_lecceu19_youth"
+          "group": "⚡ Cola TV"
         },
         {
           "name": "⚽ [18:00 02/01] Bac Ninh vs Đại học Văn Hiến (BLV LAVIE) [hls] - Cola TV",
@@ -4186,8 +4285,7 @@
           "url": "https://pull.digitalcdn.net/live/b6de3ae13f544b96bde25f7cd1d7c60b/index.m3u8",
           "logo": "https://static.flashscore.com/res/image/data/SjfvgTDa-EiT1Wpdd.png",
           "competition": "",
-          "group": "⚡ Phá Làng TV",
-          "match_key": "02/01_17:00_cahn_youth_slna_youth"
+          "group": "⚡ Phá Làng TV"
         },
         {
           "name": "🏐 [18:00 02/01] Vakifbank W vs Goztepe W (BLV LÝ LIỀU LĨNH) [geo] - Phá Làng TV",
@@ -4862,7 +4960,7 @@
       "channels": [
         {
           "name": "⚽ [LIVE 02/01] Brighton Hove Albion vs Manchester United (BLV CR Bưởi) - SocoLive",
-          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=df15c230cddd9887d7ebfb565bf8cba1&txTime=6b393e39",
+          "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=7bb71252326599c881f3711e8bf7282f&txTime=6b3941bd",
           "logo": "https://sta.vnres.co/file/common/20270102/e6b95523825441cd83f020b04cd55f63.png",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
@@ -4870,7 +4968,7 @@
         },
         {
           "name": "⚽ [LIVE 02/01] Brighton Hove Albion vs Manchester United (BLV TẠ BIÊN GIỚI) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798895593-0-0-4691be3a7ca74893582834293e83fdbd",
+          "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798896493-0-0-f280b0d5ba3f6649e00db427ebd24a00",
           "logo": "https://sta.vnres.co/file/common/20261007/5168b7f7556098f553cae4e9d4ba2527.jpg",
           "competition": "ENG PR",
           "group": "🐿️ SocoLive",
@@ -4878,7 +4976,7 @@
         },
         {
           "name": "⚽ [LIVE 02/01] Thep Xanh Nam Dinh FC vs Xuan Thien Phu Tho (BLV CACAO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1798895593-0-0-56f9d19a4d290578473c5581fa0c35c2",
+          "url": "https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1798896493-0-0-8460de9d55de67d30df3eda3970d0404",
           "logo": "https://sta.vnres.co/file/common/20261220/1a5f61131a062b9601fa1d9a04a3121c.jpg",
           "competition": "VIE Cup",
           "group": "🐿️ SocoLive",
@@ -5017,7 +5115,7 @@
       "league": "SERIE_A",
       "state": "in",
       "is_completed": false,
-      "detail": "42'",
+      "detail": "HT",
       "date": "2027-01-02T11:30Z"
     },
     {
