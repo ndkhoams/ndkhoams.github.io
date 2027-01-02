@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 08:27:30",
+  "updated_at": "2027-01-02 08:42:30",
   "live_events": [
     {
       "key": "02/01_07:30_nba_magic_nba_pistons",
@@ -51,7 +51,7 @@
         },
         {
           "name": "🏀 [LIVE 02/01] Detroit Pistons vs Orlando Magic (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798856772-0-0-2a8a8a847932033f7c3fdb4b577ad8bc",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798857672-0-0-09a24690206f60d3fa6a9fec0491cd44",
           "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -60,7 +60,7 @@
         },
         {
           "name": "🏀 [LIVE 02/01] Detroit Pistons vs Orlando Magic (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798856772-0-0-8a3d4e8191e11a777ad8a6f663327b73",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798857672-0-0-f46401e57dbde857aeb5949804b17c1a",
           "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -70,87 +70,6 @@
       ],
       "displayTitle": "🏀 [07:30 02/01] Detroit Pistons vs Orlando Magic",
       "number": 1
-    },
-    {
-      "key": "02/01_07:30_nba_clippers_nba_raptors",
-      "match_key": "02/01_07:30_nba_clippers_nba_raptors",
-      "c_home": "nba_raptors",
-      "c_away": "nba_clippers",
-      "homeTeam": "Toronto Raptors",
-      "awayTeam": "LA Clippers",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-      "time": "07:30",
-      "date": "02/01",
-      "timestamp": 1798849800000,
-      "league": "NBA",
-      "leagueName": "NBA",
-      "logo": "android.resource://com.iptv.tvapp/drawable/ic_league_nba",
-      "isOngoing": true,
-      "isCompleted": false,
-      "sources": [
-        {
-          "name": "🏀 [07:30 02/01] Raptors vs Clippers (TSN SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "02/01_07:30_nba_clippers_nba_raptors"
-        },
-        {
-          "name": "🏀 [07:30 02/01] Raptors vs Clippers (TSN 5 SPORTS FHD) - F4K Sport",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "02/01_07:30_nba_clippers_nba_raptors"
-        },
-        {
-          "name": "🏀 [07:30 02/01] Raptors vs Clippers (SERVER 1 HD) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9jaGF0Z3B0LmhlcmVpc21hbi5uZXQvcGxheWxpc3QvNjM4NTcvbG9hZC1wbGF5bGlzdC1tdWx0aT8mLm0zdTgiLCJyIjoiaHR0cHM6Ly9nb296LmFhcG1haW5zLm5ldCJ9.m3u8?exp=1798876800000&sig=p3IpQDncoGzDfzOTOV7pr9",
-          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "02/01_07:30_nba_clippers_nba_raptors"
-        },
-        {
-          "name": "🏀 [07:30 02/01] Raptors vs Clippers (HD QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cHM6Ly9saXZlLW5nLmtpbmVzY29wZWNkbi5uZXQvYjc2NzQ0YWQtY2JmMS00NzgwLWIwZDgtN2M3YzBlYzM0MzkzL21hc3Rlci5tM3U4IiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTExLjAuMC4wIFNhZmFyaS81MzcuMzYiLCJyIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYy8iLCJvIjoiaHR0cDovL3d3dy5mYXdhbmV3cy5zYyJ9.m3u8?exp=1798876800000&sig=XHcpN5QgIpZk-iZWQM51WH",
-          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "02/01_07:30_nba_clippers_nba_raptors"
-        },
-        {
-          "name": "🏀 [07:30 02/01] Raptors vs Clippers (LOW QUALITY) - F4K Sport",
-          "url": "https://film4k.pl/api/sportzx/proxy/eyJ1IjoiaHR0cDovLzE5My40Ny42Mi41OS9obHMvTk9PT0EubTN1OCIsInVhIjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzExMS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiciI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MvIiwibyI6Imh0dHA6Ly93d3cuZmF3YW5ld3Muc2MifQ.m3u8?exp=1798876800000&sig=YDKjuWxOAyWjpzVPlzy06r",
-          "logo": "https://img.sofascore.com/api/v1/team/3433/image",
-          "competition": "NBA",
-          "group": "F4K Sport",
-          "ref": "https://film4k.pl/",
-          "sport": "NBA",
-          "match_key": "02/01_07:30_nba_clippers_nba_raptors"
-        },
-        {
-          "name": "🏀 [LIVE 02/01] Toronto Raptors vs Los Angeles Clippers (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798856772-0-0-a25146d5c36ffc2bbdaa402d750b0c88",
-          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "ref": "https://socolive.pro/",
-          "match_key": "02/01_07:30_nba_clippers_nba_raptors"
-        }
-      ],
-      "displayTitle": "🏀 [07:30 02/01] Toronto Raptors vs LA Clippers",
-      "number": 2
     },
     {
       "key": "02/01_08:00_nba_76ers_nba_bucks",
@@ -212,7 +131,7 @@
         },
         {
           "name": "🏀 [LIVE 02/01] Milwaukee Bucks vs Philadelphia 76ers (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798856772-0-0-0baa94dd089fd528936f020d6534d002",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798857672-0-0-e0f6fb8ec9f1a37380eb24f9930ef272",
           "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -221,7 +140,7 @@
         }
       ],
       "displayTitle": "🏀 [08:00 02/01] Milwaukee Bucks vs Philadelphia 76ers",
-      "number": 3
+      "number": 2
     },
     {
       "key": "02/01_08:30_nba_mavericks_nba_rockets",
@@ -273,7 +192,7 @@
         },
         {
           "name": "🏀 [LIVE 02/01] Houston Rockets vs Dallas Mavericks (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798856772-0-0-1930d7f925ff6a5abb4c73512adb7b15",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798857672-0-0-4942fe0327895f66dae57534a41495a7",
           "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -282,7 +201,7 @@
         },
         {
           "name": "🏀 [LIVE 02/01] Houston Rockets vs Dallas Mavericks (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798856772-0-0-3b8742024537c8b977f7ad5ce81b4770",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798857672-0-0-2c961749f22d286a4860a342ddb36a60",
           "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
@@ -291,7 +210,7 @@
         }
       ],
       "displayTitle": "🏀 [08:30 02/01] Houston Rockets vs Dallas Mavericks",
-      "number": 4
+      "number": 3
     },
     {
       "key": "02/01_18:30_cagliari_genoa",
@@ -324,7 +243,7 @@
         }
       ],
       "displayTitle": "⚽ [18:30 02/01] Cagliari vs Genoa",
-      "number": 5
+      "number": 4
     },
     {
       "key": "02/01_19:30_brighton_manutd",
@@ -357,7 +276,7 @@
         }
       ],
       "displayTitle": "⚽ [19:30 02/01] Brighton vs Manchester United",
-      "number": 6
+      "number": 5
     },
     {
       "key": "02/01_20:00_atleticomadrid_rayovallecano",
@@ -390,7 +309,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 02/01] Rayo Vallecano vs Atletico Madrid",
-      "number": 7
+      "number": 6
     },
     {
       "key": "02/01_21:00_torino_venezia",
@@ -423,7 +342,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 02/01] Torino vs Venezia",
-      "number": 8
+      "number": 7
     },
     {
       "key": "02/01_21:00_fiorentina_lazio",
@@ -489,7 +408,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 02/01] Fiorentina vs Lazio",
-      "number": 9
+      "number": 8
     },
     {
       "key": "02/01_22:00_arsenal_ipswich",
@@ -522,7 +441,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 02/01] Arsenal vs Ipswich Town",
-      "number": 10
+      "number": 9
     },
     {
       "key": "02/01_22:00_brentford_crystalpalace",
@@ -555,7 +474,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 02/01] Brentford vs Crystal Palace",
-      "number": 11
+      "number": 10
     },
     {
       "key": "02/01_22:00_coventrycity_liverpool",
@@ -621,7 +540,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 02/01] Liverpool vs Coventry",
-      "number": 12
+      "number": 11
     },
     {
       "key": "02/01_22:00_fulham_nottingham",
@@ -654,7 +573,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 02/01] Nottingham Forest vs Fulham",
-      "number": 13
+      "number": 12
     },
     {
       "key": "02/01_22:00_hull_sunderland",
@@ -687,7 +606,7 @@
         }
       ],
       "displayTitle": "⚽ [22:00 02/01] Sunderland vs Hull City",
-      "number": 14
+      "number": 13
     },
     {
       "key": "02/01_22:15_levante_valencia",
@@ -720,7 +639,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 02/01] Levante vs Valencia",
-      "number": 15
+      "number": 14
     },
     {
       "key": "02/01_23:00_brest_marseille",
@@ -753,7 +672,7 @@
         }
       ],
       "displayTitle": "⚽ [23:00 02/01] Brest vs Marseille",
-      "number": 16
+      "number": 15
     },
     {
       "key": "03/01_00:00_frosinone_roma",
@@ -786,7 +705,7 @@
         }
       ],
       "displayTitle": "⚽ [00:00 03/01] AS Roma vs Frosinone",
-      "number": 17
+      "number": 16
     },
     {
       "key": "03/01_00:30_astonvilla_bournemouth",
@@ -819,7 +738,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 03/01] Bournemouth vs Aston Villa",
-      "number": 18
+      "number": 17
     },
     {
       "key": "03/01_00:30_osasuna_realsociedad",
@@ -852,7 +771,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 03/01] Real Sociedad vs Osasuna",
-      "number": 19
+      "number": 18
     },
     {
       "key": "03/01_02:45_acmilan_monza",
@@ -885,7 +804,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 03/01] Monza vs AC Milan",
-      "number": 20
+      "number": 19
     },
     {
       "key": "03/01_03:00_barcelona_rcdespanyoldebarcelona",
@@ -918,7 +837,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 03/01] Rcd Espanyol De Barcelona vs Barcelona",
-      "number": 21
+      "number": 20
     },
     {
       "key": "03/01_03:00_auxerre_lorient",
@@ -951,7 +870,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 03/01] Lorient vs Auxerre",
-      "number": 22
+      "number": 21
     },
     {
       "key": "03/01_03:00_monaco_ogcnice",
@@ -984,7 +903,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 03/01] Monaco vs Ogc Nice",
-      "number": 23
+      "number": 22
     },
     {
       "key": "03/01_03:00_angerssco_toulouse",
@@ -1017,7 +936,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 03/01] Toulouse vs Angers Sco",
-      "number": 24
+      "number": 23
     },
     {
       "key": "03/01_03:00_rennais_troyes",
@@ -1050,7 +969,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 03/01] Troyes vs Rennais",
-      "number": 25
+      "number": 24
     },
     {
       "key": "03/01_18:30_intermilan_sassuolo",
@@ -1083,7 +1002,7 @@
         }
       ],
       "displayTitle": "⚽ [18:30 03/01] Inter Milan vs Sassuolo",
-      "number": 26
+      "number": 25
     },
     {
       "key": "03/01_20:00_sevilla_villarreal",
@@ -1116,7 +1035,7 @@
         }
       ],
       "displayTitle": "⚽ [20:00 03/01] Villarreal vs Sevilla",
-      "number": 27
+      "number": 26
     },
     {
       "key": "03/01_21:00_chelsea_newcastle",
@@ -1149,7 +1068,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 03/01] Chelsea vs Newcastle United",
-      "number": 28
+      "number": 27
     },
     {
       "key": "03/01_21:00_atalanta_udinese",
@@ -1182,7 +1101,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 03/01] Udinese vs Atalanta",
-      "number": 29
+      "number": 28
     },
     {
       "key": "03/01_21:00_como_lecce",
@@ -1215,7 +1134,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 03/01] Como vs Lecce",
-      "number": 30
+      "number": 29
     },
     {
       "key": "03/01_21:00_lemans_lyon",
@@ -1248,7 +1167,7 @@
         }
       ],
       "displayTitle": "⚽ [21:00 03/01] Le Mans vs Lyon",
-      "number": 31
+      "number": 30
     },
     {
       "key": "03/01_22:15_getafe_realmadrid",
@@ -1281,7 +1200,7 @@
         }
       ],
       "displayTitle": "⚽ [22:15 03/01] Real Madrid vs Getafe",
-      "number": 32
+      "number": 31
     },
     {
       "key": "03/01_23:15_losclille_strasbourg",
@@ -1314,7 +1233,7 @@
         }
       ],
       "displayTitle": "⚽ [23:15 03/01] Losc Lille vs Strasbourg",
-      "number": 33
+      "number": 32
     },
     {
       "key": "03/01_23:15_bilbao_paris",
@@ -1347,7 +1266,7 @@
         }
       ],
       "displayTitle": "⚽ [23:15 03/01] Paris vs Athletic Bilbao",
-      "number": 34
+      "number": 33
     },
     {
       "key": "03/01_23:30_mancity_tottenham",
@@ -1380,7 +1299,7 @@
         }
       ],
       "displayTitle": "⚽ [23:30 03/01] Manchester City vs Tottenham Hotspur",
-      "number": 35
+      "number": 34
     },
     {
       "key": "04/01_00:00_napoli_parma",
@@ -1413,7 +1332,7 @@
         }
       ],
       "displayTitle": "⚽ [00:00 04/01] Parma vs Napoli",
-      "number": 36
+      "number": 35
     },
     {
       "key": "04/01_00:30_elche_malaga",
@@ -1446,7 +1365,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 04/01] Malaga vs Elche",
-      "number": 37
+      "number": 36
     },
     {
       "key": "04/01_00:30_bilbao_santander",
@@ -1479,7 +1398,7 @@
         }
       ],
       "displayTitle": "⚽ [00:30 04/01] Racing Santander vs Athletic Bilbao",
-      "number": 38
+      "number": 37
     },
     {
       "key": "04/01_02:45_bologna_juventus",
@@ -1512,7 +1431,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 04/01] Bologna vs Juventus",
-      "number": 39
+      "number": 38
     },
     {
       "key": "04/01_02:45_lens_psg",
@@ -1545,7 +1464,7 @@
         }
       ],
       "displayTitle": "⚽ [02:45 04/01] Lens vs Paris Saint-Germain",
-      "number": 40
+      "number": 39
     },
     {
       "key": "04/01_03:00_celtavigo_deportivo",
@@ -1578,7 +1497,7 @@
         }
       ],
       "displayTitle": "⚽ [03:00 04/01] Celta Vigo vs Deportivo La Coruna",
-      "number": 41
+      "number": 40
     }
   ],
   "source_groups": [
@@ -2297,8 +2216,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3433/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "02/01_07:30_nba_clippers_nba_raptors"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [07:30 02/01] Raptors vs Clippers (TSN 5 SPORTS FHD) - F4K Sport",
@@ -2306,8 +2224,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3433/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "02/01_07:30_nba_clippers_nba_raptors"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [07:30 02/01] Raptors vs Clippers (SERVER 1 HD) - F4K Sport",
@@ -2315,8 +2232,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3433/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "02/01_07:30_nba_clippers_nba_raptors"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [07:30 02/01] Raptors vs Clippers (HD QUALITY) - F4K Sport",
@@ -2324,8 +2240,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3433/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "02/01_07:30_nba_clippers_nba_raptors"
+          "sport": "NBA"
         },
         {
           "name": "🏀 [07:30 02/01] Raptors vs Clippers (LOW QUALITY) - F4K Sport",
@@ -2333,8 +2248,7 @@
           "logo": "https://img.sofascore.com/api/v1/team/3433/image",
           "competition": "NBA",
           "group": "F4K Sport",
-          "sport": "NBA",
-          "match_key": "02/01_07:30_nba_clippers_nba_raptors"
+          "sport": "NBA"
         },
         {
           "name": "🏆 [08:00 02/01] Wake Forest vs Texas (TSN SPORTS FHD) - F4K Sport",
@@ -2731,52 +2645,51 @@
       "name": "🐿️ SocoLive",
       "channels": [
         {
+          "name": "🏀 [LIVE 02/01] Milwaukee Bucks vs Philadelphia 76ers (BLV CHAN SENA) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798857672-0-0-e0f6fb8ec9f1a37380eb24f9930ef272",
+          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive",
+          "match_key": "02/01_08:00_nba_76ers_nba_bucks"
+        },
+        {
+          "name": "🏀 [LIVE 02/01] Toronto Raptors vs Los Angeles Clippers (BLV A CHÈ) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798857672-0-0-fe4175b5a77ee6403c65f7d3fe2945d8",
+          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
+          "competition": "NBA",
+          "group": "🐿️ SocoLive"
+        },
+        {
           "name": "🏀 [LIVE 02/01] Detroit Pistons vs Orlando Magic (BLV ZERO) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798856772-0-0-2a8a8a847932033f7c3fdb4b577ad8bc",
+          "url": "https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798857672-0-0-09a24690206f60d3fa6a9fec0491cd44",
           "logo": "https://sta.vnres.co/file/common/20261220/ba9e765b5ef1b73c20c80ec4d408b8f4.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "02/01_07:30_nba_magic_nba_pistons"
         },
         {
-          "name": "🏀 [LIVE 02/01] Toronto Raptors vs Los Angeles Clippers (BLV A CHÈ) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798856772-0-0-a25146d5c36ffc2bbdaa402d750b0c88",
-          "logo": "https://sta.vnres.co/file/common/20260729/9d1142c80b552213b4765003753c881b.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "02/01_07:30_nba_clippers_nba_raptors"
-        },
-        {
           "name": "🏀 [LIVE 02/01] Houston Rockets vs Dallas Mavericks (BLV BRIAN) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798856772-0-0-1930d7f925ff6a5abb4c73512adb7b15",
+          "url": "https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798857672-0-0-4942fe0327895f66dae57534a41495a7",
           "logo": "https://sta.vnres.co/file/common/20261012/c2d57a4efab80fb560f4867910dadbf7.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "02/01_08:30_nba_mavericks_nba_rockets"
         },
         {
-          "name": "🏀 [LIVE 02/01] Houston Rockets vs Dallas Mavericks (BLV HUNTER) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798856772-0-0-3b8742024537c8b977f7ad5ce81b4770",
-          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
-          "competition": "NBA",
-          "group": "🐿️ SocoLive",
-          "match_key": "02/01_08:30_nba_mavericks_nba_rockets"
-        },
-        {
           "name": "🏀 [LIVE 02/01] Detroit Pistons vs Orlando Magic (BLV HENRY) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798856772-0-0-8a3d4e8191e11a777ad8a6f663327b73",
+          "url": "https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798857672-0-0-f46401e57dbde857aeb5949804b17c1a",
           "logo": "https://sta.vnres.co/file/common/20260527/86e2d6082d35b8c905da5b66c29d4e3d.jpeg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
           "match_key": "02/01_07:30_nba_magic_nba_pistons"
         },
         {
-          "name": "🏀 [LIVE 02/01] Milwaukee Bucks vs Philadelphia 76ers (BLV CHAN SENA) - SocoLive",
-          "url": "https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798856772-0-0-0baa94dd089fd528936f020d6534d002",
-          "logo": "https://sta.vnres.co/file/common/20250309/327aeb19e28284f148ce2d4cd8b30472.jpg",
+          "name": "🏀 [LIVE 02/01] Houston Rockets vs Dallas Mavericks (BLV HUNTER) - SocoLive",
+          "url": "https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798857672-0-0-2c961749f22d286a4860a342ddb36a60",
+          "logo": "https://sta.vnres.co/file/common/20260409/4bef5dd60673df0e61ac91db803e1191.jpg",
           "competition": "NBA",
           "group": "🐿️ SocoLive",
-          "match_key": "02/01_08:00_nba_76ers_nba_bucks"
+          "match_key": "02/01_08:30_nba_mavericks_nba_rockets"
         }
       ]
     }
@@ -3075,12 +2988,12 @@
       "away_team": "Orlando Magic",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-      "home_score": "53",
-      "away_score": "39",
+      "home_score": "61",
+      "away_score": "49",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "5:09 - 2nd",
+      "detail": "1:37 - 2nd",
       "date": "2027-01-02T00:30Z"
     },
     {
@@ -3088,12 +3001,12 @@
       "away_team": "LA Clippers",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-      "home_score": "41",
-      "away_score": "36",
+      "home_score": "60",
+      "away_score": "47",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "5:16 - 2nd",
+      "detail": "Halftime",
       "date": "2027-01-02T00:30Z"
     },
     {
@@ -3101,12 +3014,12 @@
       "away_team": "Philadelphia 76ers",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-      "home_score": "16",
-      "away_score": "12",
+      "home_score": "19",
+      "away_score": "29",
       "league": "NBA",
       "state": "in",
       "is_completed": false,
-      "detail": "4:22 - 1st",
+      "detail": "11:19 - 2nd",
       "date": "2027-01-02T01:00Z"
     },
     {
@@ -3117,9 +3030,9 @@
       "home_score": "0",
       "away_score": "0",
       "league": "NBA",
-      "state": "pre",
+      "state": "in",
       "is_completed": false,
-      "detail": "1/1 - 8:30 PM EST",
+      "detail": "11:32 - 1st",
       "date": "2027-01-02T01:30Z"
     },
     {
